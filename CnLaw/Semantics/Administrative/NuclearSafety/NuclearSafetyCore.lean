@@ -138,7 +138,6 @@ theorem art28_patched_not_before_issuance (x : Nat) :
   omega
 
 /-- 寿期至少 72 个月时，补丁截止月与现行口径截止月一致（不改变长寿期情形）。 -/
-@[legal_auxiliary "修法候选口径的桥接性质证明，非现行法结论"]
 theorem art28_patched_agrees_long_life (x : Nat) (h : 72 ≤ x) :
     patchedRenewalDeadlineMonth x = renewalDeadlineMonth x := by
   unfold patchedRenewalDeadlineMonth renewalDeadlineMonth

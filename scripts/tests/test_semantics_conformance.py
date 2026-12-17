@@ -1980,8 +1980,10 @@ namespace AuxAntiEscapeFixture
 @[legal_auxiliary "universe helper"] def allItems : List Item := [.a, .b]
 @[legal_auxiliary "pure inductive completeness"] theorem allItems_complete (x : Item) : x ∈ allItems := by
   cases x <;> decide
+-- Comparing an auxiliary candidate with a bound rule is a model theorem.
+theorem candidate_agrees : allItems = items := rfl
 """
-        # Pure helper theorem mentioning only a @[legal_model] inductive type (not a bound def) passes.
+        # A pure helper may be auxiliary, but a comparison with the bound definition must not be.
         good = self.audit(base + "\nend AuxAntiEscapeFixture\n")
         self.assertEqual(good.returncode, 0, good.stdout + good.stderr)
 
@@ -1989,6 +1991,10 @@ namespace AuxAntiEscapeFixture
             ("aux_theorem_direct_legal_model", """
 @[legal_auxiliary "hiding model theorem"]
 theorem bad : itemsModel.expected = [.a, .b] := rfl
+""", "cannot be classified as legal_auxiliary"),
+            ("aux_candidate_compared_to_bound_rule", """
+@[legal_auxiliary "candidate comparison"]
+theorem bad : allItems = items := rfl
 """, "cannot be classified as legal_auxiliary"),
             ("aux_theorem_bound_model_def", """
 @[legal_auxiliary "hiding targets_disjoint style theorem"]
