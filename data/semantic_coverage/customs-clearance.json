@@ -1,0 +1,92 @@
+[
+  {
+    "law_id": "cn_04_010",
+    "article": "6",
+    "module": "CnLaw.Semantics.Administrative.Customs.Clearance",
+    "theorem": "CnLaw.Semantics.Customs.Clearance.approval_routes"
+  },
+  {
+    "law_id": "cn_04_010",
+    "article": "6",
+    "module": "CnLaw.Semantics.Administrative.Customs.Clearance",
+    "theorem": "CnLaw.Semantics.Customs.Clearance.inspection_without_detention"
+  },
+  {
+    "law_id": "cn_04_010",
+    "article": "6",
+    "module": "CnLaw.Semantics.Administrative.Customs.Clearance",
+    "theorem": "CnLaw.Semantics.Customs.Clearance.detention_requires_approval"
+  },
+  {
+    "law_id": "cn_04_010",
+    "article": "6",
+    "module": "CnLaw.Semantics.Administrative.Customs.Clearance",
+    "theorem": "CnLaw.Semantics.Customs.Clearance.duration_bands"
+  },
+  {
+    "law_id": "cn_04_010",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.Customs.Clearance",
+    "theorem": "CnLaw.Semantics.Customs.Clearance.late_days"
+  },
+  {
+    "law_id": "cn_04_010",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.Customs.Clearance",
+    "theorem": "CnLaw.Semantics.Customs.Clearance.export_difference"
+  },
+  {
+    "law_id": "cn_04_010",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.Customs.Clearance",
+    "theorem": "CnLaw.Semantics.Customs.Clearance.export_sequence"
+  },
+  {
+    "law_id": "cn_04_010",
+    "article": "27",
+    "module": "CnLaw.Semantics.Administrative.Customs.Clearance",
+    "theorem": "CnLaw.Semantics.Customs.Clearance.sample_only"
+  },
+  {
+    "law_id": "cn_04_010",
+    "article": "28",
+    "module": "CnLaw.Semantics.Administrative.Customs.Clearance",
+    "theorem": "CnLaw.Semantics.Customs.Clearance.attendance_independent"
+  },
+  {
+    "law_id": "cn_04_010",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.Customs.Clearance",
+    "theorem": "CnLaw.Semantics.Customs.Clearance.sale_after_expiry"
+  },
+  {
+    "law_id": "cn_04_010",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.Customs.Clearance",
+    "theorem": "CnLaw.Semantics.Customs.Clearance.timely_refund"
+  },
+  {
+    "law_id": "cn_04_010",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.Customs.Clearance",
+    "theorem": "CnLaw.Semantics.Customs.Clearance.treasury_after_year"
+  },
+  {
+    "law_id": "cn_04_010",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.Customs.Clearance",
+    "theorem": "CnLaw.Semantics.Customs.Clearance.unknown_application"
+  },
+  {
+    "law_id": "cn_04_010",
+    "article": "31",
+    "module": "CnLaw.Semantics.Administrative.Customs.Clearance",
+    "theorem": "CnLaw.Semantics.Customs.Clearance.return_window"
+  },
+  {
+    "law_id": "cn_04_010",
+    "article": "37",
+    "module": "CnLaw.Semantics.Administrative.Customs.Clearance",
+    "theorem": "CnLaw.Semantics.Customs.Clearance.disposal_scope"
+  }
+]

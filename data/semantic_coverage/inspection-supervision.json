@@ -1,0 +1,80 @@
+[
+  {
+    "law_id": "cn_05_008",
+    "article": "3",
+    "module": "CnLaw.Semantics.Economic.ImportExportInspection.Supervision",
+    "theorem": "CnLaw.Semantics.Economic.ImportExportInspection.Supervision.subject_iff"
+  },
+  {
+    "law_id": "cn_05_008",
+    "article": "8",
+    "module": "CnLaw.Semantics.Economic.ImportExportInspection.Supervision",
+    "theorem": "CnLaw.Semantics.Economic.ImportExportInspection.Supervision.mandate_iff"
+  },
+  {
+    "law_id": "cn_05_008",
+    "article": "5",
+    "module": "CnLaw.Semantics.Economic.ImportExportInspection.Supervision",
+    "theorem": "CnLaw.Semantics.Economic.ImportExportInspection.Supervision.exemption_iff"
+  },
+  {
+    "law_id": "cn_05_008",
+    "article": "5",
+    "module": "CnLaw.Semantics.Economic.ImportExportInspection.Supervision",
+    "theorem": "CnLaw.Semantics.Economic.ImportExportInspection.Supervision.producer_only"
+  },
+  {
+    "law_id": "cn_05_008",
+    "article": "5",
+    "module": "CnLaw.Semantics.Economic.ImportExportInspection.Supervision",
+    "theorem": "CnLaw.Semantics.Economic.ImportExportInspection.Supervision.failed_inspection"
+  },
+  {
+    "law_id": "cn_05_008",
+    "article": "5",
+    "module": "CnLaw.Semantics.Economic.ImportExportInspection.Supervision",
+    "theorem": "CnLaw.Semantics.Economic.ImportExportInspection.Supervision.no_inspection"
+  },
+  {
+    "law_id": "cn_05_008",
+    "article": "5",
+    "module": "CnLaw.Semantics.Economic.ImportExportInspection.Supervision",
+    "theorem": "CnLaw.Semantics.Economic.ImportExportInspection.Supervision.contradictory_pass"
+  },
+  {
+    "law_id": "cn_05_008",
+    "article": "19",
+    "module": "CnLaw.Semantics.Economic.ImportExportInspection.Supervision",
+    "theorem": "CnLaw.Semantics.Economic.ImportExportInspection.Supervision.ordinary_iff"
+  },
+  {
+    "law_id": "cn_05_008",
+    "article": "22",
+    "module": "CnLaw.Semantics.Economic.ImportExportInspection.Supervision",
+    "theorem": "CnLaw.Semantics.Economic.ImportExportInspection.Supervision.distinct_spot_bases"
+  },
+  {
+    "law_id": "cn_05_008",
+    "article": "25",
+    "module": "CnLaw.Semantics.Economic.ImportExportInspection.Supervision",
+    "theorem": "CnLaw.Semantics.Economic.ImportExportInspection.Supervision.verification_iff"
+  },
+  {
+    "law_id": "cn_05_008",
+    "article": "25",
+    "module": "CnLaw.Semantics.Economic.ImportExportInspection.Supervision",
+    "theorem": "CnLaw.Semantics.Economic.ImportExportInspection.Supervision.certification_only"
+  },
+  {
+    "law_id": "cn_05_008",
+    "article": "26",
+    "module": "CnLaw.Semantics.Economic.ImportExportInspection.Supervision",
+    "theorem": "CnLaw.Semantics.Economic.ImportExportInspection.Supervision.choices_iff"
+  },
+  {
+    "law_id": "cn_05_008",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.ImportExportInspection.Supervision",
+    "theorem": "CnLaw.Semantics.Economic.ImportExportInspection.Supervision.application_iff"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "law_id": "cn_04_049",
+    "article": "2",
+    "module": "CnLaw.Semantics.Administrative.EmergencyMeasures.WarningResponse",
+    "theorem": "CnLaw.Semantics.EmergencyResponse.Measures.health_priority"
+  },
+  {
+    "law_id": "cn_04_049",
+    "article": "60",
+    "module": "CnLaw.Semantics.Administrative.EmergencyMeasures.WarningResponse",
+    "theorem": "CnLaw.Semantics.EmergencyResponse.Measures.report_iff"
+  },
+  {
+    "law_id": "cn_04_049",
+    "article": "60",
+    "module": "CnLaw.Semantics.Administrative.EmergencyMeasures.WarningResponse",
+    "theorem": "CnLaw.Semantics.EmergencyResponse.Measures.transfer_boundary"
+  },
+  {
+    "law_id": "cn_04_049",
+    "article": "63",
+    "module": "CnLaw.Semantics.Administrative.EmergencyMeasures.WarningResponse",
+    "theorem": "CnLaw.Semantics.EmergencyResponse.Measures.grading_scope"
+  },
+  {
+    "law_id": "cn_04_049",
+    "article": "63",
+    "module": "CnLaw.Semantics.Administrative.EmergencyMeasures.WarningResponse",
+    "theorem": "CnLaw.Semantics.EmergencyResponse.Measures.signal_pairs"
+  },
+  {
+    "law_id": "cn_04_049",
+    "article": "64",
+    "module": "CnLaw.Semantics.Administrative.EmergencyMeasures.WarningResponse",
+    "theorem": "CnLaw.Semantics.EmergencyResponse.Measures.issue_iff"
+  },
+  {
+    "law_id": "cn_04_049",
+    "article": "66",
+    "module": "CnLaw.Semantics.Administrative.EmergencyMeasures.WarningResponse",
+    "theorem": "CnLaw.Semantics.EmergencyResponse.Measures.basic_iff"
+  },
+  {
+    "law_id": "cn_04_049",
+    "article": "67",
+    "module": "CnLaw.Semantics.Administrative.EmergencyMeasures.WarningResponse",
+    "theorem": "CnLaw.Semantics.EmergencyResponse.Measures.additional_iff"
+  },
+  {
+    "law_id": "cn_04_049",
+    "article": "67",
+    "module": "CnLaw.Semantics.Administrative.EmergencyMeasures.WarningResponse",
+    "theorem": "CnLaw.Semantics.EmergencyResponse.Measures.missing_level"
+  },
+  {
+    "law_id": "cn_04_049",
+    "article": "66",
+    "module": "CnLaw.Semantics.Administrative.EmergencyMeasures.WarningResponse",
+    "theorem": "CnLaw.Semantics.EmergencyResponse.Measures.monitoring_iff"
+  },
+  {
+    "law_id": "cn_04_049",
+    "article": "66",
+    "module": "CnLaw.Semantics.Administrative.EmergencyMeasures.WarningResponse",
+    "theorem": "CnLaw.Semantics.EmergencyResponse.Measures.publication_iff"
+  },
+  {
+    "law_id": "cn_04_049",
+    "article": "67",
+    "module": "CnLaw.Semantics.Administrative.EmergencyMeasures.WarningResponse",
+    "theorem": "CnLaw.Semantics.EmergencyResponse.Measures.minimum_iff"
+  },
+  {
+    "law_id": "cn_04_049",
+    "article": "67",
+    "module": "CnLaw.Semantics.Administrative.EmergencyMeasures.WarningResponse",
+    "theorem": "CnLaw.Semantics.EmergencyResponse.Measures.minimum_edges"
+  },
+  {
+    "law_id": "cn_04_049",
+    "article": "67",
+    "module": "CnLaw.Semantics.Administrative.EmergencyMeasures.WarningResponse",
+    "theorem": "CnLaw.Semantics.EmergencyResponse.Measures.missing_count"
+  },
+  {
+    "law_id": "cn_04_049",
+    "article": "72",
+    "module": "CnLaw.Semantics.Administrative.EmergencyMeasures.WarningResponse",
+    "theorem": "CnLaw.Semantics.EmergencyResponse.Measures.activation_iff"
+  },
+  {
+    "law_id": "cn_04_049",
+    "article": "73",
+    "module": "CnLaw.Semantics.Administrative.EmergencyMeasures.WarningResponse",
+    "theorem": "CnLaw.Semantics.EmergencyResponse.Measures.disposal_iff"
+  },
+  {
+    "law_id": "cn_04_049",
+    "article": "73",
+    "module": "CnLaw.Semantics.Administrative.EmergencyMeasures.WarningResponse",
+    "theorem": "CnLaw.Semantics.EmergencyResponse.Measures.organizer_only"
+  },
+  {
+    "law_id": "cn_04_049",
+    "article": "2",
+    "module": "CnLaw.Semantics.Administrative.EmergencyMeasures.WarningResponse",
+    "theorem": "CnLaw.Semantics.EmergencyResponse.Measures.missing_kind"
+  },
+  {
+    "law_id": "cn_04_049",
+    "article": "12",
+    "module": "CnLaw.Semantics.Administrative.EmergencyMeasures.WarningResponse",
+    "theorem": "CnLaw.Semantics.EmergencyResponse.Measures.return_iff"
+  },
+  {
+    "law_id": "cn_04_049",
+    "article": "12",
+    "module": "CnLaw.Semantics.Administrative.EmergencyMeasures.WarningResponse",
+    "theorem": "CnLaw.Semantics.EmergencyResponse.Measures.loss_ground"
+  }
+]

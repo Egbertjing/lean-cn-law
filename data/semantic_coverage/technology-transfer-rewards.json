@@ -1,0 +1,116 @@
+[
+  {
+    "law_id": "cn_04_028",
+    "article": "18",
+    "module": "CnLaw.Semantics.Administrative.TechnologyTransfer.Rewards",
+    "theorem": "CnLaw.Semantics.TechnologyTransfer.Rewards.notice_iff"
+  },
+  {
+    "law_id": "cn_04_028",
+    "article": "18",
+    "module": "CnLaw.Semantics.Administrative.TechnologyTransfer.Rewards",
+    "theorem": "CnLaw.Semantics.TechnologyTransfer.Rewards.pricing_routes"
+  },
+  {
+    "law_id": "cn_04_028",
+    "article": "21",
+    "module": "CnLaw.Semantics.Administrative.TechnologyTransfer.Rewards",
+    "theorem": "CnLaw.Semantics.TechnologyTransfer.Rewards.report_iff"
+  },
+  {
+    "law_id": "cn_04_028",
+    "article": "46",
+    "module": "CnLaw.Semantics.Administrative.TechnologyTransfer.Rewards",
+    "theorem": "CnLaw.Semantics.TechnologyTransfer.Rewards.criticism_iff"
+  },
+  {
+    "law_id": "cn_04_028",
+    "article": "46",
+    "module": "CnLaw.Semantics.Administrative.TechnologyTransfer.Rewards",
+    "theorem": "CnLaw.Semantics.TechnologyTransfer.Rewards.correction_only"
+  },
+  {
+    "law_id": "cn_04_028",
+    "article": "43",
+    "module": "CnLaw.Semantics.Administrative.TechnologyTransfer.Rewards",
+    "theorem": "CnLaw.Semantics.TechnologyTransfer.Rewards.use_after_payment"
+  },
+  {
+    "law_id": "cn_04_028",
+    "article": "44",
+    "module": "CnLaw.Semantics.Administrative.TechnologyTransfer.Rewards",
+    "theorem": "CnLaw.Semantics.TechnologyTransfer.Rewards.entitlement_iff"
+  },
+  {
+    "law_id": "cn_04_028",
+    "article": "44",
+    "module": "CnLaw.Semantics.Administrative.TechnologyTransfer.Rewards",
+    "theorem": "CnLaw.Semantics.TechnologyTransfer.Rewards.procedure_iff"
+  },
+  {
+    "law_id": "cn_04_028",
+    "article": "45",
+    "module": "CnLaw.Semantics.Administrative.TechnologyTransfer.Rewards",
+    "theorem": "CnLaw.Semantics.TechnologyTransfer.Rewards.fallback_iff"
+  },
+  {
+    "law_id": "cn_04_028",
+    "article": "45",
+    "module": "CnLaw.Semantics.Administrative.TechnologyTransfer.Rewards",
+    "theorem": "CnLaw.Semantics.TechnologyTransfer.Rewards.mandatory_floor"
+  },
+  {
+    "law_id": "cn_04_028",
+    "article": "45",
+    "module": "CnLaw.Semantics.Administrative.TechnologyTransfer.Rewards",
+    "theorem": "CnLaw.Semantics.TechnologyTransfer.Rewards.agreed_floor"
+  },
+  {
+    "law_id": "cn_04_028",
+    "article": "45",
+    "module": "CnLaw.Semantics.Administrative.TechnologyTransfer.Rewards",
+    "theorem": "CnLaw.Semantics.TechnologyTransfer.Rewards.ratio_pending"
+  },
+  {
+    "law_id": "cn_04_028",
+    "article": "45",
+    "module": "CnLaw.Semantics.Administrative.TechnologyTransfer.Rewards",
+    "theorem": "CnLaw.Semantics.TechnologyTransfer.Rewards.half_edges"
+  },
+  {
+    "law_id": "cn_04_028",
+    "article": "45",
+    "module": "CnLaw.Semantics.Administrative.TechnologyTransfer.Rewards",
+    "theorem": "CnLaw.Semantics.TechnologyTransfer.Rewards.profit_edges"
+  },
+  {
+    "law_id": "cn_04_028",
+    "article": "45",
+    "module": "CnLaw.Semantics.Administrative.TechnologyTransfer.Rewards",
+    "theorem": "CnLaw.Semantics.TechnologyTransfer.Rewards.odd_net"
+  },
+  {
+    "law_id": "cn_04_028",
+    "article": "45",
+    "module": "CnLaw.Semantics.Administrative.TechnologyTransfer.Rewards",
+    "theorem": "CnLaw.Semantics.TechnologyTransfer.Rewards.years_iff"
+  },
+  {
+    "law_id": "cn_04_028",
+    "article": "45",
+    "module": "CnLaw.Semantics.Administrative.TechnologyTransfer.Rewards",
+    "theorem": "CnLaw.Semantics.TechnologyTransfer.Rewards.length_edges"
+  },
+  {
+    "law_id": "cn_04_028",
+    "article": "45",
+    "module": "CnLaw.Semantics.Administrative.TechnologyTransfer.Rewards",
+    "theorem": "CnLaw.Semantics.TechnologyTransfer.Rewards.no_averaging"
+  },
+  {
+    "law_id": "cn_04_028",
+    "article": "45",
+    "module": "CnLaw.Semantics.Administrative.TechnologyTransfer.Rewards",
+    "theorem": "CnLaw.Semantics.TechnologyTransfer.Rewards.agreed_shortfall"
+  }
+]

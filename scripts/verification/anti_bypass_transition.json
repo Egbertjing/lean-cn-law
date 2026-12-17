@@ -1,0 +1,924 @@
+{
+  "purpose": "Bounded transition for in-flight topical Semantics PRs; only #2348-introduced anti-bypass checks (registered .pending, decoupled DisagreeOn/EquivalentOn, @[legal_auxiliary] escape, and guillemet-exposed declarations) are downgraded to REVIEW. Existing #1864 and #2074 architecture gates remain required.",
+  "cutoff_pr": 2348,
+  "snapshot_at": "2026-12-17T03:49:23Z",
+  "expires_on": "2026-12-28",
+  "excluded_negative_controls": [
+    1856,
+    2074,
+    2348
+  ],
+  "grandfathered_prs": [
+    1070,
+    1315,
+    1579,
+    1781,
+    1814,
+    1816,
+    1817,
+    1818,
+    1821,
+    1835,
+    1850,
+    1926,
+    1940,
+    1941,
+    1942,
+    1943,
+    1944,
+    1945,
+    1946,
+    1947,
+    1948,
+    1949,
+    1954,
+    1960,
+    2019,
+    2021,
+    2023,
+    2024,
+    2055,
+    2109,
+    2139,
+    2142,
+    2143,
+    2145,
+    2146,
+    2150,
+    2164,
+    2166,
+    2168,
+    2169,
+    2170,
+    2171,
+    2172,
+    2177,
+    2190,
+    2193,
+    2194,
+    2195,
+    2196,
+    2198,
+    2199,
+    2200,
+    2201,
+    2202,
+    2203,
+    2204,
+    2205,
+    2207,
+    2208,
+    2209,
+    2210,
+    2211,
+    2212,
+    2213,
+    2216,
+    2219,
+    2221,
+    2223,
+    2224,
+    2226,
+    2227,
+    2229,
+    2230,
+    2231,
+    2234,
+    2235,
+    2236,
+    2237,
+    2238,
+    2239,
+    2240,
+    2245,
+    2247,
+    2284,
+    2288,
+    2291,
+    2293,
+    2299,
+    2300,
+    2331,
+    2342,
+    2347,
+    2350,
+    2354,
+    2355,
+    2365,
+    2372,
+    2425,
+    2428,
+    2434,
+    2459,
+    2460,
+    2461,
+    2462,
+    2463,
+    2466,
+    2467,
+    2469,
+    2470,
+    2471,
+    2472,
+    2473,
+    2474,
+    2475,
+    2476,
+    2477,
+    2478,
+    2480,
+    2481,
+    2482,
+    2483,
+    2484,
+    2485,
+    2487,
+    2488,
+    2489,
+    2490,
+    2491,
+    2492,
+    2493,
+    2494,
+    2495,
+    2496,
+    2497,
+    2498,
+    2499,
+    2500,
+    2501,
+    2502,
+    2503,
+    2505,
+    2506,
+    2507,
+    2508,
+    2509,
+    2511,
+    2512,
+    2513,
+    2514,
+    2515,
+    2516,
+    2517,
+    2518,
+    2519,
+    2520,
+    2521,
+    2522,
+    2523,
+    2524,
+    2525,
+    2526,
+    2527,
+    2528,
+    2529,
+    2530,
+    2531,
+    2532,
+    2533
+  ],
+  "semantics_paths": {
+    "1070": [
+      "CnLaw/Semantics/Social/LaborContract/LaborLawFull.lean"
+    ],
+    "1315": [
+      "CnLaw/Semantics/Criminal/Sentencing/PenaltyCombination.lean"
+    ],
+    "1579": [
+      "CnLaw/Semantics/Administrative/Enforcement/FreezeRelease.lean"
+    ],
+    "1781": [
+      "CnLaw/Semantics/Social/LaborContract/LegalLiabilityPenalties.lean"
+    ],
+    "1814": [
+      "CnLaw/Semantics/Administrative/ScienceTechnology/AwardFloors.lean"
+    ],
+    "1816": [
+      "CnLaw/Semantics/Administrative/FoodService/DeliveryReminders.lean"
+    ],
+    "1817": [
+      "CnLaw/Semantics/Economic/MarketRegulation/PriceInspection.lean"
+    ],
+    "1818": [
+      "CnLaw/Semantics/Economic/Taxation/VatCareAndCivilServices.lean",
+      "CnLaw/Semantics/Economic/Taxation/VatFirstGateAdmission.lean",
+      "CnLaw/Semantics/Economic/Taxation/VatMedicalExemption.lean",
+      "CnLaw/Semantics/Economic/Taxation/VatOwnAgriculturalProducts.lean"
+    ],
+    "1821": [
+      "CnLaw/Semantics/Economic/MarketRegulation/DataSecurityFines.lean"
+    ],
+    "1835": [
+      "CnLaw/Semantics/Economic/StateOwnedAssets/GovernanceAndTransactions.lean"
+    ],
+    "1850": [
+      "CnLaw/Semantics/Administrative/MilitaryService/ConscriptionAndNcoResettlement.lean"
+    ],
+    "1926": [
+      "CnLaw/Semantics/Administrative/FilmIndustry/Penalties.lean"
+    ],
+    "1940": [
+      "CnLaw/Semantics/Administrative/FilmIndustry/Screening.lean"
+    ],
+    "1941": [
+      "CnLaw/Semantics/Administrative/Sports/Arbitration.lean"
+    ],
+    "1942": [
+      "CnLaw/Semantics/Administrative/UrbanPlanning/Construction.lean"
+    ],
+    "1943": [
+      "CnLaw/Semantics/Ecology/SeaAreaUse/Renewal.lean"
+    ],
+    "1944": [
+      "CnLaw/Semantics/Administrative/Education/Admission.lean"
+    ],
+    "1945": [
+      "CnLaw/Semantics/Administrative/UrbanRealEstate/Transfer.lean"
+    ],
+    "1946": [
+      "CnLaw/Semantics/Ecology/WetlandProtection/Peat.lean"
+    ],
+    "1947": [
+      "CnLaw/Semantics/Economic/SMEPromotion/Procurement.lean"
+    ],
+    "1948": [
+      "CnLaw/Semantics/Ecology/CircularEconomy/Resale.lean"
+    ],
+    "1949": [
+      "CnLaw/Semantics/Ecology/EnergyConservation/AnnualReport.lean"
+    ],
+    "1954": [
+      "CnLaw/Semantics/Economic/AgriculturalTechExtension/StaffingAndLiability.lean"
+    ],
+    "1960": [
+      "CnLaw/Semantics/Economic/Agriculture/FarmerBurdens.lean"
+    ],
+    "2019": [
+      "CnLaw/Semantics/Administrative/MilitaryFacilities/ProtectionAndApprovals.lean"
+    ],
+    "2021": [
+      "CnLaw/Semantics/Administrative/ArmedPolice/ArmedPolice.lean"
+    ],
+    "2023": [
+      "CnLaw/Semantics/Administrative/ServicememberStatus/ServicememberStatus.lean"
+    ],
+    "2024": [
+      "CnLaw/Semantics/Administrative/NationalIntelligence/NationalIntelligence.lean"
+    ],
+    "2055": [
+      "CnLaw/Semantics/Administrative/RetiredCadres/ProvisionalRules.lean"
+    ],
+    "2109": [
+      "CnLaw/Semantics/Economic/CrossStraitInvestment/Expropriation.lean"
+    ],
+    "2139": [
+      "CnLaw/Semantics/Administrative/Enforcement/SeizureAndFreeze.lean"
+    ],
+    "2142": [
+      "CnLaw/Semantics/CivilCommercial/Bankruptcy/MeetingReconsideration.lean",
+      "CnLaw/Semantics/CivilCommercial/Bankruptcy/ReorgToSettlement.lean"
+    ],
+    "2143": [
+      "CnLaw/Semantics/CivilCommercial/Maritime/ConflictOfLaws.lean"
+    ],
+    "2145": [
+      "CnLaw/Semantics/CivilCommercial/Company/InterpretationIV.lean"
+    ],
+    "2146": [
+      "CnLaw/Semantics/CivilCommercial/Trust/TrusteeDeadlock.lean"
+    ],
+    "2150": [
+      "CnLaw/Semantics/Economic/DataExport/Thresholds.lean"
+    ],
+    "2164": [
+      "CnLaw/Semantics/Economic/DataExport/Routes.lean"
+    ],
+    "2166": [
+      "CnLaw/Semantics/CivilCommercial/SecuritiesFunds/InvestmentLimits.lean"
+    ],
+    "2168": [
+      "CnLaw/Semantics/CivilCommercial/PrivateFunds/Fundraising.lean",
+      "CnLaw/Semantics/CivilCommercial/PrivateFunds/RegistrationFiling.lean"
+    ],
+    "2169": [
+      "CnLaw/Semantics/CivilCommercial/SecuritiesFunds/AdjustmentPeriods.lean"
+    ],
+    "2170": [
+      "CnLaw/Semantics/CivilCommercial/SecuritiesFunds/ProhibitedActs.lean"
+    ],
+    "2171": [
+      "CnLaw/Semantics/Economic/DataExport/Conditions.lean",
+      "CnLaw/Semantics/Economic/DataExport/Routes.lean"
+    ],
+    "2172": [
+      "CnLaw/Semantics/Economic/DataExport/Conditions.lean",
+      "CnLaw/Semantics/Economic/DataExport/Liability.lean",
+      "CnLaw/Semantics/Economic/DataExport/Routes.lean"
+    ],
+    "2177": [
+      "CnLaw/Semantics/Economic/PrivateFund/QualifiedInvestors.lean"
+    ],
+    "2190": [
+      "CnLaw/Semantics/CivilCommercial/SecuritiesFunds/InvestorSuitability.lean"
+    ],
+    "2193": [
+      "CnLaw/Semantics/Constitution/Supervision/CoerciveMeasures.lean"
+    ],
+    "2194": [
+      "CnLaw/Semantics/Administrative/VaccineAdministration/QualityHandling.lean"
+    ],
+    "2195": [
+      "CnLaw/Semantics/CivilCommercial/SecuritiesFunds/InvestmentLimits.lean"
+    ],
+    "2196": [
+      "CnLaw/Semantics/CivilCommercial/ConsumerProtection/ConsumerLiabilityRules.lean",
+      "CnLaw/Semantics/CivilCommercial/ConsumerProtection/ConsumerRemediesAndEnforcement.lean",
+      "CnLaw/Semantics/CivilCommercial/ConsumerProtection/ConsumerStandardTerms.lean",
+      "CnLaw/Semantics/CivilCommercial/ConsumerProtection/Editions.lean",
+      "CnLaw/Semantics/CivilCommercial/ConsumerProtection/Intermediaries.lean",
+      "CnLaw/Semantics/CivilCommercial/ConsumerProtection/QualityRemedies.lean"
+    ],
+    "2198": [
+      "CnLaw/Semantics/CivilCommercial/IntellectualProperty/PatentApplication.lean",
+      "CnLaw/Semantics/CivilCommercial/IntellectualProperty/PatentCompulsoryLicense.lean",
+      "CnLaw/Semantics/CivilCommercial/IntellectualProperty/PatentEligibility.lean",
+      "CnLaw/Semantics/CivilCommercial/IntellectualProperty/PatentEnforcement.lean",
+      "CnLaw/Semantics/CivilCommercial/IntellectualProperty/PatentExamination.lean",
+      "CnLaw/Semantics/CivilCommercial/IntellectualProperty/PatentOwnership.lean",
+      "CnLaw/Semantics/CivilCommercial/IntellectualProperty/PatentProcedures.lean",
+      "CnLaw/Semantics/CivilCommercial/IntellectualProperty/PatentPublicMeasures.lean",
+      "CnLaw/Semantics/CivilCommercial/IntellectualProperty/PatentRights.lean"
+    ],
+    "2199": [
+      "CnLaw/Semantics/CivilCommercial/ForeignRelated/FamilyRelations.lean",
+      "CnLaw/Semantics/CivilCommercial/ForeignRelated/GeneralProvisions.lean",
+      "CnLaw/Semantics/CivilCommercial/ForeignRelated/PersonalStatus.lean",
+      "CnLaw/Semantics/CivilCommercial/ForeignRelated/PropertyAndObligations.lean"
+    ],
+    "2200": [
+      "CnLaw/Semantics/CivilCommercial/RuralLand/RuralLandContractGeneral.lean",
+      "CnLaw/Semantics/CivilCommercial/RuralLand/RuralLandContractProcedure.lean",
+      "CnLaw/Semantics/CivilCommercial/RuralLand/RuralLandContractProtection.lean",
+      "CnLaw/Semantics/CivilCommercial/RuralLand/RuralLandDisputeLiability.lean",
+      "CnLaw/Semantics/CivilCommercial/RuralLand/RuralLandManagementRight.lean",
+      "CnLaw/Semantics/CivilCommercial/RuralLand/RuralLandOtherAcquisition.lean"
+    ],
+    "2201": [
+      "CnLaw/Semantics/Economic/MarketRegulation/AuctionConductLiability.lean",
+      "CnLaw/Semantics/Economic/MarketRegulation/AuctionMarketAccess.lean",
+      "CnLaw/Semantics/Economic/MarketRegulation/AuctionProcedureRules.lean",
+      "CnLaw/Semantics/Economic/MarketRegulation/AuctionSubjectDisclosure.lean"
+    ],
+    "2202": [
+      "CnLaw/Semantics/Economic/FinancialRegulation/CommercialBankAccountability.lean",
+      "CnLaw/Semantics/Economic/FinancialRegulation/CommercialBankDeposits.lean",
+      "CnLaw/Semantics/Economic/FinancialRegulation/CommercialBankEntry.lean",
+      "CnLaw/Semantics/Economic/FinancialRegulation/CommercialBankGovernance.lean",
+      "CnLaw/Semantics/Economic/FinancialRegulation/CommercialBankLending.lean",
+      "CnLaw/Semantics/Economic/FinancialRegulation/CommercialBankOperations.lean",
+      "CnLaw/Semantics/Economic/FinancialRegulation/CommercialBankSupervision.lean"
+    ],
+    "2203": [
+      "CnLaw/Semantics/CivilCommercial/FuturesDerivatives/CrossBorder.lean",
+      "CnLaw/Semantics/CivilCommercial/FuturesDerivatives/InstitutionPrudential.lean",
+      "CnLaw/Semantics/CivilCommercial/FuturesDerivatives/InvestorProtection.lean",
+      "CnLaw/Semantics/CivilCommercial/FuturesDerivatives/LiabilityBands.lean",
+      "CnLaw/Semantics/CivilCommercial/FuturesDerivatives/MarketStructure.lean",
+      "CnLaw/Semantics/CivilCommercial/FuturesDerivatives/SettlementDelivery.lean",
+      "CnLaw/Semantics/CivilCommercial/FuturesDerivatives/SupervisionLimits.lean",
+      "CnLaw/Semantics/CivilCommercial/FuturesDerivatives/TradingRules.lean"
+    ],
+    "2204": [
+      "CnLaw/Semantics/Economic/MarketRegulation/BiddingPeriods.lean",
+      "CnLaw/Semantics/Economic/MarketRegulation/BiddingSanctions.lean"
+    ],
+    "2205": [
+      "CnLaw/Semantics/CivilCommercial/Securities/SecuritiesAcquisition.lean",
+      "CnLaw/Semantics/CivilCommercial/Securities/SecuritiesDisclosure.lean",
+      "CnLaw/Semantics/CivilCommercial/Securities/SecuritiesIssuance.lean",
+      "CnLaw/Semantics/CivilCommercial/Securities/SecuritiesTrading.lean"
+    ],
+    "2207": [
+      "CnLaw/Semantics/Ecology/LandManagement/PlanningAnchors.lean"
+    ],
+    "2208": [
+      "CnLaw/Semantics/Administrative/EmergencyResponse/ArchiveHandover.lean"
+    ],
+    "2209": [
+      "CnLaw/Semantics/Economic/CertifiedPublicAccountant/Reporting.lean"
+    ],
+    "2210": [
+      "CnLaw/Semantics/Administrative/PublicSecurity/InquiryNotice.lean"
+    ],
+    "2211": [
+      "CnLaw/Semantics/Economic/Quarantine/AnimalDefinitions.lean"
+    ],
+    "2212": [
+      "CnLaw/Semantics/Constitutional/Organization/CommitteeVacancy.lean"
+    ],
+    "2213": [
+      "CnLaw/Semantics/Constitutional/Organization/RulesReplyDeadline.lean"
+    ],
+    "2216": [
+      "CnLaw/Semantics/Social/HazardousChemicals/LiabilityLink.lean"
+    ],
+    "2219": [
+      "CnLaw/Semantics/Ecology/Grassland/RestorationLiability.lean"
+    ],
+    "2221": [
+      "CnLaw/Semantics/Administrative/Reconsideration/Definitions.lean"
+    ],
+    "2223": [
+      "CnLaw/Semantics/Ecology/EcologicalCode/ReviewAnchors.lean"
+    ],
+    "2224": [
+      "CnLaw/Semantics/Administrative/HouseholdRegistration/MigrationCertificate.lean"
+    ],
+    "2226": [
+      "CnLaw/Semantics/Administrative/Licensing/SupplementOutcome.lean"
+    ],
+    "2227": [
+      "CnLaw/Semantics/Ecology/RenewableEnergy/TermDefinitions.lean"
+    ],
+    "2229": [
+      "CnLaw/Semantics/Economic/UnfairCompetition/OperatorDefinitions.lean"
+    ],
+    "2230": [
+      "CnLaw/Semantics/Economic/MarketRegulation/AdministrativeMonopolySuperior.lean"
+    ],
+    "2231": [
+      "CnLaw/Semantics/Criminal/AntiTelecomFraud/PaymentMonitoring.lean"
+    ],
+    "2234": [
+      "CnLaw/Semantics/Social/ForeignNGO/TemporaryActivityFiling.lean"
+    ],
+    "2235": [
+      "CnLaw/Semantics/Economic/Standardization/NumberRevocation.lean"
+    ],
+    "2236": [
+      "CnLaw/Semantics/Ecology/Forestry/TimberLedger.lean"
+    ],
+    "2237": [
+      "CnLaw/Semantics/CivilCommercial/Property/LostPropertyClaim.lean"
+    ],
+    "2238": [
+      "CnLaw/Semantics/Ecology/SoilWaterConservation/ReportLiability.lean"
+    ],
+    "2239": [
+      "CnLaw/Semantics/Administrative/MaritimeTraffic/RescueRefusal.lean"
+    ],
+    "2240": [
+      "CnLaw/Semantics/Social/SocialInsurance/MaternityBase.lean"
+    ],
+    "2245": [
+      "CnLaw/Semantics/CivilCommercial/SecuritiesFunds/ProhibitedConduct.lean"
+    ],
+    "2247": [
+      "CnLaw/Semantics/Economic/Price/Conduct.lean"
+    ],
+    "2284": [
+      "CnLaw/Semantics/Economic/Accounting/Records.lean"
+    ],
+    "2288": [
+      "CnLaw/Semantics/CivilCommercial/CollectiveEconomicOrganizationMembers.lean",
+      "CnLaw/Semantics/CivilCommercial/CollectiveEconomicOrganizationProperty.lean",
+      "CnLaw/Semantics/CivilCommercial/CollectiveEconomicOrganizationRemedies.lean",
+      "CnLaw/Semantics/CivilCommercial/CollectiveEconomicOrganizationStatus.lean",
+      "CnLaw/Semantics/CivilCommercial/Insurance/InsuranceLawDoubleInsurance.lean",
+      "CnLaw/Semantics/CivilCommercial/Maritime/MaritimeBasic.lean",
+      "CnLaw/Semantics/CivilCommercial/Maritime/MaritimeCargoCarriage.lean",
+      "CnLaw/Semantics/CivilCommercial/Maritime/MaritimeCargoDocuments.lean",
+      "CnLaw/Semantics/CivilCommercial/Maritime/MaritimeCore.lean",
+      "CnLaw/Semantics/CivilCommercial/Maritime/MaritimeCrew.lean",
+      "CnLaw/Semantics/CivilCommercial/Maritime/MaritimeGeneralAverage.lean",
+      "CnLaw/Semantics/CivilCommercial/Maritime/MaritimeInsuranceContract.lean",
+      "CnLaw/Semantics/CivilCommercial/Maritime/MaritimeInsuranceIndemnity.lean",
+      "CnLaw/Semantics/CivilCommercial/Maritime/MaritimeLiabilityLimitation.lean",
+      "CnLaw/Semantics/CivilCommercial/Maritime/MaritimeOilPollution.lean",
+      "CnLaw/Semantics/CivilCommercial/Maritime/MaritimePassengerCarriage.lean",
+      "CnLaw/Semantics/CivilCommercial/Maritime/MaritimeSalvage.lean",
+      "CnLaw/Semantics/CivilCommercial/Maritime/MaritimeShipCharter.lean",
+      "CnLaw/Semantics/CivilCommercial/Maritime/MaritimeShipOwnership.lean",
+      "CnLaw/Semantics/CivilCommercial/Maritime/MaritimeShipSecurity.lean",
+      "CnLaw/Semantics/CivilCommercial/Maritime/MaritimeTimeBar.lean",
+      "CnLaw/Semantics/CivilCommercial/Maritime/MaritimeTowageAndCollision.lean",
+      "CnLaw/Semantics/Social/LaborContract/LaborArbitrationLimitation.lean",
+      "CnLaw/Semantics/Social/LaborContract/LaborContractLawCross.lean",
+      "CnLaw/Semantics/Social/LaborContract/LaborLawContractFormation.lean",
+      "CnLaw/Semantics/Social/LaborContract/LaborLawContractTermination.lean",
+      "CnLaw/Semantics/Social/LaborContract/LaborLawDisputes.lean",
+      "CnLaw/Semantics/Social/LaborContract/LaborLawEmploymentPromotion.lean",
+      "CnLaw/Semantics/Social/LaborContract/LaborLawGeneralProvisions.lean",
+      "CnLaw/Semantics/Social/LaborContract/LaborLawInspection.lean",
+      "CnLaw/Semantics/Social/LaborContract/LaborLawLiability.lean",
+      "CnLaw/Semantics/Social/LaborContract/LaborLawSafety.lean",
+      "CnLaw/Semantics/Social/LaborContract/LaborLawSocialInsurance.lean",
+      "CnLaw/Semantics/Social/LaborContract/LaborLawSocialInsuranceRegistration.lean",
+      "CnLaw/Semantics/Social/LaborContract/LaborLawSocialInsuranceRemedies.lean",
+      "CnLaw/Semantics/Social/LaborContract/LaborLawSupplementary.lean",
+      "CnLaw/Semantics/Social/LaborContract/LaborLawVocationalTraining.lean",
+      "CnLaw/Semantics/Social/LaborContract/LaborLawWageRemedies.lean",
+      "CnLaw/Semantics/Social/LaborContract/LaborLawWages.lean",
+      "CnLaw/Semantics/Social/LaborContract/LaborLawWomenMinors.lean",
+      "CnLaw/Semantics/Social/LaborContract/LaborLawWomenProtectionRemedies.lean",
+      "CnLaw/Semantics/Social/LaborContract/LaborLawWorkingHoursSupplement.lean",
+      "CnLaw/Semantics/Social/LaborContract/LaborWorkingTime.lean",
+      "CnLaw/Semantics/Social/LaborContract/UnionNoticeCure.lean",
+      "CnLaw/Semantics/Social/TradeUnions/TradeUnionLawFull.lean",
+      "CnLaw/Semantics/Social/TradeUnions/UnionLaborLawCross.lean",
+      "CnLaw/Semantics/Social/TradeUnions/UnionSupervisionFinance.lean"
+    ],
+    "2291": [
+      "CnLaw/Semantics/Social/SocialAssistance/SocialAssistanceBasicSecurity.lean",
+      "CnLaw/Semantics/Social/SocialAssistance/SocialAssistanceProcedure.lean",
+      "CnLaw/Semantics/Social/SocialAssistance/SocialAssistanceSanctions.lean",
+      "CnLaw/Semantics/Social/SocialAssistance/SocialAssistanceSpecialAid.lean"
+    ],
+    "2293": [
+      "CnLaw/Semantics/Social/MedicalInsurance/MedicalInsuranceCoverage.lean",
+      "CnLaw/Semantics/Social/MedicalInsurance/MedicalInsuranceFund.lean",
+      "CnLaw/Semantics/Social/MedicalInsurance/MedicalInsuranceLiability.lean",
+      "CnLaw/Semantics/Social/MedicalInsurance/MedicalInsuranceService.lean",
+      "CnLaw/Semantics/Social/MedicalInsurance/MedicalInsuranceSupervision.lean",
+      "CnLaw/Semantics/Social/MedicalInsurance/MedicalInsuranceSupplementary.lean"
+    ],
+    "2299": [
+      "CnLaw/Semantics/CivilCommercial/NegotiableInstruments/Recourse.lean"
+    ],
+    "2300": [
+      "CnLaw/Semantics/Economic/DataSecurity/Obligations.lean"
+    ],
+    "2331": [
+      "CnLaw/Semantics/Shared/ExactPeriodRetrospectiveBridge.lean",
+      "CnLaw/Semantics/Shared/StatutoryHolidayCalendarBridge.lean"
+    ],
+    "2342": [
+      "CnLaw/Semantics/Social/WorkSafety/AccidentLiability.lean"
+    ],
+    "2347": [
+      "CnLaw/Semantics/Social/OccupationalDisease/PreventionDiagnosis.lean"
+    ],
+    "2350": [
+      "CnLaw/Semantics/Economic/Price/PricingAuthority.lean"
+    ],
+    "2354": [
+      "CnLaw/Semantics/Administrative/RoadTraffic/Borrowing.lean",
+      "CnLaw/Semantics/Administrative/RoadTraffic/Crossing.lean",
+      "CnLaw/Semantics/Administrative/RoadTraffic/CycleAcceptance.lean",
+      "CnLaw/Semantics/Administrative/RoadTraffic/CycleJunctionAcceptance.lean",
+      "CnLaw/Semantics/Administrative/RoadTraffic/Expressway.lean",
+      "CnLaw/Semantics/Administrative/RoadTraffic/ExpresswayAccess.lean",
+      "CnLaw/Semantics/Administrative/RoadTraffic/ExpresswayIncident.lean",
+      "CnLaw/Semantics/Administrative/RoadTraffic/Facilities.lean",
+      "CnLaw/Semantics/Administrative/RoadTraffic/Following.lean",
+      "CnLaw/Semantics/Administrative/RoadTraffic/HighwayAcceptance.lean",
+      "CnLaw/Semantics/Administrative/RoadTraffic/Indications.lean",
+      "CnLaw/Semantics/Administrative/RoadTraffic/Junction.lean",
+      "CnLaw/Semantics/Administrative/RoadTraffic/JunctionPairs.lean",
+      "CnLaw/Semantics/Administrative/RoadTraffic/JunctionReferences.lean",
+      "CnLaw/Semantics/Administrative/RoadTraffic/JunctionReview.lean",
+      "CnLaw/Semantics/Administrative/RoadTraffic/LaneAcceptance.lean",
+      "CnLaw/Semantics/Administrative/RoadTraffic/Lanes.lean",
+      "CnLaw/Semantics/Administrative/RoadTraffic/Loads.lean",
+      "CnLaw/Semantics/Administrative/RoadTraffic/MotorJunctionAcceptance.lean",
+      "CnLaw/Semantics/Administrative/RoadTraffic/MotorReview.lean",
+      "CnLaw/Semantics/Administrative/RoadTraffic/NonMotorJunction.lean",
+      "CnLaw/Semantics/Administrative/RoadTraffic/NonMotorUse.lean",
+      "CnLaw/Semantics/Administrative/RoadTraffic/Passing.lean",
+      "CnLaw/Semantics/Administrative/RoadTraffic/Pedestrian.lean",
+      "CnLaw/Semantics/Administrative/RoadTraffic/Signal.lean",
+      "CnLaw/Semantics/Administrative/RoadTraffic/SignalAcceptance.lean",
+      "CnLaw/Semantics/Administrative/RoadTraffic/Special.lean",
+      "CnLaw/Semantics/Administrative/RoadTraffic/Speed.lean",
+      "CnLaw/Semantics/Administrative/RoadTraffic/SpeedAcceptance.lean",
+      "CnLaw/Semantics/Administrative/RoadTraffic/SpeedReview.lean",
+      "CnLaw/Semantics/Administrative/RoadTraffic/Stops.lean",
+      "CnLaw/Semantics/Administrative/RoadTraffic/Towing.lean",
+      "CnLaw/Semantics/Administrative/RoadTraffic/WalkingAcceptance.lean",
+      "CnLaw/Semantics/Administrative/RoadTraffic/Warnings.lean",
+      "CnLaw/Semantics/Administrative/RoadTraffic/Works.lean"
+    ],
+    "2355": [
+      "CnLaw/Semantics/Economic/Taxation/CollectionEnforcement.lean"
+    ],
+    "2365": [
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Abandon.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Abandon/Count.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Abandon/Destination.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Abandon/Gap.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Abandon/Ground.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Agreement.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Collusion.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Collusion/Effect.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Collusion/Facts.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Collusion/Scope.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Collusion/Shortage.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Contest.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Contest/Agency.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Contest/Calendar.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Contest/Experts.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Contest/Inspection.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Contest/Liability.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Contest/Oversight.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Contest/Procedure.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Contest/Records.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Contest/Remedy.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Cross.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Cross/Amounts.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Cross/Persons.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Cross/Timeline.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Deepen/Basics.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Deepen/ContestLaw.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Deepen/ContestRules.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Deepen/Contract.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Deepen/Experts.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Deepen/Inspection.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Deepen/LowPrice.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Deepen/Policy.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Deepen/Tender.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Domain.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Evaluation.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Extern/Contest.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Extern/Contract.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Extern/Last.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Extern/Policy.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Extern/Route.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Formal/Basics.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Formal/ContestCore.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Formal/ContestSpecial.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Formal/Contract.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Formal/Policy.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Formal/Tender.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Fulfil.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Fulfil/Award.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Fulfil/Compliance.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Fulfil/Contract.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Fulfil/Demand.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Fulfil/Payment.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Fulfil/Procedure.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Fulfil/SME.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Fulfil/Settlement.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/LowPrice.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Party.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Party/Actors.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Party/Discrimination.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Party/Joint.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Party/Qualification.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Pipeline.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Policy.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Policy/Bridge.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Policy/Domestic.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Policy/Green.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Policy/Identity.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Policy/Rank.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Policy/Rate.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Policy/Stack.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Preference.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Publication.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Readings.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Route.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Route/Choice.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Route/Consultation.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Route/Eligibility.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Route/Emergency.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Route/FrameAward.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Route/Framework.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Route/General.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Route/Innovation.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Route/Ledger.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Route/Methods.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Route/Negotiation.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Route/Organization.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Route/Scope.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Scoring.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Selection.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/System.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Tender.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Tender/Award.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Tender/Call.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Tender/Correction.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Tender/Panel.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Tender/Review.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Tender/Submission.lean",
+      "CnLaw/Semantics/Economic/GovernmentProcurement/Tender/Time.lean"
+    ],
+    "2372": [
+      "CnLaw/Semantics/CivilCommercial/Contracts/SaleInspectionPeriod.lean"
+    ],
+    "2425": [
+      "CnLaw/Semantics/Economic/Budget/Process.lean"
+    ],
+    "2428": [
+      "CnLaw/Semantics/Social/MineSafety/Production.lean"
+    ],
+    "2434": [
+      "CnLaw/Semantics/Constitutional/ResidentsCommittee/Governance.lean"
+    ],
+    "2459": [
+      "CnLaw/Semantics/Social/Charity/Governance.lean"
+    ],
+    "2460": [
+      "CnLaw/Semantics/Economic/Tourism/ContractPerformance.lean"
+    ],
+    "2461": [
+      "CnLaw/Semantics/Administrative/CulturalRelics/Protection.lean"
+    ],
+    "2462": [
+      "CnLaw/Semantics/Social/VeteransProtection/Support.lean"
+    ],
+    "2463": [
+      "CnLaw/Semantics/Economic/FoodSecurity/Supply.lean"
+    ],
+    "2466": [
+      "CnLaw/Semantics/Economic/ElectricPower/Supply.lean"
+    ],
+    "2467": [
+      "CnLaw/Semantics/Ecology/Biosecurity/Regime.lean"
+    ],
+    "2469": [
+      "CnLaw/Semantics/Economic/Cybersecurity/Operations.lean"
+    ],
+    "2470": [
+      "CnLaw/Semantics/Administrative/EarthquakeEmergency/Response.lean"
+    ],
+    "2471": [
+      "CnLaw/Semantics/CivilCommercial/Cooperative/Governance.lean"
+    ],
+    "2472": [
+      "CnLaw/Semantics/Ecology/Fisheries/Licensing.lean"
+    ],
+    "2473": [
+      "CnLaw/Semantics/Criminal/AntiOrganizedCrime/Prevention.lean"
+    ],
+    "2474": [
+      "CnLaw/Semantics/Administrative/PublicHealthEmergency/Response.lean"
+    ],
+    "2475": [
+      "CnLaw/Semantics/Administrative/BasicHealthcare/CareAccess.lean"
+    ],
+    "2476": [
+      "CnLaw/Semantics/Economic/Railway/Delivery.lean"
+    ],
+    "2477": [
+      "CnLaw/Semantics/Social/DisabilitySafeguards/Participation.lean"
+    ],
+    "2478": [
+      "CnLaw/Semantics/Administrative/FrontierHealthQuarantine/PortResponse.lean"
+    ],
+    "2480": [
+      "CnLaw/Semantics/Administrative/PrivateEducation/Operation.lean"
+    ],
+    "2481": [
+      "CnLaw/Semantics/Administrative/HigherEducation/Governance.lean"
+    ],
+    "2482": [
+      "CnLaw/Semantics/Social/EmploymentPromotion/Services.lean"
+    ],
+    "2483": [
+      "CnLaw/Semantics/Constitutional/NationalSecurity/Duties.lean"
+    ],
+    "2484": [
+      "CnLaw/Semantics/Administrative/EntryExit/StayAndResidence.lean"
+    ],
+    "2485": [
+      "CnLaw/Semantics/Administrative/Customs/Clearance.lean"
+    ],
+    "2487": [
+      "CnLaw/Semantics/Administrative/DrugAdministration/MarketAccess.lean"
+    ],
+    "2488": [
+      "CnLaw/Semantics/Economic/AnimalEpidemic/ControlAuthority.lean"
+    ],
+    "2489": [
+      "CnLaw/Semantics/Economic/AnimalHusbandry/ResourcesAndFarms.lean"
+    ],
+    "2490": [
+      "CnLaw/Semantics/CivilCommercial/Tort/TrafficAccidentInterp2.lean"
+    ],
+    "2491": [
+      "CnLaw/Semantics/Economic/PostalServices/Access.lean"
+    ],
+    "2492": [
+      "CnLaw/Semantics/Administrative/Preschool/Operation.lean"
+    ],
+    "2493": [
+      "CnLaw/Semantics/Economic/Construction/Permits.lean"
+    ],
+    "2494": [
+      "CnLaw/Semantics/Economic/AgriProductQuality/SafetyControls.lean"
+    ],
+    "2495": [
+      "CnLaw/Semantics/Administrative/CompulsoryEducation/SchoolManagement.lean"
+    ],
+    "2496": [
+      "CnLaw/Semantics/Administrative/PeacetimeCivilAirDefense/WorksAndNotices.lean"
+    ],
+    "2497": [
+      "CnLaw/Semantics/Economic/FloodControl/Management.lean"
+    ],
+    "2498": [
+      "CnLaw/Semantics/Economic/Ports/PlanningOperation.lean"
+    ],
+    "2499": [
+      "CnLaw/Semantics/Administrative/Teachers/RightsDuties.lean"
+    ],
+    "2500": [
+      "CnLaw/Semantics/Administrative/StateSecrets/Control.lean"
+    ],
+    "2501": [
+      "CnLaw/Semantics/Social/LegalAid/Eligibility.lean"
+    ],
+    "2502": [
+      "CnLaw/Semantics/Procedural/InternationalCriminalAssistance/IncomingRequests.lean"
+    ],
+    "2503": [
+      "CnLaw/Semantics/Administrative/DrugControl/Treatment.lean"
+    ],
+    "2505": [
+      "CnLaw/Semantics/Administrative/CivilServant/Exit.lean",
+      "CnLaw/Semantics/Constitutional/CourtOrganization/Adjudication.lean"
+    ],
+    "2506": [
+      "CnLaw/Semantics/Procedural/CriminalProcedure/CustodyLimits.lean"
+    ],
+    "2507": [
+      "CnLaw/Semantics/CivilCommercial/Partnership/Affairs.lean"
+    ],
+    "2508": [
+      "CnLaw/Semantics/Economic/ForeignTrade/ControlsAndRemedies.lean"
+    ],
+    "2509": [
+      "CnLaw/Semantics/Administrative/PublicLibrary/EstablishmentAndOperations.lean"
+    ],
+    "2511": [
+      "CnLaw/Semantics/Social/AccessibilityConstruction/FacilitiesAndInformation.lean"
+    ],
+    "2512": [
+      "CnLaw/Semantics/Administrative/PeoplePolice/Powers.lean"
+    ],
+    "2513": [
+      "CnLaw/Semantics/Administrative/TraditionalChineseMedicine/Practice.lean"
+    ],
+    "2514": [
+      "CnLaw/Semantics/Administrative/ActiveOfficers/Service.lean"
+    ],
+    "2515": [
+      "CnLaw/Semantics/Ecology/CoalLaw/ProductionTrade.lean"
+    ],
+    "2516": [
+      "CnLaw/Semantics/Procedural/CivilProcedure/OrdinaryTrial.lean"
+    ],
+    "2517": [
+      "CnLaw/Semantics/Constitutional/Election/Procedure.lean"
+    ],
+    "2518": [
+      "CnLaw/Semantics/Social/SciencePopularization/Duties.lean"
+    ],
+    "2519": [
+      "CnLaw/Semantics/Administrative/DefenseTransport/ProjectProcedures.lean"
+    ],
+    "2520": [
+      "CnLaw/Semantics/Procedural/Extradition/RequestAssessment.lean"
+    ],
+    "2521": [
+      "CnLaw/Semantics/Administrative/Archives/Administration.lean"
+    ],
+    "2522": [
+      "CnLaw/Semantics/Administrative/Notarization/Practice.lean"
+    ],
+    "2523": [
+      "CnLaw/Semantics/Social/MilitaryInsurance/Benefits.lean"
+    ],
+    "2524": [
+      "CnLaw/Semantics/Economic/Waterways/Protection.lean"
+    ],
+    "2525": [
+      "CnLaw/Semantics/Administrative/Meteorology/Services.lean"
+    ],
+    "2526": [
+      "CnLaw/Semantics/Administrative/PopulationPlanningServices/FamilySupport.lean"
+    ],
+    "2527": [
+      "CnLaw/Semantics/Administrative/Cryptography/Regulation.lean"
+    ],
+    "2528": [
+      "CnLaw/Semantics/Social/MaternalInfantHealth/MedicalAdvice.lean"
+    ],
+    "2529": [
+      "CnLaw/Semantics/Economic/AgriculturalMechanization/QualityAndUse.lean"
+    ],
+    "2530": [
+      "CnLaw/Semantics/Economic/ImportExportInspection/Supervision.lean"
+    ],
+    "2531": [
+      "CnLaw/Semantics/Procedural/PeopleMediation/Personnel.lean"
+    ],
+    "2532": [
+      "CnLaw/Semantics/Administrative/NuclearSafety/Licensing.lean"
+    ],
+    "2533": [
+      "CnLaw/Semantics/Social/FamilyEducation/Duties.lean"
+    ]
+  }
+}

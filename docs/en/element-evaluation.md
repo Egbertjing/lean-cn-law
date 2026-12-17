@@ -6,7 +6,9 @@ This benchmark reads compiled `Norm` IR values directly back out of Lean 4 acros
 
 ## How to read the metrics
 
-First, Lean exports the compiled `items` of all 300 statutes paragraph by paragraph, outputting the six fields plus verbatim quotations, and reconciles the statute inventory, paragraph count, total rule count, and modality breakdown against the Layer-2 coverage report. When pointed at a local mirror, the evaluator also verifies all **48,546 quotations** character-for-character against their exact source paragraphs (ignoring whitespace while preserving list items), proving textual provenance.
+Before exporting a blind sheet or scoring, the evaluator checks each statute's title, effective date, article, paragraph and source file against the national index and skeleton. For all 1,800 core paragraphs it also verifies local corpus file digests and compares the full text, corpus ID, path and line number. Even one extra character in the last paragraph stops the export before the first row is written. LeanLawBench uses the same check for paragraph tasks.
+
+For scoring, Lean exports the compiled `items` of all 300 statutes. The evaluator reconciles the statute inventory, paragraph count, rule count and modality breakdown against the coverage report. With `--mirror`, it also checks the full text, file and line number of each scored paragraph against the pinned mirror, including the 130 supplemental paragraphs when reproducing the baseline. It separately checks that each of the **48,546 quotations** occurs in its source paragraph, ignoring whitespace and retaining list items.
 
 Next, the [independent reference set](element-reference.md) is scored separately on its 1,800-article core split and 130-paragraph nine-department supplement. Within each paragraph and field, predicted values across all compiled norms are stripped of whitespace and deduplicated into a set, and matches, extra items, and missing items are pooled across paragraphs:
 

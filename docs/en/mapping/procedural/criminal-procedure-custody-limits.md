@@ -1,0 +1,24 @@
+## Time limits, extensions and access to counsel in criminal proceedings
+
+The [Criminal Procedure Law of the People's Republic of China](https://wb.flk.npc.gov.cn/flfg/PDF/da00605597e54c3099cf628755a26e67.pdf) (national identifier `cn_09_001`) is used as amended for the third time in 2018, effective 2018-10-26 under [Presidential Order No. 10](https://www.spp.gov.cn/spp/zdgz/201810/t20181026_396789.shtml). The excerpts match both the NPC Standing Committee Gazette and the pinned repository text. Module `CnLaw.Semantics.Procedural.CriminalProcedure.CustodyLimits`, namespace `CnLaw.Semantics.CriminalProcedure.CustodyLimits`.
+
+| Article | Question and boundary | Proof |
+| --- | --- | --- |
+| 39(3) | During investigation of crimes endangering national security or terrorist crimes, defense counsel needs the investigating authority's permission to meet a detained suspect. Even with permission, check separately whether the authority notified the detention center in advance. | Existing `DefenseMeeting.permission_iff` newly registered, new `notice_independent` |
+| 79(1)–(2) | Compare the same duration against 12 months for release on guarantee pending trial and 6 for residential surveillance. The endpoint is within the cap. Actual expiry independently requires prompt lifting, as does finding that criminal responsibility should not be pursued. | `measure_limits_iff`, `expiry_suffices` |
+| 91(1)–(2) | Where police consider arrest necessary, the ordinary submission period is 3 days after detention. Special circumstances allow 1 to 4 extra days. A major suspect involved in itinerant, repeated or joint offending may qualify for up to 30 days in total. Each route is checked separately. | `submission_iff`, `no_increment_evidence`, `extended_iff` |
+| 91(3) | The procuratorate has 7 days after receiving the written request to decide. With 2 days for submission and 8 for review, the total is 10 yet review is late. | `separate_clocks` and the following counterexample |
+| 119(2) | A single summons or compelled appearance meets the cap through 12 hours. Beyond 12 through 24 hours, both the statutory assessment of exceptional gravity and complexity and the need for detention or arrest are required. A further 1 second exceeds the limit. | `summons_bands`, `summons_unknown` |
+| 156 | Investigative custody after arrest starts with 2 months. Complexity, inability to finish at expiry and approval by the next higher procuratorate allow 1 extra month. | `initial_iff` |
+| 158(1), items 1–4 | Remote areas with extremely difficult transportation, itinerant offending, and wide scope with difficult evidence collection each require a major and complex case. Major criminal group cases are listed separately. Any category, inability to finish at Article 156 expiry and provincial procuratorial approval or decision allow 2 more months. | `provincial_iff` |
+| 159 | A possible fixed term of 10 years (120 months) meets the threshold, as does a heavier penalty. A further 2 months require actual expiry of the Article 158 extension, continued inability to finish and fresh provincial procuratorial approval or decision. | `ten_years`, `further_iff`, `final_stage_threshold`, `no_substitution` |
+
+**Reading the results**
+
+Verify actors, subjects and stage from the case file first. Article 79 concerns measures imposed on suspects or defendants by courts, procuratorates or public security organs. A local comparison cannot establish legality where actors fall outside the rule or records conflict. Unknown facts remain open unless other facts determine the answer. `missing_periods` rules out affirming compliance without duration evidence.
+
+Apply Article 105 and other relevant rules separately to starting points, transit and holidays. Supply counted seconds or the smallest whole number of days or calendar months covering the counted interval. Never truncate excess time. The wording on maximum durations, periods within a limit and authorized extensions includes the endpoint. No date conversion is performed. Verify actual Article 156 expiry and the Article 158 extension separately before considering successive stages. Article 157 postponement and Article 160 recalculation or unresolved identity require separate review.
+
+**Related procedures**
+
+Under Articles 80 and 200 of the [public security rules for criminal cases](https://www.nia.gov.cn/n741440/n741587/n1316094/n1459238/c1460628/content.html) (2020 amendment), the 24-hour limit requires approval by the head of a county-level or higher public security organ for compelled appearance and by the head of the handling department for summons. Articles 148–150 specify submission procedures. The model checks statutory conditions and durations only. It cannot establish actual authorization or resolve disguised confinement under Article 119(3). The counterexample identifies an error in pooling time limits and provides no evidence of a statutory defect.

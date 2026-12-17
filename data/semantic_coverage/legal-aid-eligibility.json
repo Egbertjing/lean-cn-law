@@ -1,0 +1,128 @@
+[
+  {
+    "law_id": "cn_06_027",
+    "article": "25",
+    "module": "CnLaw.Semantics.Social.LegalAid.Eligibility",
+    "theorem": "CnLaw.Semantics.Social.LegalAid.Eligibility.mandatory_iff"
+  },
+  {
+    "law_id": "cn_06_027",
+    "article": "25",
+    "module": "CnLaw.Semantics.Social.LegalAid.Eligibility",
+    "theorem": "CnLaw.Semantics.Social.LegalAid.Eligibility.review_application"
+  },
+  {
+    "law_id": "cn_06_027",
+    "article": "25",
+    "module": "CnLaw.Semantics.Social.LegalAid.Eligibility",
+    "theorem": "CnLaw.Semantics.Social.LegalAid.Eligibility.open_residual"
+  },
+  {
+    "law_id": "cn_06_027",
+    "article": "25",
+    "module": "CnLaw.Semantics.Social.LegalAid.Eligibility",
+    "theorem": "CnLaw.Semantics.Social.LegalAid.Eligibility.inconsistent_age"
+  },
+  {
+    "law_id": "cn_06_027",
+    "article": "25",
+    "module": "CnLaw.Semantics.Social.LegalAid.Eligibility",
+    "theorem": "CnLaw.Semantics.Social.LegalAid.Eligibility.court_route"
+  },
+  {
+    "law_id": "cn_06_027",
+    "article": "26",
+    "module": "CnLaw.Semantics.Social.LegalAid.Eligibility",
+    "theorem": "CnLaw.Semantics.Social.LegalAid.Eligibility.experience_iff"
+  },
+  {
+    "law_id": "cn_06_027",
+    "article": "26",
+    "module": "CnLaw.Semantics.Social.LegalAid.Eligibility",
+    "theorem": "CnLaw.Semantics.Social.LegalAid.Eligibility.shortfall_iff"
+  },
+  {
+    "law_id": "cn_06_027",
+    "article": "26",
+    "module": "CnLaw.Semantics.Social.LegalAid.Eligibility",
+    "theorem": "CnLaw.Semantics.Social.LegalAid.Eligibility.review_years"
+  },
+  {
+    "law_id": "cn_06_027",
+    "article": "26",
+    "module": "CnLaw.Semantics.Social.LegalAid.Eligibility",
+    "theorem": "CnLaw.Semantics.Social.LegalAid.Eligibility.missing_years"
+  },
+  {
+    "law_id": "cn_06_027",
+    "article": "27",
+    "module": "CnLaw.Semantics.Social.LegalAid.Eligibility",
+    "theorem": "CnLaw.Semantics.Social.LegalAid.Eligibility.interference_iff"
+  },
+  {
+    "law_id": "cn_06_027",
+    "article": "32",
+    "module": "CnLaw.Semantics.Social.LegalAid.LegalAidMeans",
+    "theorem": "CnLaw.Semantics.LegalAidMeans.unrestricted_iff"
+  },
+  {
+    "law_id": "cn_06_027",
+    "article": "42",
+    "module": "CnLaw.Semantics.Social.LegalAid.LegalAidMeans",
+    "theorem": "CnLaw.Semantics.LegalAidMeans.waived_iff"
+  },
+  {
+    "law_id": "cn_06_027",
+    "article": "42",
+    "module": "CnLaw.Semantics.Social.LegalAid.LegalAidMeans",
+    "theorem": "CnLaw.Semantics.LegalAidMeans.worker_only"
+  },
+  {
+    "law_id": "cn_06_027",
+    "article": "44",
+    "module": "CnLaw.Semantics.Social.LegalAid.AidReview",
+    "theorem": "CnLaw.Semantics.AidReview.early_iff"
+  },
+  {
+    "law_id": "cn_06_027",
+    "article": "44",
+    "module": "CnLaw.Semantics.Social.LegalAid.AidReview",
+    "theorem": "CnLaw.Semantics.AidReview.early_cutoff"
+  },
+  {
+    "law_id": "cn_06_027",
+    "article": "44",
+    "module": "CnLaw.Semantics.Social.LegalAid.AidReview",
+    "theorem": "CnLaw.Semantics.AidReview.permission_not_performance"
+  },
+  {
+    "law_id": "cn_06_027",
+    "article": "44",
+    "module": "CnLaw.Semantics.Social.LegalAid.Eligibility",
+    "theorem": "CnLaw.Semantics.Social.LegalAid.Eligibility.outstanding_iff"
+  },
+  {
+    "law_id": "cn_06_027",
+    "article": "44",
+    "module": "CnLaw.Semantics.Social.LegalAid.Eligibility",
+    "theorem": "CnLaw.Semantics.Social.LegalAid.Eligibility.papers_only"
+  },
+  {
+    "law_id": "cn_06_027",
+    "article": "20",
+    "module": "CnLaw.Semantics.Social.LegalAid.Eligibility",
+    "theorem": "CnLaw.Semantics.Social.LegalAid.Eligibility.collection_iff"
+  },
+  {
+    "law_id": "cn_06_027",
+    "article": "63",
+    "module": "CnLaw.Semantics.Social.LegalAid.Eligibility",
+    "theorem": "CnLaw.Semantics.Social.LegalAid.Eligibility.sanction_iff"
+  },
+  {
+    "law_id": "cn_06_027",
+    "article": "63",
+    "module": "CnLaw.Semantics.Social.LegalAid.Eligibility",
+    "theorem": "CnLaw.Semantics.Social.LegalAid.Eligibility.other_staff"
+  }
+]

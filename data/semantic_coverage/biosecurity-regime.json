@@ -1,0 +1,122 @@
+[
+  {
+    "law_id": "cn_07_018",
+    "article": "15",
+    "module": "CnLaw.Semantics.Ecology.Biosecurity.Regime",
+    "theorem": "CnLaw.Semantics.Biosecurity.Regime.assessment_iff"
+  },
+  {
+    "law_id": "cn_07_018",
+    "article": "29",
+    "module": "CnLaw.Semantics.Ecology.Biosecurity.Regime",
+    "theorem": "CnLaw.Semantics.Biosecurity.Regime.cluster_only"
+  },
+  {
+    "law_id": "cn_07_018",
+    "article": "29",
+    "module": "CnLaw.Semantics.Ecology.Biosecurity.Regime",
+    "theorem": "CnLaw.Semantics.Biosecurity.Regime.reporting_ban_iff"
+  },
+  {
+    "law_id": "cn_07_018",
+    "article": "44",
+    "module": "CnLaw.Semantics.Ecology.Biosecurity.Regime",
+    "theorem": "CnLaw.Semantics.Biosecurity.Regime.personal_setup"
+  },
+  {
+    "law_id": "cn_07_018",
+    "article": "45",
+    "module": "CnLaw.Semantics.Ecology.Biosecurity.Regime",
+    "theorem": "CnLaw.Semantics.Biosecurity.Regime.grade_iff"
+  },
+  {
+    "law_id": "cn_07_018",
+    "article": "46",
+    "module": "CnLaw.Semantics.Ecology.Biosecurity.Regime",
+    "theorem": "CnLaw.Semantics.Biosecurity.Regime.oversight_iff"
+  },
+  {
+    "law_id": "cn_07_018",
+    "article": "46",
+    "module": "CnLaw.Semantics.Ecology.Biosecurity.Regime",
+    "theorem": "CnLaw.Semantics.Biosecurity.Regime.suspected_requires_report"
+  },
+  {
+    "law_id": "cn_07_018",
+    "article": "46",
+    "module": "CnLaw.Semantics.Ecology.Biosecurity.Regime",
+    "theorem": "CnLaw.Semantics.Biosecurity.Regime.unknown_grade"
+  },
+  {
+    "law_id": "cn_07_018",
+    "article": "56",
+    "module": "CnLaw.Semantics.Ecology.Biosecurity.Regime",
+    "theorem": "CnLaw.Semantics.Biosecurity.Regime.trial_iff"
+  },
+  {
+    "law_id": "cn_07_018",
+    "article": "56",
+    "module": "CnLaw.Semantics.Ecology.Biosecurity.Regime",
+    "theorem": "CnLaw.Semantics.Biosecurity.Regime.late_filing"
+  },
+  {
+    "law_id": "cn_07_018",
+    "article": "56",
+    "module": "CnLaw.Semantics.Ecology.Biosecurity.Regime",
+    "theorem": "CnLaw.Semantics.Biosecurity.Regime.other_purpose"
+  },
+  {
+    "law_id": "cn_07_018",
+    "article": "56",
+    "module": "CnLaw.Semantics.Ecology.Biosecurity.Regime",
+    "theorem": "CnLaw.Semantics.Biosecurity.Regime.approval_iff"
+  },
+  {
+    "law_id": "cn_07_018",
+    "article": "56",
+    "module": "CnLaw.Semantics.Ecology.Biosecurity.Regime",
+    "theorem": "CnLaw.Semantics.Biosecurity.Regime.excluded_activity"
+  },
+  {
+    "law_id": "cn_07_018",
+    "article": "56",
+    "module": "CnLaw.Semantics.Ecology.Biosecurity.Regime",
+    "theorem": "CnLaw.Semantics.Biosecurity.Regime.cooperation_iff"
+  },
+  {
+    "law_id": "cn_07_018",
+    "article": "56",
+    "module": "CnLaw.Semantics.Ecology.Biosecurity.Regime",
+    "theorem": "CnLaw.Semantics.Biosecurity.Regime.outbound_boundary"
+  },
+  {
+    "law_id": "cn_07_018",
+    "article": "56",
+    "module": "CnLaw.Semantics.Ecology.Biosecurity.Regime",
+    "theorem": "CnLaw.Semantics.Biosecurity.Regime.foreign_ban_iff"
+  },
+  {
+    "law_id": "cn_07_018",
+    "article": "57",
+    "module": "CnLaw.Semantics.Ecology.Biosecurity.Regime",
+    "theorem": "CnLaw.Semantics.Biosecurity.Regime.access_only"
+  },
+  {
+    "law_id": "cn_07_018",
+    "article": "57",
+    "module": "CnLaw.Semantics.Ecology.Biosecurity.Regime",
+    "theorem": "CnLaw.Semantics.Biosecurity.Regime.backup_needed"
+  },
+  {
+    "law_id": "cn_07_018",
+    "article": "59",
+    "module": "CnLaw.Semantics.Ecology.Biosecurity.Regime",
+    "theorem": "CnLaw.Semantics.Biosecurity.Regime.participation_iff"
+  },
+  {
+    "law_id": "cn_07_018",
+    "article": "59",
+    "module": "CnLaw.Semantics.Ecology.Biosecurity.Regime",
+    "theorem": "CnLaw.Semantics.Biosecurity.Regime.filing_does_not_supply_participation"
+  }
+]

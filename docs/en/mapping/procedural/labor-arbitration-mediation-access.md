@@ -1,0 +1,21 @@
+## When can a party seek arbitration after mediation, and who must produce evidence?
+
+The [PRC Labor Dispute Mediation and Arbitration Law](https://chinajob.mohrss.gov.cn/c/2022-07-15/356212.shtml) (national ID `cn_09_007`) was adopted on 2007-12-29 and took effect on 2008-05-01 under Article 54. The [list of laws in force as of 2026-08-28](https://www.samr.gov.cn/fgs/sjdt/art/2026/art_93a4fbac2ce14ab6baab60b0cd452ef4.html) identifies this edition. The passages used here from China Employment match the pinned mirror `lexifina/china-law@8cfb75cf/法律/劳动争议调解仲裁法`.
+
+The [Lean module](../../../../CnLaw/Semantics/Procedural/LaborArbitration/MediationAccess.lean) and [theorem register](../../../../data/semantic_coverage/labor-arbitration-mediation-access.json) address one matter in a single labor dispute. Each result concerns only the stated ground. Facts may be established, negated or undetermined. An independent ground can suffice even when other facts remain unknown.
+
+| Provision | Facts and boundaries | Theorems |
+| --- | --- | --- |
+| Art. 5 and Art. 14 para. 3 | Unwillingness to mediate or failed mediation each supports applying for arbitration. Early failure requires no 15-day wait. For the separate lapse ground, with no agreement within the period after the mediation organization receives the application, 14 completed days fall short, 15 and 16 suffice. Unknown elapsed time leaves that ground open. | `direct_iff`, `early_failure`, `elapsed_iff`, `fifteen_days` |
+| Art. 14 para. 2 | Each party may sign or seal the written agreement. Even if one signs and the other seals, both the mediator’s signature and the organization’s seal are required. | `form_iff`, `mixed_signatures` |
+| Art. 15 | Once binding force is confirmed, nonperformance by the agreed deadline permits the other party to seek arbitration. Unconfirmed binding force calls for review. | `default_iff`, `binding_pending` |
+| Art. 16 | For employer default, the worker seeking a payment order must present the agreement and show wage arrears, medical costs for a work injury, economic compensation or damages. A missing or mismatched party relationship calls for review. Lack of the document does not change the Article 15 test. | `order_iff`, `party_pending`, `document_matters` |
+| Art. 29 | Refusal independently supports a suit on the same matter. With no decision and no refusal, 4 completed working days fall short. Passing the cutoff on working day 5 suffices, as do 6 completed days. Unknown time then leaves the result open. Simultaneous refusal and absence of a decision require review. | `suit_iff`, `waiting_boundary`, `unknown_days`, `refusal_and_conflict` |
+| Art. 6 | The employer must produce evidence relevant to the dispute and under its control. Nonproduction entails adverse consequences without a prior tribunal order. | `evidence_iff`, `no_order` |
+| Art. 39 para. 2 | Where evidence concerns the arbitration claim, the employer controls it and the worker cannot produce it, the tribunal may order production by a deadline. Adverse consequences here also require an actual order and a missed deadline. An unsupported order or a reported breach without an order leaves consequences open. | `tribunal_iff`, `unsupported_order` |
+
+### Scope
+
+Only completed days count, starting at 0 on receipt. The start, corrections, extensions and actual cutoffs are verified externally. Article 29 follows the working days in Articles 30, 31 and 80 of the [Rules for Handling Labor and Personnel Dispute Arbitration Cases](https://chinajob.mohrss.gov.cn/h5/c/2022-07-15/356204.shtml) (effective 2017-07-01). Article 14 has a separate clock. Reaching agreement, satisfying formalities and binding force are separate assessments. Effects of subsequent agreements are outside the calculation.
+
+Articles 12 and 13 of the [Supreme People’s Court Interpretation (I) on labor disputes](https://www.court.gov.cn/zixun/xiangqing/282121.html) (effective 2021-01-01) address exceptions to court acceptance after delay and the payment order procedure. Court acceptance, issuance, jurisdictional directions, arbitration notices and case outcomes are outside the model. Article 42 governs tribunal mediation documents separately. Existing work on limitation, adjudication periods and remedies against final awards is not registered again.

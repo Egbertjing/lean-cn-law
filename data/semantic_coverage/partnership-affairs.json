@@ -1,0 +1,116 @@
+[
+  {
+    "law_id": "cn_03_012",
+    "article": "3",
+    "module": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs",
+    "theorem": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs.shared_bar_iff"
+  },
+  {
+    "law_id": "cn_03_012",
+    "article": "3",
+    "module": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs",
+    "theorem": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs.group_difference"
+  },
+  {
+    "law_id": "cn_03_012",
+    "article": "16",
+    "module": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs",
+    "theorem": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs.labor_missing_iff"
+  },
+  {
+    "law_id": "cn_03_012",
+    "article": "16",
+    "module": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs",
+    "theorem": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs.property_route_iff"
+  },
+  {
+    "law_id": "cn_03_012",
+    "article": "16",
+    "module": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs",
+    "theorem": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs.delegation_limit"
+  },
+  {
+    "law_id": "cn_03_012",
+    "article": "16",
+    "module": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs",
+    "theorem": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs.unknown_form"
+  },
+  {
+    "law_id": "cn_03_012",
+    "article": "31",
+    "module": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs",
+    "theorem": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs.missing_consent_iff"
+  },
+  {
+    "law_id": "cn_03_012",
+    "article": "31",
+    "module": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs",
+    "theorem": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs.separate_matters"
+  },
+  {
+    "law_id": "cn_03_012",
+    "article": "32",
+    "module": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs",
+    "theorem": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs.trade_bar_iff"
+  },
+  {
+    "law_id": "cn_03_012",
+    "article": "32",
+    "module": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs",
+    "theorem": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs.competition_despite_consent"
+  },
+  {
+    "law_id": "cn_03_012",
+    "article": "33",
+    "module": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs",
+    "theorem": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs.prohibited_iff"
+  },
+  {
+    "law_id": "cn_03_012",
+    "article": "33",
+    "module": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs",
+    "theorem": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs.equal_last_iff"
+  },
+  {
+    "law_id": "cn_03_012",
+    "article": "33",
+    "module": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs",
+    "theorem": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs.fallback_order"
+  },
+  {
+    "law_id": "cn_03_012",
+    "article": "33",
+    "module": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs",
+    "theorem": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs.independent_terms"
+  },
+  {
+    "law_id": "cn_03_012",
+    "article": "37",
+    "module": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs",
+    "theorem": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs.shield_iff"
+  },
+  {
+    "law_id": "cn_03_012",
+    "article": "37",
+    "module": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs",
+    "theorem": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs.internal_and_external"
+  },
+  {
+    "law_id": "cn_03_012",
+    "article": "46",
+    "module": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs",
+    "theorem": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs.withdrawal_iff"
+  },
+  {
+    "law_id": "cn_03_012",
+    "article": "46",
+    "module": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs",
+    "theorem": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs.notice_evidence"
+  },
+  {
+    "law_id": "cn_03_012",
+    "article": "46",
+    "module": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs",
+    "theorem": "CnLaw.Semantics.CivilCommercial.Partnership.Affairs.notice_edges"
+  }
+]

@@ -1,0 +1,116 @@
+[
+  {
+    "law_id": "cn_03_021",
+    "article": "20",
+    "module": "CnLaw.Semantics.CivilCommercial.Cooperative.Governance",
+    "theorem": "CnLaw.Semantics.Cooperative.Governance.farmer_cutoff"
+  },
+  {
+    "law_id": "cn_03_021",
+    "article": "20",
+    "module": "CnLaw.Semantics.CivilCommercial.Cooperative.Governance",
+    "theorem": "CnLaw.Semantics.Cooperative.Governance.unit_cutoff"
+  },
+  {
+    "law_id": "cn_03_021",
+    "article": "20",
+    "module": "CnLaw.Semantics.CivilCommercial.Cooperative.Governance",
+    "theorem": "CnLaw.Semantics.Cooperative.Governance.unit_steps"
+  },
+  {
+    "law_id": "cn_03_021",
+    "article": "12",
+    "module": "CnLaw.Semantics.CivilCommercial.Cooperative.Governance",
+    "theorem": "CnLaw.Semantics.Cooperative.Governance.founding_iff"
+  },
+  {
+    "law_id": "cn_03_021",
+    "article": "12",
+    "module": "CnLaw.Semantics.CivilCommercial.Cooperative.Governance",
+    "theorem": "CnLaw.Semantics.Cooperative.Governance.minimum_roster"
+  },
+  {
+    "law_id": "cn_03_021",
+    "article": "31",
+    "module": "CnLaw.Semantics.CivilCommercial.Cooperative.Governance",
+    "theorem": "CnLaw.Semantics.Cooperative.Governance.proposal_cutoff"
+  },
+  {
+    "law_id": "cn_03_021",
+    "article": "31",
+    "module": "CnLaw.Semantics.CivilCommercial.Cooperative.Governance",
+    "theorem": "CnLaw.Semantics.Cooperative.Governance.trigger_iff"
+  },
+  {
+    "law_id": "cn_03_021",
+    "article": "31",
+    "module": "CnLaw.Semantics.CivilCommercial.Cooperative.Governance",
+    "theorem": "CnLaw.Semantics.Cooperative.Governance.missing_count"
+  },
+  {
+    "law_id": "cn_03_021",
+    "article": "31",
+    "module": "CnLaw.Semantics.CivilCommercial.Cooperative.Governance",
+    "theorem": "CnLaw.Semantics.Cooperative.Governance.meeting_window"
+  },
+  {
+    "law_id": "cn_03_021",
+    "article": "36",
+    "module": "CnLaw.Semantics.CivilCommercial.Cooperative.Governance",
+    "theorem": "CnLaw.Semantics.Cooperative.Governance.prohibition_iff"
+  },
+  {
+    "law_id": "cn_03_021",
+    "article": "46",
+    "module": "CnLaw.Semantics.CivilCommercial.Cooperative.Governance",
+    "theorem": "CnLaw.Semantics.Cooperative.Governance.merger_duties"
+  },
+  {
+    "law_id": "cn_03_021",
+    "article": "47",
+    "module": "CnLaw.Semantics.CivilCommercial.Cooperative.Governance",
+    "theorem": "CnLaw.Semantics.Cooperative.Governance.notice_windows"
+  },
+  {
+    "law_id": "cn_03_021",
+    "article": "47",
+    "module": "CnLaw.Semantics.CivilCommercial.Cooperative.Governance",
+    "theorem": "CnLaw.Semantics.Cooperative.Governance.debt_exception"
+  },
+  {
+    "law_id": "cn_03_021",
+    "article": "56",
+    "module": "CnLaw.Semantics.CivilCommercial.Cooperative.Governance",
+    "theorem": "CnLaw.Semantics.Cooperative.Governance.founder_threshold"
+  },
+  {
+    "law_id": "cn_03_021",
+    "article": "56",
+    "module": "CnLaw.Semantics.CivilCommercial.Cooperative.Governance",
+    "theorem": "CnLaw.Semantics.Cooperative.Governance.formation_iff"
+  },
+  {
+    "law_id": "cn_03_021",
+    "article": "56",
+    "module": "CnLaw.Semantics.CivilCommercial.Cooperative.Governance",
+    "theorem": "CnLaw.Semantics.Cooperative.Governance.unknown_founders"
+  },
+  {
+    "law_id": "cn_03_021",
+    "article": "60",
+    "module": "CnLaw.Semantics.CivilCommercial.Cooperative.Governance",
+    "theorem": "CnLaw.Semantics.Cooperative.Governance.each_one"
+  },
+  {
+    "law_id": "cn_03_021",
+    "article": "60",
+    "module": "CnLaw.Semantics.CivilCommercial.Cooperative.Governance",
+    "theorem": "CnLaw.Semantics.Cooperative.Governance.unusable_roll"
+  },
+  {
+    "law_id": "cn_03_021",
+    "article": "60",
+    "module": "CnLaw.Semantics.CivilCommercial.Cooperative.Governance",
+    "theorem": "CnLaw.Semantics.Cooperative.Governance.equal_total_insufficient"
+  }
+]

@@ -1,0 +1,22 @@
+## What may a general partnership change by agreement?
+
+The [Partnership Enterprise Law of the People’s Republic of China](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_28f19c7b1d204e69a131292d0b793078.html) (`cn_03_012`) was revised on 2006-08-27 and took effect on 2007-06-01 under Article 109. The [NPC list of laws in force](https://www.npc.gov.cn/c2/c30834/202603/P020260316580245162685.pdf#page=8) includes this edition. The passages below match the repository mirror and the text published by the State Administration for Market Regulation.
+
+Module and namespace are `CnLaw.Semantics.CivilCommercial.Partnership.Affairs`. Article 3 concerns prospective general partners. The remaining rules cover general partnerships. Identify the actor and matter first. Facts can be established, disproved or unresolved. Conflicting evidence remains unresolved.
+
+| Provision | Facts that change the result | Proofs |
+| --- | --- | --- |
+| 3 | Any qualifying identity suffices. For a social group without public-benefit status or another bar, the two readings give different results. | `shared_bar_iff`, `group_difference` |
+| 16(1–3) | For goods, intellectual property, land use rights or other property rights requiring valuation, all partners may agree on value or jointly commission a statutory appraisal agency. For services, all must agree on the method and record it in the agreement. Neither route covers money. Unknown form leaves both results open. | `labor_missing_iff`, `property_route_iff`, `delegation_limit`, `unknown_form` |
+| 31(1.1–1.6) | Check unanimity separately for a name change, change of business scope or principal location, disposal of real estate, transfer or disposal of intellectual or other property rights, a guarantee for another in the firm’s name, and hiring a non-partner manager. A guarantee exception does not extend to real estate. | `missing_consent_iff`, `separate_matters` |
+| 32(1–2) | An applicable contractual exception or unanimous consent removes the self-dealing bar. The ban on competing alone or jointly remains. | `trade_bar_iff`, `competition_despite_consent` |
+| 33(1–2) | Check profits and losses separately. The agreement may not give all profits or assign all losses to a subset. Without clear terms, negotiate first. If negotiations fail, use paid-in proportions. Equal sharing comes last, only if those proportions cannot be determined. | `prohibited_iff`, `equal_last_iff`, `fallback_order`, `independent_terms` |
+| 37 | Restrictions on conducting affairs or representing the firm cannot be invoked against a good-faith third party. Lack of consent to a guarantee and protection against a representation limit can coexist, with separate evidence. | `shield_iff`, `internal_and_external` |
+| 46 | For an open-ended partnership where withdrawal has no adverse effect on operations, check notice to all other partners separately. Leads of 0 and 29 days fall short, while 30 and 31 suffice. Missing notice differs from unknown timing. | `withdrawal_iff`, `notice_evidence`, `notice_edges` |
+
+### Question for legal review and limits
+
+- In Article 3, does the public-benefit qualifier modify only public institutions or also social groups? Under the first reading, group status suffices. Under the second, public-benefit status is also required. The example is synthetic. Neither reading is presumed authoritative. Absence of this bar cannot establish overall eligibility.
+- The scope of a variation under Article 31, competition under Article 32, and the restrictions and good faith under Article 37 require external findings. The model does not decide passage of a resolution, contract validity or damages. Harmful conduct under Article 32(3) requires separate review.
+- Article 33 selects a basis without computing amounts. A prohibited term stops selection. Its validity and any replacement require separate analysis. Unverified negotiation outcomes or paid-in proportions do not lead to equal sharing.
+- Article 46 uses the shortest legally verified lead among recipients and treats 30 days as a minimum. Unknown timing leaves compliance unresolved unless an omission is established. No effective withdrawal date is inferred. Existing work on personal enforcement and exit settlement distinguishes automatic withdrawal under Article 48 from expulsion under Article 49. Article 49(1) lists 4 grounds including one based on agreement. Written notice and the 30-day period for a challenge are outside these proofs.

@@ -1,0 +1,98 @@
+[
+  {
+    "law_id": "cn_04_017",
+    "article": "14",
+    "module": "CnLaw.Semantics.Administrative.PoliceRank.Progression",
+    "theorem": "CnLaw.Semantics.Administrative.PoliceRank.Progression.years_by_rank"
+  },
+  {
+    "law_id": "cn_04_017",
+    "article": "14",
+    "module": "CnLaw.Semantics.Administrative.PoliceRank.Progression",
+    "theorem": "CnLaw.Semantics.Administrative.PoliceRank.Progression.maturity_iff"
+  },
+  {
+    "law_id": "cn_04_017",
+    "article": "14",
+    "module": "CnLaw.Semantics.Administrative.PoliceRank.Progression",
+    "theorem": "CnLaw.Semantics.Administrative.PoliceRank.Progression.anniversaries"
+  },
+  {
+    "law_id": "cn_04_017",
+    "article": "14",
+    "module": "CnLaw.Semantics.Administrative.PoliceRank.Progression",
+    "theorem": "CnLaw.Semantics.Administrative.PoliceRank.Progression.due_routes"
+  },
+  {
+    "law_id": "cn_04_017",
+    "article": "14",
+    "module": "CnLaw.Semantics.Administrative.PoliceRank.Progression",
+    "theorem": "CnLaw.Semantics.Administrative.PoliceRank.Progression.early_route"
+  },
+  {
+    "law_id": "cn_04_017",
+    "article": "14",
+    "module": "CnLaw.Semantics.Administrative.PoliceRank.Progression",
+    "theorem": "CnLaw.Semantics.Administrative.PoliceRank.Progression.regular_scope"
+  },
+  {
+    "law_id": "cn_04_017",
+    "article": "15",
+    "module": "CnLaw.Semantics.Administrative.PoliceRank.Progression",
+    "theorem": "CnLaw.Semantics.Administrative.PoliceRank.Progression.selection_iff"
+  },
+  {
+    "law_id": "cn_04_017",
+    "article": "17",
+    "module": "CnLaw.Semantics.Administrative.PoliceRank.Progression",
+    "theorem": "CnLaw.Semantics.Administrative.PoliceRank.Progression.training_scope"
+  },
+  {
+    "law_id": "cn_04_017",
+    "article": "17",
+    "module": "CnLaw.Semantics.Administrative.PoliceRank.Progression",
+    "theorem": "CnLaw.Semantics.Administrative.PoliceRank.Progression.nonrise_pending"
+  },
+  {
+    "law_id": "cn_04_017",
+    "article": "17",
+    "module": "CnLaw.Semantics.Administrative.PoliceRank.Progression",
+    "theorem": "CnLaw.Semantics.Administrative.PoliceRank.Progression.due_but_training"
+  },
+  {
+    "law_id": "cn_04_017",
+    "article": "21",
+    "module": "CnLaw.Semantics.Administrative.PoliceRank.Progression",
+    "theorem": "CnLaw.Semantics.Administrative.PoliceRank.Progression.reduction_iff"
+  },
+  {
+    "law_id": "cn_04_017",
+    "article": "21",
+    "module": "CnLaw.Semantics.Administrative.PoliceRank.Progression",
+    "theorem": "CnLaw.Semantics.Administrative.PoliceRank.Progression.restart_pending"
+  },
+  {
+    "law_id": "cn_04_017",
+    "article": "21",
+    "module": "CnLaw.Semantics.Administrative.PoliceRank.Progression",
+    "theorem": "CnLaw.Semantics.Administrative.PoliceRank.Progression.shorter_after_reduction"
+  },
+  {
+    "law_id": "cn_04_017",
+    "article": "22",
+    "module": "CnLaw.Semantics.Administrative.PoliceRank.Progression",
+    "theorem": "CnLaw.Semantics.Administrative.PoliceRank.Progression.cancellation_iff"
+  },
+  {
+    "law_id": "cn_04_017",
+    "article": "19",
+    "module": "CnLaw.Semantics.Administrative.PoliceRank.Progression",
+    "theorem": "CnLaw.Semantics.Administrative.PoliceRank.Progression.retirement_effect"
+  },
+  {
+    "law_id": "cn_04_017",
+    "article": "22",
+    "module": "CnLaw.Semantics.Administrative.PoliceRank.Progression",
+    "theorem": "CnLaw.Semantics.Administrative.PoliceRank.Progression.pending_sentence"
+  }
+]

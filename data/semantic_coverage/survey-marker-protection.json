@@ -1,0 +1,80 @@
+[
+  {
+    "law_id": "cn_04_018",
+    "article": "41",
+    "module": "CnLaw.Semantics.Administrative.SurveyingMapping.MarkerProtection",
+    "theorem": "CnLaw.Semantics.Administrative.SurveyingMapping.MarkerProtection.interference_iff"
+  },
+  {
+    "law_id": "cn_04_018",
+    "article": "41",
+    "module": "CnLaw.Semantics.Administrative.SurveyingMapping.MarkerProtection",
+    "theorem": "CnLaw.Semantics.Administrative.SurveyingMapping.MarkerProtection.active_marker"
+  },
+  {
+    "law_id": "cn_04_018",
+    "article": "41",
+    "module": "CnLaw.Semantics.Administrative.SurveyingMapping.MarkerProtection",
+    "theorem": "CnLaw.Semantics.Administrative.SurveyingMapping.MarkerProtection.idle_marker"
+  },
+  {
+    "law_id": "cn_04_018",
+    "article": "41",
+    "module": "CnLaw.Semantics.Administrative.SurveyingMapping.MarkerProtection",
+    "theorem": "CnLaw.Semantics.Administrative.SurveyingMapping.MarkerProtection.site_iff"
+  },
+  {
+    "law_id": "cn_04_018",
+    "article": "41",
+    "module": "CnLaw.Semantics.Administrative.SurveyingMapping.MarkerProtection",
+    "theorem": "CnLaw.Semantics.Administrative.SurveyingMapping.MarkerProtection.temporary_scope"
+  },
+  {
+    "law_id": "cn_04_018",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.SurveyingMapping.MarkerProtection",
+    "theorem": "CnLaw.Semantics.Administrative.SurveyingMapping.MarkerProtection.installation_iff"
+  },
+  {
+    "law_id": "cn_04_018",
+    "article": "44",
+    "module": "CnLaw.Semantics.Administrative.SurveyingMapping.MarkerProtection",
+    "theorem": "CnLaw.Semantics.Administrative.SurveyingMapping.MarkerProtection.surveyor_iff"
+  },
+  {
+    "law_id": "cn_04_018",
+    "article": "44",
+    "module": "CnLaw.Semantics.Administrative.SurveyingMapping.MarkerProtection",
+    "theorem": "CnLaw.Semantics.Administrative.SurveyingMapping.MarkerProtection.after_use"
+  },
+  {
+    "law_id": "cn_04_018",
+    "article": "44",
+    "module": "CnLaw.Semantics.Administrative.SurveyingMapping.MarkerProtection",
+    "theorem": "CnLaw.Semantics.Administrative.SurveyingMapping.MarkerProtection.entrusted_but_unchecked"
+  },
+  {
+    "law_id": "cn_04_018",
+    "article": "45",
+    "module": "CnLaw.Semantics.Administrative.SurveyingMapping.MarkerProtection",
+    "theorem": "CnLaw.Semantics.Administrative.SurveyingMapping.MarkerProtection.maintenance_iff"
+  },
+  {
+    "law_id": "cn_04_018",
+    "article": "45",
+    "module": "CnLaw.Semantics.Administrative.SurveyingMapping.MarkerProtection",
+    "theorem": "CnLaw.Semantics.Administrative.SurveyingMapping.MarkerProtection.different_roles"
+  },
+  {
+    "law_id": "cn_04_018",
+    "article": "64",
+    "module": "CnLaw.Semantics.Administrative.SurveyingMapping.MarkerProtection",
+    "theorem": "CnLaw.Semantics.Administrative.SurveyingMapping.MarkerProtection.improper_use_iff"
+  },
+  {
+    "law_id": "cn_04_018",
+    "article": "64",
+    "module": "CnLaw.Semantics.Administrative.SurveyingMapping.MarkerProtection",
+    "theorem": "CnLaw.Semantics.Administrative.SurveyingMapping.MarkerProtection.causation_open"
+  }
+]

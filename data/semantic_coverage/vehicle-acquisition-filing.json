@@ -1,0 +1,86 @@
+[
+  {
+    "law_id": "cn_05_054",
+    "article": "1",
+    "module": "CnLaw.Semantics.Economic.Taxation.VehicleAcquisitionFiling",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.VehicleAcquisitionFiling.motorcycle_iff"
+  },
+  {
+    "law_id": "cn_05_054",
+    "article": "1",
+    "module": "CnLaw.Semantics.Economic.Taxation.VehicleAcquisitionFiling",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.VehicleAcquisitionFiling.threshold_excluded"
+  },
+  {
+    "law_id": "cn_05_054",
+    "article": "1",
+    "module": "CnLaw.Semantics.Economic.Taxation.VehicleAcquisitionFiling",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.VehicleAcquisitionFiling.fractional_excess"
+  },
+  {
+    "law_id": "cn_05_054",
+    "article": "1",
+    "module": "CnLaw.Semantics.Economic.Taxation.VehicleAcquisitionFiling",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.VehicleAcquisitionFiling.invalid_scale"
+  },
+  {
+    "law_id": "cn_05_054",
+    "article": "3",
+    "module": "CnLaw.Semantics.Economic.Taxation.VehicleAcquisitionFiling",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.VehicleAcquisitionFiling.bar_iff"
+  },
+  {
+    "law_id": "cn_05_054",
+    "article": "3",
+    "module": "CnLaw.Semantics.Economic.Taxation.VehicleAcquisitionFiling",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.VehicleAcquisitionFiling.history_unverified"
+  },
+  {
+    "law_id": "cn_05_054",
+    "article": "11",
+    "module": "CnLaw.Semantics.Economic.Taxation.VehicleAcquisitionFiling",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.VehicleAcquisitionFiling.office_iff"
+  },
+  {
+    "law_id": "cn_05_054",
+    "article": "11",
+    "module": "CnLaw.Semantics.Economic.Taxation.VehicleAcquisitionFiling",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.VehicleAcquisitionFiling.residence_only"
+  },
+  {
+    "law_id": "cn_05_054",
+    "article": "12",
+    "module": "CnLaw.Semantics.Economic.Taxation.VehicleAcquisitionFiling",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.VehicleAcquisitionFiling.ordinary_deadline"
+  },
+  {
+    "law_id": "cn_05_054",
+    "article": "12",
+    "module": "CnLaw.Semantics.Economic.Taxation.VehicleAcquisitionFiling",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.VehicleAcquisitionFiling.last_day_and_next"
+  },
+  {
+    "law_id": "cn_05_054",
+    "article": "12",
+    "module": "CnLaw.Semantics.Economic.Taxation.VehicleAcquisitionFiling",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.VehicleAcquisitionFiling.missing_evidence"
+  },
+  {
+    "law_id": "cn_05_054",
+    "article": "13",
+    "module": "CnLaw.Semantics.Economic.Taxation.VehicleAcquisitionFiling",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.VehicleAcquisitionFiling.before_registration_iff"
+  },
+  {
+    "law_id": "cn_05_054",
+    "article": "13",
+    "module": "CnLaw.Semantics.Economic.Taxation.VehicleAcquisitionFiling",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.VehicleAcquisitionFiling.same_day_unresolved"
+  },
+  {
+    "law_id": "cn_05_054",
+    "article": "13",
+    "module": "CnLaw.Semantics.Economic.Taxation.VehicleAcquisitionFiling",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.VehicleAcquisitionFiling.deadlines_independent"
+  }
+]

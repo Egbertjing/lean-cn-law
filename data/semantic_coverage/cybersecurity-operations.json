@@ -1,0 +1,116 @@
+[
+  {
+    "law_id": "cn_05_048",
+    "article": "23",
+    "module": "CnLaw.Semantics.Economic.Cybersecurity.Operations",
+    "theorem": "CnLaw.Semantics.Cybersecurity.Operations.retention_iff"
+  },
+  {
+    "law_id": "cn_05_048",
+    "article": "23",
+    "module": "CnLaw.Semantics.Economic.Cybersecurity.Operations",
+    "theorem": "CnLaw.Semantics.Cybersecurity.Operations.retention_edges"
+  },
+  {
+    "law_id": "cn_05_048",
+    "article": "23",
+    "module": "CnLaw.Semantics.Economic.Cybersecurity.Operations",
+    "theorem": "CnLaw.Semantics.Cybersecurity.Operations.logging_iff"
+  },
+  {
+    "law_id": "cn_05_048",
+    "article": "24",
+    "module": "CnLaw.Semantics.Economic.Cybersecurity.Operations",
+    "theorem": "CnLaw.Semantics.Cybersecurity.Operations.response_missing_iff"
+  },
+  {
+    "law_id": "cn_05_048",
+    "article": "24",
+    "module": "CnLaw.Semantics.Economic.Cybersecurity.Operations",
+    "theorem": "CnLaw.Semantics.Cybersecurity.Operations.ban_independent"
+  },
+  {
+    "law_id": "cn_05_048",
+    "article": "26",
+    "module": "CnLaw.Semantics.Economic.Cybersecurity.Operations",
+    "theorem": "CnLaw.Semantics.Cybersecurity.Operations.listed_duties"
+  },
+  {
+    "law_id": "cn_05_048",
+    "article": "26",
+    "module": "CnLaw.Semantics.Economic.Cybersecurity.Operations",
+    "theorem": "CnLaw.Semantics.Cybersecurity.Operations.no_service"
+  },
+  {
+    "law_id": "cn_05_048",
+    "article": "26",
+    "module": "CnLaw.Semantics.Economic.Cybersecurity.Operations",
+    "theorem": "CnLaw.Semantics.Cybersecurity.Operations.open_scope"
+  },
+  {
+    "law_id": "cn_05_048",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.Cybersecurity.Operations",
+    "theorem": "CnLaw.Semantics.Cybersecurity.Operations.incident_gap"
+  },
+  {
+    "law_id": "cn_05_048",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.Cybersecurity.Operations",
+    "theorem": "CnLaw.Semantics.Cybersecurity.Operations.inconsistent_activation"
+  },
+  {
+    "law_id": "cn_05_048",
+    "article": "36",
+    "module": "CnLaw.Semantics.Economic.Cybersecurity.Operations",
+    "theorem": "CnLaw.Semantics.Cybersecurity.Operations.cumulative"
+  },
+  {
+    "law_id": "cn_05_048",
+    "article": "36",
+    "module": "CnLaw.Semantics.Economic.Cybersecurity.Operations",
+    "theorem": "CnLaw.Semantics.Cybersecurity.Operations.general_survives"
+  },
+  {
+    "law_id": "cn_05_048",
+    "article": "39",
+    "module": "CnLaw.Semantics.Economic.Cybersecurity.Operations",
+    "theorem": "CnLaw.Semantics.Cybersecurity.Operations.storage_iff"
+  },
+  {
+    "law_id": "cn_05_048",
+    "article": "39",
+    "module": "CnLaw.Semantics.Economic.Cybersecurity.Operations",
+    "theorem": "CnLaw.Semantics.Cybersecurity.Operations.assessment_iff"
+  },
+  {
+    "law_id": "cn_05_048",
+    "article": "39",
+    "module": "CnLaw.Semantics.Economic.Cybersecurity.Operations",
+    "theorem": "CnLaw.Semantics.Cybersecurity.Operations.special_pending"
+  },
+  {
+    "law_id": "cn_05_048",
+    "article": "40",
+    "module": "CnLaw.Semantics.Economic.Cybersecurity.Operations",
+    "theorem": "CnLaw.Semantics.Cybersecurity.Operations.annual_count"
+  },
+  {
+    "law_id": "cn_05_048",
+    "article": "40",
+    "module": "CnLaw.Semantics.Economic.Cybersecurity.Operations",
+    "theorem": "CnLaw.Semantics.Cybersecurity.Operations.annual_unknown"
+  },
+  {
+    "law_id": "cn_05_048",
+    "article": "40",
+    "module": "CnLaw.Semantics.Economic.Cybersecurity.Operations",
+    "theorem": "CnLaw.Semantics.Cybersecurity.Operations.annual_filing"
+  },
+  {
+    "law_id": "cn_05_048",
+    "article": "40",
+    "module": "CnLaw.Semantics.Economic.Cybersecurity.Operations",
+    "theorem": "CnLaw.Semantics.Cybersecurity.Operations.annual_edges"
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "law_id": "cn_05_046",
+    "article": "24",
+    "module": "CnLaw.Semantics.Economic.Waterways.Protection",
+    "theorem": "CnLaw.Semantics.Waterways.Protection.crossing_failure"
+  },
+  {
+    "law_id": "cn_05_046",
+    "article": "25",
+    "module": "CnLaw.Semantics.Economic.Waterways.Protection",
+    "theorem": "CnLaw.Semantics.Waterways.Protection.dam_fulfilled"
+  },
+  {
+    "law_id": "cn_05_046",
+    "article": "25",
+    "module": "CnLaw.Semantics.Economic.Waterways.Protection",
+    "theorem": "CnLaw.Semantics.Waterways.Protection.acceptance_unknown"
+  },
+  {
+    "law_id": "cn_05_046",
+    "article": "25",
+    "module": "CnLaw.Semantics.Economic.Waterways.Protection",
+    "theorem": "CnLaw.Semantics.Waterways.Protection.relief_pending"
+  },
+  {
+    "law_id": "cn_05_046",
+    "article": "25",
+    "module": "CnLaw.Semantics.Economic.Waterways.Protection",
+    "theorem": "CnLaw.Semantics.Waterways.Protection.passage_options"
+  },
+  {
+    "law_id": "cn_05_046",
+    "article": "25",
+    "module": "CnLaw.Semantics.Economic.Waterways.Protection",
+    "theorem": "CnLaw.Semantics.Waterways.Protection.distinct_rivers"
+  },
+  {
+    "law_id": "cn_05_046",
+    "article": "26",
+    "module": "CnLaw.Semantics.Economic.Waterways.Protection",
+    "theorem": "CnLaw.Semantics.Waterways.Protection.bank_failure"
+  },
+  {
+    "law_id": "cn_05_046",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.Waterways.Protection",
+    "theorem": "CnLaw.Semantics.Waterways.Protection.related_iff"
+  },
+  {
+    "law_id": "cn_05_046",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.Waterways.Protection",
+    "theorem": "CnLaw.Semantics.Waterways.Protection.lowering_iff"
+  },
+  {
+    "law_id": "cn_05_046",
+    "article": "31",
+    "module": "CnLaw.Semantics.Economic.Waterways.Protection",
+    "theorem": "CnLaw.Semantics.Waterways.Protection.adjustment_iff"
+  },
+  {
+    "law_id": "cn_05_046",
+    "article": "31",
+    "module": "CnLaw.Semantics.Economic.Waterways.Protection",
+    "theorem": "CnLaw.Semantics.Waterways.Protection.inconsistent_adjustment"
+  },
+  {
+    "law_id": "cn_05_046",
+    "article": "31",
+    "module": "CnLaw.Semantics.Economic.Waterways.Protection",
+    "theorem": "CnLaw.Semantics.Waterways.Protection.emergency_restore"
+  },
+  {
+    "law_id": "cn_05_046",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.Waterways.Protection",
+    "theorem": "CnLaw.Semantics.Waterways.Protection.clearance_iff"
+  },
+  {
+    "law_id": "cn_05_046",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.Waterways.Protection",
+    "theorem": "CnLaw.Semantics.Waterways.Protection.not_before_acceptance"
+  },
+  {
+    "law_id": "cn_05_046",
+    "article": "33",
+    "module": "CnLaw.Semantics.Economic.Waterways.Protection",
+    "theorem": "CnLaw.Semantics.Waterways.Protection.redress_pending"
+  },
+  {
+    "law_id": "cn_05_046",
+    "article": "33",
+    "module": "CnLaw.Semantics.Economic.Waterways.Protection",
+    "theorem": "CnLaw.Semantics.Waterways.Protection.special_still_bound"
+  }
+]

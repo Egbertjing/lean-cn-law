@@ -1,0 +1,86 @@
+[
+  {
+    "law_id": "cn_05_049",
+    "article": "2",
+    "module": "CnLaw.Semantics.Economic.Taxation.EnvironmentalTaxDischarge",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.EnvironmentalTaxDischarge.taxpayer_iff"
+  },
+  {
+    "law_id": "cn_05_049",
+    "article": "2",
+    "module": "CnLaw.Semantics.Economic.Taxation.EnvironmentalTaxDischarge",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.EnvironmentalTaxDischarge.directly_discharged_outside"
+  },
+  {
+    "law_id": "cn_05_049",
+    "article": "4",
+    "module": "CnLaw.Semantics.Economic.Taxation.EnvironmentalTaxDischarge",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.EnvironmentalTaxDischarge.either_route"
+  },
+  {
+    "law_id": "cn_05_049",
+    "article": "4",
+    "module": "CnLaw.Semantics.Economic.Taxation.EnvironmentalTaxDischarge",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.EnvironmentalTaxDischarge.unresolved_storage_site"
+  },
+  {
+    "law_id": "cn_05_049",
+    "article": "5",
+    "module": "CnLaw.Semantics.Economic.Taxation.EnvironmentalTaxDischarge",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.EnvironmentalTaxDischarge.improper_iff"
+  },
+  {
+    "law_id": "cn_05_049",
+    "article": "5",
+    "module": "CnLaw.Semantics.Economic.Taxation.EnvironmentalTaxDischarge",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.EnvironmentalTaxDischarge.unresolved_handling"
+  },
+  {
+    "law_id": "cn_05_049",
+    "article": "5",
+    "module": "CnLaw.Semantics.Economic.Taxation.EnvironmentalTaxDischarge",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.EnvironmentalTaxDischarge.excess_iff"
+  },
+  {
+    "law_id": "cn_05_049",
+    "article": "5",
+    "module": "CnLaw.Semantics.Economic.Taxation.EnvironmentalTaxDischarge",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.EnvironmentalTaxDischarge.different_operators"
+  },
+  {
+    "law_id": "cn_05_049",
+    "article": "12",
+    "module": "CnLaw.Semantics.Economic.Taxation.EnvironmentalTaxDischarge",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.EnvironmentalTaxDischarge.relief_iff"
+  },
+  {
+    "law_id": "cn_05_049",
+    "article": "12",
+    "module": "CnLaw.Semantics.Economic.Taxation.EnvironmentalTaxDischarge",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.EnvironmentalTaxDischarge.exclusive"
+  },
+  {
+    "law_id": "cn_05_049",
+    "article": "12",
+    "module": "CnLaw.Semantics.Economic.Taxation.EnvironmentalTaxDischarge",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.EnvironmentalTaxDischarge.at_limit"
+  },
+  {
+    "law_id": "cn_05_049",
+    "article": "12",
+    "module": "CnLaw.Semantics.Economic.Taxation.EnvironmentalTaxDischarge",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.EnvironmentalTaxDischarge.missing_comparison"
+  },
+  {
+    "law_id": "cn_05_049",
+    "article": "26",
+    "module": "CnLaw.Semantics.Economic.Taxation.EnvironmentalTaxDischarge",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.EnvironmentalTaxDischarge.damage_iff"
+  },
+  {
+    "law_id": "cn_05_049",
+    "article": "26",
+    "module": "CnLaw.Semantics.Economic.Taxation.EnvironmentalTaxDischarge",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.EnvironmentalTaxDischarge.causal_link_pending"
+  }
+]

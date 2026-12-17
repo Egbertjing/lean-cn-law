@@ -66,205 +66,359 @@ def NormSemanticsPilot.constitution : CnLawNormVerify.Snapshot :=
 #guard CnLawNormVerify.snapshotMatchesSource NormSemanticsPilot.constitution CnLawNational.S.Constitution.S001.statute "2018-03-11"
 #guard CnLawNational.S.Constitution.S001.sha256 == "0808e92a746bfe0dd73db6df0ad9bb691cd2fd31aea01d2a0c9f974dfda70edf"
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",30,0,"1.1","（一）全国分为省、自治区、直辖市；"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.AdministrativeDivisions"],"spans":[[7,8],[9,12],[13,16]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",0,0,"10","社会主义的建设事业必须依靠工人、农民和知识分子，团结一切可以团结的力量。在长期的革命、建设、改革过程中，已经结成由中国共产党领导的，有各民主党派和各人民团体参加的，包括全体社会主义劳动者、社会主义事业的建设者、拥护社会主义的爱国者、拥护祖国统一和致力于中华民族伟大复兴的爱国者的广泛的爱国统一战线，这个统一战线将继续巩固和发展。中国人民政治协商会议是有广泛代表性的统一战线组织，过去发挥了重要的历史作用，今后在国家政治生活、社会生活和对外友好活动中，在进行社会主义现代化建设、维护国家的统一和团结的斗争中，将进一步发挥它的重要作用。中国共产党领导的多党合作和政治协商制度将长期存在和发展。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.StateOrgans"],"spans":[[164,174]],"unmappedClauses":[{"start":0,"end":35,"text":"社会主义的建设事业必须依靠工人、农民和知识分子，团结一切可以团结的力量","mapped":0,"total":33,"ambiguous":false},{"start":36,"end":163,"text":"在长期的革命、建设、改革过程中，已经结成由中国共产党领导的，有各民主党派和各人民团体参加的，包括全体社会主义劳动者、社会主义事业的建设者、拥护社会主义的爱国者、拥护祖国统一和致力于中华民族伟大复兴的爱国者的广泛的爱国统一战线，这个统一战线将继续巩固和发展","mapped":0,"total":118,"ambiguous":false},{"start":266,"end":293,"text":"中国共产党领导的多党合作和政治协商制度将长期存在和发展","mapped":0,"total":27,"ambiguous":false}]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",30,0,"1.2","（二）省、自治区分为自治州、县、自治县、市；"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.AdministrativeDivisions"],"spans":[[10,13],[14,15],[16,19],[20,21]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",0,0,"6","中华人民共和国成立以后，我国社会逐步实现了由新民主主义到社会主义的过渡。生产资料私有制的社会主义改造已经完成，人剥削人的制度已经消灭，社会主义制度已经确立。工人阶级领导的、以工农联盟为基础的人民民主专政，实质上即无产阶级专政，得到巩固和发展。中国人民和中国人民解放军战胜了帝国主义、霸权主义的侵略、破坏和武装挑衅，维护了国家的独立和安全，增强了国防。经济建设取得了重大的成就，独立的、比较完整的社会主义工业体系已经基本形成，农业生产显著提高。教育、科学、文化等事业有了很大的发展，社会主义思想教育取得了明显的成效。广大人民的生活有了较大的改善。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.StateOrgans"],"spans":[[126,133]],"unmappedClauses":[{"start":0,"end":35,"text":"中华人民共和国成立以后，我国社会逐步实现了由新民主主义到社会主义的过渡","mapped":0,"total":34,"ambiguous":false},{"start":36,"end":77,"text":"生产资料私有制的社会主义改造已经完成，人剥削人的制度已经消灭，社会主义制度已经确立","mapped":0,"total":39,"ambiguous":false},{"start":78,"end":120,"text":"工人阶级领导的、以工农联盟为基础的人民民主专政，实质上即无产阶级专政，得到巩固和发展","mapped":0,"total":39,"ambiguous":false},{"start":175,"end":220,"text":"经济建设取得了重大的成就，独立的、比较完整的社会主义工业体系已经基本形成，农业生产显著提高","mapped":0,"total":42,"ambiguous":false},{"start":221,"end":256,"text":"教育、科学、文化等事业有了很大的发展，社会主义思想教育取得了明显的成效","mapped":0,"total":32,"ambiguous":false},{"start":257,"end":271,"text":"广大人民的生活有了较大的改善","mapped":0,"total":14,"ambiguous":false}]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",30,0,"2","直辖市和较大的市分为区、县。自治州分为县、自治县、市。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.AdministrativeDivisions"],"spans":[[0,13],[14,26]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",30,0,"1","中华人民共和国的行政区域划分如下：\n（一）全国分为省、自治区、直辖市；\n（二）省、自治区分为自治州、县、自治县、市；\n（三）县、自治县分为乡、民族乡、镇。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.AdministrativeDivisions"],"spans":[[0,34],[39,57],[62,76]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",30,0,"3","自治区、自治州、自治县都是民族自治地方。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.AdministrativeDivisions"],"spans":[[0,19]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",30,0,"1.3","（三）县、自治县分为乡、民族乡、镇。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.AdministrativeDivisions","CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Organization"],"spans":[[10,11],[12,15],[16,17]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",31,0,"1","国家在必要时得设立特别行政区。在特别行政区内实行的制度按照具体情况由全国人民代表大会以法律规定。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.AdministrativeDivisions","CnLaw.Semantics.Constitution.StateInstitutions.InstitutionalPowers"],"spans":[[0,14],[15,47]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",85,0,"1","中华人民共和国国务院，即中央人民政府，是最高国家权力机关的执行机关，是最高国家行政机关。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Organizations","CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,10],[11,18],[19,33],[34,43]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.13","（十三）根据最高人民检察院检察长的提请，任免最高人民检察院副检察长、检察员、检察委员会委员和军事检察院检察长，并且批准省、自治区、直辖市的人民检察院检察长的任免；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteePersonnel","CnLaw.Semantics.Constitution.StateInstitutions.Organizations"],"spans":[[4,80]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",137,0,"1","最高人民检察院是最高检察机关。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Organizations","CnLaw.Semantics.Constitution.StateInstitutions.SupervisionJudiciaryOrganization"],"spans":[[0,14]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",91,0,"1","国务院设立审计机关，对国务院各部门和地方各级政府的财政收支，对国家的财政金融机构和企业事业组织的财务收支，进行审计监督。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Organizations","CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.DepartmentalWork","CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,9],[10,29],[30,52],[53,59]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",129,0,"1","中华人民共和国设立最高人民法院、地方各级人民法院和军事法院等专门人民法院。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.JudiciaryTenure","CnLaw.Semantics.Constitution.StateInstitutions.Organizations"],"spans":[[0,15],[16,36]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",134,0,"1","中华人民共和国人民检察院是国家的法律监督机关。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Organizations"],"spans":[[0,22]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",123,0,"1","中华人民共和国各级监察委员会是国家的监察机关。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Organizations"],"spans":[[0,22]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",135,0,"1","中华人民共和国设立最高人民检察院、地方各级人民检察院和军事检察院等专门人民检察院。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.JudiciaryTenure","CnLaw.Semantics.Constitution.StateInstitutions.Organizations"],"spans":[[0,16],[17,40]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",132,0,"1","最高人民法院是最高审判机关。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Organizations","CnLaw.Semantics.Constitution.StateInstitutions.SupervisionJudiciaryOrganization"],"spans":[[0,13]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",93,0,"1","中华人民共和国中央军事委员会领导全国武装力量。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.CentralMilitaryCommission","CnLaw.Semantics.Constitution.StateInstitutions.HistoricalCentralInstitutions","CnLaw.Semantics.Constitution.StateInstitutions.Organizations"],"spans":[[0,22]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",127,0,"2","监察机关办理职务违法和职务犯罪案件，应当与审判机关、检察机关、执法部门互相配合，互相制约。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.InstitutionalCoordination","CnLaw.Semantics.Constitution.StateInstitutions.Organizations"],"spans":[[0,17],[18,39],[40,44]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",128,0,"1","中华人民共和国人民法院是国家的审判机关。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Organizations"],"spans":[[0,19]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",140,0,"1","人民法院、人民检察院和公安机关办理刑事案件，应当分工负责，互相配合，互相制约，以保证准确有效地执行法律。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.InstitutionalCoordination","CnLaw.Semantics.Constitution.StateInstitutions.Organizations"],"spans":[[0,21],[22,28],[29,33],[34,38],[39,51]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",79,0,"1","中华人民共和国主席、副主席由全国人民代表大会选举。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Organizations","CnLaw.Semantics.Constitution.StateInstitutions.Presidency"],"spans":[[0,24]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",57,0,"1","中华人民共和国全国人民代表大会是最高国家权力机关。它的常设机关是全国人民代表大会常务委员会。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.InstitutionalPowers","CnLaw.Semantics.Constitution.StateInstitutions.Organizations"],"spans":[[0,24],[25,45]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.12","（十二）根据最高人民法院院长的提请，任免最高人民法院副院长、审判员、审判委员会委员和军事法院院长；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteePersonnel","CnLaw.Semantics.Constitution.StateInstitutions.Organizations"],"spans":[[4,48]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",125,0,"1","中华人民共和国国家监察委员会是最高监察机关。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Organizations","CnLaw.Semantics.Constitution.StateInstitutions.SupervisionJudiciaryOrganization"],"spans":[[0,21]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",124,0,"1","中华人民共和国设立国家监察委员会和地方各级监察委员会。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Organizations","CnLaw.Semantics.Constitution.StateInstitutions.SupervisionCommissions"],"spans":[[0,26]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",95,0,"1","省、直辖市、县、市、市辖区、乡、民族乡、镇设立人民代表大会和人民政府。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Establishment","CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Organization"],"spans":[[0,34]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",95,0,"3","自治区、自治州、自治县设立自治机关。自治机关的组织和工作根据宪法第三章第五节、第六节规定的基本原则由法律规定。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Establishment"],"spans":[[0,17],[18,54]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",96,0,"2","县级以上的地方各级人民代表大会设立常务委员会。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Establishment","CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Organization"],"spans":[[0,22]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",95,0,"2","地方各级人民代表大会和地方各级人民政府的组织由法律规定。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Establishment","CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Organization"],"spans":[[0,27]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",96,0,"1","地方各级人民代表大会是地方国家权力机关。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Establishment","CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Organization"],"spans":[[0,19]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",65,0,"8","全国人民代表大会常务委员会的组成人员不得担任国家行政机关、监察机关、审判机关和检察机关的职务。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeLists"],"spans":[[0,46]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.6","（六）监督国务院、中央军事委员会、国家监察委员会、最高人民法院和最高人民检察院的工作；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeLists"],"spans":[[3,42]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",112,0,"1","民族自治地方的自治机关是自治区、自治州、自治县的人民代表大会和人民政府。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Organization"],"spans":[[0,35]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",109,0,"1","县级以上的地方各级人民政府设立审计机关。地方各级审计机关依照法律规定独立行使审计监督权，对本级人民政府和上一级审计机关负责。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Organization"],"spans":[[0,19],[20,43],[44,61]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",103,0,"3","县级以上的地方各级人民代表大会常务委员会的组成人员不得担任国家行政机关、监察机关、审判机关和检察机关的职务。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Organization"],"spans":[[0,53]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",111,0,"1","城市和农村按居民居住地区设立的居民委员会或者村民委员会是基层群众性自治组织。居民委员会、村民委员会的主任、副主任和委员由居民选举。居民委员会、村民委员会同基层政权的相互关系由法律规定。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Organization"],"spans":[[0,37],[38,64],[65,91]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",109,0,"1","地方各级审计机关依照法律规定独立行使审计监督权，对本级人民政府和上一级审计机关负责。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Organization"],"spans":[[0,23],[24,41]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",103,0,"1","县级以上的地方各级人民代表大会常务委员会由主任、副主任若干人和委员若干人组成，对本级人民代表大会负责并报告工作。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Organization"],"spans":[[0,38],[39,55]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",103,0,"2","县级以上的地方各级人民代表大会选举并有权罢免本级人民代表大会常务委员会的组成人员。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Organization"],"spans":[[0,40]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",111,0,"2","居民委员会、村民委员会设人民调解、治安保卫、公共卫生等委员会，办理本居住地区的公共事务和公益事业，调解民间纠纷，协助维护社会治安，并且向人民政府反映群众的意见、要求和提出建议。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Organization","CnLaw.Semantics.Constitutional.GrassrootsAutonomy.Organizations"],"spans":[[0,16],[17,21],[22,30],[31,48],[49,55],[56,64],[65,87]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",109,0,"1","县级以上的地方各级人民政府设立审计机关。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Organization"],"spans":[[0,19]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",105,0,"1","地方各级人民政府是地方各级国家权力机关的执行机关，是地方各级国家行政机关。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.GovernmentStatus","CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.HistoricalOrganization","CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Organization"],"spans":[[0,24],[25,36]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",29,0,"1","中华人民共和国的武装力量属于人民。它的任务是巩固国防，抵抗侵略，保卫祖国，保卫人民的和平劳动，参加国家建设事业，努力为人民服务。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.StateOrgans"],"spans":[[0,16],[17,26],[27,31],[32,36],[37,46],[47,55],[56,63]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",1,0,"1","中华人民共和国是工人阶级领导的、以工农联盟为基础的人民民主专政的社会主义国家。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.StateOrgans"],"spans":[[0,38]],"unmappedClauses":[]}
 
 -- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",1,0,"2","中国共产党领导是中国特色社会主义最本质的特征。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.StateOrgans"],"spans":[[0,22]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",29,0,"2","国家加强武装力量的革命化、现代化、正规化的建设，增强国防力量。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.StateOrgans"],"spans":[[0,30]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",1,0,"2","社会主义制度是中华人民共和国的根本制度。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.StateOrgans"],"spans":[[0,19]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",3,0,"2","全国人民代表大会和地方各级人民代表大会都由民主选举产生，对人民负责，受人民监督。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.StateOrgans"],"spans":[[0,39]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",1,0,"2","社会主义制度是中华人民共和国的根本制度。中国共产党领导是中国特色社会主义最本质的特征。禁止任何组织或者个人破坏社会主义制度。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.StateOrgans"],"spans":[[0,19],[20,42],[43,61]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",2,0,"3","人民依照法律规定，通过各种途径和形式，管理国家事务，管理经济和文化事业，管理社会事务。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.StateOrgans"],"spans":[[0,42]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",1,0,"2","禁止任何组织或者个人破坏社会主义制度。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.StateOrgans"],"spans":[[0,18]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",0,0,"10","社会主义的建设事业必须依靠工人、农民和知识分子，团结一切可以团结的力量。在长期的革命、建设、改革过程中，已经结成由中国共产党领导的，有各民主党派和各人民团体参加的，包括全体社会主义劳动者、社会主义事业的建设者、拥护社会主义的爱国者、拥护祖国统一和致力于中华民族伟大复兴的爱国者的广泛的爱国统一战线，这个统一战线将继续巩固和发展。中国人民政治协商会议是有广泛代表性的统一战线组织，过去发挥了重要的历史作用，今后在国家政治生活、社会生活和对外友好活动中，在进行社会主义现代化建设、维护国家的统一和团结的斗争中，将进一步发挥它的重要作用。中国共产党领导的多党合作和政治协商制度将长期存在和发展。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.StateOrgans"],"spans":[[164,174]],"unmappedClauses":[{"start":0,"end":35,"text":"社会主义的建设事业必须依靠工人、农民和知识分子，团结一切可以团结的力量","mapped":0,"total":33,"ambiguous":false},{"start":36,"end":163,"text":"在长期的革命、建设、改革过程中，已经结成由中国共产党领导的，有各民主党派和各人民团体参加的，包括全体社会主义劳动者、社会主义事业的建设者、拥护社会主义的爱国者、拥护祖国统一和致力于中华民族伟大复兴的爱国者的广泛的爱国统一战线，这个统一战线将继续巩固和发展","mapped":0,"total":118,"ambiguous":false},{"start":266,"end":293,"text":"中国共产党领导的多党合作和政治协商制度将长期存在和发展","mapped":0,"total":27,"ambiguous":false}]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",2,0,"1","中华人民共和国的一切权力属于人民。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.StateOrgans"],"spans":[[0,16]],"unmappedClauses":[]}
 
 -- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",2,0,"2","人民行使国家权力的机关是全国人民代表大会和地方各级人民代表大会。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.StateOrgans"],"spans":[[0,31]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",1,0,"2","禁止任何组织或者个人破坏社会主义制度。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.StateOrgans"],"spans":[[0,18]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",2,0,"3","人民依照法律规定，通过各种途径和形式，管理国家事务，管理经济和文化事业，管理社会事务。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.StateOrgans"],"spans":[[0,42]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",3,0,"1","中华人民共和国的国家机构实行民主集中制的原则。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.StateOrgans"],"spans":[[0,22]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",3,0,"2","全国人民代表大会和地方各级人民代表大会都由民主选举产生，对人民负责，受人民监督。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.StateOrgans"],"spans":[[0,39]],"unmappedClauses":[]}
 
 -- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",3,0,"3","国家行政机关、监察机关、审判机关、检察机关都由人民代表大会产生，对它负责，受它监督。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.StateOrgans"],"spans":[[0,6],[7,11],[12,16],[17,41]],"unmappedClauses":[]}
 
 -- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",3,0,"4","中央和地方的国家机构职权的划分，遵循在中央的统一领导下，充分发挥地方的主动性、积极性的原则。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.StateOrgans"],"spans":[[0,45]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",1,0,"2","社会主义制度是中华人民共和国的根本制度。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.StateOrgans"],"spans":[[0,19]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",29,0,"1","中华人民共和国的武装力量属于人民。它的任务是巩固国防，抵抗侵略，保卫祖国，保卫人民的和平劳动，参加国家建设事业，努力为人民服务。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.StateOrgans"],"spans":[[0,16],[17,26],[27,31],[32,36],[37,46],[47,55],[56,63]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",1,0,"1","中华人民共和国是工人阶级领导的、以工农联盟为基础的人民民主专政的社会主义国家。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.StateOrgans"],"spans":[[0,38]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",29,0,"2","国家加强武装力量的革命化、现代化、正规化的建设，增强国防力量。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.StateOrgans"],"spans":[[0,30]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",0,0,"6","中华人民共和国成立以后，我国社会逐步实现了由新民主主义到社会主义的过渡。生产资料私有制的社会主义改造已经完成，人剥削人的制度已经消灭，社会主义制度已经确立。工人阶级领导的、以工农联盟为基础的人民民主专政，实质上即无产阶级专政，得到巩固和发展。中国人民和中国人民解放军战胜了帝国主义、霸权主义的侵略、破坏和武装挑衅，维护了国家的独立和安全，增强了国防。经济建设取得了重大的成就，独立的、比较完整的社会主义工业体系已经基本形成，农业生产显著提高。教育、科学、文化等事业有了很大的发展，社会主义思想教育取得了明显的成效。广大人民的生活有了较大的改善。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.StateOrgans"],"spans":[[126,133]],"unmappedClauses":[{"start":0,"end":35,"text":"中华人民共和国成立以后，我国社会逐步实现了由新民主主义到社会主义的过渡","mapped":0,"total":34,"ambiguous":false},{"start":36,"end":77,"text":"生产资料私有制的社会主义改造已经完成，人剥削人的制度已经消灭，社会主义制度已经确立","mapped":0,"total":39,"ambiguous":false},{"start":78,"end":120,"text":"工人阶级领导的、以工农联盟为基础的人民民主专政，实质上即无产阶级专政，得到巩固和发展","mapped":0,"total":39,"ambiguous":false},{"start":175,"end":220,"text":"经济建设取得了重大的成就，独立的、比较完整的社会主义工业体系已经基本形成，农业生产显著提高","mapped":0,"total":42,"ambiguous":false},{"start":221,"end":256,"text":"教育、科学、文化等事业有了很大的发展，社会主义思想教育取得了明显的成效","mapped":0,"total":32,"ambiguous":false},{"start":257,"end":271,"text":"广大人民的生活有了较大的改善","mapped":0,"total":14,"ambiguous":false}]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",30,0,"1","中华人民共和国的行政区域划分如下：\n（一）全国分为省、自治区、直辖市；\n（二）省、自治区分为自治州、县、自治县、市；\n（三）县、自治县分为乡、民族乡、镇。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.AdministrativeDivisions"],"spans":[[0,34],[39,57],[62,76]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",3,0,"1","中华人民共和国的国家机构实行民主集中制的原则。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.StateOrgans"],"spans":[[0,22]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",30,0,"1.1","（一）全国分为省、自治区、直辖市；"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.AdministrativeDivisions"],"spans":[[7,8],[9,12],[13,16]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",1,0,"2","社会主义制度是中华人民共和国的根本制度。中国共产党领导是中国特色社会主义最本质的特征。禁止任何组织或者个人破坏社会主义制度。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.StateOrgans"],"spans":[[0,19],[20,42],[43,61]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",30,0,"1.2","（二）省、自治区分为自治州、县、自治县、市；"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.AdministrativeDivisions"],"spans":[[10,13],[14,15],[16,19],[20,21]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",2,0,"1","中华人民共和国的一切权力属于人民。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.StateOrgans"],"spans":[[0,16]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",30,0,"1.3","（三）县、自治县分为乡、民族乡、镇。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.AdministrativeDivisions","CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Organization"],"spans":[[10,11],[12,15],[16,17]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",30,0,"2","直辖市和较大的市分为区、县。自治州分为县、自治县、市。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.AdministrativeDivisions"],"spans":[[0,13],[14,26]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",30,0,"3","自治区、自治州、自治县都是民族自治地方。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.AdministrativeDivisions"],"spans":[[0,19]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",31,0,"1","国家在必要时得设立特别行政区。在特别行政区内实行的制度按照具体情况由全国人民代表大会以法律规定。"],"owners":["CnLaw.Semantics.Constitution.GeneralPrinciples.AdministrativeDivisions","CnLaw.Semantics.Constitution.StateInstitutions.InstitutionalPowers"],"spans":[[0,14],[15,47]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",57,0,"1","中华人民共和国全国人民代表大会是最高国家权力机关。它的常设机关是全国人民代表大会常务委员会。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.InstitutionalPowers","CnLaw.Semantics.Constitution.StateInstitutions.Organizations"],"spans":[[0,24],[25,45]],"unmappedClauses":[]}
 
 -- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",58,0,"1","全国人民代表大会和全国人民代表大会常务委员会行使国家立法权。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.InstitutionalPowers"],"spans":[[0,29]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.1","（一）解释宪法，监督宪法的实施；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.InstitutionalPowers"],"spans":[[3,7],[8,15]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1","全国人民代表大会常务委员会行使下列职权："],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.InstitutionalPowers"],"spans":[[0,19]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.18","（十八）全国人民代表大会和全国人民代表大会常务委员会授予的其他职权。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.InstitutionalPowers"],"spans":[[4,33]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.4","（四）解释法律；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.InstitutionalPowers"],"spans":[[3,7]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",61,0,"1","全国人民代表大会会议每年举行一次，由全国人民代表大会常务委员会召集。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Congress"],"spans":[[0,33]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",59,0,"2","全国人民代表大会代表的选举由全国人民代表大会常务委员会主持。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Congress"],"spans":[[0,29]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",59,0,"1","全国人民代表大会由省、自治区、直辖市、特别行政区和军队选出的代表组成。各少数民族都应当有适当名额的代表。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Congress"],"spans":[[0,34],[35,51]],"unmappedClauses":[]}
 
 -- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",59,0,"1","各少数民族都应当有适当名额的代表。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Congress"],"spans":[[0,16]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",61,0,"2","全国人民代表大会举行会议的时候，选举主席团主持会议。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Congress"],"spans":[[0,25]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",60,0,"1","全国人民代表大会每届任期五年。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Congress"],"spans":[[0,14]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",61,0,"1","如果全国人民代表大会常务委员会认为必要，或者有五分之一以上的全国人民代表大会代表提议，可以临时召集全国人民代表大会会议。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Congress"],"spans":[[0,42],[43,59]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",60,0,"2","全国人民代表大会任期届满的两个月以前，全国人民代表大会常务委员会必须完成下届全国人民代表大会代表的选举。如果遇到不能进行选举的非常情况，由全国人民代表大会常务委员会以全体组成人员的三分之二以上的多数通过，可以推迟选举，延长本届全国人民代表大会的任期。在非常情况结束后一年内，必须完成下届全国人民代表大会代表的选举。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Congress"],"spans":[[0,51],[52,67],[68,101],[102,108],[109,124],[125,156]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",60,0,"2","如果遇到不能进行选举的非常情况，由全国人民代表大会常务委员会以全体组成人员的三分之二以上的多数通过，可以推迟选举，延长本届全国人民代表大会的任期。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Congress"],"spans":[[0,15],[16,49],[50,56],[57,72]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",61,0,"1","全国人民代表大会会议每年举行一次，由全国人民代表大会常务委员会召集。如果全国人民代表大会常务委员会认为必要，或者有五分之一以上的全国人民代表大会代表提议，可以临时召集全国人民代表大会会议。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Congress"],"spans":[[0,33],[34,76],[77,93]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",60,0,"2","在非常情况结束后一年内，必须完成下届全国人民代表大会代表的选举。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Congress"],"spans":[[0,31]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",59,0,"1","全国人民代表大会由省、自治区、直辖市、特别行政区和军队选出的代表组成。各少数民族都应当有适当名额的代表。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Congress"],"spans":[[0,34],[35,51]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",60,0,"2","全国人民代表大会任期届满的两个月以前，全国人民代表大会常务委员会必须完成下届全国人民代表大会代表的选举。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Congress"],"spans":[[0,51]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",59,0,"2","全国人民代表大会代表的选举由全国人民代表大会常务委员会主持。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Congress"],"spans":[[0,29]],"unmappedClauses":[]}
 
 -- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",59,0,"3","全国人民代表大会代表名额和代表产生办法由法律规定。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Congress"],"spans":[[0,24]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",62,0,"1.5","（五）根据中华人民共和国主席的提名，决定国务院总理的人选；根据国务院总理的提名，决定国务院副总理、国务委员、各部部长、各委员会主任、审计长、秘书长的人选；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.HistoricalCentralInstitutions","CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Personnel"],"spans":[[3,76]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",60,0,"1","全国人民代表大会每届任期五年。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Congress"],"spans":[[0,14]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",62,0,"1.9","（九）选举最高人民检察院检察长；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Personnel"],"spans":[[3,15]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",60,0,"2","全国人民代表大会任期届满的两个月以前，全国人民代表大会常务委员会必须完成下届全国人民代表大会代表的选举。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Congress"],"spans":[[0,51]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",60,0,"2","全国人民代表大会任期届满的两个月以前，全国人民代表大会常务委员会必须完成下届全国人民代表大会代表的选举。如果遇到不能进行选举的非常情况，由全国人民代表大会常务委员会以全体组成人员的三分之二以上的多数通过，可以推迟选举，延长本届全国人民代表大会的任期。在非常情况结束后一年内，必须完成下届全国人民代表大会代表的选举。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Congress"],"spans":[[0,51],[52,67],[68,101],[102,108],[109,124],[125,156]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",60,0,"2","在非常情况结束后一年内，必须完成下届全国人民代表大会代表的选举。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Congress"],"spans":[[0,31]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",60,0,"2","如果遇到不能进行选举的非常情况，由全国人民代表大会常务委员会以全体组成人员的三分之二以上的多数通过，可以推迟选举，延长本届全国人民代表大会的任期。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Congress"],"spans":[[0,15],[16,49],[50,56],[57,72]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",61,0,"1","全国人民代表大会会议每年举行一次，由全国人民代表大会常务委员会召集。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Congress"],"spans":[[0,33]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",61,0,"1","全国人民代表大会会议每年举行一次，由全国人民代表大会常务委员会召集。如果全国人民代表大会常务委员会认为必要，或者有五分之一以上的全国人民代表大会代表提议，可以临时召集全国人民代表大会会议。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Congress"],"spans":[[0,33],[34,76],[77,93]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",61,0,"1","如果全国人民代表大会常务委员会认为必要，或者有五分之一以上的全国人民代表大会代表提议，可以临时召集全国人民代表大会会议。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Congress"],"spans":[[0,42],[43,59]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",61,0,"2","全国人民代表大会举行会议的时候，选举主席团主持会议。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Congress"],"spans":[[0,25]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",62,0,"1","全国人民代表大会行使下列职权："],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.LegislativePowers","CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Personnel"],"spans":[[0,14]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",62,0,"1.1","（一）修改宪法；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.LegislativePowers"],"spans":[[3,7]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",62,0,"1.10","（十）审查和批准国民经济和社会发展计划和计划执行情况的报告；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.ListedPowers"],"spans":[[3,29]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",62,0,"1.11","（十一）审查和批准国家的预算和预算执行情况的报告；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.ListedPowers"],"spans":[[4,24]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",62,0,"1.12","（十二）改变或者撤销全国人民代表大会常务委员会不适当的决定；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.ListedPowers"],"spans":[[4,29]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",62,0,"1.13","（十三）批准省、自治区和直辖市的建置；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.ListedPowers"],"spans":[[4,18]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",62,0,"1.14","（十四）决定特别行政区的设立及其制度；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.ListedPowers"],"spans":[[4,18]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",62,0,"1.15","（十五）决定战争和和平的问题；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.ListedPowers"],"spans":[[4,14]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",62,0,"1.16","（十六）应当由最高国家权力机关行使的其他职权。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.ListedPowers"],"spans":[[4,22]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",62,0,"1.2","（二）监督宪法的实施；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.LegislativePowers"],"spans":[[3,10]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",62,0,"1.3","（三）制定和修改刑事、民事、国家机构的和其他的基本法律；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.LegislativePowers"],"spans":[[3,27]],"unmappedClauses":[]}
 
 -- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",62,0,"1.4","（四）选举中华人民共和国主席、副主席；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Personnel"],"spans":[[3,18]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",62,0,"1.5","（五）根据中华人民共和国主席的提名，决定国务院总理的人选；根据国务院总理的提名，决定国务院副总理、国务委员、各部部长、各委员会主任、审计长、秘书长的人选；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.HistoricalCentralInstitutions","CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Personnel"],"spans":[[3,76]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",62,0,"1.6","（六）选举中央军事委员会主席；根据中央军事委员会主席的提名，决定中央军事委员会其他组成人员的人选；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Personnel"],"spans":[[3,48]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",62,0,"1.7","（七）选举国家监察委员会主任；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Personnel"],"spans":[[3,14]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",62,0,"1.8","（八）选举最高人民法院院长；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Personnel"],"spans":[[3,13]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",62,0,"1.9","（九）选举最高人民检察院检察长；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Personnel"],"spans":[[3,15]],"unmappedClauses":[]}
 
 -- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",63,0,"1","全国人民代表大会有权罢免下列人员："],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Personnel"],"spans":[[0,16]],"unmappedClauses":[]}
 
 -- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",63,0,"1.1","（一）中华人民共和国主席、副主席；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Personnel"],"spans":[[3,16]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",63,0,"1.5","（五）最高人民法院院长；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Personnel"],"spans":[[3,11]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",62,0,"1.8","（八）选举最高人民法院院长；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Personnel"],"spans":[[3,13]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",63,0,"1.2","（二）国务院总理、副总理、国务委员、各部部长、各委员会主任、审计长、秘书长；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Personnel"],"spans":[[3,37]],"unmappedClauses":[]}
 
 -- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",63,0,"1.3","（三）中央军事委员会主席和中央军事委员会其他组成人员；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Personnel"],"spans":[[3,26]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",62,0,"1","全国人民代表大会行使下列职权："],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.LegislativePowers","CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Personnel"],"spans":[[0,14]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",63,0,"1.4","（四）国家监察委员会主任；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Personnel"],"spans":[[3,12]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",62,0,"1.6","（六）选举中央军事委员会主席；根据中央军事委员会主席的提名，决定中央军事委员会其他组成人员的人选；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Personnel"],"spans":[[3,48]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",63,0,"1.5","（五）最高人民法院院长；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Personnel"],"spans":[[3,11]],"unmappedClauses":[]}
 
 -- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",63,0,"1.6","（六）最高人民检察院检察长。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Personnel"],"spans":[[3,13]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",62,0,"1.7","（七）选举国家监察委员会主任；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Personnel"],"spans":[[3,14]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",64,0,"1","宪法的修改，由全国人民代表大会常务委员会或者五分之一以上的全国人民代表大会代表提议，并由全国人民代表大会以全体代表的三分之二以上的多数通过。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.LegislativePowers"],"spans":[[0,41],[42,69]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",63,0,"1.2","（二）国务院总理、副总理、国务委员、各部部长、各委员会主任、审计长、秘书长；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Personnel"],"spans":[[3,37]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",63,0,"1.4","（四）国家监察委员会主任；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.Personnel"],"spans":[[3,12]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",65,0,"2","委员长，"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.StandingCommitteeTerm"],"spans":[[0,4]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",65,0,"6","全国人民代表大会常务委员会组成人员中，应当有适当名额的少数民族代表。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.StandingCommitteeTerm"],"spans":[[0,33]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",64,0,"2","法律和其他议案由全国人民代表大会以全体代表的过半数通过。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.LegislativePowers"],"spans":[[0,27]],"unmappedClauses":[]}
 
 -- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",65,0,"1","全国人民代表大会常务委员会由下列人员组成："],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.StandingCommitteeTerm"],"spans":[[0,20]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",65,0,"5","委员若干人。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.StandingCommitteeTerm"],"spans":[[0,5]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",65,0,"7","全国人民代表大会选举并有权罢免全国人民代表大会常务委员会的组成人员。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.StandingCommitteeTerm"],"spans":[[0,33]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",66,0,"2","委员长、副委员长连续任职不得超过两届。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.StandingCommitteeTerm"],"spans":[[0,18]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",66,0,"1","全国人民代表大会常务委员会每届任期同全国人民代表大会每届任期相同，它行使职权到下届全国人民代表大会选出新的常务委员会为止。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.StandingCommitteeTerm"],"spans":[[0,32],[33,60]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",65,0,"2","委员长，"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.StandingCommitteeTerm"],"spans":[[0,4]],"unmappedClauses":[]}
 
 -- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",65,0,"3","副委员长若干人，"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.StandingCommitteeTerm"],"spans":[[0,7]],"unmappedClauses":[]}
 
 -- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",65,0,"4","秘书长，"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.StandingCommitteeTerm"],"spans":[[0,3]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",94,0,"1","中央军事委员会主席对全国人民代表大会和全国人民代表大会常务委员会负责。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.CentralMilitaryCommission"],"spans":[[0,34]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",65,0,"5","委员若干人。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.StandingCommitteeTerm"],"spans":[[0,5]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",65,0,"6","全国人民代表大会常务委员会组成人员中，应当有适当名额的少数民族代表。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.StandingCommitteeTerm"],"spans":[[0,33]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",65,0,"7","全国人民代表大会选举并有权罢免全国人民代表大会常务委员会的组成人员。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.StandingCommitteeTerm"],"spans":[[0,33]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",65,0,"8","全国人民代表大会常务委员会的组成人员不得担任国家行政机关、监察机关、审判机关和检察机关的职务。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeLists"],"spans":[[0,46]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",66,0,"1","全国人民代表大会常务委员会每届任期同全国人民代表大会每届任期相同，它行使职权到下届全国人民代表大会选出新的常务委员会为止。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.StandingCommitteeTerm"],"spans":[[0,32],[33,60]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",66,0,"2","委员长、副委员长连续任职不得超过两届。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.StandingCommitteeTerm"],"spans":[[0,18]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1","全国人民代表大会常务委员会行使下列职权："],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.InstitutionalPowers"],"spans":[[0,19]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.1","（一）解释宪法，监督宪法的实施；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.InstitutionalPowers"],"spans":[[3,7],[8,15]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.10","（十）在全国人民代表大会闭会期间，根据中央军事委员会主席的提名，决定中央军事委员会其他组成人员的人选；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteePersonnel"],"spans":[[3,50]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.11","（十一）根据国家监察委员会主任的提请，任免国家监察委员会副主任、委员；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteePersonnel"],"spans":[[4,34]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.12","（十二）根据最高人民法院院长的提请，任免最高人民法院副院长、审判员、审判委员会委员和军事法院院长；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteePersonnel","CnLaw.Semantics.Constitution.StateInstitutions.Organizations"],"spans":[[4,48]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.13","（十三）根据最高人民检察院检察长的提请，任免最高人民检察院副检察长、检察员、检察委员会委员和军事检察院检察长，并且批准省、自治区、直辖市的人民检察院检察长的任免；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteePersonnel","CnLaw.Semantics.Constitution.StateInstitutions.Organizations"],"spans":[[4,80]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.14","（十四）决定驻外全权代表的任免；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeDistinctions"],"spans":[[4,15]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.15","（十五）决定同外国缔结的条约和重要协定的批准和废除；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeDistinctions"],"spans":[[4,25]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.16","（十六）规定军人和外交人员的衔级制度和其他专门衔级制度；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeDistinctions"],"spans":[[4,27]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.17","（十七）规定和决定授予国家的勋章和荣誉称号；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeDistinctions"],"spans":[[4,21]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.18","（十八）决定特赦；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeDecisions"],"spans":[[4,8]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.19","（十九）在全国人民代表大会闭会期间，如果遇到国家遭受武装侵犯或者必须履行国际间共同防止侵略的条约的情况，决定战争状态的宣布；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeDecisions"],"spans":[[4,61]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.2","（二）制定和修改除应当由全国人民代表大会制定的法律以外的其他法律；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeLegislation"],"spans":[[3,32]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.20","（二十）决定全国总动员或者局部动员；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeDecisions"],"spans":[[4,17]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.21","（二十一）决定全国或者个别省、自治区、直辖市进入紧急状态；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeDecisions"],"spans":[[5,28]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.22","（二十二）全国人民代表大会授予的其他职权。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeDecisions"],"spans":[[5,20]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.3","（三）在全国人民代表大会闭会期间，对全国人民代表大会制定的法律进行部分补充和修改，但是不得同该法律的基本原则相抵触；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeLegislation"],"spans":[[3,57]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.4","（四）解释法律；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.InstitutionalPowers"],"spans":[[3,7]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.5","（五）在全国人民代表大会闭会期间，审查和批准国民经济和社会发展计划、国家预算在执行过程中所必须作的部分调整方案；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeReview"],"spans":[[3,16],[17,55]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.6","（六）监督国务院、中央军事委员会、国家监察委员会、最高人民法院和最高人民检察院的工作；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeLists"],"spans":[[3,42]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.7","（七）撤销国务院制定的同宪法、法律相抵触的行政法规、决定和命令；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeReview"],"spans":[[3,31]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.8","（八）撤销省、自治区、直辖市国家权力机关制定的同宪法、法律和行政法规相抵触的地方性法规和决议；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeReview"],"spans":[[3,46]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.9","（九）在全国人民代表大会闭会期间，根据国务院总理的提名，决定部长、委员会主任、审计长、秘书长的人选；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteePersonnel"],"spans":[[3,49]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",68,0,"1","全国人民代表大会常务委员会委员长主持全国人民代表大会常务委员会的工作，召集全国人民代表大会常务委员会会议。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeWork"],"spans":[[0,34],[35,52]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",68,0,"1","全国人民代表大会常务委员会委员长主持全国人民代表大会常务委员会的工作，召集全国人民代表大会常务委员会会议。副委员长、秘书长协助委员长工作。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeWork"],"spans":[[0,34],[35,52],[53,68]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",68,0,"1","副委员长、秘书长协助委员长工作。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeWork"],"spans":[[0,15]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",68,0,"2","委员长、副委员长、秘书长组成委员长会议，处理全国人民代表大会常务委员会的重要日常工作。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeWork"],"spans":[[0,3],[4,8],[9,19],[20,42]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",69,0,"1","全国人民代表大会常务委员会对全国人民代表大会负责并报告工作。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeWork"],"spans":[[0,29]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",70,0,"1","全国人民代表大会设立民族委员会、宪法和法律委员会、财政经济委员会、教育科学文化卫生委员会、外事委员会、华侨委员会和其他需要设立的专门委员会。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeWork"],"spans":[[0,15],[16,24],[25,32],[33,44],[45,50],[51,69]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",70,0,"1","全国人民代表大会设立民族委员会、宪法和法律委员会、财政经济委员会、教育科学文化卫生委员会、外事委员会、华侨委员会和其他需要设立的专门委员会。在全国人民代表大会闭会期间，各专门委员会受全国人民代表大会常务委员会的领导。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeWork"],"spans":[[0,15],[16,24],[25,32],[33,44],[45,50],[51,69],[70,83],[84,107]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",70,0,"1","在全国人民代表大会闭会期间，各专门委员会受全国人民代表大会常务委员会的领导。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeWork"],"spans":[[0,13],[14,37]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",70,0,"2","各专门委员会在全国人民代表大会和全国人民代表大会常务委员会领导下，研究、审议和拟订有关议案。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeWork"],"spans":[[0,32],[33,45]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",71,0,"1","全国人民代表大会和全国人民代表大会常务委员会认为必要的时候，可以组织关于特定问题的调查委员会，并且根据调查委员会的报告，作出相应的决议。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeWork"],"spans":[[0,46],[47,67]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",71,0,"2","调查委员会进行调查的时候，一切有关的国家机关、社会团体和公民都有义务向它提供必要的材料。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeWork"],"spans":[[0,43]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",72,0,"1","全国人民代表大会代表和全国人民代表大会常务委员会组成人员，有权依照法律规定的程序分别提出属于全国人民代表大会和全国人民代表大会常务委员会职权范围内的议案。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.MotionsAndQuestions"],"spans":[[0,76]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",73,0,"1","全国人民代表大会代表在全国人民代表大会开会期间，全国人民代表大会常务委员会组成人员在常务委员会开会期间，有权依照法律规定的程序提出对国务院或者国务院各部、各委员会的质询案。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.MotionsAndQuestions"],"spans":[[0,85]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",73,0,"1","全国人民代表大会代表在全国人民代表大会开会期间，全国人民代表大会常务委员会组成人员在常务委员会开会期间，有权依照法律规定的程序提出对国务院或者国务院各部、各委员会的质询案。受质询的机关必须负责答复。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.MotionsAndQuestions"],"spans":[[0,85],[86,98]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",73,0,"1","受质询的机关必须负责答复。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.MotionsAndQuestions"],"spans":[[0,12]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",74,0,"1","全国人民代表大会代表，非经全国人民代表大会会议主席团许可，在全国人民代表大会闭会期间非经全国人民代表大会常务委员会许可，不受逮捕或者刑事审判。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.DeputyProtection"],"spans":[[0,28],[29,70]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",75,0,"1","全国人民代表大会代表在全国人民代表大会各种会议上的发言和表决，不受法律追究。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.DeputyMandate"],"spans":[[0,37]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",76,0,"1","全国人民代表大会代表必须模范地遵守宪法和法律，保守国家秘密，并且在自己参加的生产、工作和社会活动中，协助宪法和法律的实施。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.DeputyMandate"],"spans":[[0,22],[23,29],[30,60]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",76,0,"2","全国人民代表大会代表应当同原选举单位和人民保持密切的联系，听取和反映人民的意见和要求，努力为人民服务。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.DeputyMandate"],"spans":[[0,28],[29,42],[43,50]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",77,0,"1","全国人民代表大会代表受原选举单位的监督。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.DeputyMandate"],"spans":[[0,19]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",77,0,"1","全国人民代表大会代表受原选举单位的监督。原选举单位有权依照法律规定的程序罢免本单位选出的代表。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.DeputyMandate"],"spans":[[0,19],[20,46]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",77,0,"1","原选举单位有权依照法律规定的程序罢免本单位选出的代表。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.DeputyMandate"],"spans":[[0,26]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",78,0,"1","全国人民代表大会和全国人民代表大会常务委员会的组织和工作程序由法律规定。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.DeputyMandate"],"spans":[[0,35]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",79,0,"1","中华人民共和国主席、副主席由全国人民代表大会选举。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Organizations","CnLaw.Semantics.Constitution.StateInstitutions.Presidency"],"spans":[[0,24]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",79,0,"2","有选举权和被选举权的年满四十五周岁的中华人民共和国公民可以被选为中华人民共和国主席、副主席。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Presidency"],"spans":[[0,45]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",79,0,"3","中华人民共和国主席、副主席每届任期同全国人民代表大会每届任期相同。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Presidency"],"spans":[[0,32]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",80,0,"1","中华人民共和国主席根据全国人民代表大会的决定和全国人民代表大会常务委员会的决定，公布法律，任免国务院总理、副总理、国务委员、各部部长、各委员会主任、审计长、秘书长，授予国家的勋章和荣誉称号，发布特赦令，宣布进入紧急状态，宣布战争状态，发布动员令。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Presidency"],"spans":[[0,44],[45,81],[82,94],[95,100],[101,109],[110,116],[117,122]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",81,0,"1","中华人民共和国主席代表中华人民共和国，进行国事活动，接受外国使节；根据全国人民代表大会常务委员会的决定，派遣和召回驻外全权代表，批准和废除同外国缔结的条约和重要协定。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.HistoricalCentralInstitutions","CnLaw.Semantics.Constitution.StateInstitutions.Presidency"],"spans":[[0,18],[19,25],[26,32],[33,63],[64,82]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",82,0,"1","中华人民共和国副主席协助主席工作。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Presidency"],"spans":[[0,16]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",82,0,"2","中华人民共和国副主席受主席的委托，可以代行主席的部分职权。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Presidency"],"spans":[[0,16],[17,28]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",83,0,"1","中华人民共和国主席、副主席行使职权到下届全国人民代表大会选出的主席、副主席就职为止。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Presidency"],"spans":[[0,41]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",84,0,"1","中华人民共和国主席缺位的时候，由副主席继任主席的职位。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Presidency"],"spans":[[0,14],[15,26]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",84,0,"2","中华人民共和国副主席缺位的时候，由全国人民代表大会补选。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Presidency"],"spans":[[0,15],[16,27]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",84,0,"3","中华人民共和国主席、副主席都缺位的时候，由全国人民代表大会补选；在补选以前，由全国人民代表大会常务委员会委员长暂时代理主席职位。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Presidency"],"spans":[[0,19],[20,31],[32,37],[38,63]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",84,0,"3","在补选以前，由全国人民代表大会常务委员会委员长暂时代理主席职位。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Presidency"],"spans":[[0,5],[6,31]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",85,0,"1","中华人民共和国国务院，即中央人民政府，是最高国家权力机关的执行机关，是最高国家行政机关。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Organizations","CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,10],[11,18],[19,33],[34,43]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",86,0,"1","国务院由下列人员组成："],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,10]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",86,0,"10","国务院的组织由法律规定。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,11]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",86,0,"2","总理，"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,2]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",86,0,"3","副总理若干人，"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,6]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",86,0,"4","国务委员若干人，"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,7]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",86,0,"5","各部部长，"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,4]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",86,0,"6","各委员会主任，"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,6]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",86,0,"7","审计长，"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,3]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",86,0,"8","秘书长。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,3]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",86,0,"9","国务院实行总理负责制。各部、各委员会实行部长、主任负责制。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,10],[11,28]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",87,0,"1","国务院每届任期同全国人民代表大会每届任期相同。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,22]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",87,0,"2","总理、副总理、国务委员连续任职不得超过两届。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,21]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",88,0,"1","副总理、国务委员协助总理工作。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,14]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",88,0,"1","总理领导国务院的工作。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,10]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",88,0,"2","总理、副总理、国务委员、秘书长组成国务院常务会议。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,24]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",88,0,"3","总理召集和主持国务院常务会议和国务院全体会议。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,22]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1","国务院行使下列职权："],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilFunctions"],"spans":[[0,10]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.1","（一）根据宪法和法律，规定行政措施，制定行政法规，发布决定和命令；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilFunctions"],"spans":[[3,10],[11,17],[18,24],[25,32]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.10","（十）领导和管理国防建设事业；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilFunctions"],"spans":[[3,14]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.11","（十一）领导和管理民族事务，保障少数民族的平等权利和民族自治地方的自治权利；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilFunctions"],"spans":[[4,13],[14,37]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.12","（十二）保护华侨的正当的权利和利益，保护归侨和侨眷的合法的权利和利益；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilFunctions"],"spans":[[4,17],[18,34]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.13","（十三）改变或者撤销各部、各委员会发布的不适当的命令、指示和规章；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilAdministration"],"spans":[[4,32]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.14","（十四）改变或者撤销地方各级国家行政机关的不适当的决定和命令；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilAdministration"],"spans":[[4,30]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.15","批准自治州、县、自治县、市的建置和区域划分；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilAdministration"],"spans":[[2,13]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.15","（十五）批准省、自治区、直辖市的区域划分，批准自治州、县、自治县、市的建置和区域划分；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilAdministration"],"spans":[[4,20],[21,42]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.16","（十六）依照法律规定决定省、自治区、直辖市的范围内部分地区进入紧急状态；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeDecisions","CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilAdministration"],"spans":[[4,35]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.17","（十七）审定行政机构的编制，依照法律规定任免、培训、考核和奖惩行政人员；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilAdministration"],"spans":[[4,13],[14,35]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.18","（十八）全国人民代表大会和全国人民代表大会常务委员会授予的其他职权。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.InstitutionalPowers"],"spans":[[4,33]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.2","（二）向全国人民代表大会或者全国人民代表大会常务委员会提出议案；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilFunctions"],"spans":[[3,31]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.3","（三）规定各部和各委员会的任务和职责，统一领导各部和各委员会的工作，并且领导不属于各部和各委员会的全国性的行政工作；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilFunctions"],"spans":[[3,18],[19,33],[34,57]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.4","（四）统一领导全国地方各级国家行政机关的工作，规定中央和省、自治区、直辖市的国家行政机关的职权的具体划分；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilFunctions"],"spans":[[3,22],[23,52]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.5","（五）编制和执行国民经济和社会发展计划和国家预算；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilFunctions"],"spans":[[3,24]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.6","（六）领导和管理经济工作和城乡建设、生态文明建设；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilFunctions"],"spans":[[3,24]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.7","（七）领导和管理教育、科学、文化、卫生、体育和计划生育工作；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilFunctions"],"spans":[[3,29]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.8","（八）领导和管理民政、公安、司法行政等工作；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilFunctions"],"spans":[[3,21]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.9","（九）管理对外事务，同外国缔结条约和协定；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilFunctions"],"spans":[[3,9],[10,20]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",90,0,"1","国务院各部部长、各委员会主任负责本部门的工作；召集和主持部务会议或者委员会会议、委务会议，讨论决定本部门工作的重大问题。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.DepartmentalWork"],"spans":[[0,22],[23,44],[45,59]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",90,0,"2","各部、各委员会根据法律和国务院的行政法规、决定、命令，在本部门的权限内，发布命令、指示和规章。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.DepartmentalWork"],"spans":[[0,26],[27,35],[36,46]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",91,0,"1","国务院设立审计机关，对国务院各部门和地方各级政府的财政收支，对国家的财政金融机构和企业事业组织的财务收支，进行审计监督。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Organizations","CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.DepartmentalWork","CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,9],[10,29],[30,52],[53,59]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",91,0,"2","审计机关在国务院总理领导下，依照法律规定独立行使审计监督权，不受其他行政机关、社会团体和个人的干涉。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.DepartmentalWork"],"spans":[[0,13],[14,29],[30,49]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",92,0,"1","国务院对全国人民代表大会负责并报告工作；在全国人民代表大会闭会期间，对全国人民代表大会常务委员会负责并报告工作。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.DepartmentalWork"],"spans":[[0,19],[20,55]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",93,0,"1","中华人民共和国中央军事委员会领导全国武装力量。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.CentralMilitaryCommission","CnLaw.Semantics.Constitution.StateInstitutions.HistoricalCentralInstitutions","CnLaw.Semantics.Constitution.StateInstitutions.Organizations"],"spans":[[0,22]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",93,0,"2","中央军事委员会由下列人员组成："],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.CentralMilitaryCommission"],"spans":[[0,14]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",93,0,"3","主席，"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.CentralMilitaryCommission"],"spans":[[0,2]],"unmappedClauses":[]}
 
 -- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",93,0,"4","副主席若干人，"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.CentralMilitaryCommission"],"spans":[[0,6]],"unmappedClauses":[]}
 
@@ -272,167 +426,65 @@ def NormSemanticsPilot.constitution : CnLawNormVerify.Snapshot :=
 
 -- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",93,0,"6","中央军事委员会实行主席负责制。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.CentralMilitaryCommission"],"spans":[[0,14]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",93,0,"3","主席，"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.CentralMilitaryCommission"],"spans":[[0,2]],"unmappedClauses":[]}
-
 -- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",93,0,"7","中央军事委员会每届任期同全国人民代表大会每届任期相同。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.CentralMilitaryCommission"],"spans":[[0,26]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",93,0,"2","中央军事委员会由下列人员组成："],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.CentralMilitaryCommission"],"spans":[[0,14]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",94,0,"1","中央军事委员会主席对全国人民代表大会和全国人民代表大会常务委员会负责。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.CentralMilitaryCommission"],"spans":[[0,34]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",81,0,"1","中华人民共和国主席代表中华人民共和国，进行国事活动，接受外国使节；根据全国人民代表大会常务委员会的决定，派遣和召回驻外全权代表，批准和废除同外国缔结的条约和重要协定。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.HistoricalCentralInstitutions","CnLaw.Semantics.Constitution.StateInstitutions.Presidency"],"spans":[[0,18],[19,25],[26,32],[33,63],[64,82]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",95,0,"1","省、直辖市、县、市、市辖区、乡、民族乡、镇设立人民代表大会和人民政府。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Establishment","CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Organization"],"spans":[[0,34]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",137,0,"2","最高人民检察院领导地方各级人民检察院和专门人民检察院的工作，上级人民检察院领导下级人民检察院的工作。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.HistoricalCentralInstitutions","CnLaw.Semantics.Constitution.StateInstitutions.SupervisionJudiciaryOrganization"],"spans":[[0,29],[30,49]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",95,0,"2","地方各级人民代表大会和地方各级人民政府的组织由法律规定。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Establishment","CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Organization"],"spans":[[0,27]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",126,0,"1","国家监察委员会对全国人民代表大会和全国人民代表大会常务委员会负责。地方各级监察委员会对产生它的国家权力机关和上一级监察委员会负责。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.SupervisionJudiciaryOrganization"],"spans":[[0,32],[33,64]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",95,0,"3","自治区、自治州、自治县设立自治机关。自治机关的组织和工作根据宪法第三章第五节、第六节规定的基本原则由法律规定。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Establishment"],"spans":[[0,17],[18,54]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",125,0,"2","国家监察委员会领导地方各级监察委员会的工作，上级监察委员会领导下级监察委员会的工作。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.SupervisionJudiciaryOrganization"],"spans":[[0,21],[22,41]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",96,0,"1","地方各级人民代表大会是地方国家权力机关。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Establishment","CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Organization"],"spans":[[0,19]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",138,0,"1","最高人民检察院对全国人民代表大会和全国人民代表大会常务委员会负责。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.SupervisionJudiciaryOrganization"],"spans":[[0,32]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",137,0,"2","最高人民检察院领导地方各级人民检察院和专门人民检察院的工作"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.SupervisionJudiciaryOrganization"],"spans":[[0,29]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",138,0,"1","最高人民检察院对全国人民代表大会和全国人民代表大会常务委员会负责。地方各级人民检察院对产生它的国家权力机关和上级人民检察院负责。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.SupervisionJudiciaryOrganization"],"spans":[[0,32],[33,63]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",138,0,"1","地方各级人民检察院对产生它的国家权力机关和上级人民检察院负责。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.SupervisionJudiciaryOrganization"],"spans":[[0,30]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",137,0,"2","上级人民检察院领导下级人民检察院的工作"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.SupervisionJudiciaryOrganization"],"spans":[[0,19]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",132,0,"2","最高人民法院监督地方各级人民法院和专门人民法院的审判工作，上级人民法院监督下级人民法院的审判工作。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.SupervisionJudiciaryOrganization"],"spans":[[0,28],[29,48]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",133,0,"1","最高人民法院对全国人民代表大会和全国人民代表大会常务委员会负责。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.SupervisionJudiciaryOrganization"],"spans":[[0,31]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",133,0,"1","最高人民法院对全国人民代表大会和全国人民代表大会常务委员会负责。地方各级人民法院对产生它的国家权力机关负责。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.SupervisionJudiciaryOrganization"],"spans":[[0,31],[32,53]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",133,0,"1","地方各级人民法院对产生它的国家权力机关负责。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.SupervisionJudiciaryOrganization"],"spans":[[0,21]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",127,0,"1","监察委员会依照法律规定独立行使监察权，不受行政机关、社会团体和个人的干涉。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.IndependentPowers"],"spans":[[0,18],[19,36]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",131,0,"1","人民法院依照法律规定独立行使审判权，不受行政机关、社会团体和个人的干涉。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.IndependentPowers"],"spans":[[0,17],[18,35]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",136,0,"1","不受行政机关、社会团体和个人的干涉。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.IndependentPowers"],"spans":[[0,17]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",136,0,"1","人民检察院依照法律规定独立行使检察权，不受行政机关、社会团体和个人的干涉。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.IndependentPowers"],"spans":[[0,18],[19,36]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",136,0,"1","人民检察院依照法律规定独立行使检察权"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.IndependentPowers"],"spans":[[0,18]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",140,0,"1","互相配合，互相制约"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.InstitutionalCoordination"],"spans":[[0,4]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",140,0,"1","人民法院、人民检察院和公安机关办理刑事案件，应当分工负责"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.InstitutionalCoordination"],"spans":[[0,21],[22,28]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",140,0,"1","以保证准确有效地执行法律"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.InstitutionalCoordination"],"spans":[[0,12]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",140,0,"1","互相制约，以保证准确有效地执行法律"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.InstitutionalCoordination"],"spans":[[0,4],[5,17]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",130,0,"1","人民法院审理案件，除法律规定的特别情况外，一律公开进行。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.JudicialProcedures"],"spans":[[0,8],[9,20],[21,27]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",139,0,"2","起诉书、判决书、布告和其他文书应当根据实际需要使用当地通用的一种或者几种文字。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.JudicialProcedures"],"spans":[[0,38]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",139,0,"2","在少数民族聚居或者多民族共同居住的地区，应当用当地通用的语言进行审理"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.JudicialProcedures"],"spans":[[0,34]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",139,0,"1","各民族公民都有用本民族语言文字进行诉讼的权利。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.JudicialProcedures"],"spans":[[0,22]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",130,0,"1","被告人有权获得辩护。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.JudicialProcedures"],"spans":[[0,9]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",139,0,"1","人民法院和人民检察院对于不通晓当地通用的语言文字的诉讼参与人，应当为他们翻译。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.JudicialProcedures"],"spans":[[0,30],[31,38]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",124,0,"7","监察委员会的组织和职权由法律规定。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.JudiciaryTenure"],"spans":[[0,16]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",135,0,"2","连续任职不得超过两届。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.JudiciaryTenure"],"spans":[[0,10]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",135,0,"2","最高人民检察院检察长每届任期同全国人民代表大会每届任期相同，连续任职不得超过两届。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.JudiciaryTenure"],"spans":[[0,29],[30,40]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",135,0,"3","人民检察院的组织由法律规定。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.JudiciaryTenure"],"spans":[[0,13]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",129,0,"2","最高人民法院院长每届任期同全国人民代表大会每届任期相同，连续任职不得超过两届。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.JudiciaryTenure"],"spans":[[0,27],[28,38]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",129,0,"3","人民法院的组织由法律规定。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.JudiciaryTenure"],"spans":[[0,12]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",135,0,"2","最高人民检察院检察长每届任期同全国人民代表大会每届任期相同"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.JudiciaryTenure"],"spans":[[0,29]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",114,0,"1","自治区主席、自治州州长、自治县县长由实行区域自治的民族的公民担任。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.AutonomousRepresentation"],"spans":[[0,5],[6,11],[12,32]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",113,0,"1","自治区、自治州、自治县的人民代表大会中，除实行区域自治的民族的代表外，其他居住在本行政区域内的民族也应当有适当名额的代表。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.AutonomousRepresentation"],"spans":[[0,19],[20,34],[35,60]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",113,0,"2","自治区、自治州、自治县的人民代表大会常务委员会中应当有实行区域自治的民族的公民担任主任或者副主任。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.AutonomousRepresentation"],"spans":[[0,48]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",115,0,"1","自治区、自治州、自治县的自治机关行使宪法第三章第五节规定的地方国家机关的职权，同时依照宪法、民族区域自治法和其他法律规定的权限行使自治权，根据本地方实际情况贯彻执行国家的法律、政策。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.AutonomousPowers"],"spans":[[0,38],[39,68],[69,90]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",119,0,"1","民族自治地方的自治机关自主地管理本地方的教育、科学、文化、卫生、体育事业，保护和整理民族的文化遗产，发展和繁荣民族文化。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.AutonomousEconomyCulture"],"spans":[[0,22],[23,25],[26,28],[29,31],[32,36],[37,49],[50,59]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",118,0,"1","民族自治地方的自治机关在国家计划的指导下，自主地安排和管理地方性的经济建设事业。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.AutonomousEconomyCulture"],"spans":[[0,39]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",117,0,"1","民族自治地方的自治机关有管理地方财政的自治权。凡是依照国家财政体制属于民族自治地方的财政收入，都应当由民族自治地方的自治机关自主地安排使用。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.AutonomousEconomyCulture"],"spans":[[0,22],[23,69]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",118,0,"2","国家在民族自治地方开发资源、建设企业的时候，应当照顾民族自治地方的利益。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.AutonomousEconomyCulture"],"spans":[[0,35]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",116,0,"1","民族自治地方的人民代表大会有权依照当地民族的政治、经济和文化的特点，制定自治条例和单行条例。自治区的自治条例和单行条例，报全国人民代表大会常务委员会批准后生效。自治州、自治县的自治条例和单行条例，报省或者自治区的人民代表大会常务委员会批准后生效，并报全国人民代表大会常务委员会备案。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.AutonomousLegislation"],"spans":[[0,45],[46,79],[80,122],[123,140]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",121,0,"1","民族自治地方的自治机关在执行职务的时候，依照本民族自治地方自治条例的规定，使用当地通用的一种或者几种语言文字。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.AutonomousPublicAdministration"],"spans":[[0,19],[20,36],[37,54]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",120,0,"1","民族自治地方的自治机关依照国家的军事制度和当地的实际需要，经国务院批准，可以组织本地方维护社会治安的公安部队。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.AutonomousPublicAdministration"],"spans":[[0,54]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",122,0,"2","国家帮助民族自治地方从当地民族中大量培养各级干部、各种专业人才和技术工人。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.AutonomousPublicAdministration"],"spans":[[0,24],[25,36]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",122,0,"1","国家从财政、物资、技术等方面帮助各少数民族加速发展经济建设和文化建设事业。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.AutonomousPublicAdministration"],"spans":[[0,5],[6,8],[9,36]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",99,0,"1","地方各级人民代表大会在本行政区域内，保证宪法、法律、行政法规的遵守和执行；依照法律规定的权限，通过和发布决议，审查和决定地方的经济建设、文化建设和公共事业建设的计划。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.DeputiesAndPowers"],"spans":[[0,36],[37,54],[55,82]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",99,0,"2","有权改变或者撤销本级人民代表大会常务委员会不适当的决定。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.DeputiesAndPowers"],"spans":[[0,27]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",99,0,"2","县级以上的地方各级人民代表大会审查和批准本行政区域内的国民经济和社会发展计划、预算以及它们的执行情况的报告；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.DeputiesAndPowers"],"spans":[[0,53]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",99,0,"3","民族乡的人民代表大会可以依照法律规定的权限采取适合民族特点的具体措施。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.DeputiesAndPowers"],"spans":[[0,34]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",97,0,"1","省、直辖市、设区的市的人民代表大会代表由下一级的人民代表大会选举；县、不设区的市、市辖区、乡、民族乡、镇的人民代表大会代表由选民直接选举。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.DeputiesAndPowers"],"spans":[[0,1],[2,5],[6,32],[33,34],[35,40],[41,44],[45,46],[47,50],[51,68]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",99,0,"1","地方各级人民代表大会在本行政区域内，保证宪法、法律、行政法规的遵守和执行；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.DeputiesAndPowers"],"spans":[[0,36]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",99,0,"1","依照法律规定的权限，通过和发布决议，审查和决定地方的经济建设、文化建设和公共事业建设的计划。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.DeputiesAndPowers"],"spans":[[0,17],[18,45]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",98,0,"1","地方各级人民代表大会每届任期五年。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.DeputiesAndPowers"],"spans":[[0,16]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",97,0,"2","地方各级人民代表大会代表名额和代表产生办法由法律规定。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.DeputiesAndPowers"],"spans":[[0,26]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",96,0,"2","县级以上的地方各级人民代表大会设立常务委员会。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Establishment","CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Organization"],"spans":[[0,22]],"unmappedClauses":[]}
 
 -- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",97,0,"1","县、不设区的市、市辖区、乡、民族乡、镇的人民代表大会代表由选民直接选举。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.DeputiesAndPowers"],"spans":[[0,1],[2,7],[8,11],[12,13],[14,17],[18,35]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",99,0,"2","县级以上的地方各级人民代表大会审查和批准本行政区域内的国民经济和社会发展计划、预算以及它们的执行情况的报告；有权改变或者撤销本级人民代表大会常务委员会不适当的决定。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.DeputiesAndPowers"],"spans":[[0,53],[54,81]],"unmappedClauses":[]}
-
 -- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",97,0,"1","省、直辖市、设区的市的人民代表大会代表由下一级的人民代表大会选举；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.DeputiesAndPowers"],"spans":[[0,1],[2,5],[6,32]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",102,0,"1","省、直辖市、设区的市的人民代表大会代表受原选举单位的监督；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.DeputySupervision"],"spans":[[0,28]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",97,0,"1","省、直辖市、设区的市的人民代表大会代表由下一级的人民代表大会选举；县、不设区的市、市辖区、乡、民族乡、镇的人民代表大会代表由选民直接选举。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.DeputiesAndPowers"],"spans":[[0,1],[2,5],[6,32],[33,34],[35,40],[41,44],[45,46],[47,50],[51,68]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",102,0,"1","县、不设区的市、市辖区、乡、民族乡、镇的人民代表大会代表受选民的监督。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.DeputySupervision"],"spans":[[0,34]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",97,0,"2","地方各级人民代表大会代表名额和代表产生办法由法律规定。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.DeputiesAndPowers"],"spans":[[0,26]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",102,0,"2","地方各级人民代表大会代表的选举单位和选民有权依照法律规定的程序罢免由他们选出的代表。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.DeputySupervision"],"spans":[[0,41]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",98,0,"1","地方各级人民代表大会每届任期五年。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.DeputiesAndPowers"],"spans":[[0,16]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",110,0,"1","地方各级人民政府对本级人民代表大会负责并报告工作。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.GovernmentAccountability"],"spans":[[0,24]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",99,0,"1","依照法律规定的权限，通过和发布决议，审查和决定地方的经济建设、文化建设和公共事业建设的计划。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.DeputiesAndPowers"],"spans":[[0,17],[18,45]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",110,0,"2","地方各级人民政府对上一级国家行政机关负责并报告工作。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.GovernmentAccountability"],"spans":[[0,25]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",99,0,"1","地方各级人民代表大会在本行政区域内，保证宪法、法律、行政法规的遵守和执行；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.DeputiesAndPowers"],"spans":[[0,36]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",110,0,"2","全国地方各级人民政府都是国务院统一领导下的国家行政机关，都服从国务院。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.GovernmentAccountability"],"spans":[[0,27],[28,34]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",99,0,"1","地方各级人民代表大会在本行政区域内，保证宪法、法律、行政法规的遵守和执行；依照法律规定的权限，通过和发布决议，审查和决定地方的经济建设、文化建设和公共事业建设的计划。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.DeputiesAndPowers"],"spans":[[0,36],[37,54],[55,82]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",110,0,"1","县级以上的地方各级人民政府在本级人民代表大会闭会期间，对本级人民代表大会常务委员会负责并报告工作。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.GovernmentAccountability"],"spans":[[0,48]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",99,0,"2","县级以上的地方各级人民代表大会审查和批准本行政区域内的国民经济和社会发展计划、预算以及它们的执行情况的报告；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.DeputiesAndPowers"],"spans":[[0,53]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",108,0,"1","县级以上的地方各级人民政府领导所属各工作部门和下级人民政府的工作，有权改变或者撤销所属各工作部门和下级人民政府的不适当的决定。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.GovernmentLeadership"],"spans":[[0,32],[33,62]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",99,0,"2","县级以上的地方各级人民代表大会审查和批准本行政区域内的国民经济和社会发展计划、预算以及它们的执行情况的报告；有权改变或者撤销本级人民代表大会常务委员会不适当的决定。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.DeputiesAndPowers"],"spans":[[0,53],[54,81]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",107,0,"2","乡、民族乡、镇的人民政府执行本级人民代表大会的决议和上级国家行政机关的决定和命令，管理本行政区域内的行政工作。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.GovernmentFunctions"],"spans":[[0,40],[41,54]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",99,0,"2","有权改变或者撤销本级人民代表大会常务委员会不适当的决定。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.DeputiesAndPowers"],"spans":[[0,27]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",107,0,"1","县级以上地方各级人民政府依照法律规定的权限，管理本行政区域内的经济、教育、科学、文化、卫生、体育事业、城乡建设事业和财政、民政、公安、民族事务、司法行政、计划生育等行政工作，发布决定和命令，任免、培训、考核和奖惩行政工作人员。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.GovernmentFunctions"],"spans":[[0,21],[22,33],[34,36],[37,39],[40,42],[43,45],[46,50],[51,60],[61,63],[64,66],[67,71],[72,76],[77,86],[87,94],[95,97],[98,100],[101,112]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",99,0,"3","民族乡的人民代表大会可以依照法律规定的权限采取适合民族特点的具体措施。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.DeputiesAndPowers"],"spans":[[0,34]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",107,0,"3","省、直辖市的人民政府决定乡、民族乡、镇的建置和区域划分。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.GovernmentFunctions"],"spans":[[0,27]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",100,0,"1","省、直辖市的人民代表大会和它们的常务委员会，在不同宪法、法律、行政法规相抵触的前提下，可以制定地方性法规，报全国人民代表大会常务委员会备案。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.LocalLegislation"],"spans":[[0,69]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",100,0,"2","设区的市的人民代表大会和它们的常务委员会，在不同宪法、法律、行政法规和本省、自治区的地方性法规相抵触的前提下，可以依照法律规定制定地方性法规，报本省、自治区人民代表大会常务委员会批准后施行。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.LocalLegislation"],"spans":[[0,94]],"unmappedClauses":[]}
 
 -- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",101,0,"1","地方各级人民代表大会分别选举并且有权罢免本级人民政府的省长和副省长、市长和副市长、县长和副县长、区长和副区长、乡长和副乡长、镇长和副镇长。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Personnel"],"spans":[[0,33],[34,40],[41,47],[48,54],[55,61],[62,68]],"unmappedClauses":[]}
 
 -- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",101,0,"2","县级以上的地方各级人民代表大会选举并且有权罢免本级监察委员会主任、本级人民法院院长和本级人民检察院检察长。选出或者罢免人民检察院检察长，须报上级人民检察院检察长提请该级人民代表大会常务委员会批准。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Personnel"],"spans":[[0,52],[53,97]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",105,0,"2","地方各级人民政府实行省长、市长、县长、区长、乡长、镇长负责制。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.GovernmentStatus"],"spans":[[0,12],[13,15],[16,18],[19,21],[22,24],[25,30]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",102,0,"1","县、不设区的市、市辖区、乡、民族乡、镇的人民代表大会代表受选民的监督。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.DeputySupervision"],"spans":[[0,34]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",106,0,"1","地方各级人民政府每届任期同本级人民代表大会每届任期相同。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.GovernmentStatus"],"spans":[[0,27]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",102,0,"1","省、直辖市、设区的市的人民代表大会代表受原选举单位的监督；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.DeputySupervision"],"spans":[[0,28]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",100,0,"2","设区的市的人民代表大会和它们的常务委员会，在不同宪法、法律、行政法规和本省、自治区的地方性法规相抵触的前提下，可以依照法律规定制定地方性法规，报本省、自治区人民代表大会常务委员会批准后施行。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.LocalLegislation"],"spans":[[0,94]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",102,0,"2","地方各级人民代表大会代表的选举单位和选民有权依照法律规定的程序罢免由他们选出的代表。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.DeputySupervision"],"spans":[[0,41]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",100,0,"1","省、直辖市的人民代表大会和它们的常务委员会，在不同宪法、法律、行政法规相抵触的前提下，可以制定地方性法规，报全国人民代表大会常务委员会备案。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.LocalLegislation"],"spans":[[0,69]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",103,0,"1","县级以上的地方各级人民代表大会常务委员会由主任、副主任若干人和委员若干人组成，对本级人民代表大会负责并报告工作。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Organization"],"spans":[[0,38],[39,55]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",104,0,"1","监督本级人民政府、监察委员会、人民法院和人民检察院的工作；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.StandingCommitteePowers"],"spans":[[0,28]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",103,0,"2","县级以上的地方各级人民代表大会选举并有权罢免本级人民代表大会常务委员会的组成人员。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Organization"],"spans":[[0,40]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",103,0,"3","县级以上的地方各级人民代表大会常务委员会的组成人员不得担任国家行政机关、监察机关、审判机关和检察机关的职务。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Organization"],"spans":[[0,53]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",104,0,"1","依照法律规定的权限决定国家机关工作人员的任免；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.StandingCommitteePowers"],"spans":[[0,22]],"unmappedClauses":[]}
 
 -- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",104,0,"1","县级以上的地方各级人民代表大会常务委员会讨论、决定本行政区域内各方面工作的重大事项；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.StandingCommitteePowers"],"spans":[[0,41]],"unmappedClauses":[]}
 
@@ -442,219 +494,167 @@ def NormSemanticsPilot.constitution : CnLawNormVerify.Snapshot :=
 
 -- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",104,0,"1","撤销本级人民政府的不适当的决定和命令；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.StandingCommitteePowers"],"spans":[[0,18]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",104,0,"1","依照法律规定的权限决定国家机关工作人员的任免；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.StandingCommitteePowers"],"spans":[[0,22]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",104,0,"1","监督本级人民政府、监察委员会、人民法院和人民检察院的工作；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.StandingCommitteePowers"],"spans":[[0,28]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.19","（十九）在全国人民代表大会闭会期间，如果遇到国家遭受武装侵犯或者必须履行国际间共同防止侵略的条约的情况，决定战争状态的宣布；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeDecisions"],"spans":[[4,61]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",105,0,"1","地方各级人民政府是地方各级国家权力机关的执行机关，是地方各级国家行政机关。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.GovernmentStatus","CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.HistoricalOrganization","CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Organization"],"spans":[[0,24],[25,36]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.18","（十八）决定特赦；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeDecisions"],"spans":[[4,8]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",105,0,"2","地方各级人民政府实行省长、市长、县长、区长、乡长、镇长负责制。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.GovernmentStatus"],"spans":[[0,12],[13,15],[16,18],[19,21],[22,24],[25,30]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.16","（十六）依照法律规定决定省、自治区、直辖市的范围内部分地区进入紧急状态；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeDecisions","CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilAdministration"],"spans":[[4,35]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",106,0,"1","地方各级人民政府每届任期同本级人民代表大会每届任期相同。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.GovernmentStatus"],"spans":[[0,27]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.22","（二十二）全国人民代表大会授予的其他职权。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeDecisions"],"spans":[[5,20]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",107,0,"1","县级以上地方各级人民政府依照法律规定的权限，管理本行政区域内的经济、教育、科学、文化、卫生、体育事业、城乡建设事业和财政、民政、公安、民族事务、司法行政、计划生育等行政工作，发布决定和命令，任免、培训、考核和奖惩行政工作人员。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.GovernmentFunctions"],"spans":[[0,21],[22,33],[34,36],[37,39],[40,42],[43,45],[46,50],[51,60],[61,63],[64,66],[67,71],[72,76],[77,86],[87,94],[95,97],[98,100],[101,112]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.21","（二十一）决定全国或者个别省、自治区、直辖市进入紧急状态；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeDecisions"],"spans":[[5,28]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",107,0,"2","乡、民族乡、镇的人民政府执行本级人民代表大会的决议和上级国家行政机关的决定和命令，管理本行政区域内的行政工作。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.GovernmentFunctions"],"spans":[[0,40],[41,54]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.20","（二十）决定全国总动员或者局部动员；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeDecisions"],"spans":[[4,17]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",107,0,"3","省、直辖市的人民政府决定乡、民族乡、镇的建置和区域划分。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.GovernmentFunctions"],"spans":[[0,27]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.16","（十六）规定军人和外交人员的衔级制度和其他专门衔级制度；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeDistinctions"],"spans":[[4,27]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",108,0,"1","县级以上的地方各级人民政府领导所属各工作部门和下级人民政府的工作，有权改变或者撤销所属各工作部门和下级人民政府的不适当的决定。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.GovernmentLeadership"],"spans":[[0,32],[33,62]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.15","（十五）决定同外国缔结的条约和重要协定的批准和废除；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeDistinctions"],"spans":[[4,25]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",109,0,"1","县级以上的地方各级人民政府设立审计机关。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Organization"],"spans":[[0,19]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.14","（十四）决定驻外全权代表的任免；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeDistinctions"],"spans":[[4,15]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",109,0,"1","县级以上的地方各级人民政府设立审计机关。地方各级审计机关依照法律规定独立行使审计监督权，对本级人民政府和上一级审计机关负责。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Organization"],"spans":[[0,19],[20,43],[44,61]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.17","（十七）规定和决定授予国家的勋章和荣誉称号；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeDistinctions"],"spans":[[4,21]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",109,0,"1","地方各级审计机关依照法律规定独立行使审计监督权，对本级人民政府和上一级审计机关负责。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Organization"],"spans":[[0,23],[24,41]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.3","（三）在全国人民代表大会闭会期间，对全国人民代表大会制定的法律进行部分补充和修改，但是不得同该法律的基本原则相抵触；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeLegislation"],"spans":[[3,57]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",110,0,"1","县级以上的地方各级人民政府在本级人民代表大会闭会期间，对本级人民代表大会常务委员会负责并报告工作。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.GovernmentAccountability"],"spans":[[0,48]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.2","（二）制定和修改除应当由全国人民代表大会制定的法律以外的其他法律；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeLegislation"],"spans":[[3,32]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",110,0,"1","地方各级人民政府对本级人民代表大会负责并报告工作。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.GovernmentAccountability"],"spans":[[0,24]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.9","（九）在全国人民代表大会闭会期间，根据国务院总理的提名，决定部长、委员会主任、审计长、秘书长的人选；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteePersonnel"],"spans":[[3,49]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",110,0,"2","全国地方各级人民政府都是国务院统一领导下的国家行政机关，都服从国务院。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.GovernmentAccountability"],"spans":[[0,27],[28,34]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.10","（十）在全国人民代表大会闭会期间，根据中央军事委员会主席的提名，决定中央军事委员会其他组成人员的人选；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteePersonnel"],"spans":[[3,50]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",110,0,"2","地方各级人民政府对上一级国家行政机关负责并报告工作。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.GovernmentAccountability"],"spans":[[0,25]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.11","（十一）根据国家监察委员会主任的提请，任免国家监察委员会副主任、委员；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteePersonnel"],"spans":[[4,34]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",111,0,"1","城市和农村按居民居住地区设立的居民委员会或者村民委员会是基层群众性自治组织。居民委员会、村民委员会的主任、副主任和委员由居民选举。居民委员会、村民委员会同基层政权的相互关系由法律规定。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Organization"],"spans":[[0,37],[38,64],[65,91]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",62,0,"1.16","（十六）应当由最高国家权力机关行使的其他职权。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.ListedPowers"],"spans":[[4,22]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",111,0,"2","居民委员会、村民委员会设人民调解、治安保卫、公共卫生等委员会，办理本居住地区的公共事务和公益事业，调解民间纠纷，协助维护社会治安，并且向人民政府反映群众的意见、要求和提出建议。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Organization","CnLaw.Semantics.Constitutional.GrassrootsAutonomy.Organizations"],"spans":[[0,16],[17,21],[22,30],[31,48],[49,55],[56,64],[65,87]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",62,0,"1.10","（十）审查和批准国民经济和社会发展计划和计划执行情况的报告；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.ListedPowers"],"spans":[[3,29]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",112,0,"1","民族自治地方的自治机关是自治区、自治州、自治县的人民代表大会和人民政府。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Organization"],"spans":[[0,35]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",62,0,"1.15","（十五）决定战争和和平的问题；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.ListedPowers"],"spans":[[4,14]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",113,0,"1","自治区、自治州、自治县的人民代表大会中，除实行区域自治的民族的代表外，其他居住在本行政区域内的民族也应当有适当名额的代表。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.AutonomousRepresentation"],"spans":[[0,19],[20,34],[35,60]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",62,0,"1.14","（十四）决定特别行政区的设立及其制度；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.ListedPowers"],"spans":[[4,18]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",113,0,"2","自治区、自治州、自治县的人民代表大会常务委员会中应当有实行区域自治的民族的公民担任主任或者副主任。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.AutonomousRepresentation"],"spans":[[0,48]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",62,0,"1.11","（十一）审查和批准国家的预算和预算执行情况的报告；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.ListedPowers"],"spans":[[4,24]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",114,0,"1","自治区主席、自治州州长、自治县县长由实行区域自治的民族的公民担任。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.AutonomousRepresentation"],"spans":[[0,5],[6,11],[12,32]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",62,0,"1.12","（十二）改变或者撤销全国人民代表大会常务委员会不适当的决定；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.ListedPowers"],"spans":[[4,29]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",115,0,"1","自治区、自治州、自治县的自治机关行使宪法第三章第五节规定的地方国家机关的职权，同时依照宪法、民族区域自治法和其他法律规定的权限行使自治权，根据本地方实际情况贯彻执行国家的法律、政策。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.AutonomousPowers"],"spans":[[0,38],[39,68],[69,90]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",62,0,"1.13","（十三）批准省、自治区和直辖市的建置；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.ListedPowers"],"spans":[[4,18]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",116,0,"1","民族自治地方的人民代表大会有权依照当地民族的政治、经济和文化的特点，制定自治条例和单行条例。自治区的自治条例和单行条例，报全国人民代表大会常务委员会批准后生效。自治州、自治县的自治条例和单行条例，报省或者自治区的人民代表大会常务委员会批准后生效，并报全国人民代表大会常务委员会备案。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.AutonomousLegislation"],"spans":[[0,45],[46,79],[80,122],[123,140]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.7","（七）撤销国务院制定的同宪法、法律相抵触的行政法规、决定和命令；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeReview"],"spans":[[3,31]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",117,0,"1","民族自治地方的自治机关有管理地方财政的自治权。凡是依照国家财政体制属于民族自治地方的财政收入，都应当由民族自治地方的自治机关自主地安排使用。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.AutonomousEconomyCulture"],"spans":[[0,22],[23,69]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.8","（八）撤销省、自治区、直辖市国家权力机关制定的同宪法、法律和行政法规相抵触的地方性法规和决议；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeReview"],"spans":[[3,46]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",118,0,"1","民族自治地方的自治机关在国家计划的指导下，自主地安排和管理地方性的经济建设事业。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.AutonomousEconomyCulture"],"spans":[[0,39]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",67,0,"1.5","（五）在全国人民代表大会闭会期间，审查和批准国民经济和社会发展计划、国家预算在执行过程中所必须作的部分调整方案；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeReview"],"spans":[[3,16],[17,55]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",118,0,"2","国家在民族自治地方开发资源、建设企业的时候，应当照顾民族自治地方的利益。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.AutonomousEconomyCulture"],"spans":[[0,35]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",70,0,"2","各专门委员会在全国人民代表大会和全国人民代表大会常务委员会领导下，研究、审议和拟订有关议案。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeWork"],"spans":[[0,32],[33,45]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",119,0,"1","民族自治地方的自治机关自主地管理本地方的教育、科学、文化、卫生、体育事业，保护和整理民族的文化遗产，发展和繁荣民族文化。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.AutonomousEconomyCulture"],"spans":[[0,22],[23,25],[26,28],[29,31],[32,36],[37,49],[50,59]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",70,0,"1","全国人民代表大会设立民族委员会、宪法和法律委员会、财政经济委员会、教育科学文化卫生委员会、外事委员会、华侨委员会和其他需要设立的专门委员会。在全国人民代表大会闭会期间，各专门委员会受全国人民代表大会常务委员会的领导。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeWork"],"spans":[[0,15],[16,24],[25,32],[33,44],[45,50],[51,69],[70,83],[84,107]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",120,0,"1","民族自治地方的自治机关依照国家的军事制度和当地的实际需要，经国务院批准，可以组织本地方维护社会治安的公安部队。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.AutonomousPublicAdministration"],"spans":[[0,54]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",69,0,"1","全国人民代表大会常务委员会对全国人民代表大会负责并报告工作。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeWork"],"spans":[[0,29]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",121,0,"1","民族自治地方的自治机关在执行职务的时候，依照本民族自治地方自治条例的规定，使用当地通用的一种或者几种语言文字。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.AutonomousPublicAdministration"],"spans":[[0,19],[20,36],[37,54]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",71,0,"2","调查委员会进行调查的时候，一切有关的国家机关、社会团体和公民都有义务向它提供必要的材料。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeWork"],"spans":[[0,43]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",122,0,"1","国家从财政、物资、技术等方面帮助各少数民族加速发展经济建设和文化建设事业。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.AutonomousPublicAdministration"],"spans":[[0,5],[6,8],[9,36]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",68,0,"2","委员长、副委员长、秘书长组成委员长会议，处理全国人民代表大会常务委员会的重要日常工作。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeWork"],"spans":[[0,3],[4,8],[9,19],[20,42]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",122,0,"2","国家帮助民族自治地方从当地民族中大量培养各级干部、各种专业人才和技术工人。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.AutonomousPublicAdministration"],"spans":[[0,24],[25,36]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",68,0,"1","副委员长、秘书长协助委员长工作。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeWork"],"spans":[[0,15]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",123,0,"1","中华人民共和国各级监察委员会是国家的监察机关。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Organizations"],"spans":[[0,22]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",68,0,"1","全国人民代表大会常务委员会委员长主持全国人民代表大会常务委员会的工作，召集全国人民代表大会常务委员会会议。副委员长、秘书长协助委员长工作。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeWork"],"spans":[[0,34],[35,52],[53,68]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",71,0,"1","全国人民代表大会和全国人民代表大会常务委员会认为必要的时候，可以组织关于特定问题的调查委员会，并且根据调查委员会的报告，作出相应的决议。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeWork"],"spans":[[0,46],[47,67]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",70,0,"1","全国人民代表大会设立民族委员会、宪法和法律委员会、财政经济委员会、教育科学文化卫生委员会、外事委员会、华侨委员会和其他需要设立的专门委员会。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeWork"],"spans":[[0,15],[16,24],[25,32],[33,44],[45,50],[51,69]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",70,0,"1","在全国人民代表大会闭会期间，各专门委员会受全国人民代表大会常务委员会的领导。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeWork"],"spans":[[0,13],[14,37]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",68,0,"1","全国人民代表大会常务委员会委员长主持全国人民代表大会常务委员会的工作，召集全国人民代表大会常务委员会会议。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeWork"],"spans":[[0,34],[35,52]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",75,0,"1","全国人民代表大会代表在全国人民代表大会各种会议上的发言和表决，不受法律追究。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.DeputyMandate"],"spans":[[0,37]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",77,0,"1","原选举单位有权依照法律规定的程序罢免本单位选出的代表。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.DeputyMandate"],"spans":[[0,26]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",76,0,"1","全国人民代表大会代表必须模范地遵守宪法和法律，保守国家秘密，并且在自己参加的生产、工作和社会活动中，协助宪法和法律的实施。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.DeputyMandate"],"spans":[[0,22],[23,29],[30,60]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",78,0,"1","全国人民代表大会和全国人民代表大会常务委员会的组织和工作程序由法律规定。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.DeputyMandate"],"spans":[[0,35]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",77,0,"1","全国人民代表大会代表受原选举单位的监督。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.DeputyMandate"],"spans":[[0,19]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",76,0,"2","全国人民代表大会代表应当同原选举单位和人民保持密切的联系，听取和反映人民的意见和要求，努力为人民服务。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.DeputyMandate"],"spans":[[0,28],[29,42],[43,50]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",77,0,"1","全国人民代表大会代表受原选举单位的监督。原选举单位有权依照法律规定的程序罢免本单位选出的代表。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.DeputyMandate"],"spans":[[0,19],[20,46]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",74,0,"1","全国人民代表大会代表，非经全国人民代表大会会议主席团许可，在全国人民代表大会闭会期间非经全国人民代表大会常务委员会许可，不受逮捕或者刑事审判。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.DeputyProtection"],"spans":[[0,28],[29,70]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",64,0,"1","宪法的修改，由全国人民代表大会常务委员会或者五分之一以上的全国人民代表大会代表提议，并由全国人民代表大会以全体代表的三分之二以上的多数通过。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.LegislativePowers"],"spans":[[0,41],[42,69]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",62,0,"1.2","（二）监督宪法的实施；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.LegislativePowers"],"spans":[[3,10]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",64,0,"2","法律和其他议案由全国人民代表大会以全体代表的过半数通过。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.LegislativePowers"],"spans":[[0,27]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",62,0,"1.3","（三）制定和修改刑事、民事、国家机构的和其他的基本法律；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.LegislativePowers"],"spans":[[3,27]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",62,0,"1.1","（一）修改宪法；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.LegislativePowers"],"spans":[[3,7]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",86,0,"1","国务院由下列人员组成："],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,10]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",86,0,"10","国务院的组织由法律规定。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,11]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",88,0,"1","总理领导国务院的工作。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,10]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",88,0,"1","副总理、国务委员协助总理工作。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,14]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",88,0,"3","总理召集和主持国务院常务会议和国务院全体会议。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,22]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",86,0,"3","副总理若干人，"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,6]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",87,0,"1","国务院每届任期同全国人民代表大会每届任期相同。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,22]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",88,0,"2","总理、副总理、国务委员、秘书长组成国务院常务会议。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,24]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",86,0,"4","国务委员若干人，"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,7]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",86,0,"9","国务院实行总理负责制。各部、各委员会实行部长、主任负责制。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,10],[11,28]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",86,0,"8","秘书长。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,3]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",86,0,"5","各部部长，"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,4]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",86,0,"2","总理，"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,2]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",87,0,"2","总理、副总理、国务委员连续任职不得超过两届。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,21]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",86,0,"6","各委员会主任，"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,6]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",86,0,"7","审计长，"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.Organization"],"spans":[[0,3]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",73,0,"1","全国人民代表大会代表在全国人民代表大会开会期间，全国人民代表大会常务委员会组成人员在常务委员会开会期间，有权依照法律规定的程序提出对国务院或者国务院各部、各委员会的质询案。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.MotionsAndQuestions"],"spans":[[0,85]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",73,0,"1","全国人民代表大会代表在全国人民代表大会开会期间，全国人民代表大会常务委员会组成人员在常务委员会开会期间，有权依照法律规定的程序提出对国务院或者国务院各部、各委员会的质询案。受质询的机关必须负责答复。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.MotionsAndQuestions"],"spans":[[0,85],[86,98]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",72,0,"1","全国人民代表大会代表和全国人民代表大会常务委员会组成人员，有权依照法律规定的程序分别提出属于全国人民代表大会和全国人民代表大会常务委员会职权范围内的议案。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.MotionsAndQuestions"],"spans":[[0,76]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",73,0,"1","受质询的机关必须负责答复。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.MotionsAndQuestions"],"spans":[[0,12]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",80,0,"1","中华人民共和国主席根据全国人民代表大会的决定和全国人民代表大会常务委员会的决定，公布法律，任免国务院总理、副总理、国务委员、各部部长、各委员会主任、审计长、秘书长，授予国家的勋章和荣誉称号，发布特赦令，宣布进入紧急状态，宣布战争状态，发布动员令。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Presidency"],"spans":[[0,44],[45,81],[82,94],[95,100],[101,109],[110,116],[117,122]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",79,0,"2","有选举权和被选举权的年满四十五周岁的中华人民共和国公民可以被选为中华人民共和国主席、副主席。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Presidency"],"spans":[[0,45]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",84,0,"1","中华人民共和国主席缺位的时候，由副主席继任主席的职位。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Presidency"],"spans":[[0,14],[15,26]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",79,0,"3","中华人民共和国主席、副主席每届任期同全国人民代表大会每届任期相同。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Presidency"],"spans":[[0,32]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",82,0,"2","中华人民共和国副主席受主席的委托，可以代行主席的部分职权。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Presidency"],"spans":[[0,16],[17,28]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",83,0,"1","中华人民共和国主席、副主席行使职权到下届全国人民代表大会选出的主席、副主席就职为止。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Presidency"],"spans":[[0,41]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",84,0,"3","中华人民共和国主席、副主席都缺位的时候，由全国人民代表大会补选；在补选以前，由全国人民代表大会常务委员会委员长暂时代理主席职位。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Presidency"],"spans":[[0,19],[20,31],[32,37],[38,63]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",84,0,"2","中华人民共和国副主席缺位的时候，由全国人民代表大会补选。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Presidency"],"spans":[[0,15],[16,27]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",82,0,"1","中华人民共和国副主席协助主席工作。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Presidency"],"spans":[[0,16]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",84,0,"3","在补选以前，由全国人民代表大会常务委员会委员长暂时代理主席职位。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Presidency"],"spans":[[0,5],[6,31]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.13","（十三）改变或者撤销各部、各委员会发布的不适当的命令、指示和规章；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilAdministration"],"spans":[[4,32]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.17","（十七）审定行政机构的编制，依照法律规定任免、培训、考核和奖惩行政人员；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilAdministration"],"spans":[[4,13],[14,35]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.15","（十五）批准省、自治区、直辖市的区域划分，批准自治州、县、自治县、市的建置和区域划分；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilAdministration"],"spans":[[4,20],[21,42]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.15","批准自治州、县、自治县、市的建置和区域划分；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilAdministration"],"spans":[[2,13]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.14","（十四）改变或者撤销地方各级国家行政机关的不适当的决定和命令；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilAdministration"],"spans":[[4,30]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1","国务院行使下列职权："],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilFunctions"],"spans":[[0,10]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.4","（四）统一领导全国地方各级国家行政机关的工作，规定中央和省、自治区、直辖市的国家行政机关的职权的具体划分；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilFunctions"],"spans":[[3,22],[23,52]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.11","（十一）领导和管理民族事务，保障少数民族的平等权利和民族自治地方的自治权利；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilFunctions"],"spans":[[4,13],[14,37]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.3","（三）规定各部和各委员会的任务和职责，统一领导各部和各委员会的工作，并且领导不属于各部和各委员会的全国性的行政工作；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilFunctions"],"spans":[[3,18],[19,33],[34,57]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.1","（一）根据宪法和法律，规定行政措施，制定行政法规，发布决定和命令；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilFunctions"],"spans":[[3,10],[11,17],[18,24],[25,32]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.7","（七）领导和管理教育、科学、文化、卫生、体育和计划生育工作；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilFunctions"],"spans":[[3,29]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.2","（二）向全国人民代表大会或者全国人民代表大会常务委员会提出议案；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilFunctions"],"spans":[[3,31]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.8","（八）领导和管理民政、公安、司法行政等工作；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilFunctions"],"spans":[[3,21]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.6","（六）领导和管理经济工作和城乡建设、生态文明建设；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilFunctions"],"spans":[[3,24]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.12","（十二）保护华侨的正当的权利和利益，保护归侨和侨眷的合法的权利和利益；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilFunctions"],"spans":[[4,17],[18,34]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.9","（九）管理对外事务，同外国缔结条约和协定；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilFunctions"],"spans":[[3,9],[10,20]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.5","（五）编制和执行国民经济和社会发展计划和国家预算；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilFunctions"],"spans":[[3,24]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",89,0,"1.10","（十）领导和管理国防建设事业；"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.CouncilFunctions"],"spans":[[3,14]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",90,0,"2","各部、各委员会根据法律和国务院的行政法规、决定、命令，在本部门的权限内，发布命令、指示和规章。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.DepartmentalWork"],"spans":[[0,26],[27,35],[36,46]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",90,0,"1","国务院各部部长、各委员会主任负责本部门的工作；召集和主持部务会议或者委员会会议、委务会议，讨论决定本部门工作的重大问题。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.DepartmentalWork"],"spans":[[0,22],[23,44],[45,59]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",92,0,"1","国务院对全国人民代表大会负责并报告工作；在全国人民代表大会闭会期间，对全国人民代表大会常务委员会负责并报告工作。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.DepartmentalWork"],"spans":[[0,19],[20,55]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",91,0,"2","审计机关在国务院总理领导下，依照法律规定独立行使审计监督权，不受其他行政机关、社会团体和个人的干涉。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.StateCouncil.DepartmentalWork"],"spans":[[0,13],[14,29],[30,49]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",124,0,"6","监察委员会主任每届任期同本级人民代表大会每届任期相同。国家监察委员会主任连续任职不得超过两届。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.SupervisionCommissions"],"spans":[[0,26],[27,46]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",124,0,"4","副主任若干人，"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.SupervisionCommissions"],"spans":[[0,6]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",124,0,"1","中华人民共和国设立国家监察委员会和地方各级监察委员会。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Organizations","CnLaw.Semantics.Constitution.StateInstitutions.SupervisionCommissions"],"spans":[[0,26]],"unmappedClauses":[]}
 
 -- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",124,0,"2","监察委员会由下列人员组成："],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.SupervisionCommissions"],"spans":[[0,12]],"unmappedClauses":[]}
 
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",124,0,"3","主任，"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.SupervisionCommissions"],"spans":[[0,3]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",124,0,"4","副主任若干人，"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.SupervisionCommissions"],"spans":[[0,6]],"unmappedClauses":[]}
+
 -- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",124,0,"5","委员若干人。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.SupervisionCommissions"],"spans":[[0,5]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",124,0,"3","主任，"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.SupervisionCommissions"],"spans":[[0,3]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",124,0,"6","监察委员会主任每届任期同本级人民代表大会每届任期相同。国家监察委员会主任连续任职不得超过两届。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.SupervisionCommissions"],"spans":[[0,26],[27,46]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",124,0,"7","监察委员会的组织和职权由法律规定。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.JudiciaryTenure"],"spans":[[0,16]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",125,0,"1","中华人民共和国国家监察委员会是最高监察机关。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Organizations","CnLaw.Semantics.Constitution.StateInstitutions.SupervisionJudiciaryOrganization"],"spans":[[0,21]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",125,0,"2","国家监察委员会领导地方各级监察委员会的工作，上级监察委员会领导下级监察委员会的工作。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.SupervisionJudiciaryOrganization"],"spans":[[0,21],[22,41]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",126,0,"1","国家监察委员会对全国人民代表大会和全国人民代表大会常务委员会负责。地方各级监察委员会对产生它的国家权力机关和上一级监察委员会负责。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.SupervisionJudiciaryOrganization"],"spans":[[0,32],[33,64]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",127,0,"1","监察委员会依照法律规定独立行使监察权，不受行政机关、社会团体和个人的干涉。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.IndependentPowers"],"spans":[[0,18],[19,36]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",127,0,"2","监察机关办理职务违法和职务犯罪案件，应当与审判机关、检察机关、执法部门互相配合，互相制约。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.InstitutionalCoordination","CnLaw.Semantics.Constitution.StateInstitutions.Organizations"],"spans":[[0,17],[18,39],[40,44]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",128,0,"1","中华人民共和国人民法院是国家的审判机关。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Organizations"],"spans":[[0,19]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",129,0,"1","中华人民共和国设立最高人民法院、地方各级人民法院和军事法院等专门人民法院。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.JudiciaryTenure","CnLaw.Semantics.Constitution.StateInstitutions.Organizations"],"spans":[[0,15],[16,36]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",129,0,"2","最高人民法院院长每届任期同全国人民代表大会每届任期相同，连续任职不得超过两届。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.JudiciaryTenure"],"spans":[[0,27],[28,38]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",129,0,"3","人民法院的组织由法律规定。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.JudiciaryTenure"],"spans":[[0,12]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",130,0,"1","人民法院审理案件，除法律规定的特别情况外，一律公开进行。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.JudicialProcedures"],"spans":[[0,8],[9,20],[21,27]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",130,0,"1","被告人有权获得辩护。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.JudicialProcedures"],"spans":[[0,9]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",131,0,"1","人民法院依照法律规定独立行使审判权，不受行政机关、社会团体和个人的干涉。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.IndependentPowers"],"spans":[[0,17],[18,35]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",132,0,"1","最高人民法院是最高审判机关。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Organizations","CnLaw.Semantics.Constitution.StateInstitutions.SupervisionJudiciaryOrganization"],"spans":[[0,13]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",132,0,"2","最高人民法院监督地方各级人民法院和专门人民法院的审判工作，上级人民法院监督下级人民法院的审判工作。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.SupervisionJudiciaryOrganization"],"spans":[[0,28],[29,48]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",133,0,"1","地方各级人民法院对产生它的国家权力机关负责。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.SupervisionJudiciaryOrganization"],"spans":[[0,21]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",133,0,"1","最高人民法院对全国人民代表大会和全国人民代表大会常务委员会负责。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.SupervisionJudiciaryOrganization"],"spans":[[0,31]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",133,0,"1","最高人民法院对全国人民代表大会和全国人民代表大会常务委员会负责。地方各级人民法院对产生它的国家权力机关负责。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.SupervisionJudiciaryOrganization"],"spans":[[0,31],[32,53]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",134,0,"1","中华人民共和国人民检察院是国家的法律监督机关。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Organizations"],"spans":[[0,22]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",135,0,"1","中华人民共和国设立最高人民检察院、地方各级人民检察院和军事检察院等专门人民检察院。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.JudiciaryTenure","CnLaw.Semantics.Constitution.StateInstitutions.Organizations"],"spans":[[0,16],[17,40]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",135,0,"2","最高人民检察院检察长每届任期同全国人民代表大会每届任期相同"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.JudiciaryTenure"],"spans":[[0,29]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",135,0,"2","最高人民检察院检察长每届任期同全国人民代表大会每届任期相同，连续任职不得超过两届。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.JudiciaryTenure"],"spans":[[0,29],[30,40]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",135,0,"2","连续任职不得超过两届。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.JudiciaryTenure"],"spans":[[0,10]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",135,0,"3","人民检察院的组织由法律规定。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.JudiciaryTenure"],"spans":[[0,13]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",136,0,"1","不受行政机关、社会团体和个人的干涉。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.IndependentPowers"],"spans":[[0,17]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",136,0,"1","人民检察院依照法律规定独立行使检察权"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.IndependentPowers"],"spans":[[0,18]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",136,0,"1","人民检察院依照法律规定独立行使检察权，不受行政机关、社会团体和个人的干涉。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.IndependentPowers"],"spans":[[0,18],[19,36]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",137,0,"1","最高人民检察院是最高检察机关。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.Organizations","CnLaw.Semantics.Constitution.StateInstitutions.SupervisionJudiciaryOrganization"],"spans":[[0,14]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",137,0,"2","上级人民检察院领导下级人民检察院的工作"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.SupervisionJudiciaryOrganization"],"spans":[[0,19]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",137,0,"2","最高人民检察院领导地方各级人民检察院和专门人民检察院的工作"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.SupervisionJudiciaryOrganization"],"spans":[[0,29]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",137,0,"2","最高人民检察院领导地方各级人民检察院和专门人民检察院的工作，上级人民检察院领导下级人民检察院的工作。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.HistoricalCentralInstitutions","CnLaw.Semantics.Constitution.StateInstitutions.SupervisionJudiciaryOrganization"],"spans":[[0,29],[30,49]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",138,0,"1","地方各级人民检察院对产生它的国家权力机关和上级人民检察院负责。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.SupervisionJudiciaryOrganization"],"spans":[[0,30]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",138,0,"1","最高人民检察院对全国人民代表大会和全国人民代表大会常务委员会负责。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.SupervisionJudiciaryOrganization"],"spans":[[0,32]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",138,0,"1","最高人民检察院对全国人民代表大会和全国人民代表大会常务委员会负责。地方各级人民检察院对产生它的国家权力机关和上级人民检察院负责。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.SupervisionJudiciaryOrganization"],"spans":[[0,32],[33,63]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",139,0,"1","人民法院和人民检察院对于不通晓当地通用的语言文字的诉讼参与人，应当为他们翻译。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.JudicialProcedures"],"spans":[[0,30],[31,38]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",139,0,"1","各民族公民都有用本民族语言文字进行诉讼的权利。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.JudicialProcedures"],"spans":[[0,22]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",139,0,"2","在少数民族聚居或者多民族共同居住的地区，应当用当地通用的语言进行审理"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.JudicialProcedures"],"spans":[[0,34]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",139,0,"2","起诉书、判决书、布告和其他文书应当根据实际需要使用当地通用的一种或者几种文字。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.JudicialProcedures"],"spans":[[0,38]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",140,0,"1","互相制约，以保证准确有效地执行法律"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.InstitutionalCoordination"],"spans":[[0,4],[5,17]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",140,0,"1","互相配合，互相制约"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.InstitutionalCoordination"],"spans":[[0,4]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",140,0,"1","人民法院、人民检察院和公安机关办理刑事案件，应当分工负责"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.InstitutionalCoordination"],"spans":[[0,21],[22,28]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",140,0,"1","人民法院、人民检察院和公安机关办理刑事案件，应当分工负责，互相配合，互相制约，以保证准确有效地执行法律。"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.InstitutionalCoordination","CnLaw.Semantics.Constitution.StateInstitutions.Organizations"],"spans":[[0,21],[22,28],[29,33],[34,38],[39,51]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_01_001","2018-03-11",140,0,"1","以保证准确有效地执行法律"],"owners":["CnLaw.Semantics.Constitution.StateInstitutions.InstitutionalCoordination"],"spans":[[0,12]],"unmappedClauses":[]}
 
 section
 /-! Advisory witnesses for the Constitution as amended on 2018-03-11. The snapshot stores

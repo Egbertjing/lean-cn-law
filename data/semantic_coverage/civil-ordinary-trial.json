@@ -1,0 +1,116 @@
+[
+  {
+    "law_id": "cn_09_003",
+    "article": "35",
+    "module": "CnLaw.Semantics.Procedural.CivilProcedure.OrdinaryTrial",
+    "theorem": "CnLaw.Semantics.CivilProcedure.OrdinaryTrial.agreement_iff"
+  },
+  {
+    "law_id": "cn_09_003",
+    "article": "103",
+    "module": "CnLaw.Semantics.Procedural.CivilProcedure.OrdinaryTrial",
+    "theorem": "CnLaw.Semantics.CivilProcedure.OrdinaryTrial.urgent_timely"
+  },
+  {
+    "law_id": "cn_09_003",
+    "article": "104",
+    "module": "CnLaw.Semantics.Procedural.CivilProcedure.OrdinaryTrial",
+    "theorem": "CnLaw.Semantics.CivilProcedure.OrdinaryTrial.pretrial_clock"
+  },
+  {
+    "law_id": "cn_09_003",
+    "article": "104",
+    "module": "CnLaw.Semantics.Procedural.CivilProcedure.OrdinaryTrial",
+    "theorem": "CnLaw.Semantics.CivilProcedure.OrdinaryTrial.ruling_edges"
+  },
+  {
+    "law_id": "cn_09_003",
+    "article": "126",
+    "module": "CnLaw.Semantics.Procedural.CivilProcedure.OrdinaryTrial",
+    "theorem": "CnLaw.Semantics.CivilProcedure.OrdinaryTrial.filing_routes"
+  },
+  {
+    "law_id": "cn_09_003",
+    "article": "126",
+    "module": "CnLaw.Semantics.Procedural.CivilProcedure.OrdinaryTrial",
+    "theorem": "CnLaw.Semantics.CivilProcedure.OrdinaryTrial.filing_edges"
+  },
+  {
+    "law_id": "cn_09_003",
+    "article": "128",
+    "module": "CnLaw.Semantics.Procedural.CivilProcedure.OrdinaryTrial",
+    "theorem": "CnLaw.Semantics.CivilProcedure.OrdinaryTrial.separate_periods"
+  },
+  {
+    "law_id": "cn_09_003",
+    "article": "128",
+    "module": "CnLaw.Semantics.Procedural.CivilProcedure.OrdinaryTrial",
+    "theorem": "CnLaw.Semantics.CivilProcedure.OrdinaryTrial.dispatch_edges"
+  },
+  {
+    "law_id": "cn_09_003",
+    "article": "130",
+    "module": "CnLaw.Semantics.Procedural.CivilProcedure.OrdinaryTrial",
+    "theorem": "CnLaw.Semantics.CivilProcedure.OrdinaryTrial.objection_edges"
+  },
+  {
+    "law_id": "cn_09_003",
+    "article": "130",
+    "module": "CnLaw.Semantics.Procedural.CivilProcedure.OrdinaryTrial",
+    "theorem": "CnLaw.Semantics.CivilProcedure.OrdinaryTrial.timely_transfer"
+  },
+  {
+    "law_id": "cn_09_003",
+    "article": "130",
+    "module": "CnLaw.Semantics.Procedural.CivilProcedure.OrdinaryTrial",
+    "theorem": "CnLaw.Semantics.CivilProcedure.OrdinaryTrial.ruling_exclusive"
+  },
+  {
+    "law_id": "cn_09_003",
+    "article": "130",
+    "module": "CnLaw.Semantics.Procedural.CivilProcedure.OrdinaryTrial",
+    "theorem": "CnLaw.Semantics.CivilProcedure.OrdinaryTrial.common_bar"
+  },
+  {
+    "law_id": "cn_09_003",
+    "article": "130",
+    "module": "CnLaw.Semantics.Procedural.CivilProcedure.OrdinaryTrial",
+    "theorem": "CnLaw.Semantics.CivilProcedure.OrdinaryTrial.counterclaim_without_writing"
+  },
+  {
+    "law_id": "cn_09_003",
+    "article": "152",
+    "module": "CnLaw.Semantics.Procedural.CivilProcedure.OrdinaryTrial",
+    "theorem": "CnLaw.Semantics.CivilProcedure.OrdinaryTrial.invalid_start"
+  },
+  {
+    "law_id": "cn_09_003",
+    "article": "152",
+    "module": "CnLaw.Semantics.Procedural.CivilProcedure.OrdinaryTrial",
+    "theorem": "CnLaw.Semantics.CivilProcedure.OrdinaryTrial.six_calendar_months"
+  },
+  {
+    "law_id": "cn_09_003",
+    "article": "152",
+    "module": "CnLaw.Semantics.Procedural.CivilProcedure.OrdinaryTrial",
+    "theorem": "CnLaw.Semantics.CivilProcedure.OrdinaryTrial.segment_unknown"
+  },
+  {
+    "law_id": "cn_09_003",
+    "article": "152",
+    "module": "CnLaw.Semantics.Procedural.CivilProcedure.OrdinaryTrial",
+    "theorem": "CnLaw.Semantics.CivilProcedure.OrdinaryTrial.month_edges"
+  },
+  {
+    "law_id": "cn_09_003",
+    "article": "152",
+    "module": "CnLaw.Semantics.Procedural.CivilProcedure.OrdinaryTrial",
+    "theorem": "CnLaw.Semantics.CivilProcedure.OrdinaryTrial.further_iff"
+  },
+  {
+    "law_id": "cn_09_003",
+    "article": "152",
+    "module": "CnLaw.Semantics.Procedural.CivilProcedure.OrdinaryTrial",
+    "theorem": "CnLaw.Semantics.CivilProcedure.OrdinaryTrial.president_alone"
+  }
+]

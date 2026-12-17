@@ -1,0 +1,110 @@
+[
+  {
+    "law_id": "cn_09_006",
+    "article": "7",
+    "module": "CnLaw.Semantics.Procedural.Extradition.RequestAssessment",
+    "theorem": "CnLaw.Semantics.Extradition.RequestAssessment.prosecution_iff"
+  },
+  {
+    "law_id": "cn_09_006",
+    "article": "7",
+    "module": "CnLaw.Semantics.Procedural.Extradition.RequestAssessment",
+    "theorem": "CnLaw.Semantics.Extradition.RequestAssessment.enforcement_iff"
+  },
+  {
+    "law_id": "cn_09_006",
+    "article": "7",
+    "module": "CnLaw.Semantics.Procedural.Extradition.RequestAssessment",
+    "theorem": "CnLaw.Semantics.Extradition.RequestAssessment.sentence_edges"
+  },
+  {
+    "law_id": "cn_09_006",
+    "article": "7",
+    "module": "CnLaw.Semantics.Procedural.Extradition.RequestAssessment",
+    "theorem": "CnLaw.Semantics.Extradition.RequestAssessment.coverage_iff"
+  },
+  {
+    "law_id": "cn_09_006",
+    "article": "8",
+    "module": "CnLaw.Semantics.Procedural.Extradition.RequestAssessment",
+    "theorem": "CnLaw.Semantics.Extradition.RequestAssessment.mandatory_iff"
+  },
+  {
+    "law_id": "cn_09_006",
+    "article": "8",
+    "module": "CnLaw.Semantics.Procedural.Extradition.RequestAssessment",
+    "theorem": "CnLaw.Semantics.Extradition.RequestAssessment.promise_limited"
+  },
+  {
+    "law_id": "cn_09_006",
+    "article": "9",
+    "module": "CnLaw.Semantics.Procedural.Extradition.RequestAssessment",
+    "theorem": "CnLaw.Semantics.Extradition.RequestAssessment.discretion_iff"
+  },
+  {
+    "law_id": "cn_09_006",
+    "article": "26",
+    "module": "CnLaw.Semantics.Procedural.Extradition.RequestAssessment",
+    "theorem": "CnLaw.Semantics.Extradition.RequestAssessment.review_fork"
+  },
+  {
+    "law_id": "cn_09_006",
+    "article": "28",
+    "module": "CnLaw.Semantics.Procedural.Extradition.RequestAssessment",
+    "theorem": "CnLaw.Semantics.Extradition.RequestAssessment.delivery_iff"
+  },
+  {
+    "law_id": "cn_09_006",
+    "article": "28",
+    "module": "CnLaw.Semantics.Procedural.Extradition.RequestAssessment",
+    "theorem": "CnLaw.Semantics.Extradition.RequestAssessment.delivery_edges"
+  },
+  {
+    "law_id": "cn_09_006",
+    "article": "29",
+    "module": "CnLaw.Semantics.Procedural.Extradition.RequestAssessment",
+    "theorem": "CnLaw.Semantics.Extradition.RequestAssessment.referral_iff"
+  },
+  {
+    "law_id": "cn_09_006",
+    "article": "29",
+    "module": "CnLaw.Semantics.Procedural.Extradition.RequestAssessment",
+    "theorem": "CnLaw.Semantics.Extradition.RequestAssessment.remand_receipt_conflict"
+  },
+  {
+    "law_id": "cn_09_006",
+    "article": "31",
+    "module": "CnLaw.Semantics.Procedural.Extradition.RequestAssessment",
+    "theorem": "CnLaw.Semantics.Extradition.RequestAssessment.detention_limits"
+  },
+  {
+    "law_id": "cn_09_006",
+    "article": "31",
+    "module": "CnLaw.Semantics.Procedural.Extradition.RequestAssessment",
+    "theorem": "CnLaw.Semantics.Extradition.RequestAssessment.detention_edges"
+  },
+  {
+    "law_id": "cn_09_006",
+    "article": "31",
+    "module": "CnLaw.Semantics.Procedural.Extradition.RequestAssessment",
+    "theorem": "CnLaw.Semantics.Extradition.RequestAssessment.detention_unknown"
+  },
+  {
+    "law_id": "cn_09_006",
+    "article": "31",
+    "module": "CnLaw.Semantics.Procedural.Extradition.RequestAssessment",
+    "theorem": "CnLaw.Semantics.Extradition.RequestAssessment.extension_matters"
+  },
+  {
+    "law_id": "cn_09_006",
+    "article": "48",
+    "module": "CnLaw.Semantics.Procedural.Extradition.RequestAssessment",
+    "theorem": "CnLaw.Semantics.Extradition.RequestAssessment.provisional_iff"
+  },
+  {
+    "law_id": "cn_09_006",
+    "article": "48",
+    "module": "CnLaw.Semantics.Procedural.Extradition.RequestAssessment",
+    "theorem": "CnLaw.Semantics.Extradition.RequestAssessment.unknown_channel"
+  }
+]

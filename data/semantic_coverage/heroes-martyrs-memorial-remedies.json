@@ -1,0 +1,110 @@
+[
+  {
+    "law_id": "cn_02_045",
+    "article": "9",
+    "module": "CnLaw.Semantics.Constitutional.HeroesMartyrs.MemorialAndRemedies",
+    "theorem": "CnLaw.Semantics.HeroesMartyrs.MemorialAndRemedies.access_iff"
+  },
+  {
+    "law_id": "cn_02_045",
+    "article": "9",
+    "module": "CnLaw.Semantics.Constitutional.HeroesMartyrs.MemorialAndRemedies",
+    "theorem": "CnLaw.Semantics.HeroesMartyrs.MemorialAndRemedies.military_review"
+  },
+  {
+    "law_id": "cn_02_045",
+    "article": "10",
+    "module": "CnLaw.Semantics.Constitutional.HeroesMartyrs.MemorialAndRemedies",
+    "theorem": "CnLaw.Semantics.HeroesMartyrs.MemorialAndRemedies.unclear_property"
+  },
+  {
+    "law_id": "cn_02_045",
+    "article": "10",
+    "module": "CnLaw.Semantics.Constitutional.HeroesMartyrs.MemorialAndRemedies",
+    "theorem": "CnLaw.Semantics.HeroesMartyrs.MemorialAndRemedies.property_boundary"
+  },
+  {
+    "law_id": "cn_02_045",
+    "article": "10",
+    "module": "CnLaw.Semantics.Constitutional.HeroesMartyrs.MemorialAndRemedies",
+    "theorem": "CnLaw.Semantics.HeroesMartyrs.MemorialAndRemedies.facility_boundary"
+  },
+  {
+    "law_id": "cn_02_045",
+    "article": "27",
+    "module": "CnLaw.Semantics.Constitutional.HeroesMartyrs.MemorialAndRemedies",
+    "theorem": "CnLaw.Semantics.HeroesMartyrs.MemorialAndRemedies.intervention_iff"
+  },
+  {
+    "law_id": "cn_02_045",
+    "article": "27",
+    "module": "CnLaw.Semantics.Constitutional.HeroesMartyrs.MemorialAndRemedies",
+    "theorem": "CnLaw.Semantics.HeroesMartyrs.MemorialAndRemedies.refusal_boundary"
+  },
+  {
+    "law_id": "cn_02_045",
+    "article": "27",
+    "module": "CnLaw.Semantics.Constitutional.HeroesMartyrs.MemorialAndRemedies",
+    "theorem": "CnLaw.Semantics.HeroesMartyrs.MemorialAndRemedies.correction_iff"
+  },
+  {
+    "law_id": "cn_02_045",
+    "article": "27",
+    "module": "CnLaw.Semantics.Constitutional.HeroesMartyrs.MemorialAndRemedies",
+    "theorem": "CnLaw.Semantics.HeroesMartyrs.MemorialAndRemedies.no_authority"
+  },
+  {
+    "law_id": "cn_02_045",
+    "article": "17",
+    "module": "CnLaw.Semantics.Constitutional.HeroesMartyrs.MemorialAndRemedies",
+    "theorem": "CnLaw.Semantics.HeroesMartyrs.MemorialAndRemedies.education_roles"
+  },
+  {
+    "law_id": "cn_02_045",
+    "article": "17",
+    "module": "CnLaw.Semantics.Constitutional.HeroesMartyrs.MemorialAndRemedies",
+    "theorem": "CnLaw.Semantics.HeroesMartyrs.MemorialAndRemedies.education_outside"
+  },
+  {
+    "law_id": "cn_02_045",
+    "article": "22",
+    "module": "CnLaw.Semantics.Constitutional.HeroesMartyrs.MemorialAndRemedies",
+    "theorem": "CnLaw.Semantics.HeroesMartyrs.MemorialAndRemedies.public_ban_iff"
+  },
+  {
+    "law_id": "cn_02_045",
+    "article": "25",
+    "module": "CnLaw.Semantics.Constitutional.HeroesMartyrs.MemorialAndRemedies",
+    "theorem": "CnLaw.Semantics.HeroesMartyrs.MemorialAndRemedies.family_iff"
+  },
+  {
+    "law_id": "cn_02_045",
+    "article": "25",
+    "module": "CnLaw.Semantics.Constitutional.HeroesMartyrs.MemorialAndRemedies",
+    "theorem": "CnLaw.Semantics.HeroesMartyrs.MemorialAndRemedies.public_iff"
+  },
+  {
+    "law_id": "cn_02_045",
+    "article": "25",
+    "module": "CnLaw.Semantics.Constitutional.HeroesMartyrs.MemorialAndRemedies",
+    "theorem": "CnLaw.Semantics.HeroesMartyrs.MemorialAndRemedies.contradictory_filing"
+  },
+  {
+    "law_id": "cn_02_045",
+    "article": "25",
+    "module": "CnLaw.Semantics.Constitutional.HeroesMartyrs.MemorialAndRemedies",
+    "theorem": "CnLaw.Semantics.HeroesMartyrs.MemorialAndRemedies.filing_order"
+  },
+  {
+    "law_id": "cn_02_045",
+    "article": "26",
+    "module": "CnLaw.Semantics.Constitutional.HeroesMartyrs.MemorialAndRemedies",
+    "theorem": "CnLaw.Semantics.HeroesMartyrs.MemorialAndRemedies.civil_iff"
+  },
+  {
+    "law_id": "cn_02_045",
+    "article": "26",
+    "module": "CnLaw.Semantics.Constitutional.HeroesMartyrs.MemorialAndRemedies",
+    "theorem": "CnLaw.Semantics.HeroesMartyrs.MemorialAndRemedies.filing_not_immunity"
+  }
+]

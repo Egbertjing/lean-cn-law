@@ -1,53 +1,63 @@
 # Code Ownership & Automated Review Routing for lean-cn-law
 # See GOVERNANCE.md and docs/maintainer-playbook.md for domain-matched review standards.
 #
-# Anti-flood & self-claim routing policy:
+# Anti-flood & opt-in routing policy:
+# - CODEOWNERS is a soft review-routing list (`require_code_owner_review` is disabled on main),
+#   not an attribution roster (see README.md / site/assets/contributors.json for equal credits).
 # - No global `*` wildcard owner rule (prevents review-email floods on routine PRs).
-# - Repository Owners (@YinkaiYu) are pinged only for constitutional and governance files below.
-# - Department & subsystem leads can self-claim or rotate ownership anytime via
-#   GitHub Discussions (Announcements: Department Lead Claiming) and Org Project #1:
-#   https://github.com/orgs/lean-cn-law/projects/1
-# - Pending maintain-invitation handles (re-add once accepted):
-#   @Luminous50 (Economic/Taxation), @mengmengjiang1999 (Generated/scripts/corpus).
+# - @YinkaiYu is pinged only for constitutional and governance files below;
+#   @taohuang1998th-droid is pinged only for the six governance files below.
+# - Community & technical coordinators and domain maintainers can opt in, rotate, or trim
+#   their routes anytime via PR or GitHub Discussions:
+#   https://github.com/lean-cn-law/lean-cn-law/discussions
+# - Pending maintain-invitation handles (add once accepted):
+#   @1152405245hwc-coder (Findings / Legal Review / Economic / Administrative),
+#   @yuhaodi11-maker (Findings / Doctrinal & Semantics),
+#   @Luminous50 (Economic/Taxation),
+#   @congwen-dotcom (Criminal / Economic/Taxation).
 
-# Core Lean 4 kernel, generated skeletons, examples, findings, and tooling
-/CnLaw/Kernel/ @zaenzhang @Penryn-wu @maix00 @Sierror0908
-/CnLaw/Generated/ @zaenzhang @maix00
+# Core Lean 4 kernel, generated skeletons, examples, findings, tooling, and Agent Skills
+/CnLaw/Kernel/ @zaenzhang @maix00 @Sierror0908 @Charlie-Wang-03 @Penryn-wu
+/CnLaw/Generated/ @zaenzhang @maix00 @laazy @mengmengjiang1999
 /CnLaw/Examples/ @zaenzhang @maix00
-/CnLaw/Findings/ @Penryn-wu @taohuang1998th-droid @tongkeliu @King-ty @ripple-zhu
-/scripts/ @zaenzhang @King-ty
+/CnLaw/Findings/ @Penryn-wu @King-ty @ripple-zhu @Charlie-Wang-03
+/scripts/ @zaenzhang @Acfufu @laazy @King-ty @Sierror0908 @mengmengjiang1999 @asecond001
+/.agents/skills/ @crazywoola @Acfufu @laazy @zaenzhang @Penryn-wu
 
 # Statutory corpora & semantic audit review packets
-/corpus/ @Penryn-wu @taohuang1998th-droid @Nimm0ny @ripple-zhu
-/reports/national_300_semantic_audit/ @Penryn-wu @taohuang1998th-droid @Nimm0ny @maix00 @ripple-zhu
+/corpus/ @laazy @WenjieChenfromChina @mengmengjiang1999 @asecond001
+/reports/national_300_semantic_audit/ @maix00 @Nimm0ny @King-ty
 
-# Legal Semantics — Constitution + all 8 PRC legal departments + shared primitives (domain maintainers only)
-/CnLaw/Semantics/Constitution/ @Penryn-wu @taohuang1998th-droid @Sierror0908 @ripple-zhu
-/CnLaw/Semantics/Constitutional/ @Penryn-wu @taohuang1998th-droid @Sierror0908 @ripple-zhu
-/CnLaw/Semantics/CivilCommercial/ @Penryn-wu @taohuang1998th-droid @weartem13 @tongkeliu @WenjieChenfromChina @ripple-zhu
-/CnLaw/Semantics/CivilCommercial/Bankruptcy/ @Penryn-wu @taohuang1998th-droid @weartem13 @ripple-zhu
-/CnLaw/Semantics/Administrative/ @Penryn-wu @taohuang1998th-droid @Nimm0ny @King-ty @alexfanzong @ripple-zhu
-/CnLaw/Semantics/Economic/ @Penryn-wu @taohuang1998th-droid @alexfanzong @ripple-zhu
-/CnLaw/Semantics/Economic/Taxation/ @Penryn-wu @alexfanzong @ripple-zhu
-/CnLaw/Semantics/Social/ @Penryn-wu @taohuang1998th-droid @laazy @WenjieChenfromChina @King-ty @ripple-zhu
-/CnLaw/Semantics/Ecology/ @Penryn-wu @taohuang1998th-droid @Nimm0ny @ripple-zhu
-/CnLaw/Semantics/Criminal/ @Penryn-wu @taohuang1998th-droid @weartem13 @tongkeliu @Nimm0ny @ripple-zhu
-/CnLaw/Semantics/Procedural/ @Penryn-wu @taohuang1998th-droid @tongkeliu @King-ty @ripple-zhu
-/CnLaw/Semantics/Shared/ @zaenzhang @maix00 @Sierror0908 @Penryn-wu
+# Legal Semantics — Constitution + all 8 PRC legal departments + shared primitives (opt-in domain routing)
+/CnLaw/Semantics/Constitution/ @Sierror0908 @youwei16
+/CnLaw/Semantics/Constitutional/ @Sierror0908 @youwei16
+/CnLaw/Semantics/CivilCommercial/ @laazy @WenjieChenfromChina @GarrisonDivision @ripple-zhu
+/CnLaw/Semantics/CivilCommercial/Bankruptcy/ @weartem13 @ripple-zhu
+/CnLaw/Semantics/Administrative/ @King-ty @asecond001
+/CnLaw/Semantics/Economic/ @GarrisonDivision @King-ty @alexfanzong
+/CnLaw/Semantics/Economic/Taxation/ @GarrisonDivision @zaenzhang
+/CnLaw/Semantics/Social/ @laazy @WenjieChenfromChina @King-ty
+/CnLaw/Semantics/Ecology/ @youwei16 @xueli142 @Nimm0ny
+/CnLaw/Semantics/Criminal/ @weartem13 @tongkeliu
+/CnLaw/Semantics/Procedural/ @King-ty @tongkeliu
+/CnLaw/Semantics/Shared/ @zaenzhang @maix00 @Sierror0908
 
 # General documentation & bilingual web portal
-/docs/ @Penryn-wu @taohuang1998th-droid @ripple-zhu @alexfanzong
-/site/ @LianghongMo
+/docs/ @laazy @WenjieChenfromChina @alexfanzong
+/site/ @LianghongMo @Acfufu
+# Keep the site reviewers and include the community lead on both WeChat QR images.
+/site/assets/wechat-group-qr.png @LianghongMo @Acfufu @crazywoola
+/site/wechat/uplocal/qrcode.png @LianghongMo @Acfufu @crazywoola
 
 # Constitutional, Governance & Strategic Decision files
 # Placed LAST so GitHub's last-matching-pattern rule ensures these override /docs/.
-/AGENTS.md @YinkaiYu @taohuang1998th-droid @Penryn-wu
-/GOVERNANCE.md @YinkaiYu @taohuang1998th-droid @alexfanzong
-/LICENSE @YinkaiYu @taohuang1998th-droid
-/docs/decisions.md @YinkaiYu @taohuang1998th-droid @Penryn-wu @alexfanzong
-/docs/ROADMAP.md @YinkaiYu @taohuang1998th-droid @alexfanzong
-/docs/en/ROADMAP.md @YinkaiYu @taohuang1998th-droid @alexfanzong
-/.github/ @YinkaiYu @zaenzhang
-# Preserve both governance reviewers on the more specific Actions routes.
-/.github/workflows/ @YinkaiYu @zaenzhang @crazywoola
-/.github/actions/ @YinkaiYu @zaenzhang @crazywoola
+/AGENTS.md @YinkaiYu @taohuang1998th-droid @crazywoola @Penryn-wu
+/GOVERNANCE.md @YinkaiYu @taohuang1998th-droid @crazywoola @laazy
+/LICENSE @YinkaiYu @taohuang1998th-droid @crazywoola
+/docs/decisions.md @YinkaiYu @taohuang1998th-droid @crazywoola @Penryn-wu
+/docs/ROADMAP.md @YinkaiYu @taohuang1998th-droid @crazywoola
+/docs/en/ROADMAP.md @YinkaiYu @taohuang1998th-droid @crazywoola
+/.github/ @YinkaiYu @zaenzhang @crazywoola
+# Preserve governance reviewers on the more specific Actions routes and add co-technical leads.
+/.github/workflows/ @YinkaiYu @zaenzhang @crazywoola @Acfufu @laazy
+/.github/actions/ @YinkaiYu @zaenzhang @crazywoola @Acfufu @laazy

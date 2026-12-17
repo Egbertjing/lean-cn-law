@@ -1,0 +1,98 @@
+[
+  {
+    "law_id": "cn_04_032",
+    "article": "2",
+    "module": "CnLaw.Semantics.Administrative.BloodDonation.ClinicalSafety",
+    "theorem": "CnLaw.Semantics.BloodDonation.ClinicalSafety.encouraged_iff"
+  },
+  {
+    "law_id": "cn_04_032",
+    "article": "9",
+    "module": "CnLaw.Semantics.Administrative.BloodDonation.ClinicalSafety",
+    "theorem": "CnLaw.Semantics.BloodDonation.ClinicalSafety.screening_triggers"
+  },
+  {
+    "law_id": "cn_04_032",
+    "article": "2",
+    "module": "CnLaw.Semantics.Administrative.BloodDonation.ClinicalSafety",
+    "theorem": "CnLaw.Semantics.BloodDonation.ClinicalSafety.encouragement_no_clearance"
+  },
+  {
+    "law_id": "cn_04_032",
+    "article": "9",
+    "module": "CnLaw.Semantics.Administrative.BloodDonation.ClinicalSafety",
+    "theorem": "CnLaw.Semantics.BloodDonation.ClinicalSafety.volume_limits"
+  },
+  {
+    "law_id": "cn_04_032",
+    "article": "9",
+    "module": "CnLaw.Semantics.Administrative.BloodDonation.ClinicalSafety",
+    "theorem": "CnLaw.Semantics.BloodDonation.ClinicalSafety.interval_result"
+  },
+  {
+    "law_id": "cn_04_032",
+    "article": "9",
+    "module": "CnLaw.Semantics.Administrative.BloodDonation.ClinicalSafety",
+    "theorem": "CnLaw.Semantics.BloodDonation.ClinicalSafety.missing_records"
+  },
+  {
+    "law_id": "cn_04_032",
+    "article": "9",
+    "module": "CnLaw.Semantics.Administrative.BloodDonation.ClinicalSafety",
+    "theorem": "CnLaw.Semantics.BloodDonation.ClinicalSafety.cutoff_inclusive"
+  },
+  {
+    "law_id": "cn_04_032",
+    "article": "10",
+    "module": "CnLaw.Semantics.Administrative.BloodDonation.ClinicalSafety",
+    "theorem": "CnLaw.Semantics.BloodDonation.ClinicalSafety.supply_bar"
+  },
+  {
+    "law_id": "cn_04_032",
+    "article": "13",
+    "module": "CnLaw.Semantics.Administrative.BloodDonation.ClinicalSafety",
+    "theorem": "CnLaw.Semantics.BloodDonation.ClinicalSafety.separate_checks"
+  },
+  {
+    "law_id": "cn_04_032",
+    "article": "14",
+    "module": "CnLaw.Semantics.Administrative.BloodDonation.ClinicalSafety",
+    "theorem": "CnLaw.Semantics.BloodDonation.ClinicalSafety.named_relief"
+  },
+  {
+    "law_id": "cn_04_032",
+    "article": "14",
+    "module": "CnLaw.Semantics.Administrative.BloodDonation.ClinicalSafety",
+    "theorem": "CnLaw.Semantics.BloodDonation.ClinicalSafety.unresolved_relief"
+  },
+  {
+    "law_id": "cn_04_032",
+    "article": "19",
+    "module": "CnLaw.Semantics.Administrative.BloodDonation.ClinicalSafety",
+    "theorem": "CnLaw.Semantics.BloodDonation.ClinicalSafety.collection_triggers"
+  },
+  {
+    "law_id": "cn_04_032",
+    "article": "22",
+    "module": "CnLaw.Semantics.Administrative.BloodDonation.ClinicalSafety",
+    "theorem": "CnLaw.Semantics.BloodDonation.ClinicalSafety.patient_triggers"
+  },
+  {
+    "law_id": "cn_04_032",
+    "article": "19",
+    "module": "CnLaw.Semantics.Administrative.BloodDonation.ClinicalSafety",
+    "theorem": "CnLaw.Semantics.BloodDonation.ClinicalSafety.unconfirmed_actor"
+  },
+  {
+    "law_id": "cn_04_032",
+    "article": "22",
+    "module": "CnLaw.Semantics.Administrative.BloodDonation.ClinicalSafety",
+    "theorem": "CnLaw.Semantics.BloodDonation.ClinicalSafety.conflicting_use"
+  },
+  {
+    "law_id": "cn_04_032",
+    "article": "22",
+    "module": "CnLaw.Semantics.Administrative.BloodDonation.ClinicalSafety",
+    "theorem": "CnLaw.Semantics.BloodDonation.ClinicalSafety.harm_pending"
+  }
+]

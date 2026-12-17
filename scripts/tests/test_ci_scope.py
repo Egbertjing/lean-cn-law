@@ -183,6 +183,7 @@ class WorkflowTests(unittest.TestCase):
         workflows = ROOT / ".github/workflows"
         ci = (workflows / "ci.yml").read_text()
         self.assertIn("format('pr-{0}', github.event.pull_request.number)", ci)
+        self.assertIn("format('push-{0}', github.ref)", ci)
         self.assertIn("format('run-{0}', github.run_id)", ci)
         self.assertIn("cancel-in-progress: ${{ github.event_name == 'pull_request' }}", ci)
         wall = (workflows / "contributors.yml").read_text()

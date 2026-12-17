@@ -1,0 +1,116 @@
+[
+  {
+    "law_id": "cn_07_015",
+    "article": "19",
+    "module": "CnLaw.Semantics.Ecology.CircularProducts.Marketing",
+    "theorem": "CnLaw.Semantics.Ecology.CircularProducts.Marketing.standard_independent"
+  },
+  {
+    "law_id": "cn_07_015",
+    "article": "19",
+    "module": "CnLaw.Semantics.Ecology.CircularProducts.Marketing",
+    "theorem": "CnLaw.Semantics.Ecology.CircularProducts.Marketing.packaging_risk"
+  },
+  {
+    "law_id": "cn_07_015",
+    "article": "37",
+    "module": "CnLaw.Semantics.Ecology.CircularProducts.Marketing",
+    "theorem": "CnLaw.Semantics.Ecology.CircularProducts.Marketing.market_iff"
+  },
+  {
+    "law_id": "cn_07_015",
+    "article": "37",
+    "module": "CnLaw.Semantics.Ecology.CircularProducts.Marketing",
+    "theorem": "CnLaw.Semantics.Ecology.CircularProducts.Marketing.market_open"
+  },
+  {
+    "law_id": "cn_07_015",
+    "article": "38",
+    "module": "CnLaw.Semantics.Ecology.CircularProducts.Marketing",
+    "theorem": "CnLaw.Semantics.Ecology.CircularProducts.Marketing.named_suffices"
+  },
+  {
+    "law_id": "cn_07_015",
+    "article": "38",
+    "module": "CnLaw.Semantics.Ecology.CircularProducts.Marketing",
+    "theorem": "CnLaw.Semantics.Ecology.CircularProducts.Marketing.other_products"
+  },
+  {
+    "law_id": "cn_07_015",
+    "article": "39",
+    "module": "CnLaw.Semantics.Ecology.CircularProducts.Marketing",
+    "theorem": "CnLaw.Semantics.Ecology.CircularProducts.Marketing.repaired_sale_iff"
+  },
+  {
+    "law_id": "cn_07_015",
+    "article": "39",
+    "module": "CnLaw.Semantics.Ecology.CircularProducts.Marketing",
+    "theorem": "CnLaw.Semantics.Ecology.CircularProducts.Marketing.transfer_iff"
+  },
+  {
+    "law_id": "cn_07_015",
+    "article": "39",
+    "module": "CnLaw.Semantics.Ecology.CircularProducts.Marketing",
+    "theorem": "CnLaw.Semantics.Ecology.CircularProducts.Marketing.qualification_matters"
+  },
+  {
+    "law_id": "cn_07_015",
+    "article": "40",
+    "module": "CnLaw.Semantics.Ecology.CircularProducts.Marketing",
+    "theorem": "CnLaw.Semantics.Ecology.CircularProducts.Marketing.resale_iff"
+  },
+  {
+    "law_id": "cn_07_015",
+    "article": "56",
+    "module": "CnLaw.Semantics.Ecology.CircularProducts.Marketing",
+    "theorem": "CnLaw.Semantics.Ecology.CircularProducts.Marketing.inconspicuous_reuse"
+  },
+  {
+    "law_id": "cn_07_015",
+    "article": "40",
+    "module": "CnLaw.Semantics.Ecology.CircularProducts.Marketing",
+    "theorem": "CnLaw.Semantics.Ecology.CircularProducts.Marketing.inconspicuous_resale"
+  },
+  {
+    "law_id": "cn_07_015",
+    "article": "40",
+    "module": "CnLaw.Semantics.Ecology.CircularProducts.Marketing",
+    "theorem": "CnLaw.Semantics.Ecology.CircularProducts.Marketing.wrong_label"
+  },
+  {
+    "law_id": "cn_07_015",
+    "article": "56",
+    "module": "CnLaw.Semantics.Ecology.CircularProducts.Marketing",
+    "theorem": "CnLaw.Semantics.Ecology.CircularProducts.Marketing.missing_iff"
+  },
+  {
+    "law_id": "cn_07_015",
+    "article": "56",
+    "module": "CnLaw.Semantics.Ecology.CircularProducts.Marketing",
+    "theorem": "CnLaw.Semantics.Ecology.CircularProducts.Marketing.correction_iff"
+  },
+  {
+    "law_id": "cn_07_015",
+    "article": "56",
+    "module": "CnLaw.Semantics.Ecology.CircularProducts.Marketing",
+    "theorem": "CnLaw.Semantics.Ecology.CircularProducts.Marketing.seller_unverified"
+  },
+  {
+    "law_id": "cn_07_015",
+    "article": "56",
+    "module": "CnLaw.Semantics.Ecology.CircularProducts.Marketing",
+    "theorem": "CnLaw.Semantics.Ecology.CircularProducts.Marketing.revocation_iff"
+  },
+  {
+    "law_id": "cn_07_015",
+    "article": "56",
+    "module": "CnLaw.Semantics.Ecology.CircularProducts.Marketing",
+    "theorem": "CnLaw.Semantics.Ecology.CircularProducts.Marketing.inconsistent_order"
+  },
+  {
+    "law_id": "cn_07_015",
+    "article": "56",
+    "module": "CnLaw.Semantics.Ecology.CircularProducts.Marketing",
+    "theorem": "CnLaw.Semantics.Ecology.CircularProducts.Marketing.loss_without_delay"
+  }
+]

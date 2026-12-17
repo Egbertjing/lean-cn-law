@@ -125,9 +125,8 @@ theorem circuit_result (c : FactStatus) (k : Option Instrument) :
 
 theorem sole_iff (j a : Nat) (f : FactStatus) :
     formation.expected .sole j a f = .established ↔ j = 1 ∧ a = 0 ∧ f = .established := by
-  by_cases h : j = 1 ∧ a = 0
-  · cases f <;> simp [formation, h.1, h.2, FactStatus.ofBool, FactStatus.and]
-  · cases f <;> simp [formation, h, FactStatus.ofBool, FactStatus.and] <;> grind
+  have yes (v : Bool) : FactStatus.ofBool v = .established ↔ v = true := by cases v <;> decide
+  simp [formation, FactStatus.and_eq_established_iff, yes, and_assoc]
 
 theorem panel_needs_scope (j a : Nat) (h : PublicOffice.CourtPanel.composition j a) :
     formation.expected .panel j a .undetermined = .undetermined ∧

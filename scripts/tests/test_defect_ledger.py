@@ -3,6 +3,8 @@
 
 from __future__ import annotations
 
+import contextlib
+import io
 import json
 import pathlib
 import sys
@@ -225,14 +227,88 @@ end Two
         rendered_1 = bdl.render_ledger_json(ROOT)
         rendered_2 = bdl.render_ledger_json(ROOT)
         self.assertEqual(rendered_1, rendered_2)
+        self.assertNotIn("\r\n", rendered_1, "CRLF forbidden in rendered ledger")
+
+        # Topic PRs may add new deep_semantics_exposed findings without editing the global
+        # ledger hotspot; post-merge sync-status.yml refreshes results/unified_defects_ledger.json
+        # and runs strict `build_defect_ledger.py --check`.
+        with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+            self.assertEqual(bdl.main(["--check-topic"]), 0)
 
         committed = ROOT / bdl.LEDGER_OUTPUT_REL
         self.assertTrue(committed.is_file(), f"Missing {bdl.LEDGER_OUTPUT_REL}")
         raw = committed.read_bytes()
         self.assertFalse(raw.startswith(b"\xef\xbb\xbf"), "UTF-8 BOM forbidden")
         self.assertNotIn(b"\r\n", raw, "CRLF forbidden")
-        self.assertEqual(raw.decode("utf-8"), rendered_1)
-        self.assertEqual(bdl.main(["--check"]), 0)
+        committed_doc = json.loads(raw.decode("utf-8"))
+        self.assertEqual(committed_doc.get("schema_version"), bdl.SCHEMA_VERSION)
+        cs = committed_doc["summary"]
+        self.assertEqual(
+            cs["confirmed_total"] + cs["candidate_to_review_total"],
+            cs["total_deduplicated"],
+        )
+        self.assertEqual(len(committed_doc["items"]), cs["total_deduplicated"])
+
+    def test_strict_check_mode_and_topic_isolation_in_sandbox(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            sandbox = pathlib.Path(tmp)
+            ledger_path = sandbox / bdl.LEDGER_OUTPUT_REL
+            base_sha = "a" * 40
+
+            with patch.object(bdl, "ROOT", sandbox):
+                # Missing ledger fails closed in both strict and topic modes.
+                with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+                    self.assertEqual(bdl.main(["--check"]), 1)
+                    self.assertEqual(bdl.main(["--check-topic"]), 1)
+
+                # Initial central sync writes a clean UTF-8/LF ledger passing strict --check.
+                with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+                    self.assertEqual(bdl.main([]), 0)
+                raw = ledger_path.read_bytes()
+                self.assertFalse(raw.startswith(b"\xef\xbb\xbf"), "UTF-8 BOM forbidden")
+                self.assertNotIn(b"\r\n", raw, "CRLF forbidden")
+                base_ledger_text = raw.decode("utf-8")
+                with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+                    self.assertEqual(bdl.main(["--check"]), 0)
+                    self.assertEqual(bdl.main(["--check-topic"]), 0)
+
+                # Simulate a topic PR exposing a new conflict while leaving the global ledger untouched.
+                mod = sandbox / "CnLaw" / "Semantics" / "Economic" / "TopicConflictDemo.lean"
+                mod.parent.mkdir(parents=True)
+                mod.write_text(
+                    "/-!\n# 《示范专题法》第88条边界证明\n-/\n"
+                    "namespace CnLaw.Semantics.Economic.TopicConflictDemo\n"
+                    "/-- 核心缺陷定理：第 88 条临界点罚款上限倒挂。 -/\n"
+                    "theorem art88_penalty_inversion_witness : True := True.intro\n"
+                    "end CnLaw.Semantics.Economic.TopicConflictDemo\n",
+                    encoding="utf-8",
+                    newline="\n",
+                )
+
+                # Strict --check (used by sync-status.yml) must still reject out-of-sync committed files.
+                err = io.StringIO()
+                with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(err):
+                    self.assertEqual(bdl.main(["--check"]), 1)
+                self.assertIn("OUT OF SYNC", err.getvalue())
+
+                # Topic isolation must accept the untouched base ledger without hotspot edits.
+                with patch.object(bdl, "read_base_file", return_value=base_ledger_text):
+                    with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+                        self.assertEqual(bdl.main(["--check-topic"]), 0)
+                        self.assertEqual(bdl.check_topic_ledger(sandbox, base=base_sha), 0)
+
+                    # Hand-edited partial drift (neither base nor full fresh output) must fail closed.
+                    ledger_path.write_text('{"schema_version":"stale"}\n', encoding="utf-8", newline="\n")
+                    partial_err = io.StringIO()
+                    with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(partial_err):
+                        self.assertEqual(bdl.check_topic_ledger(sandbox, base=base_sha), 1)
+                    self.assertIn("Restore base", partial_err.getvalue())
+
+                    # Full regeneration (e.g. central sync commit) passes both strict and topic modes.
+                    with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+                        self.assertEqual(bdl.main([]), 0)
+                        self.assertEqual(bdl.main(["--check"]), 0)
+                        self.assertEqual(bdl.check_topic_ledger(sandbox, base=base_sha), 0)
 
     def test_two_bucket_partition_and_confirmed_taxonomy(self) -> None:
         s = self.summary

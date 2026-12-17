@@ -80,6 +80,8 @@ def edition_network_data_security_regulation_2024_09_24 : CnLaw.Edition.Referenc
 
 def edition_online_consumer_interp1_2022_02_15 : CnLaw.Edition.Reference := ⟨"online_consumer_interp1", "2022-02-15"⟩
 
+def edition_private_fund_regulation_2023_07_03 : CnLaw.Edition.Reference := ⟨"private_fund_regulation", "2023-07-03"⟩
+
 def edition_sme_payment_regulation_2025_03_17 : CnLaw.Edition.Reference := ⟨"sme_payment_regulation", "2025-03-17"⟩
 
 def edition_social_insurance_law_implementation_2011_06_29 : CnLaw.Edition.Reference := ⟨"social_insurance_law_implementation", "2011-06-29"⟩
@@ -119,6 +121,7 @@ def knownEditions : List CnLaw.Edition.Reference := [
   edition_migrant_worker_wage_payment_regulation_2019_12_30,
   edition_network_data_security_regulation_2024_09_24,
   edition_online_consumer_interp1_2022_02_15,
+  edition_private_fund_regulation_2023_07_03,
   edition_sme_payment_regulation_2025_03_17,
   edition_social_insurance_law_implementation_2011_06_29,
   edition_traffic_accident_interp2_2025_12_23
@@ -222,6 +225,9 @@ def review_network_data_security_regulation_2024_09_24_64_1 : ReviewedValidity :
 def review_online_consumer_interp1_2022_02_15_20_1 : ReviewedValidity :=
   ⟨(SourceText.inEdition edition_online_consumer_interp1_2022_02_15 ⟨20, 0⟩ "1" "本规定自2022年3月15日起施行。"), ⟨[⟨.corpus "online_consumer_interp1", 20220315, .commencement⟩]⟩, true⟩
 
+def review_private_fund_regulation_2023_07_03_62_1 : ReviewedValidity :=
+  ⟨(SourceText.inEdition edition_private_fund_regulation_2023_07_03 ⟨62, 0⟩ "1" "本条例自2023年9月1日起施行。"), ⟨[⟨.corpus "private_fund_regulation", 20230901, .commencement⟩]⟩, true⟩
+
 def review_sme_payment_regulation_2025_03_17_37_1 : ReviewedValidity :=
   ⟨(SourceText.inEdition edition_sme_payment_regulation_2025_03_17 ⟨37, 0⟩ "1" "本条例自2025年6月1日起施行。"), ⟨[⟨.corpus "sme_payment_regulation", 20250601, .commencement⟩]⟩, true⟩
 
@@ -264,6 +270,7 @@ def reviewed : List ReviewedValidity := [
   review_migrant_worker_wage_payment_regulation_2019_12_30_64_1,
   review_network_data_security_regulation_2024_09_24_64_1,
   review_online_consumer_interp1_2022_02_15_20_1,
+  review_private_fund_regulation_2023_07_03_62_1,
   review_sme_payment_regulation_2025_03_17_37_1,
   review_social_insurance_law_implementation_2011_06_29_30_1,
   review_traffic_accident_interp2_2025_12_23_12_1

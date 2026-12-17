@@ -1,0 +1,116 @@
+[
+  {
+    "law_id": "cn_04_050",
+    "article": "36",
+    "module": "CnLaw.Semantics.Administrative.UrbanPlanning.Permits",
+    "theorem": "CnLaw.Semantics.UrbanPlanning.Permits.siting_iff"
+  },
+  {
+    "law_id": "cn_04_050",
+    "article": "36",
+    "module": "CnLaw.Semantics.Administrative.UrbanPlanning.Permits",
+    "theorem": "CnLaw.Semantics.UrbanPlanning.Permits.exemption_iff"
+  },
+  {
+    "law_id": "cn_04_050",
+    "article": "37",
+    "module": "CnLaw.Semantics.Administrative.UrbanPlanning.Permits",
+    "theorem": "CnLaw.Semantics.UrbanPlanning.Permits.allocation_steps"
+  },
+  {
+    "law_id": "cn_04_050",
+    "article": "37",
+    "module": "CnLaw.Semantics.Administrative.UrbanPlanning.Permits",
+    "theorem": "CnLaw.Semantics.UrbanPlanning.Permits.filing_only"
+  },
+  {
+    "law_id": "cn_04_050",
+    "article": "38",
+    "module": "CnLaw.Semantics.Administrative.UrbanPlanning.Permits",
+    "theorem": "CnLaw.Semantics.UrbanPlanning.Permits.grant_bar"
+  },
+  {
+    "law_id": "cn_04_050",
+    "article": "38",
+    "module": "CnLaw.Semantics.Administrative.UrbanPlanning.Permits",
+    "theorem": "CnLaw.Semantics.UrbanPlanning.Permits.collection_iff"
+  },
+  {
+    "law_id": "cn_04_050",
+    "article": "40",
+    "module": "CnLaw.Semantics.Administrative.UrbanPlanning.Permits",
+    "theorem": "CnLaw.Semantics.UrbanPlanning.Permits.additional_missing"
+  },
+  {
+    "law_id": "cn_04_050",
+    "article": "40",
+    "module": "CnLaw.Semantics.Administrative.UrbanPlanning.Permits",
+    "theorem": "CnLaw.Semantics.UrbanPlanning.Permits.conformity_iff"
+  },
+  {
+    "law_id": "cn_04_050",
+    "article": "43",
+    "module": "CnLaw.Semantics.Administrative.UrbanPlanning.Permits",
+    "theorem": "CnLaw.Semantics.UrbanPlanning.Permits.necessary_but_barred"
+  },
+  {
+    "law_id": "cn_04_050",
+    "article": "43",
+    "module": "CnLaw.Semantics.Administrative.UrbanPlanning.Permits",
+    "theorem": "CnLaw.Semantics.UrbanPlanning.Permits.separate_duties"
+  },
+  {
+    "law_id": "cn_04_050",
+    "article": "44",
+    "module": "CnLaw.Semantics.Administrative.UrbanPlanning.Permits",
+    "theorem": "CnLaw.Semantics.UrbanPlanning.Permits.removal_iff"
+  },
+  {
+    "law_id": "cn_04_050",
+    "article": "44",
+    "module": "CnLaw.Semantics.Administrative.UrbanPlanning.Permits",
+    "theorem": "CnLaw.Semantics.UrbanPlanning.Permits.removal_edges"
+  },
+  {
+    "law_id": "cn_04_050",
+    "article": "50",
+    "module": "CnLaw.Semantics.Administrative.UrbanPlanning.Permits",
+    "theorem": "CnLaw.Semantics.UrbanPlanning.Permits.compensation_iff"
+  },
+  {
+    "law_id": "cn_04_050",
+    "article": "50",
+    "module": "CnLaw.Semantics.Administrative.UrbanPlanning.Permits",
+    "theorem": "CnLaw.Semantics.UrbanPlanning.Permits.opinion_alone"
+  },
+  {
+    "law_id": "cn_04_050",
+    "article": "64",
+    "module": "CnLaw.Semantics.Administrative.UrbanPlanning.Permits",
+    "theorem": "CnLaw.Semantics.UrbanPlanning.Permits.conflicting_reports"
+  },
+  {
+    "law_id": "cn_04_050",
+    "article": "64",
+    "module": "CnLaw.Semantics.Administrative.UrbanPlanning.Permits",
+    "theorem": "CnLaw.Semantics.UrbanPlanning.Permits.stop_iff"
+  },
+  {
+    "law_id": "cn_04_050",
+    "article": "64",
+    "module": "CnLaw.Semantics.Administrative.UrbanPlanning.Permits",
+    "theorem": "CnLaw.Semantics.UrbanPlanning.Permits.correction_controls"
+  },
+  {
+    "law_id": "cn_04_050",
+    "article": "64",
+    "module": "CnLaw.Semantics.Administrative.UrbanPlanning.Permits",
+    "theorem": "CnLaw.Semantics.UrbanPlanning.Permits.irreversible_routes"
+  },
+  {
+    "law_id": "cn_04_050",
+    "article": "64",
+    "module": "CnLaw.Semantics.Administrative.UrbanPlanning.Permits",
+    "theorem": "CnLaw.Semantics.UrbanPlanning.Permits.pending_correction"
+  }
+]

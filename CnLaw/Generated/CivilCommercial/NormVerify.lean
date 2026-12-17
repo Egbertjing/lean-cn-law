@@ -19,27 +19,27 @@ def NormSemanticsPilot.civilCode : CnLawNormVerify.Snapshot :=
 #guard CnLawNormVerify.snapshotMatchesSource NormSemanticsPilot.civilCode CnLawNational.S.CivilCommercial.S001.statute "2021-01-01"
 #guard CnLawNational.S.CivilCommercial.S001.sha256 == "326230a203be22abd8c7f14235a117b80018bbdb9f97288c69f5c0345b9cdbe5"
 
+-- @norm-verify-text-mapping {"key":["cn_03_001","2020-05-28",36,0,"2","学校、医疗机构、妇女联合会"],"owners":["CnLaw.Semantics.Social.FamilyViolence.Protection"],"spans":[[0,2],[3,7],[8,13]],"unmappedClauses":[]}
+
 -- @norm-verify-text-mapping {"key":["cn_03_001","2020-05-28",939,0,"1","建设单位依法与物业服务人订立的前期物业服务合同，以及业主委员会与业主大会依法选聘的物业服务人订立的物业服务合同，对业主具有法律约束力。"],"owners":["CnLaw.Semantics.CivilCommercial.Contracts.PropertyBinding"],"spans":[[0,4],[26,31]],"unmappedClauses":[]}
 
 -- @norm-verify-text-mapping {"key":["cn_03_001","2020-05-28",940,0,"1","建设单位依法与物业服务人订立的前期物业服务合同约定的服务期限届满前，业主委员会或者业主与新物业服务人订立的物业服务合同生效的，前期物业服务合同终止。"],"owners":["CnLaw.Semantics.CivilCommercial.Contracts.PropertyBinding"],"spans":[[34,39],[41,43]],"unmappedClauses":[]}
 
 -- @norm-verify-text-mapping {"key":["cn_03_001","2020-05-28",941,0,"1","物业服务人将物业服务区域内的部分专项服务事项委托给专业性服务组织或者其他第三人的，应当就该部分专项服务事项向业主负责。"],"owners":["CnLaw.Semantics.CivilCommercial.Contracts.PropertyDelegation"],"spans":[[25,32],[34,39]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_03_001","2020-05-28",942,0,"2","对物业服务区域内违反有关治安、环保、消防等法律法规的行为，物业服务人应当及时采取合理措施制止、向有关行政主管部门报告并协助处理。"],"owners":["CnLaw.Semantics.CivilCommercial.Contracts.PropertyDelegation"],"spans":[[12,14],[15,17],[18,20],[36,46],[47,58],[59,63]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_03_001","2020-05-28",941,0,"2","物业服务人不得将其应当提供的全部物业服务转委托给第三人，或者将全部物业服务支解后分别转委托给第三人。"],"owners":["CnLaw.Semantics.CivilCommercial.Contracts.PropertyDelegation"],"spans":[[7,27],[30,49]],"unmappedClauses":[]}
 
 -- @norm-verify-text-mapping {"key":["cn_03_001","2020-05-28",942,0,"1","物业服务人应当按照约定和物业的使用性质，妥善维修、养护、清洁、绿化和经营管理物业服务区域内的业主共有部分，维护物业服务区域内的基本秩序，采取合理措施保护业主的人身、财产安全。"],"owners":["CnLaw.Semantics.CivilCommercial.Contracts.PropertyDelegation"],"spans":[[22,24],[25,27],[28,30],[31,33],[34,38],[53,67],[68,76],[79,81],[82,84]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_03_001","2020-05-28",943,0,"1","物业服务人应当定期将服务的事项、负责人员、质量要求、收费项目、收费标准、履行情况，以及维修资金使用情况、业主共有部分的经营与收益情况等以合理方式向业主公开并向业主大会、业主委员会报告。"],"owners":["CnLaw.Semantics.CivilCommercial.Contracts.PropertyDelegation"],"spans":[[10,15],[16,20],[21,25],[26,30],[31,35],[36,40],[43,51],[52,66],[73,77],[79,83],[84,91]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_03_001","2020-05-28",942,0,"2","对物业服务区域内违反有关治安、环保、消防等法律法规的行为，物业服务人应当及时采取合理措施制止、向有关行政主管部门报告并协助处理。"],"owners":["CnLaw.Semantics.CivilCommercial.Contracts.PropertyDelegation"],"spans":[[12,14],[15,17],[18,20],[36,46],[47,58],[59,63]],"unmappedClauses":[]}
 
--- @norm-verify-text-mapping {"key":["cn_03_001","2020-05-28",941,0,"2","物业服务人不得将其应当提供的全部物业服务转委托给第三人，或者将全部物业服务支解后分别转委托给第三人。"],"owners":["CnLaw.Semantics.CivilCommercial.Contracts.PropertyDelegation"],"spans":[[7,27],[30,49]],"unmappedClauses":[]}
+-- @norm-verify-text-mapping {"key":["cn_03_001","2020-05-28",943,0,"1","物业服务人应当定期将服务的事项、负责人员、质量要求、收费项目、收费标准、履行情况，以及维修资金使用情况、业主共有部分的经营与收益情况等以合理方式向业主公开并向业主大会、业主委员会报告。"],"owners":["CnLaw.Semantics.CivilCommercial.Contracts.PropertyDelegation"],"spans":[[10,15],[16,20],[21,25],[26,30],[31,35],[36,40],[43,51],[52,66],[73,77],[79,83],[84,91]],"unmappedClauses":[]}
 
 -- @norm-verify-text-mapping {"key":["cn_03_001","2020-05-28",947,0,"2","物业服务期限届满前，物业服务人不同意续聘的，应当在合同期限届满前九十日书面通知业主或者业主委员会，但是合同对通知期限另有约定的除外。"],"owners":["CnLaw.Semantics.CivilCommercial.Contracts.PropertyRenewal"],"spans":[[32,35],[39,41],[43,48],[51,62]],"unmappedClauses":[]}
 
 -- @norm-verify-text-mapping {"key":["cn_03_001","2020-05-28",948,0,"1","物业服务期限届满后，业主没有依法作出续聘或者另聘物业服务人的决定，物业服务人继续提供物业服务的，原物业服务合同继续有效，但是服务期限为不定期。"],"owners":["CnLaw.Semantics.CivilCommercial.Contracts.PropertyRenewal"],"spans":[[18,20],[22,29]],"unmappedClauses":[]}
 
 -- @norm-verify-text-mapping {"key":["cn_03_001","2020-05-28",950,0,"1","物业服务合同终止后，在业主或者业主大会选聘的新物业服务人或者决定自行管理的业主接管之前，原物业服务人应当继续处理物业服务事项，并可以请求业主支付该期间的物业费。"],"owners":["CnLaw.Semantics.CivilCommercial.Contracts.PropertyTransition"],"spans":[[11,28],[30,39]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_03_001","2020-05-28",36,0,"2","学校、医疗机构、妇女联合会"],"owners":["CnLaw.Semantics.Social.FamilyViolence.Protection"],"spans":[[0,2],[3,7],[8,13]],"unmappedClauses":[]}
 
 section
 /-! Local #1023 pilot. Only this test imports both libraries.

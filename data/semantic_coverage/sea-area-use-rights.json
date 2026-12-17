@@ -1,0 +1,110 @@
+[
+  {
+    "law_id": "cn_07_013",
+    "article": "25",
+    "module": "CnLaw.Semantics.Ecology.SeaUseRights.Recovery",
+    "theorem": "CnLaw.Semantics.SeaUseRights.Recovery.limit_iff"
+  },
+  {
+    "law_id": "cn_07_013",
+    "article": "25",
+    "module": "CnLaw.Semantics.Ecology.SeaUseRights.Recovery",
+    "theorem": "CnLaw.Semantics.SeaUseRights.Recovery.limit_edges"
+  },
+  {
+    "law_id": "cn_07_013",
+    "article": "25",
+    "module": "CnLaw.Semantics.Ecology.SeaUseRights.Recovery",
+    "theorem": "CnLaw.Semantics.SeaUseRights.Recovery.missing_limit"
+  },
+  {
+    "law_id": "cn_07_013",
+    "article": "30",
+    "module": "CnLaw.Semantics.Ecology.SeaUseRights.Recovery",
+    "theorem": "CnLaw.Semantics.SeaUseRights.Recovery.compensation_iff"
+  },
+  {
+    "law_id": "cn_07_013",
+    "article": "30",
+    "module": "CnLaw.Semantics.Ecology.SeaUseRights.Recovery",
+    "theorem": "CnLaw.Semantics.SeaUseRights.Recovery.early_only"
+  },
+  {
+    "law_id": "cn_07_013",
+    "article": "30",
+    "module": "CnLaw.Semantics.Ecology.SeaUseRights.Recovery",
+    "theorem": "CnLaw.Semantics.SeaUseRights.Recovery.missing_offset"
+  },
+  {
+    "law_id": "cn_07_013",
+    "article": "35",
+    "module": "CnLaw.Semantics.Ecology.SeaUseRights.Recovery",
+    "theorem": "CnLaw.Semantics.SeaUseRights.Recovery.exemption_iff"
+  },
+  {
+    "law_id": "cn_07_013",
+    "article": "36",
+    "module": "CnLaw.Semantics.Ecology.SeaUseRights.Recovery",
+    "theorem": "CnLaw.Semantics.SeaUseRights.Recovery.relief_iff"
+  },
+  {
+    "law_id": "cn_07_013",
+    "article": "36",
+    "module": "CnLaw.Semantics.Ecology.SeaUseRights.Recovery",
+    "theorem": "CnLaw.Semantics.SeaUseRights.Recovery.aquaculture_review"
+  },
+  {
+    "law_id": "cn_07_013",
+    "article": "28",
+    "module": "CnLaw.Semantics.Ecology.SeaUseRights.Recovery",
+    "theorem": "CnLaw.Semantics.SeaUseRights.Recovery.reporting_iff"
+  },
+  {
+    "law_id": "cn_07_013",
+    "article": "28",
+    "module": "CnLaw.Semantics.Ecology.SeaUseRights.Recovery",
+    "theorem": "CnLaw.Semantics.SeaUseRights.Recovery.report_without_authority"
+  },
+  {
+    "law_id": "cn_07_013",
+    "article": "46",
+    "module": "CnLaw.Semantics.Ecology.SeaUseRights.Recovery",
+    "theorem": "CnLaw.Semantics.SeaUseRights.Recovery.misuse_stages"
+  },
+  {
+    "law_id": "cn_07_013",
+    "article": "46",
+    "module": "CnLaw.Semantics.Ecology.SeaUseRights.Recovery",
+    "theorem": "CnLaw.Semantics.SeaUseRights.Recovery.band_iff"
+  },
+  {
+    "law_id": "cn_07_013",
+    "article": "46",
+    "module": "CnLaw.Semantics.Ecology.SeaUseRights.Recovery",
+    "theorem": "CnLaw.Semantics.SeaUseRights.Recovery.band_edges"
+  },
+  {
+    "law_id": "cn_07_013",
+    "article": "46",
+    "module": "CnLaw.Semantics.Ecology.SeaUseRights.Recovery",
+    "theorem": "CnLaw.Semantics.SeaUseRights.Recovery.missing_or_zero"
+  },
+  {
+    "law_id": "cn_07_013",
+    "article": "48",
+    "module": "CnLaw.Semantics.Ecology.SeaUseRights.Recovery",
+    "theorem": "CnLaw.Semantics.SeaUseRights.Recovery.arrears_stages"
+  },
+  {
+    "law_id": "cn_07_013",
+    "article": "48",
+    "module": "CnLaw.Semantics.Ecology.SeaUseRights.Recovery",
+    "theorem": "CnLaw.Semantics.SeaUseRights.Recovery.no_order"
+  },
+  {
+    "law_id": "cn_07_013",
+    "article": "48",
+    "module": "CnLaw.Semantics.Ecology.SeaUseRights.Recovery",
+    "theorem": "CnLaw.Semantics.SeaUseRights.Recovery.issuer_required"
+  }
+]

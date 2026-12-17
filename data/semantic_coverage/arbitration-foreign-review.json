@@ -1,0 +1,110 @@
+[
+  {
+    "law_id": "cn_09_004",
+    "article": "27",
+    "module": "CnLaw.Semantics.Procedural.Arbitration.ForeignReview",
+    "theorem": "CnLaw.Semantics.Arbitration.ForeignReview.deemed_iff"
+  },
+  {
+    "law_id": "cn_09_004",
+    "article": "27",
+    "module": "CnLaw.Semantics.Procedural.Arbitration.ForeignReview",
+    "theorem": "CnLaw.Semantics.Arbitration.ForeignReview.distinct_bases"
+  },
+  {
+    "law_id": "cn_09_004",
+    "article": "72",
+    "module": "CnLaw.Semantics.Procedural.Arbitration.ForeignReview",
+    "theorem": "CnLaw.Semantics.Arbitration.ForeignReview.missing_end"
+  },
+  {
+    "law_id": "cn_09_004",
+    "article": "72",
+    "module": "CnLaw.Semantics.Procedural.Arbitration.ForeignReview",
+    "theorem": "CnLaw.Semantics.Arbitration.ForeignReview.period_unknown"
+  },
+  {
+    "law_id": "cn_09_004",
+    "article": "72",
+    "module": "CnLaw.Semantics.Procedural.Arbitration.ForeignReview",
+    "theorem": "CnLaw.Semantics.Arbitration.ForeignReview.period_order"
+  },
+  {
+    "law_id": "cn_09_004",
+    "article": "72",
+    "module": "CnLaw.Semantics.Procedural.Arbitration.ForeignReview",
+    "theorem": "CnLaw.Semantics.Arbitration.ForeignReview.period_edges"
+  },
+  {
+    "law_id": "cn_09_004",
+    "article": "81",
+    "module": "CnLaw.Semantics.Procedural.Arbitration.ForeignReview",
+    "theorem": "CnLaw.Semantics.Arbitration.ForeignReview.tribunal_last"
+  },
+  {
+    "law_id": "cn_09_004",
+    "article": "81",
+    "module": "CnLaw.Semantics.Procedural.Arbitration.ForeignReview",
+    "theorem": "CnLaw.Semantics.Arbitration.ForeignReview.seat_priority"
+  },
+  {
+    "law_id": "cn_09_004",
+    "article": "82",
+    "module": "CnLaw.Semantics.Procedural.Arbitration.ForeignReview",
+    "theorem": "CnLaw.Semantics.Arbitration.ForeignReview.enterprise_iff"
+  },
+  {
+    "law_id": "cn_09_004",
+    "article": "82",
+    "module": "CnLaw.Semantics.Procedural.Arbitration.ForeignReview",
+    "theorem": "CnLaw.Semantics.Arbitration.ForeignReview.special_iff"
+  },
+  {
+    "law_id": "cn_09_004",
+    "article": "82",
+    "module": "CnLaw.Semantics.Procedural.Arbitration.ForeignReview",
+    "theorem": "CnLaw.Semantics.Arbitration.ForeignReview.deemed_without_writing"
+  },
+  {
+    "law_id": "cn_09_004",
+    "article": "82",
+    "module": "CnLaw.Semantics.Procedural.Arbitration.ForeignReview",
+    "theorem": "CnLaw.Semantics.Arbitration.ForeignReview.filing_iff"
+  },
+  {
+    "law_id": "cn_09_004",
+    "article": "82",
+    "module": "CnLaw.Semantics.Procedural.Arbitration.ForeignReview",
+    "theorem": "CnLaw.Semantics.Arbitration.ForeignReview.filing_unknown"
+  },
+  {
+    "law_id": "cn_09_004",
+    "article": "82",
+    "module": "CnLaw.Semantics.Procedural.Arbitration.ForeignReview",
+    "theorem": "CnLaw.Semantics.Arbitration.ForeignReview.filing_edges"
+  },
+  {
+    "law_id": "cn_09_004",
+    "article": "83",
+    "module": "CnLaw.Semantics.Procedural.Arbitration.ForeignReview",
+    "theorem": "CnLaw.Semantics.Arbitration.ForeignReview.grounds_iff"
+  },
+  {
+    "law_id": "cn_09_004",
+    "article": "83",
+    "module": "CnLaw.Semantics.Procedural.Arbitration.ForeignReview",
+    "theorem": "CnLaw.Semantics.Arbitration.ForeignReview.annul_iff"
+  },
+  {
+    "law_id": "cn_09_004",
+    "article": "84",
+    "module": "CnLaw.Semantics.Procedural.Arbitration.ForeignReview",
+    "theorem": "CnLaw.Semantics.Arbitration.ForeignReview.refusal_iff"
+  },
+  {
+    "law_id": "cn_09_004",
+    "article": "84",
+    "module": "CnLaw.Semantics.Procedural.Arbitration.ForeignReview",
+    "theorem": "CnLaw.Semantics.Arbitration.ForeignReview.different_roles"
+  }
+]

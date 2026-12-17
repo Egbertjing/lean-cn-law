@@ -1,0 +1,116 @@
+[
+  {
+    "law_id": "cn_04_004",
+    "article": "28",
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.Protection",
+    "theorem": "CnLaw.Semantics.CulturalRelics.Protection.protected_requirements"
+  },
+  {
+    "law_id": "cn_04_004",
+    "article": "29",
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.Protection",
+    "theorem": "CnLaw.Semantics.CulturalRelics.Protection.control_zone_iff"
+  },
+  {
+    "law_id": "cn_04_004",
+    "article": "31",
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.Protection",
+    "theorem": "CnLaw.Semantics.CulturalRelics.Protection.priority_and_permit"
+  },
+  {
+    "law_id": "cn_04_004",
+    "article": "31",
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.Protection",
+    "theorem": "CnLaw.Semantics.CulturalRelics.Protection.approval_without_priority"
+  },
+  {
+    "law_id": "cn_04_004",
+    "article": "31",
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.Protection",
+    "theorem": "CnLaw.Semantics.CulturalRelics.Protection.national_distinction"
+  },
+  {
+    "law_id": "cn_04_004",
+    "article": "31",
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.Protection",
+    "theorem": "CnLaw.Semantics.CulturalRelics.Protection.local_distinction"
+  },
+  {
+    "law_id": "cn_04_004",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.Protection",
+    "theorem": "CnLaw.Semantics.CulturalRelics.Protection.research_routes"
+  },
+  {
+    "law_id": "cn_04_004",
+    "article": "44",
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.Protection",
+    "theorem": "CnLaw.Semantics.CulturalRelics.Protection.rescue_conditions"
+  },
+  {
+    "law_id": "cn_04_004",
+    "article": "44",
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.Protection",
+    "theorem": "CnLaw.Semantics.CulturalRelics.Protection.rescue_procedure"
+  },
+  {
+    "law_id": "cn_04_004",
+    "article": "54",
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.Protection",
+    "theorem": "CnLaw.Semantics.CulturalRelics.Protection.territorial_limit"
+  },
+  {
+    "law_id": "cn_04_004",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.Protection",
+    "theorem": "CnLaw.Semantics.CulturalRelics.Protection.simultaneous_filing"
+  },
+  {
+    "law_id": "cn_04_004",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.Protection",
+    "theorem": "CnLaw.Semantics.CulturalRelics.Protection.exhibition_authority"
+  },
+  {
+    "law_id": "cn_04_004",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.Protection",
+    "theorem": "CnLaw.Semantics.CulturalRelics.Protection.term_limit"
+  },
+  {
+    "law_id": "cn_04_004",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.Protection",
+    "theorem": "CnLaw.Semantics.CulturalRelics.Protection.anniversary_edges"
+  },
+  {
+    "law_id": "cn_04_004",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.Protection",
+    "theorem": "CnLaw.Semantics.CulturalRelics.Protection.agreement_scope"
+  },
+  {
+    "law_id": "cn_04_004",
+    "article": "67",
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.Protection",
+    "theorem": "CnLaw.Semantics.CulturalRelics.Protection.provenance_iff"
+  },
+  {
+    "law_id": "cn_04_004",
+    "article": "67",
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.Protection",
+    "theorem": "CnLaw.Semantics.CulturalRelics.Protection.personal_title"
+  },
+  {
+    "law_id": "cn_04_004",
+    "article": "67",
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.Protection",
+    "theorem": "CnLaw.Semantics.CulturalRelics.Protection.other_basis"
+  },
+  {
+    "law_id": "cn_04_004",
+    "article": "67",
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.Protection",
+    "theorem": "CnLaw.Semantics.CulturalRelics.Protection.collector_scope"
+  }
+]

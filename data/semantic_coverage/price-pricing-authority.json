@@ -1,0 +1,56 @@
+[
+  {
+    "law_id": "cn_05_030",
+    "article": "19",
+    "module": "CnLaw.Semantics.Economic.Price.PricingAuthority",
+    "theorem": "CnLaw.Semantics.PricingAuthority.local_catalog_iff"
+  },
+  {
+    "law_id": "cn_05_030",
+    "article": "19",
+    "module": "CnLaw.Semantics.Economic.Price.PricingAuthority",
+    "theorem": "CnLaw.Semantics.PricingAuthority.banned_governments_also_ungranted"
+  },
+  {
+    "law_id": "cn_05_030",
+    "article": "20",
+    "module": "CnLaw.Semantics.Economic.Price.PricingAuthority",
+    "theorem": "CnLaw.Semantics.PricingAuthority.city_county_pricing_iff"
+  },
+  {
+    "law_id": "cn_05_030",
+    "article": "20",
+    "module": "CnLaw.Semantics.Economic.Price.PricingAuthority",
+    "theorem": "CnLaw.Semantics.PricingAuthority.catalog_power_differs_from_pricing_power"
+  },
+  {
+    "law_id": "cn_05_030",
+    "article": "22",
+    "module": "CnLaw.Semantics.Economic.Price.PricingAuthority",
+    "theorem": "CnLaw.Semantics.PricingAuthority.pricing_procedure_iff"
+  },
+  {
+    "law_id": "cn_05_030",
+    "article": "44",
+    "module": "CnLaw.Semantics.Economic.Price.PricingAuthority",
+    "theorem": "CnLaw.Semantics.PricingAuthority.article44_fine_iff"
+  },
+  {
+    "law_id": "cn_05_030",
+    "article": "45",
+    "module": "CnLaw.Semantics.Economic.Price.PricingAuthority",
+    "theorem": "CnLaw.Semantics.PricingAuthority.open_pricing_question_no_automatic_45"
+  },
+  {
+    "law_id": "cn_05_030",
+    "article": "45",
+    "module": "CnLaw.Semantics.Economic.Price.PricingAuthority",
+    "theorem": "CnLaw.Semantics.PricingAuthority.no_property_sanction_against_government"
+  },
+  {
+    "law_id": "cn_05_030",
+    "article": "47",
+    "module": "CnLaw.Semantics.Economic.Price.PricingAuthority",
+    "theorem": "CnLaw.Semantics.PricingAuthority.exclusion_iff"
+  }
+]

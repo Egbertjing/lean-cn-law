@@ -1,0 +1,104 @@
+[
+  {
+    "law_id": "cn_04_025",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.Sports.Participation",
+    "theorem": "CnLaw.Semantics.Sports.Participation.classes_iff"
+  },
+  {
+    "law_id": "cn_04_025",
+    "article": "27",
+    "module": "CnLaw.Semantics.Administrative.Sports.Participation",
+    "theorem": "CnLaw.Semantics.Sports.Participation.exercise_iff"
+  },
+  {
+    "law_id": "cn_04_025",
+    "article": "27",
+    "module": "CnLaw.Semantics.Administrative.Sports.Participation",
+    "theorem": "CnLaw.Semantics.Sports.Participation.missing_duration"
+  },
+  {
+    "law_id": "cn_04_025",
+    "article": "27",
+    "module": "CnLaw.Semantics.Administrative.Sports.Participation",
+    "theorem": "CnLaw.Semantics.Sports.Participation.duration_edges"
+  },
+  {
+    "law_id": "cn_04_025",
+    "article": "92",
+    "module": "CnLaw.Semantics.Administrative.Sports.Participation",
+    "theorem": "CnLaw.Semantics.Sports.Participation.screening_iff"
+  },
+  {
+    "law_id": "cn_04_025",
+    "article": "92",
+    "module": "CnLaw.Semantics.Administrative.Sports.Participation",
+    "theorem": "CnLaw.Semantics.Sports.Participation.exclusion_controls"
+  },
+  {
+    "law_id": "cn_04_025",
+    "article": "95",
+    "module": "CnLaw.Semantics.Administrative.Sports.Participation",
+    "theorem": "CnLaw.Semantics.Sports.Participation.internal_iff"
+  },
+  {
+    "law_id": "cn_04_025",
+    "article": "95",
+    "module": "CnLaw.Semantics.Administrative.Sports.Participation",
+    "theorem": "CnLaw.Semantics.Sports.Participation.unknown_mechanism"
+  },
+  {
+    "law_id": "cn_04_025",
+    "article": "96",
+    "module": "CnLaw.Semantics.Administrative.Sports.Participation",
+    "theorem": "CnLaw.Semantics.Sports.Participation.challenge_iff"
+  },
+  {
+    "law_id": "cn_04_025",
+    "article": "96",
+    "module": "CnLaw.Semantics.Administrative.Sports.Participation",
+    "theorem": "CnLaw.Semantics.Sports.Participation.challenge_unknown"
+  },
+  {
+    "law_id": "cn_04_025",
+    "article": "96",
+    "module": "CnLaw.Semantics.Administrative.Sports.Participation",
+    "theorem": "CnLaw.Semantics.Sports.Participation.challenge_edges"
+  },
+  {
+    "law_id": "cn_04_025",
+    "article": "98",
+    "module": "CnLaw.Semantics.Administrative.Sports.Participation",
+    "theorem": "CnLaw.Semantics.Sports.Participation.ground_iff"
+  },
+  {
+    "law_id": "cn_04_025",
+    "article": "98",
+    "module": "CnLaw.Semantics.Administrative.Sports.Participation",
+    "theorem": "CnLaw.Semantics.Sports.Participation.excluded_award"
+  },
+  {
+    "law_id": "cn_04_025",
+    "article": "98",
+    "module": "CnLaw.Semantics.Administrative.Sports.Participation",
+    "theorem": "CnLaw.Semantics.Sports.Participation.petition_iff"
+  },
+  {
+    "law_id": "cn_04_025",
+    "article": "98",
+    "module": "CnLaw.Semantics.Administrative.Sports.Participation",
+    "theorem": "CnLaw.Semantics.Sports.Participation.petition_edges"
+  },
+  {
+    "law_id": "cn_04_025",
+    "article": "98",
+    "module": "CnLaw.Semantics.Administrative.Sports.Participation",
+    "theorem": "CnLaw.Semantics.Sports.Participation.missing_award_time"
+  },
+  {
+    "law_id": "cn_04_025",
+    "article": "98",
+    "module": "CnLaw.Semantics.Administrative.Sports.Participation",
+    "theorem": "CnLaw.Semantics.Sports.Participation.public_interest"
+  }
+]

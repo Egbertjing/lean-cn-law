@@ -1,0 +1,80 @@
+[
+  {
+    "law_id": "cn_06_022",
+    "article": "21",
+    "module": "CnLaw.Semantics.Social.SpecialEquipment.ImportAndSale",
+    "theorem": "CnLaw.Semantics.Social.SpecialEquipment.ImportAndSale.display_iff"
+  },
+  {
+    "law_id": "cn_06_022",
+    "article": "21",
+    "module": "CnLaw.Semantics.Social.SpecialEquipment.ImportAndSale",
+    "theorem": "CnLaw.Semantics.Social.SpecialEquipment.ImportAndSale.incomplete_display"
+  },
+  {
+    "law_id": "cn_06_022",
+    "article": "27",
+    "module": "CnLaw.Semantics.Social.SpecialEquipment.ImportAndSale",
+    "theorem": "CnLaw.Semantics.Social.SpecialEquipment.ImportAndSale.product_iff"
+  },
+  {
+    "law_id": "cn_06_022",
+    "article": "27",
+    "module": "CnLaw.Semantics.Social.SpecialEquipment.ImportAndSale",
+    "theorem": "CnLaw.Semantics.Social.SpecialEquipment.ImportAndSale.system_separate"
+  },
+  {
+    "law_id": "cn_06_022",
+    "article": "30",
+    "module": "CnLaw.Semantics.Social.SpecialEquipment.ImportAndSale",
+    "theorem": "CnLaw.Semantics.Social.SpecialEquipment.ImportAndSale.import_conditions_iff"
+  },
+  {
+    "law_id": "cn_06_022",
+    "article": "30",
+    "module": "CnLaw.Semantics.Social.SpecialEquipment.ImportAndSale",
+    "theorem": "CnLaw.Semantics.Social.SpecialEquipment.ImportAndSale.missing_license"
+  },
+  {
+    "law_id": "cn_06_022",
+    "article": "30",
+    "module": "CnLaw.Semantics.Social.SpecialEquipment.ImportAndSale",
+    "theorem": "CnLaw.Semantics.Social.SpecialEquipment.ImportAndSale.inspection_independent"
+  },
+  {
+    "law_id": "cn_06_022",
+    "article": "30",
+    "module": "CnLaw.Semantics.Social.SpecialEquipment.ImportAndSale",
+    "theorem": "CnLaw.Semantics.Social.SpecialEquipment.ImportAndSale.files_iff"
+  },
+  {
+    "law_id": "cn_06_022",
+    "article": "30",
+    "module": "CnLaw.Semantics.Social.SpecialEquipment.ImportAndSale",
+    "theorem": "CnLaw.Semantics.Social.SpecialEquipment.ImportAndSale.warning_translation"
+  },
+  {
+    "law_id": "cn_06_022",
+    "article": "31",
+    "module": "CnLaw.Semantics.Social.SpecialEquipment.ImportAndSale",
+    "theorem": "CnLaw.Semantics.Social.SpecialEquipment.ImportAndSale.notice_iff"
+  },
+  {
+    "law_id": "cn_06_022",
+    "article": "31",
+    "module": "CnLaw.Semantics.Social.SpecialEquipment.ImportAndSale",
+    "theorem": "CnLaw.Semantics.Social.SpecialEquipment.ImportAndSale.notice_defects"
+  },
+  {
+    "law_id": "cn_06_022",
+    "article": "82",
+    "module": "CnLaw.Semantics.Social.SpecialEquipment.ImportAndSale",
+    "theorem": "CnLaw.Semantics.Social.SpecialEquipment.ImportAndSale.correction_iff"
+  },
+  {
+    "law_id": "cn_06_022",
+    "article": "82",
+    "module": "CnLaw.Semantics.Social.SpecialEquipment.ImportAndSale",
+    "theorem": "CnLaw.Semantics.Social.SpecialEquipment.ImportAndSale.grounds_separate"
+  }
+]

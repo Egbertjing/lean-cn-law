@@ -1,0 +1,116 @@
+[
+  {
+    "law_id": "cn_04_048",
+    "article": "3",
+    "module": "CnLaw.Semantics.Administrative.Passport.Issuance",
+    "theorem": "CnLaw.Semantics.Passport.Issuance.delegated_post"
+  },
+  {
+    "law_id": "cn_04_048",
+    "article": "4",
+    "module": "CnLaw.Semantics.Administrative.Passport.Issuance",
+    "theorem": "CnLaw.Semantics.Passport.Issuance.ordinary_iff"
+  },
+  {
+    "law_id": "cn_04_048",
+    "article": "4",
+    "module": "CnLaw.Semantics.Administrative.Passport.Issuance",
+    "theorem": "CnLaw.Semantics.Passport.Issuance.service_iff"
+  },
+  {
+    "law_id": "cn_04_048",
+    "article": "4",
+    "module": "CnLaw.Semantics.Administrative.Passport.Issuance",
+    "theorem": "CnLaw.Semantics.Passport.Issuance.conflicting_identity"
+  },
+  {
+    "law_id": "cn_04_048",
+    "article": "7",
+    "module": "CnLaw.Semantics.Administrative.Passport.Issuance",
+    "theorem": "CnLaw.Semantics.Passport.Issuance.duration_iff"
+  },
+  {
+    "law_id": "cn_04_048",
+    "article": "7",
+    "module": "CnLaw.Semantics.Administrative.Passport.Issuance",
+    "theorem": "CnLaw.Semantics.Passport.Issuance.no_duration_iff"
+  },
+  {
+    "law_id": "cn_04_048",
+    "article": "10",
+    "module": "CnLaw.Semantics.Administrative.Passport.Issuance",
+    "theorem": "CnLaw.Semantics.Passport.Issuance.endorsement_iff"
+  },
+  {
+    "law_id": "cn_04_048",
+    "article": "11",
+    "module": "CnLaw.Semantics.Administrative.Passport.Issuance",
+    "theorem": "CnLaw.Semantics.Passport.Issuance.application_iff"
+  },
+  {
+    "law_id": "cn_04_048",
+    "article": "11",
+    "module": "CnLaw.Semantics.Administrative.Passport.Issuance",
+    "theorem": "CnLaw.Semantics.Passport.Issuance.missing_routes"
+  },
+  {
+    "law_id": "cn_04_048",
+    "article": "13",
+    "module": "CnLaw.Semantics.Administrative.Passport.Issuance",
+    "theorem": "CnLaw.Semantics.Passport.Issuance.refusal_iff"
+  },
+  {
+    "law_id": "cn_04_048",
+    "article": "13",
+    "module": "CnLaw.Semantics.Administrative.Passport.Issuance",
+    "theorem": "CnLaw.Semantics.Passport.Issuance.clear_iff"
+  },
+  {
+    "law_id": "cn_04_048",
+    "article": "14",
+    "module": "CnLaw.Semantics.Administrative.Passport.Issuance",
+    "theorem": "CnLaw.Semantics.Passport.Issuance.temporary_iff"
+  },
+  {
+    "law_id": "cn_04_048",
+    "article": "14",
+    "module": "CnLaw.Semantics.Administrative.Passport.Issuance",
+    "theorem": "CnLaw.Semantics.Passport.Issuance.unknown_start"
+  },
+  {
+    "law_id": "cn_04_048",
+    "article": "14",
+    "module": "CnLaw.Semantics.Administrative.Passport.Issuance",
+    "theorem": "CnLaw.Semantics.Passport.Issuance.invalid_calendar"
+  },
+  {
+    "law_id": "cn_04_048",
+    "article": "14",
+    "module": "CnLaw.Semantics.Administrative.Passport.Issuance",
+    "theorem": "CnLaw.Semantics.Passport.Issuance.known_end"
+  },
+  {
+    "law_id": "cn_04_048",
+    "article": "14",
+    "module": "CnLaw.Semantics.Administrative.Passport.Issuance",
+    "theorem": "CnLaw.Semantics.Passport.Issuance.unknown_end"
+  },
+  {
+    "law_id": "cn_04_048",
+    "article": "14",
+    "module": "CnLaw.Semantics.Administrative.Passport.Issuance",
+    "theorem": "CnLaw.Semantics.Passport.Issuance.independent_bars"
+  },
+  {
+    "law_id": "cn_04_048",
+    "article": "16",
+    "module": "CnLaw.Semantics.Administrative.Passport.Issuance",
+    "theorem": "CnLaw.Semantics.Passport.Issuance.invalid_iff"
+  },
+  {
+    "law_id": "cn_04_048",
+    "article": "16",
+    "module": "CnLaw.Semantics.Administrative.Passport.Issuance",
+    "theorem": "CnLaw.Semantics.Passport.Issuance.lost_pending"
+  }
+]

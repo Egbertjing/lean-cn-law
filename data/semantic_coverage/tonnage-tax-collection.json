@@ -1,0 +1,98 @@
+[
+  {
+    "law_id": "cn_05_051",
+    "article": "1",
+    "module": "CnLaw.Semantics.Economic.TonnageTax.Collection",
+    "theorem": "CnLaw.Semantics.Economic.TonnageTax.Collection.voyage_iff"
+  },
+  {
+    "law_id": "cn_05_051",
+    "article": "3",
+    "module": "CnLaw.Semantics.Economic.TonnageTax.Collection",
+    "theorem": "CnLaw.Semantics.Economic.TonnageTax.Collection.rate_routes"
+  },
+  {
+    "law_id": "cn_05_051",
+    "article": "3",
+    "module": "CnLaw.Semantics.Economic.TonnageTax.Collection",
+    "theorem": "CnLaw.Semantics.Economic.TonnageTax.Collection.rate_pending"
+  },
+  {
+    "law_id": "cn_05_051",
+    "article": "4",
+    "module": "CnLaw.Semantics.Economic.TonnageTax.Collection",
+    "theorem": "CnLaw.Semantics.Economic.TonnageTax.Collection.one_only"
+  },
+  {
+    "law_id": "cn_05_051",
+    "article": "4",
+    "module": "CnLaw.Semantics.Economic.TonnageTax.Collection",
+    "theorem": "CnLaw.Semantics.Economic.TonnageTax.Collection.choice_subject"
+  },
+  {
+    "law_id": "cn_05_051",
+    "article": "8",
+    "module": "CnLaw.Semantics.Economic.TonnageTax.Collection",
+    "theorem": "CnLaw.Semantics.Economic.TonnageTax.Collection.entry_day"
+  },
+  {
+    "law_id": "cn_05_051",
+    "article": "10",
+    "module": "CnLaw.Semantics.Economic.TonnageTax.Collection",
+    "theorem": "CnLaw.Semantics.Economic.TonnageTax.Collection.repair_day"
+  },
+  {
+    "law_id": "cn_05_051",
+    "article": "14",
+    "module": "CnLaw.Semantics.Economic.TonnageTax.Collection",
+    "theorem": "CnLaw.Semantics.Economic.TonnageTax.Collection.proof_at_clearance"
+  },
+  {
+    "law_id": "cn_05_051",
+    "article": "14",
+    "module": "CnLaw.Semantics.Economic.TonnageTax.Collection",
+    "theorem": "CnLaw.Semantics.Economic.TonnageTax.Collection.valid_without_extension"
+  },
+  {
+    "law_id": "cn_05_051",
+    "article": "12",
+    "module": "CnLaw.Semantics.Economic.TonnageTax.Collection",
+    "theorem": "CnLaw.Semantics.Economic.TonnageTax.Collection.payment_limits"
+  },
+  {
+    "law_id": "cn_05_051",
+    "article": "12",
+    "module": "CnLaw.Semantics.Economic.TonnageTax.Collection",
+    "theorem": "CnLaw.Semantics.Economic.TonnageTax.Collection.timely_iff"
+  },
+  {
+    "law_id": "cn_05_051",
+    "article": "12",
+    "module": "CnLaw.Semantics.Economic.TonnageTax.Collection",
+    "theorem": "CnLaw.Semantics.Economic.TonnageTax.Collection.late_amount"
+  },
+  {
+    "law_id": "cn_05_051",
+    "article": "17",
+    "module": "CnLaw.Semantics.Economic.TonnageTax.Collection",
+    "theorem": "CnLaw.Semantics.Economic.TonnageTax.Collection.recovery_pending"
+  },
+  {
+    "law_id": "cn_05_051",
+    "article": "17",
+    "module": "CnLaw.Semantics.Economic.TonnageTax.Collection",
+    "theorem": "CnLaw.Semantics.Economic.TonnageTax.Collection.recovery_edges"
+  },
+  {
+    "law_id": "cn_05_051",
+    "article": "17",
+    "module": "CnLaw.Semantics.Economic.TonnageTax.Collection",
+    "theorem": "CnLaw.Semantics.Economic.TonnageTax.Collection.distinct_clocks"
+  },
+  {
+    "law_id": "cn_05_051",
+    "article": "17",
+    "module": "CnLaw.Semantics.Economic.TonnageTax.Collection",
+    "theorem": "CnLaw.Semantics.Economic.TonnageTax.Collection.refund_edges"
+  }
+]

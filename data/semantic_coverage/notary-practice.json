@@ -1,0 +1,122 @@
+[
+  {
+    "law_id": "cn_04_047",
+    "article": "8",
+    "module": "CnLaw.Semantics.Administrative.Notarization.Practice",
+    "theorem": "CnLaw.Semantics.Notarization.Practice.office_iff"
+  },
+  {
+    "law_id": "cn_04_047",
+    "article": "8",
+    "module": "CnLaw.Semantics.Administrative.Notarization.Practice",
+    "theorem": "CnLaw.Semantics.Notarization.Practice.missing_counts"
+  },
+  {
+    "law_id": "cn_04_047",
+    "article": "18",
+    "module": "CnLaw.Semantics.Administrative.Notarization.Practice",
+    "theorem": "CnLaw.Semantics.Notarization.Practice.common_iff"
+  },
+  {
+    "law_id": "cn_04_047",
+    "article": "18",
+    "module": "CnLaw.Semantics.Administrative.Notarization.Practice",
+    "theorem": "CnLaw.Semantics.Notarization.Practice.ordinary_iff"
+  },
+  {
+    "law_id": "cn_04_047",
+    "article": "18",
+    "module": "CnLaw.Semantics.Administrative.Notarization.Practice",
+    "theorem": "CnLaw.Semantics.Notarization.Practice.training_unknown"
+  },
+  {
+    "law_id": "cn_04_047",
+    "article": "19",
+    "module": "CnLaw.Semantics.Administrative.Notarization.Practice",
+    "theorem": "CnLaw.Semantics.Notarization.Practice.special_iff"
+  },
+  {
+    "law_id": "cn_04_047",
+    "article": "19",
+    "module": "CnLaw.Semantics.Administrative.Notarization.Practice",
+    "theorem": "CnLaw.Semantics.Notarization.Practice.distinct_routes"
+  },
+  {
+    "law_id": "cn_04_047",
+    "article": "19",
+    "module": "CnLaw.Semantics.Administrative.Notarization.Practice",
+    "theorem": "CnLaw.Semantics.Notarization.Practice.career_unknown"
+  },
+  {
+    "law_id": "cn_04_047",
+    "article": "20",
+    "module": "CnLaw.Semantics.Administrative.Notarization.Practice",
+    "theorem": "CnLaw.Semantics.Notarization.Practice.entry_iff"
+  },
+  {
+    "law_id": "cn_04_047",
+    "article": "23",
+    "module": "CnLaw.Semantics.Administrative.Notarization.Practice",
+    "theorem": "CnLaw.Semantics.Notarization.Practice.multiple_iff"
+  },
+  {
+    "law_id": "cn_04_047",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.Notarization.Practice",
+    "theorem": "CnLaw.Semantics.Notarization.Practice.removal_iff"
+  },
+  {
+    "law_id": "cn_04_047",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.Notarization.Practice",
+    "theorem": "CnLaw.Semantics.Notarization.Practice.age_intersection"
+  },
+  {
+    "law_id": "cn_04_047",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.Notarization.Practice",
+    "theorem": "CnLaw.Semantics.Notarization.Practice.outside_office"
+  },
+  {
+    "law_id": "cn_04_047",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.Notarization.Practice",
+    "theorem": "CnLaw.Semantics.Notarization.Practice.missing_age"
+  },
+  {
+    "law_id": "cn_04_047",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.Notarization.Practice",
+    "theorem": "CnLaw.Semantics.Notarization.Practice.general_iff"
+  },
+  {
+    "law_id": "cn_04_047",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.Notarization.Practice",
+    "theorem": "CnLaw.Semantics.Notarization.Practice.property_iff"
+  },
+  {
+    "law_id": "cn_04_047",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.Notarization.Practice",
+    "theorem": "CnLaw.Semantics.Notarization.Practice.away_from_property"
+  },
+  {
+    "law_id": "cn_04_047",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.Notarization.Practice",
+    "theorem": "CnLaw.Semantics.Notarization.Practice.unresolved_property"
+  },
+  {
+    "law_id": "cn_04_047",
+    "article": "31",
+    "module": "CnLaw.Semantics.Administrative.Notarization.Practice",
+    "theorem": "CnLaw.Semantics.Notarization.Practice.refusal_iff"
+  },
+  {
+    "law_id": "cn_04_047",
+    "article": "31",
+    "module": "CnLaw.Semantics.Administrative.Notarization.Practice",
+    "theorem": "CnLaw.Semantics.Notarization.Practice.evidence_pending"
+  }
+]

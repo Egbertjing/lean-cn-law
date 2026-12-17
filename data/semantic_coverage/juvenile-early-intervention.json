@@ -1,0 +1,74 @@
+[
+  {
+    "law_id": "cn_06_013",
+    "article": "29",
+    "module": "CnLaw.Semantics.Social.JuvenileEducation.EarlyIntervention",
+    "theorem": "CnLaw.Semantics.Social.JuvenileEducation.EarlyIntervention.guardian_gap_iff"
+  },
+  {
+    "law_id": "cn_06_013",
+    "article": "30",
+    "module": "CnLaw.Semantics.Social.JuvenileEducation.EarlyIntervention",
+    "theorem": "CnLaw.Semantics.Social.JuvenileEducation.EarlyIntervention.local_gap_iff"
+  },
+  {
+    "law_id": "cn_06_013",
+    "article": "30",
+    "module": "CnLaw.Semantics.Social.JuvenileEducation.EarlyIntervention",
+    "theorem": "CnLaw.Semantics.Social.JuvenileEducation.EarlyIntervention.separate_follow_up"
+  },
+  {
+    "law_id": "cn_06_013",
+    "article": "31",
+    "module": "CnLaw.Semantics.Social.JuvenileEducation.EarlyIntervention",
+    "theorem": "CnLaw.Semantics.Social.JuvenileEducation.EarlyIntervention.discretion_iff"
+  },
+  {
+    "law_id": "cn_06_013",
+    "article": "31",
+    "module": "CnLaw.Semantics.Social.JuvenileEducation.EarlyIntervention",
+    "theorem": "CnLaw.Semantics.Social.JuvenileEducation.EarlyIntervention.baseline_without_discretion"
+  },
+  {
+    "law_id": "cn_06_013",
+    "article": "32",
+    "module": "CnLaw.Semantics.Social.JuvenileEducation.EarlyIntervention",
+    "theorem": "CnLaw.Semantics.Social.JuvenileEducation.EarlyIntervention.notice_gap_iff"
+  },
+  {
+    "law_id": "cn_06_013",
+    "article": "32",
+    "module": "CnLaw.Semantics.Social.JuvenileEducation.EarlyIntervention",
+    "theorem": "CnLaw.Semantics.Social.JuvenileEducation.EarlyIntervention.discretion_before_decision"
+  },
+  {
+    "law_id": "cn_06_013",
+    "article": "34",
+    "module": "CnLaw.Semantics.Social.JuvenileEducation.EarlyIntervention",
+    "theorem": "CnLaw.Semantics.Social.JuvenileEducation.EarlyIntervention.contact_iff"
+  },
+  {
+    "law_id": "cn_06_013",
+    "article": "34",
+    "module": "CnLaw.Semantics.Social.JuvenileEducation.EarlyIntervention",
+    "theorem": "CnLaw.Semantics.Social.JuvenileEducation.EarlyIntervention.urge_return_iff"
+  },
+  {
+    "law_id": "cn_06_013",
+    "article": "34",
+    "module": "CnLaw.Semantics.Social.JuvenileEducation.EarlyIntervention",
+    "theorem": "CnLaw.Semantics.Social.JuvenileEducation.EarlyIntervention.reason_outstanding"
+  },
+  {
+    "law_id": "cn_06_013",
+    "article": "37",
+    "module": "CnLaw.Semantics.Social.JuvenileEducation.EarlyIntervention",
+    "theorem": "CnLaw.Semantics.Social.JuvenileEducation.EarlyIntervention.report_iff"
+  },
+  {
+    "law_id": "cn_06_013",
+    "article": "37",
+    "module": "CnLaw.Semantics.Social.JuvenileEducation.EarlyIntervention",
+    "theorem": "CnLaw.Semantics.Social.JuvenileEducation.EarlyIntervention.same_group"
+  }
+]

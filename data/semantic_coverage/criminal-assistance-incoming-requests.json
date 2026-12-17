@@ -1,0 +1,116 @@
+[
+  {
+    "law_id": "cn_09_010",
+    "article": "4",
+    "module": "CnLaw.Semantics.Procedural.InternationalCriminalAssistance.IncomingRequests",
+    "theorem": "CnLaw.Semantics.InternationalCriminalAssistance.IncomingRequests.substantive_bar"
+  },
+  {
+    "law_id": "cn_09_010",
+    "article": "4",
+    "module": "CnLaw.Semantics.Procedural.InternationalCriminalAssistance.IncomingRequests",
+    "theorem": "CnLaw.Semantics.InternationalCriminalAssistance.IncomingRequests.domestic_limits"
+  },
+  {
+    "law_id": "cn_09_010",
+    "article": "13",
+    "module": "CnLaw.Semantics.Procedural.InternationalCriminalAssistance.IncomingRequests",
+    "theorem": "CnLaw.Semantics.InternationalCriminalAssistance.IncomingRequests.no_treaty_iff"
+  },
+  {
+    "law_id": "cn_09_010",
+    "article": "13",
+    "module": "CnLaw.Semantics.Procedural.InternationalCriminalAssistance.IncomingRequests",
+    "theorem": "CnLaw.Semantics.InternationalCriminalAssistance.IncomingRequests.silent_treaty"
+  },
+  {
+    "law_id": "cn_09_010",
+    "article": "13",
+    "module": "CnLaw.Semantics.Procedural.InternationalCriminalAssistance.IncomingRequests",
+    "theorem": "CnLaw.Semantics.InternationalCriminalAssistance.IncomingRequests.translation_paths"
+  },
+  {
+    "law_id": "cn_09_010",
+    "article": "14",
+    "module": "CnLaw.Semantics.Procedural.InternationalCriminalAssistance.IncomingRequests",
+    "theorem": "CnLaw.Semantics.InternationalCriminalAssistance.IncomingRequests.discretion_iff"
+  },
+  {
+    "law_id": "cn_09_010",
+    "article": "15",
+    "module": "CnLaw.Semantics.Procedural.InternationalCriminalAssistance.IncomingRequests",
+    "theorem": "CnLaw.Semantics.InternationalCriminalAssistance.IncomingRequests.intake_routes"
+  },
+  {
+    "law_id": "cn_09_010",
+    "article": "15",
+    "module": "CnLaw.Semantics.Procedural.InternationalCriminalAssistance.IncomingRequests",
+    "theorem": "CnLaw.Semantics.InternationalCriminalAssistance.IncomingRequests.attachment_matters"
+  },
+  {
+    "law_id": "cn_09_010",
+    "article": "16",
+    "module": "CnLaw.Semantics.Procedural.InternationalCriminalAssistance.IncomingRequests",
+    "theorem": "CnLaw.Semantics.InternationalCriminalAssistance.IncomingRequests.refusal_scope"
+  },
+  {
+    "law_id": "cn_09_010",
+    "article": "16",
+    "module": "CnLaw.Semantics.Procedural.InternationalCriminalAssistance.IncomingRequests",
+    "theorem": "CnLaw.Semantics.InternationalCriminalAssistance.IncomingRequests.discretion_without_decision"
+  },
+  {
+    "law_id": "cn_09_010",
+    "article": "16",
+    "module": "CnLaw.Semantics.Procedural.InternationalCriminalAssistance.IncomingRequests",
+    "theorem": "CnLaw.Semantics.InternationalCriminalAssistance.IncomingRequests.conditional_sequence"
+  },
+  {
+    "law_id": "cn_09_010",
+    "article": "44",
+    "module": "CnLaw.Semantics.Procedural.InternationalCriminalAssistance.IncomingRequests",
+    "theorem": "CnLaw.Semantics.InternationalCriminalAssistance.IncomingRequests.renewal_boundary"
+  },
+  {
+    "law_id": "cn_09_010",
+    "article": "53",
+    "module": "CnLaw.Semantics.Procedural.InternationalCriminalAssistance.IncomingRequests",
+    "theorem": "CnLaw.Semantics.InternationalCriminalAssistance.IncomingRequests.return_and_costs"
+  },
+  {
+    "law_id": "cn_09_010",
+    "article": "54",
+    "module": "CnLaw.Semantics.Procedural.InternationalCriminalAssistance.IncomingRequests",
+    "theorem": "CnLaw.Semantics.InternationalCriminalAssistance.IncomingRequests.proposal_without_terms"
+  },
+  {
+    "law_id": "cn_09_010",
+    "article": "54",
+    "module": "CnLaw.Semantics.Procedural.InternationalCriminalAssistance.IncomingRequests",
+    "theorem": "CnLaw.Semantics.InternationalCriminalAssistance.IncomingRequests.sharing_procedure"
+  },
+  {
+    "law_id": "cn_09_010",
+    "article": "56",
+    "module": "CnLaw.Semantics.Procedural.InternationalCriminalAssistance.IncomingRequests",
+    "theorem": "CnLaw.Semantics.InternationalCriminalAssistance.IncomingRequests.transfer_iff"
+  },
+  {
+    "law_id": "cn_09_010",
+    "article": "56",
+    "module": "CnLaw.Semantics.Procedural.InternationalCriminalAssistance.IncomingRequests",
+    "theorem": "CnLaw.Semantics.InternationalCriminalAssistance.IncomingRequests.term_edges"
+  },
+  {
+    "law_id": "cn_09_010",
+    "article": "56",
+    "module": "CnLaw.Semantics.Procedural.InternationalCriminalAssistance.IncomingRequests",
+    "theorem": "CnLaw.Semantics.InternationalCriminalAssistance.IncomingRequests.term_unknown"
+  },
+  {
+    "law_id": "cn_09_010",
+    "article": "56",
+    "module": "CnLaw.Semantics.Procedural.InternationalCriminalAssistance.IncomingRequests",
+    "theorem": "CnLaw.Semantics.InternationalCriminalAssistance.IncomingRequests.commutation"
+  }
+]

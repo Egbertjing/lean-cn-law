@@ -12,6 +12,16 @@ import tempfile
 ROOT = Path(__file__).resolve().parents[2]
 TRANSITION_MANIFEST = Path(__file__).resolve().with_name("semantics_conformance_transition.json")
 NORMVERIFY_TRANSITION_MANIFEST = Path(__file__).resolve().with_name("normverify_transition.json")
+ANTI_BYPASS_TRANSITION_MANIFEST = Path(__file__).resolve().with_name("anti_bypass_transition.json")
+ANTI_BYPASS_GUARDED_INFRA = (
+    "CnLaw/Kernel/",
+    "CnLawNormVerify/",
+    "scripts/verification/",
+    "scripts/check_semantics_conformance.py",
+    "scripts/verify",
+    ".github/workflows/",
+    ".agents/skills/",
+)
 sys.path.insert(0, str(ROOT / "scripts"))
 
 
@@ -79,6 +89,51 @@ def structural_snapshot_inputs() -> tuple[list[str], str, str]:
     chunks = ["[" + ",\n".join(complete[i:i+64]) + "]" for i in range(0,len(complete),64)]
     rendered_complete = "(List.flatten [" + ",\n".join(chunks) + "])"
     return sorted(imports), "[" + ", ".join(values) + "]", rendered_complete
+
+
+def registered_law_catalog_inputs(root: Path = ROOT) -> str:
+    """Render registered `(law_id, title_zh)` pairs from corpus manifest and national index."""
+    pairs: list[tuple[str, str]] = []
+    seen: set[tuple[str, str]] = set()
+
+    def unique_fields(fields):
+        obj = dict(fields)
+        if len(obj) != len(fields):
+            raise ValueError("duplicate JSON field")
+        return obj
+
+    def add_source(filename: str, id_key: str, primary: str, *optional: str) -> None:
+        try:
+            data = json.loads((root / filename).read_text(encoding="utf-8"), object_pairs_hook=unique_fields)
+        except (OSError, ValueError) as exc:
+            raise ValueError(f"{filename}: cannot load registered law catalog: {exc}") from exc
+        if not isinstance(data, dict):
+            raise ValueError(f"{filename}: expected a JSON object")
+        for bucket in (primary, *optional):
+            entries = data.get(bucket, [])
+            if not isinstance(entries, list):
+                raise ValueError(f"{filename}: {bucket} must be a list")
+            if bucket == primary and not entries:
+                raise ValueError(f"{filename}: missing or empty {bucket}")
+            for index, entry in enumerate(entries):
+                location = f"{filename}: {bucket}[{index}]"
+                if not isinstance(entry, dict):
+                    raise ValueError(f"{location} must be an object")
+                for key in (id_key, "title_zh"):
+                    value = entry.get(key)
+                    if not isinstance(value, str) or not value.strip():
+                        raise ValueError(f"{location}.{key} must be a non-empty string")
+                row = (entry[id_key].strip(), entry["title_zh"].strip())
+                if row not in seen:
+                    seen.add(row)
+                    pairs.append(row)
+
+    add_source("corpus/manifest.json", "id", "corpora", "historical_editions")
+    add_source("reports/national_300_skeleton_index.json", "law_id", "statutes")
+    q = lambda x: json.dumps(x, ensure_ascii=False)
+    rendered = [f"({q(lid)}, {q(title)})" for lid, title in pairs]
+    chunks = ["[" + ",\n".join(rendered[i:i + 64]) + "]" for i in range(0, len(rendered), 64)]
+    return "(List.flatten [" + ",\n".join(chunks) + "])"
 
 
 def _is_positive_int(value) -> bool:
@@ -188,6 +243,36 @@ def new_gate_transition_for_base(base: str, pr_number: int | None) -> tuple[bool
         ["git", "diff", "--name-only", "--no-renames", "-z", base, "HEAD"], cwd=ROOT
     ).decode().split("\0"))
     return new_gate_transition(pr_number, paths)
+
+
+def anti_bypass_transition(
+    pr_number: int | None,
+    paths: set[str],
+    *,
+    today: date | None = None,
+    manifest_path: Path = ANTI_BYPASS_TRANSITION_MANIFEST,
+) -> tuple[bool, str | None]:
+    """Only frozen topical PR scopes receive #2348 anti-bypass transition relief."""
+    active, expires = is_grandfathered_pr(pr_number, today=today, manifest_path=manifest_path)
+    if not active:
+        return False, None
+    config = json.loads(manifest_path.read_text(encoding="utf-8"))
+    allowed = config.get("semantics_paths", {}).get(str(pr_number), [])
+    semantics = {p for p in paths if p.startswith("CnLaw/Semantics/") and p.endswith(".lean")}
+    if (not isinstance(allowed, list) or not all(isinstance(p, str) for p in allowed)
+            or not semantics or not semantics <= set(allowed)
+            or any(p.startswith(ANTI_BYPASS_GUARDED_INFRA) for p in paths)):
+        return False, None
+    return True, expires
+
+
+def anti_bypass_transition_for_base(base: str, pr_number: int | None) -> tuple[bool, str | None]:
+    if not is_grandfathered_pr(pr_number, manifest_path=ANTI_BYPASS_TRANSITION_MANIFEST)[0]:
+        return False, None
+    paths = set(subprocess.check_output(
+        ["git", "diff", "--name-only", "--no-renames", "-z", base, "HEAD"], cwd=ROOT
+    ).decode().split("\0"))
+    return anti_bypass_transition(pr_number, paths)
 
 
 def changed_modules(base):
@@ -334,6 +419,7 @@ def main(argv: list[str] | None = None):
                 fh.write(f"advisory={str(active).lower()}\n")
         return 0
     new_gate_advisory = False
+    anti_bypass_advisory = False
     advisory_transition = False
     expires_on = None
     pr_number = None
@@ -352,10 +438,14 @@ def main(argv: list[str] | None = None):
         advisory_transition, expires_on = is_grandfathered_pr(
             pr_number, manifest_path=args.transition_manifest
         )
-        # CLI-only PR overrides cannot activate the newer transition.
-        new_gate_advisory, new_expires = new_gate_transition_for_base(args.base, detect_pr_number())
+        # CLI-only PR overrides cannot activate the newer transitions.
+        detected_pr = detect_pr_number()
+        new_gate_advisory, new_expires = new_gate_transition_for_base(args.base, detected_pr)
         if new_gate_advisory:
             print(f"::warning::#2074 new architecture gates advisory until {new_expires}; other diagnostics remain strict.")
+        anti_bypass_advisory, anti_bypass_expires = anti_bypass_transition_for_base(args.base, detected_pr)
+        if anti_bypass_advisory:
+            print(f"::warning::#2348 anti-bypass architecture gates advisory until {anti_bypass_expires}; existing diagnostics remain strict.")
     if not modules:
         print("No added or modified Semantics modules.")
         return 0
@@ -367,6 +457,7 @@ def main(argv: list[str] | None = None):
     organization_owners = organization_owner_candidates()
     changed_owners = changed_edition_candidates(modules, owners, args.base)
     structural_imports, structures, complete_sources = structural_snapshot_inputs()
+    registered_catalog = registered_law_catalog_inputs()
     imports = sorted(set(modules) | owners | organization_owners | edition_reverse_dependents(changed_owners) | set(structural_imports))
     for batch in module_build_batches(imports):
         subprocess.run(["lake", "build", "CnLawNormVerify.Conformance", *batch],
@@ -377,7 +468,9 @@ def main(argv: list[str] | None = None):
                           + "import CnLawNormVerify.Conformance\n"
                           + "\n#eval auditSemantics [" + ", ".join(f'"{m}"' for m in modules) + "]"
                           + (' "." true true' if advisory_transition else ' "." true false' if args.inventory else ' "." false false')
-                          + ' ' + structures + ' ' + complete_sources + (" true" if new_gate_advisory else "") + "\n",
+                          + ' ' + structures + ' ' + complete_sources + (" true" if new_gate_advisory else "")
+                          + f" (registeredCatalog := {registered_catalog})"
+                          + (" (antiBypassAdvisory := true)" if anti_bypass_advisory else "") + "\n",
                           encoding="utf-8")
         if advisory_transition:
             proc = subprocess.run(

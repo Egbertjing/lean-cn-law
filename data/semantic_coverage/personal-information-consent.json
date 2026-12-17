@@ -1,0 +1,104 @@
+[
+  {
+    "law_id": "cn_05_064",
+    "article": "14",
+    "module": "CnLaw.Semantics.Economic.PersonalInformation.ConsentSafeguards",
+    "theorem": "CnLaw.Semantics.PersonalInformation.ConsentSafeguards.quality_iff"
+  },
+  {
+    "law_id": "cn_05_064",
+    "article": "15",
+    "module": "CnLaw.Semantics.Economic.PersonalInformation.ConsentSafeguards",
+    "theorem": "CnLaw.Semantics.PersonalInformation.ConsentSafeguards.channel_gap"
+  },
+  {
+    "law_id": "cn_05_064",
+    "article": "15",
+    "module": "CnLaw.Semantics.Economic.PersonalInformation.ConsentSafeguards",
+    "theorem": "CnLaw.Semantics.PersonalInformation.ConsentSafeguards.prior_effect_iff"
+  },
+  {
+    "law_id": "cn_05_064",
+    "article": "16",
+    "module": "CnLaw.Semantics.Economic.PersonalInformation.ConsentSafeguards",
+    "theorem": "CnLaw.Semantics.PersonalInformation.ConsentSafeguards.refusal_iff"
+  },
+  {
+    "law_id": "cn_05_064",
+    "article": "16",
+    "module": "CnLaw.Semantics.Economic.PersonalInformation.ConsentSafeguards",
+    "theorem": "CnLaw.Semantics.PersonalInformation.ConsentSafeguards.necessity_boundary"
+  },
+  {
+    "law_id": "cn_05_064",
+    "article": "28",
+    "module": "CnLaw.Semantics.Economic.PersonalInformation.ConsentSafeguards",
+    "theorem": "CnLaw.Semantics.PersonalInformation.ConsentSafeguards.child_iff"
+  },
+  {
+    "law_id": "cn_05_064",
+    "article": "28",
+    "module": "CnLaw.Semantics.Economic.PersonalInformation.ConsentSafeguards",
+    "theorem": "CnLaw.Semantics.PersonalInformation.ConsentSafeguards.age_boundary"
+  },
+  {
+    "law_id": "cn_05_064",
+    "article": "28",
+    "module": "CnLaw.Semantics.Economic.PersonalInformation.ConsentSafeguards",
+    "theorem": "CnLaw.Semantics.PersonalInformation.ConsentSafeguards.protection_iff"
+  },
+  {
+    "law_id": "cn_05_064",
+    "article": "29",
+    "module": "CnLaw.Semantics.Economic.PersonalInformation.ConsentSafeguards",
+    "theorem": "CnLaw.Semantics.PersonalInformation.ConsentSafeguards.separate_gap_iff"
+  },
+  {
+    "law_id": "cn_05_064",
+    "article": "29",
+    "module": "CnLaw.Semantics.Economic.PersonalInformation.ConsentSafeguards",
+    "theorem": "CnLaw.Semantics.PersonalInformation.ConsentSafeguards.writing_gap_iff"
+  },
+  {
+    "law_id": "cn_05_064",
+    "article": "30",
+    "module": "CnLaw.Semantics.Economic.PersonalInformation.ConsentSafeguards",
+    "theorem": "CnLaw.Semantics.PersonalInformation.ConsentSafeguards.notice_gap_iff"
+  },
+  {
+    "law_id": "cn_05_064",
+    "article": "30",
+    "module": "CnLaw.Semantics.Economic.PersonalInformation.ConsentSafeguards",
+    "theorem": "CnLaw.Semantics.PersonalInformation.ConsentSafeguards.exempt_notice"
+  },
+  {
+    "law_id": "cn_05_064",
+    "article": "31",
+    "module": "CnLaw.Semantics.Economic.PersonalInformation.ConsentSafeguards",
+    "theorem": "CnLaw.Semantics.PersonalInformation.ConsentSafeguards.guardian_gap_iff"
+  },
+  {
+    "law_id": "cn_05_064",
+    "article": "31",
+    "module": "CnLaw.Semantics.Economic.PersonalInformation.ConsentSafeguards",
+    "theorem": "CnLaw.Semantics.PersonalInformation.ConsentSafeguards.rules_gap_iff"
+  },
+  {
+    "law_id": "cn_05_064",
+    "article": "31",
+    "module": "CnLaw.Semantics.Economic.PersonalInformation.ConsentSafeguards",
+    "theorem": "CnLaw.Semantics.PersonalInformation.ConsentSafeguards.independent_still_needs_rules"
+  },
+  {
+    "law_id": "cn_05_064",
+    "article": "31",
+    "module": "CnLaw.Semantics.Economic.PersonalInformation.ConsentSafeguards",
+    "theorem": "CnLaw.Semantics.PersonalInformation.ConsentSafeguards.unknown_age"
+  },
+  {
+    "law_id": "cn_05_064",
+    "article": "31",
+    "module": "CnLaw.Semantics.Economic.PersonalInformation.ConsentSafeguards",
+    "theorem": "CnLaw.Semantics.PersonalInformation.ConsentSafeguards.child_consent_limits"
+  }
+]

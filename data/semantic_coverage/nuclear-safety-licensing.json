@@ -1,0 +1,80 @@
+[
+  {
+    "law_id": "cn_04_066",
+    "article": "22",
+    "module": "CnLaw.Semantics.Administrative.NuclearSafety.Licensing",
+    "theorem": "CnLaw.Semantics.NuclearSafety.Licensing.change_unfiled_iff"
+  },
+  {
+    "law_id": "cn_04_066",
+    "article": "22",
+    "module": "CnLaw.Semantics.Administrative.NuclearSafety.Licensing",
+    "theorem": "CnLaw.Semantics.NuclearSafety.Licensing.change_scope"
+  },
+  {
+    "law_id": "cn_04_066",
+    "article": "23",
+    "module": "CnLaw.Semantics.Administrative.NuclearSafety.Licensing",
+    "theorem": "CnLaw.Semantics.NuclearSafety.Licensing.siting_sequence"
+  },
+  {
+    "law_id": "cn_04_066",
+    "article": "23",
+    "module": "CnLaw.Semantics.Administrative.NuclearSafety.Licensing",
+    "theorem": "CnLaw.Semantics.NuclearSafety.Licensing.filing_without_opinion"
+  },
+  {
+    "law_id": "cn_04_066",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.NuclearSafety.Licensing",
+    "theorem": "CnLaw.Semantics.NuclearSafety.Licensing.construction_iff"
+  },
+  {
+    "law_id": "cn_04_066",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.NuclearSafety.Licensing",
+    "theorem": "CnLaw.Semantics.NuclearSafety.Licensing.retirement_iff"
+  },
+  {
+    "law_id": "cn_04_066",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.NuclearSafety.Licensing",
+    "theorem": "CnLaw.Semantics.NuclearSafety.Licensing.reports_separate"
+  },
+  {
+    "law_id": "cn_04_066",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.NuclearSafety.Licensing",
+    "theorem": "CnLaw.Semantics.NuclearSafety.Licensing.other_documents"
+  },
+  {
+    "law_id": "cn_04_066",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.NuclearSafety.Licensing",
+    "theorem": "CnLaw.Semantics.NuclearSafety.Licensing.filing_scope"
+  },
+  {
+    "law_id": "cn_04_066",
+    "article": "29",
+    "module": "CnLaw.Semantics.Administrative.NuclearSafety.Licensing",
+    "theorem": "CnLaw.Semantics.NuclearSafety.Licensing.shutdown_iff"
+  },
+  {
+    "law_id": "cn_04_066",
+    "article": "29",
+    "module": "CnLaw.Semantics.Administrative.NuclearSafety.Licensing",
+    "theorem": "CnLaw.Semantics.NuclearSafety.Licensing.preservation_without_application"
+  },
+  {
+    "law_id": "cn_04_066",
+    "article": "33",
+    "module": "CnLaw.Semantics.Administrative.NuclearSafety.Licensing",
+    "theorem": "CnLaw.Semantics.NuclearSafety.Licensing.independent_appraisal"
+  },
+  {
+    "law_id": "cn_04_066",
+    "article": "33",
+    "module": "CnLaw.Semantics.Administrative.NuclearSafety.Licensing",
+    "theorem": "CnLaw.Semantics.NuclearSafety.Licensing.responsibility_survives"
+  }
+]

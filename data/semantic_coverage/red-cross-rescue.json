@@ -1,0 +1,116 @@
+[
+  {
+    "law_id": "cn_06_009",
+    "article": "8",
+    "module": "CnLaw.Semantics.Social.RedCrossSociety.Rescue",
+    "theorem": "CnLaw.Semantics.Social.RedCrossSociety.Rescue.governance_iff"
+  },
+  {
+    "law_id": "cn_06_009",
+    "article": "8",
+    "module": "CnLaw.Semantics.Social.RedCrossSociety.Rescue",
+    "theorem": "CnLaw.Semantics.Social.RedCrossSociety.Rescue.supervisors_report"
+  },
+  {
+    "law_id": "cn_06_009",
+    "article": "11",
+    "module": "CnLaw.Semantics.Social.RedCrossSociety.Rescue",
+    "theorem": "CnLaw.Semantics.Social.RedCrossSociety.Rescue.aid_iff"
+  },
+  {
+    "law_id": "cn_06_009",
+    "article": "12",
+    "module": "CnLaw.Semantics.Social.RedCrossSociety.Rescue",
+    "theorem": "CnLaw.Semantics.Social.RedCrossSociety.Rescue.priority_iff"
+  },
+  {
+    "law_id": "cn_06_009",
+    "article": "12",
+    "module": "CnLaw.Semantics.Social.RedCrossSociety.Rescue",
+    "theorem": "CnLaw.Semantics.Social.RedCrossSociety.Rescue.other_emergency"
+  },
+  {
+    "law_id": "cn_06_009",
+    "article": "13",
+    "module": "CnLaw.Semantics.Social.RedCrossSociety.Rescue",
+    "theorem": "CnLaw.Semantics.Social.RedCrossSociety.Rescue.obstruction_iff"
+  },
+  {
+    "law_id": "cn_06_009",
+    "article": "13",
+    "module": "CnLaw.Semantics.Social.RedCrossSociety.Rescue",
+    "theorem": "CnLaw.Semantics.Social.RedCrossSociety.Rescue.unmarked_rescuer"
+  },
+  {
+    "law_id": "cn_06_009",
+    "article": "14",
+    "module": "CnLaw.Semantics.Social.RedCrossSociety.Rescue",
+    "theorem": "CnLaw.Semantics.Social.RedCrossSociety.Rescue.protective_iff"
+  },
+  {
+    "law_id": "cn_06_009",
+    "article": "14",
+    "module": "CnLaw.Semantics.Social.RedCrossSociety.Rescue",
+    "theorem": "CnLaw.Semantics.Social.RedCrossSociety.Rescue.indicative_iff"
+  },
+  {
+    "law_id": "cn_06_009",
+    "article": "14",
+    "module": "CnLaw.Semantics.Social.RedCrossSociety.Rescue",
+    "theorem": "CnLaw.Semantics.Social.RedCrossSociety.Rescue.related_equipment"
+  },
+  {
+    "law_id": "cn_06_009",
+    "article": "15",
+    "module": "CnLaw.Semantics.Social.RedCrossSociety.Rescue",
+    "theorem": "CnLaw.Semantics.Social.RedCrossSociety.Rescue.military_breach_iff"
+  },
+  {
+    "law_id": "cn_06_009",
+    "article": "15",
+    "module": "CnLaw.Semantics.Social.RedCrossSociety.Rescue",
+    "theorem": "CnLaw.Semantics.Social.RedCrossSociety.Rescue.military_scope"
+  },
+  {
+    "law_id": "cn_06_009",
+    "article": "16",
+    "module": "CnLaw.Semantics.Social.RedCrossSociety.Rescue",
+    "theorem": "CnLaw.Semantics.Social.RedCrossSociety.Rescue.prohibited_iff"
+  },
+  {
+    "law_id": "cn_06_009",
+    "article": "16",
+    "module": "CnLaw.Semantics.Social.RedCrossSociety.Rescue",
+    "theorem": "CnLaw.Semantics.Social.RedCrossSociety.Rescue.no_profit_needed"
+  },
+  {
+    "law_id": "cn_06_009",
+    "article": "27",
+    "module": "CnLaw.Semantics.Social.RedCrossSociety.Rescue",
+    "theorem": "CnLaw.Semantics.Social.RedCrossSociety.Rescue.outside_actor"
+  },
+  {
+    "law_id": "cn_06_009",
+    "article": "27",
+    "module": "CnLaw.Semantics.Social.RedCrossSociety.Rescue",
+    "theorem": "CnLaw.Semantics.Social.RedCrossSociety.Rescue.civil_iff"
+  },
+  {
+    "law_id": "cn_06_009",
+    "article": "27",
+    "module": "CnLaw.Semantics.Social.RedCrossSociety.Rescue",
+    "theorem": "CnLaw.Semantics.Social.RedCrossSociety.Rescue.separate_grounds"
+  },
+  {
+    "law_id": "cn_06_009",
+    "article": "27",
+    "module": "CnLaw.Semantics.Social.RedCrossSociety.Rescue",
+    "theorem": "CnLaw.Semantics.Social.RedCrossSociety.Rescue.referral_iff"
+  },
+  {
+    "law_id": "cn_06_009",
+    "article": "27",
+    "module": "CnLaw.Semantics.Social.RedCrossSociety.Rescue",
+    "theorem": "CnLaw.Semantics.Social.RedCrossSociety.Rescue.obstruction_alone"
+  }
+]

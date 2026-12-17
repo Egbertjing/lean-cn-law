@@ -1,0 +1,20 @@
+## Occupational disease diagnosis, investigations and two levels of appraisal
+
+The [Law of the PRC on Prevention and Control of Occupational Diseases](https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/202509/t20250902_4189399.html) (`cn_06_015`) is cited as amended and effective on 2018-12-29. Part IV of the [decision amending fifteen laws](https://www.sh.msa.gov.cn/hsfg/content.jspx?cid=5FF7C5BF513041BEE0630B4F0AC65B5F), effective on publication on 2026-11-06, left these provisions unchanged. The quoted excerpts match the pinned mirror `lexifina/china-law@8cfb75cf/法律/职业病防治法`.
+
+Module and namespace: `CnLaw.Semantics.Social.OccupationalDisease.Diagnosis`. Each assessment concerns one worker in the same proceeding. Unverified facts remain unresolved unless other facts determine the outcome.
+
+| Provision | What changes the result | Proof |
+| --- | --- | --- |
+| 44 | The provider may be located where the employer is based or where the worker has household registration or habitual residence. Its legal eligibility to diagnose occupational diseases requires separate verification. | `venue_iff` |
+| 46.2 | A verified absence of evidence negating the necessary link between occupational hazards and clinical manifestations requires a positive diagnosis. Unknown evidence cannot establish a failure to comply. Contrary evidence alone does not compel a negative diagnosis. | `diagnosis_outstanding`, `unknown_evidence` |
+| 46.3 | The practising physician under review must have participated, hold the diagnostic qualification and sign the certificate. The responsible institution must review and seal it. | `certificate_iff` |
+| 47.2 | When workplace hazard information is needed, the diagnostic or appraisal institution may investigate directly. If it requests an investigation, the health authority must organize one within 10 days. | `organization_iff`, `distinct_limits` |
+| 48.2 | Referral is mandatory if the worker disputes the supplied material or dissolution or bankruptcy leaves no employer to supply it. The health authority must decide within 30 days of receipt. Missing material due to dissolution cannot settle the evidence question under Article 46. | `referral_iff`, `disputed_before_receipt`, `referral_not_diagnosis`, `missing_days` |
+| 52.1–2 | The direct application goes to the locality of the diagnosing institution. Organizing appraisal requires an actual application in addition to an objection and a local health authority at or above the level of a city divided into districts. | `organize_review_iff`, `objection_alone` |
+| 52.3 | Reappraisal requires dissatisfaction with the finding of the committee of a city divided into districts. The application goes to the health authority of a province, autonomous region or centrally administered municipality. A challenge to a nonexistent finding remains unresolved. | `no_leap`, `municipal_required` |
+| 55.2 | During either diagnosis or medical observation of a suspected case, the employer may neither rescind nor terminate the worker’s employment contract. | `bar_iff`, `prohibited_acts` |
+
+“Within” includes the last day. Supply legally counted days from request to organization and from receipt to determination separately. Days 9 and 10 qualify, day 11 is late. Days 29 and 30 qualify, day 31 is late. An unknown count leaves timeliness open without displacing an established duty. Starting dates, extensions and calendars require separate verification.
+
+Articles 34 and 35 of the [Measures for Occupational Disease Diagnosis and Appraisal](https://www.nhc.gov.cn/bgt/201801fgp/202106/1b2fcff4e8444b8b99e1bc108e90d443/files/1733795711156_76263.pdf) (2021-01-04) specify initial municipal and final provincial appraisal. The model checks the statutory grounds, location and organizing level only. It does not compute regulatory filing periods or determine acceptance. Comprehensive analysis under Article 46 paragraph 1 remains a professional assessment. The `CareAndAccess.Work` topic covers pre-departure examinations under Article 35 paragraph 2. Falling outside the protection period here gives no permission to end the contract.

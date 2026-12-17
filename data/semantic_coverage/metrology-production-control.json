@@ -1,0 +1,110 @@
+[
+  {
+    "law_id": "cn_05_005",
+    "article": "8",
+    "module": "CnLaw.Semantics.Economic.Metrology.ProductionControl",
+    "theorem": "CnLaw.Semantics.Economic.Metrology.ProductionControl.highest_use_iff"
+  },
+  {
+    "law_id": "cn_05_005",
+    "article": "8",
+    "module": "CnLaw.Semantics.Economic.Metrology.ProductionControl",
+    "theorem": "CnLaw.Semantics.Economic.Metrology.ProductionControl.establishment_and_pilot"
+  },
+  {
+    "law_id": "cn_05_005",
+    "article": "12",
+    "module": "CnLaw.Semantics.Economic.Metrology.ProductionControl",
+    "theorem": "CnLaw.Semantics.Economic.Metrology.ProductionControl.capacity_iff"
+  },
+  {
+    "law_id": "cn_05_005",
+    "article": "12",
+    "module": "CnLaw.Semantics.Economic.Metrology.ProductionControl",
+    "theorem": "CnLaw.Semantics.Economic.Metrology.ProductionControl.repair_needs_equipment"
+  },
+  {
+    "law_id": "cn_05_005",
+    "article": "13",
+    "module": "CnLaw.Semantics.Economic.Metrology.ProductionControl",
+    "theorem": "CnLaw.Semantics.Economic.Metrology.ProductionControl.prior_assessment_iff"
+  },
+  {
+    "law_id": "cn_05_005",
+    "article": "13",
+    "module": "CnLaw.Semantics.Economic.Metrology.ProductionControl",
+    "theorem": "CnLaw.Semantics.Economic.Metrology.ProductionControl.first_and_level"
+  },
+  {
+    "law_id": "cn_05_005",
+    "article": "14",
+    "module": "CnLaw.Semantics.Economic.Metrology.ProductionControl",
+    "theorem": "CnLaw.Semantics.Economic.Metrology.ProductionControl.prohibited_iff"
+  },
+  {
+    "law_id": "cn_05_005",
+    "article": "14",
+    "module": "CnLaw.Semantics.Economic.Metrology.ProductionControl",
+    "theorem": "CnLaw.Semantics.Economic.Metrology.ProductionControl.import_rule_unresolved"
+  },
+  {
+    "law_id": "cn_05_005",
+    "article": "15",
+    "module": "CnLaw.Semantics.Economic.Metrology.ProductionControl",
+    "theorem": "CnLaw.Semantics.Economic.Metrology.ProductionControl.verification_iff"
+  },
+  {
+    "law_id": "cn_05_005",
+    "article": "15",
+    "module": "CnLaw.Semantics.Economic.Metrology.ProductionControl",
+    "theorem": "CnLaw.Semantics.Economic.Metrology.ProductionControl.certificate_independent"
+  },
+  {
+    "law_id": "cn_05_005",
+    "article": "15",
+    "module": "CnLaw.Semantics.Economic.Metrology.ProductionControl",
+    "theorem": "CnLaw.Semantics.Economic.Metrology.ProductionControl.conflicting_quality"
+  },
+  {
+    "law_id": "cn_05_005",
+    "article": "17",
+    "module": "CnLaw.Semantics.Economic.Metrology.ProductionControl",
+    "theorem": "CnLaw.Semantics.Economic.Metrology.ProductionControl.simple_work_iff"
+  },
+  {
+    "law_id": "cn_05_005",
+    "article": "17",
+    "module": "CnLaw.Semantics.Economic.Metrology.ProductionControl",
+    "theorem": "CnLaw.Semantics.Economic.Metrology.ProductionControl.outside_unit"
+  },
+  {
+    "law_id": "cn_05_005",
+    "article": "23",
+    "module": "CnLaw.Semantics.Economic.Metrology.ProductionControl",
+    "theorem": "CnLaw.Semantics.Economic.Metrology.ProductionControl.stop_iff"
+  },
+  {
+    "law_id": "cn_05_005",
+    "article": "24",
+    "module": "CnLaw.Semantics.Economic.Metrology.ProductionControl",
+    "theorem": "CnLaw.Semantics.Economic.Metrology.ProductionControl.defective_iff"
+  },
+  {
+    "law_id": "cn_05_005",
+    "article": "23",
+    "module": "CnLaw.Semantics.Economic.Metrology.ProductionControl",
+    "theorem": "CnLaw.Semantics.Economic.Metrology.ProductionControl.sale_routes"
+  },
+  {
+    "law_id": "cn_05_005",
+    "article": "24",
+    "module": "CnLaw.Semantics.Economic.Metrology.ProductionControl",
+    "theorem": "CnLaw.Semantics.Economic.Metrology.ProductionControl.repair_routes"
+  },
+  {
+    "law_id": "cn_05_005",
+    "article": "15",
+    "module": "CnLaw.Semantics.Economic.Metrology.ProductionControl",
+    "theorem": "CnLaw.Semantics.Economic.Metrology.ProductionControl.missing_certificate_alone"
+  }
+]

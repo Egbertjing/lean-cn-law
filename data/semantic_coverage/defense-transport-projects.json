@@ -1,0 +1,80 @@
+[
+  {
+    "law_id": "cn_04_061",
+    "article": "16",
+    "module": "CnLaw.Semantics.Administrative.DefenseTransport.ProjectProcedures",
+    "theorem": "CnLaw.Semantics.Administrative.DefenseTransport.ProjectProcedures.plan_order_boundary"
+  },
+  {
+    "law_id": "cn_04_061",
+    "article": "16",
+    "module": "CnLaw.Semantics.Administrative.DefenseTransport.ProjectProcedures",
+    "theorem": "CnLaw.Semantics.Administrative.DefenseTransport.ProjectProcedures.plan_order_unknown"
+  },
+  {
+    "law_id": "cn_04_061",
+    "article": "16",
+    "module": "CnLaw.Semantics.Administrative.DefenseTransport.ProjectProcedures",
+    "theorem": "CnLaw.Semantics.Administrative.DefenseTransport.ProjectProcedures.plan_submission_iff"
+  },
+  {
+    "law_id": "cn_04_061",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.DefenseTransport.ProjectProcedures",
+    "theorem": "CnLaw.Semantics.Administrative.DefenseTransport.ProjectProcedures.facility_proposal_iff"
+  },
+  {
+    "law_id": "cn_04_061",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.DefenseTransport.ProjectProcedures",
+    "theorem": "CnLaw.Semantics.Administrative.DefenseTransport.ProjectProcedures.proposal_order_boundary"
+  },
+  {
+    "law_id": "cn_04_061",
+    "article": "27",
+    "module": "CnLaw.Semantics.Administrative.DefenseTransport.ProjectProcedures",
+    "theorem": "CnLaw.Semantics.Administrative.DefenseTransport.ProjectProcedures.facility_terms_iff"
+  },
+  {
+    "law_id": "cn_04_061",
+    "article": "27",
+    "module": "CnLaw.Semantics.Administrative.DefenseTransport.ProjectProcedures",
+    "theorem": "CnLaw.Semantics.Administrative.DefenseTransport.ProjectProcedures.unconfirmed_lead"
+  },
+  {
+    "law_id": "cn_04_061",
+    "article": "29",
+    "module": "CnLaw.Semantics.Administrative.DefenseTransport.ProjectProcedures",
+    "theorem": "CnLaw.Semantics.Administrative.DefenseTransport.ProjectProcedures.public_scope_iff"
+  },
+  {
+    "law_id": "cn_04_061",
+    "article": "29",
+    "module": "CnLaw.Semantics.Administrative.DefenseTransport.ProjectProcedures",
+    "theorem": "CnLaw.Semantics.Administrative.DefenseTransport.ProjectProcedures.publication_separate"
+  },
+  {
+    "law_id": "cn_04_061",
+    "article": "31",
+    "module": "CnLaw.Semantics.Administrative.DefenseTransport.ProjectProcedures",
+    "theorem": "CnLaw.Semantics.Administrative.DefenseTransport.ProjectProcedures.carrier_proposal_and_publication"
+  },
+  {
+    "law_id": "cn_04_061",
+    "article": "31",
+    "module": "CnLaw.Semantics.Administrative.DefenseTransport.ProjectProcedures",
+    "theorem": "CnLaw.Semantics.Administrative.DefenseTransport.ProjectProcedures.proposals_missing_order"
+  },
+  {
+    "law_id": "cn_04_061",
+    "article": "32",
+    "module": "CnLaw.Semantics.Administrative.DefenseTransport.ProjectProcedures",
+    "theorem": "CnLaw.Semantics.Administrative.DefenseTransport.ProjectProcedures.carrier_terms_iff"
+  },
+  {
+    "law_id": "cn_04_061",
+    "article": "32",
+    "module": "CnLaw.Semantics.Administrative.DefenseTransport.ProjectProcedures",
+    "theorem": "CnLaw.Semantics.Administrative.DefenseTransport.ProjectProcedures.distinct_requirements"
+  }
+]

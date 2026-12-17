@@ -1,0 +1,104 @@
+[
+  {
+    "law_id": "cn_07_010",
+    "article": "18",
+    "module": "CnLaw.Semantics.Ecology.CoalLaw.ProductionTrade",
+    "theorem": "CnLaw.Semantics.CoalLaw.ProductionTrade.taking_iff"
+  },
+  {
+    "law_id": "cn_07_010",
+    "article": "18",
+    "module": "CnLaw.Semantics.Ecology.CoalLaw.ProductionTrade",
+    "theorem": "CnLaw.Semantics.CoalLaw.ProductionTrade.taking_uncertain"
+  },
+  {
+    "law_id": "cn_07_010",
+    "article": "20",
+    "module": "CnLaw.Semantics.Ecology.CoalLaw.ProductionTrade",
+    "theorem": "CnLaw.Semantics.CoalLaw.ProductionTrade.later_permit"
+  },
+  {
+    "law_id": "cn_07_010",
+    "article": "21",
+    "module": "CnLaw.Semantics.Ecology.CoalLaw.ProductionTrade",
+    "theorem": "CnLaw.Semantics.CoalLaw.ProductionTrade.scarce_scope_diverges"
+  },
+  {
+    "law_id": "cn_07_010",
+    "article": "21",
+    "module": "CnLaw.Semantics.Ecology.CoalLaw.ProductionTrade",
+    "theorem": "CnLaw.Semantics.CoalLaw.ProductionTrade.important_convergence"
+  },
+  {
+    "law_id": "cn_07_010",
+    "article": "32",
+    "module": "CnLaw.Semantics.Ecology.CoalLaw.ProductionTrade",
+    "theorem": "CnLaw.Semantics.CoalLaw.ProductionTrade.manager_duties"
+  },
+  {
+    "law_id": "cn_07_010",
+    "article": "32",
+    "module": "CnLaw.Semantics.Ecology.CoalLaw.ProductionTrade",
+    "theorem": "CnLaw.Semantics.CoalLaw.ProductionTrade.conflicting_role"
+  },
+  {
+    "law_id": "cn_07_010",
+    "article": "33",
+    "module": "CnLaw.Semantics.Ecology.CoalLaw.ProductionTrade",
+    "theorem": "CnLaw.Semantics.CoalLaw.ProductionTrade.permit_no_substitute"
+  },
+  {
+    "law_id": "cn_07_010",
+    "article": "33",
+    "module": "CnLaw.Semantics.Ecology.CoalLaw.ProductionTrade",
+    "theorem": "CnLaw.Semantics.CoalLaw.ProductionTrade.training_pending"
+  },
+  {
+    "law_id": "cn_07_010",
+    "article": "43",
+    "module": "CnLaw.Semantics.Ecology.CoalLaw.ProductionTrade",
+    "theorem": "CnLaw.Semantics.CoalLaw.ProductionTrade.trader_quality"
+  },
+  {
+    "law_id": "cn_07_010",
+    "article": "43",
+    "module": "CnLaw.Semantics.Ecology.CoalLaw.ProductionTrade",
+    "theorem": "CnLaw.Semantics.CoalLaw.ProductionTrade.abuse_clear_iff"
+  },
+  {
+    "law_id": "cn_07_010",
+    "article": "44",
+    "module": "CnLaw.Semantics.Ecology.CoalLaw.ProductionTrade",
+    "theorem": "CnLaw.Semantics.CoalLaw.ProductionTrade.contract_alone"
+  },
+  {
+    "law_id": "cn_07_010",
+    "article": "44",
+    "module": "CnLaw.Semantics.Ecology.CoalLaw.ProductionTrade",
+    "theorem": "CnLaw.Semantics.CoalLaw.ProductionTrade.supplier_unconfirmed"
+  },
+  {
+    "law_id": "cn_07_010",
+    "article": "52",
+    "module": "CnLaw.Semantics.Ecology.CoalLaw.ProductionTrade",
+    "theorem": "CnLaw.Semantics.CoalLaw.ProductionTrade.agreement_independent"
+  },
+  {
+    "law_id": "cn_07_010",
+    "article": "52",
+    "module": "CnLaw.Semantics.Ecology.CoalLaw.ProductionTrade",
+    "theorem": "CnLaw.Semantics.CoalLaw.ProductionTrade.agreement_no_approval"
+  },
+  {
+    "law_id": "cn_07_010",
+    "article": "52",
+    "module": "CnLaw.Semantics.Ecology.CoalLaw.ProductionTrade",
+    "theorem": "CnLaw.Semantics.CoalLaw.ProductionTrade.consent_pending"
+  },
+  {
+    "law_id": "cn_07_010",
+    "article": "52",
+    "module": "CnLaw.Semantics.Ecology.CoalLaw.ProductionTrade",
+    "theorem": "CnLaw.Semantics.CoalLaw.ProductionTrade.risk_pending"
+  }
+]

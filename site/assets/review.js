@@ -130,6 +130,7 @@
   const byHash = () => ids.get(location.hash.slice(1));
   const heading = (title, action, url) => '<div class="rv-head"><h1>'+title+
     '</h1><a class="action-primary" href="'+url+'">'+action+' →</a></div>';
+  const follow = data.followUp;
   // Only completion receipts are automatic. Personal text uses explicit files;
   // the old plaintext draft store is read/deleted only by a user action.
   const storageKey = "cnlaw.review.done";
@@ -171,8 +172,9 @@
     return new Set(records.filter(r=>tracksProof(r)?saved.has(completionKey(r)):legacy.has(r.key))
       .map(completionKey).filter(x=>x!==null));
   }
-  let done = completed();
+  let done = follow ? new Set() : completed();
   function remember(row, value){
+    if(follow)return;
     for(const key of completed()) done.add(key);
     const key=completionKey(row);
     if(key===null)return;
@@ -196,7 +198,7 @@
   let seen = new Set();
   try {
     seen = new Set(JSON.parse(localStorage.getItem(seenKey) || "[]"));
-    if(!data.practice) localStorage.setItem(seenKey,JSON.stringify(records.filter(pending).map(r=>r.key)));
+    if(!data.practice && !follow) localStorage.setItem(seenKey,JSON.stringify(records.filter(pending).map(r=>r.key)));
   } catch { /* The queue also works offline without storage. */ }
   const fresh = r => seen.size>0 && !seen.has(r.key) && pending(r);
   const priority = r => (r.status==="reopened"?16:0)+(fresh(r)?8:0)+(r.high?4:0)+
@@ -253,7 +255,7 @@
     const pairTotal = data.groups[1].length;
     const adminTotal = data.groups[3].filter(r => r.dep === "行政法规").length;
     const ledgerTotal = data.groups[0].length + data.groups[2].length + data.groups[3].filter(r => r.dep !== "行政法规").length;
-    const scopeNote = en
+    const scopeNote = follow ? "" : en
       ? '<p class="rv-scope-note"><strong>Counting note:</strong> These numbers track review tasks grouped by question type, not statutory defect counts. “Do these two provisions conflict?” lists <strong>'+fmt(pairTotal)+' supplementary provision pairs, including pairs within one article</strong>, and “Are names and citations accurate?” also includes '+fmt(adminTotal)+' administrative-regulation static checks. For the authoritative '+fmt(ledgerTotal)+'-item deduplicated defect ledger, visit the <a href="'+esc(data.reviewCenter)+'">Defect Review Center →</a></p>'
       : '<p class="rv-scope-note"><strong>口径说明：</strong>上方数字代表按问题归类的待核对任务数，不等同于已认定或疑似法律漏洞总数。「两条规定冲突吗？」中的 <strong>'+fmt(pairTotal)+' 组条文配对</strong>属于补充的规范配对核对任务（含同条不同款），「名称和引用对吗？」另含 '+fmt(adminTotal)+' 项行政法规静态检查；完整的 '+fmt(ledgerTotal)+' 项跨来源合并去重总清单，请见 <a href="'+esc(data.reviewCenter)+'">《疑似漏洞复核中心》→</a></p>';
     root.innerHTML=heading(t("按问题复核法条","Review Provisions by Question"),t("抽三题试试","Try 3 questions"),"pilot.html")+
@@ -350,7 +352,7 @@
       ];
     }
     const first=byHash();
-    const pool=first ? data.groups[groupOf(first)].filter(pending) : data.pilot.map(id=>ids.get(id)).filter(pending);
+    const pool=first && !follow ? data.groups[groupOf(first)].filter(pending) : data.pilot.map(id=>ids.get(id)).filter(pending);
     // Older notes are for display only. All actions and exports read current drafts.
     let drafts=new Map();
     const previous=new Map();
@@ -359,9 +361,11 @@
     // The preparation file can grow when the reviewer adds an answer and exports
     // citations. Each UTF-16 unit needs at most six bytes as a JSON escape.
     const noteLimit=10000;
-    const maxImportBytes=5000000+records.length*(2*noteLimit*6+10000);
+    const maxImportBytes=5000000+records.length*(3*noteLimit*6+10000);
     let batch=[], i=0, dirty=false, imported=false;
-    root.innerHTML=heading(t("三题一轮 · 法条复核试点","Three-Question Review Pilot"),t("返回问题列表","All questions"),"review.html")+
+    const headingText=follow ? t("按变更重新核对","Review changed questions") :
+      t("三题一轮 · 法条复核试点","Three-Question Review Pilot");
+    root.innerHTML=heading(headingText,t("返回问题列表","All questions"),"review.html")+
       '<p class="rv-lead">'+t("只说一句也可以。是否转交、公开及署名由您决定，无需 GitHub。笔记不会自动保存或读回，请主动导出文件；导入的历史意见只供回查，不计完成。",
         "One sentence is enough. You choose whom to send it to, whether to publish and how to be credited. No GitHub account needed. Notes are not saved or loaded automatically: export a file yourself. Imported historical opinions are read-only and do not count as complete.")+'</p>'+
       modeNotice+
@@ -388,7 +392,17 @@
         "An earlier version may have saved plaintext drafts on this device. Read them only when you choose, or clear them without changing completion receipts.")+'</p>'+
       '<button id="readStoredDrafts">'+t("读取旧版草稿（只读）","Read old drafts (read-only)")+'</button> '+
       '<button id="clearStoredDrafts">'+t("清除旧版本机草稿","Clear old drafts from this device")+'</button></details>');
-    const valid=x=>!!(x?.choice && x.reason.trim());
+    if(follow){
+      $("why").insertAdjacentHTML("afterend",'<label>'+t("公开依据（每行一条，无依据请选择材料不足）",
+        "Public references (one per line; without sources choose More evidence needed)")+
+        '<textarea id="refs" maxlength="10000" rows="2"></textarea></label>');
+      $("save").insertAdjacentHTML("afterend",'<button id="results">'+
+        t("导出整批待核结果","Export batch for verification")+'</button>');
+      $("refs").oninput=edit;
+      $("results").onclick=exportResults;
+    }
+    const valid=x=>!!(x?.choice && x.reason.trim() &&
+      (!follow || x.choice==="unknown" || x.references?.trim()));
     function validRecord(x,r,edition){
       return x && typeof x.id==="string" && !!x.id && x.id.length<=256 && typeof x.key==="string" && hex(x.key,24) &&
         (x.choice==="" || (r?choices(r):[...choices({}),...pairChoices]).some(c=>c[0]===x.choice)) &&
@@ -399,7 +413,9 @@
         (x.proofSource===undefined || validSource(x.proofSource)) &&
         (x.proofFiles===undefined || Array.isArray(x.proofFiles) && x.proofFiles.every(validProofFile)) &&
         (x.sourceClaims===undefined || Array.isArray(x.sourceClaims) && x.sourceClaims.every(validClaim)) &&
-        (!x.finished || valid(x));
+        (x.scope===undefined || hex(x.scope,64)) &&
+        (x.references===undefined || typeof x.references==="string" && x.references.length<=noteLimit) &&
+        (!x.finished || !!(x.choice && x.reason.trim()));
     }
     function unverified(r){return tracksProof(r) && basis(r).state!=="known";}
     function unverifiedNotice(){
@@ -428,6 +444,7 @@
     function keepIn(collection,x){
       const notes=collection.get(x.id) || [];
       if(notes.some(y=>y.key===x.key && y.edition===x.edition && (y.basis===x.basis || equalReceipt(y.basis,x.basis)) &&
+                   y.scope===x.scope && y.references===x.references &&
                    y.choice===x.choice && y.reason===x.reason &&
                    y.finished===x.finished && y.preparation===x.preparation &&
                    JSON.stringify(reportedSources(y))===JSON.stringify(reportedSources(x))))return;
@@ -448,6 +465,7 @@
       if(!notes)return "";
       return '<aside id="earlier" aria-labelledby="earlierTitle"><h3 id="earlierTitle">'+
         (closed(r)?t("题目已关闭 · 历史记录仅供回查","Closed question · read-only history"):
+          follow?t("历史意见需重核","Recheck earlier notes"):
           needsProof(r)?t("证明依据已变化或版本未知","Proof evidence changed or unknown"):
           t("材料或版别不再匹配","Evidence or edition no longer matches"))+'</h3><p>'+
         t("请按本页材料重新核对。历史记录仅供参考，不计入进度，也不会随新记录导出。请保留原文件。",
@@ -459,11 +477,13 @@
       return '<details class="rv-more"><summary>'+n+' · '+
         (x.finished?t("查看原记录","View earlier answer"):t("查看原草稿","View earlier draft"))+'</summary><p>'+
         t("旧材料标识 ","Earlier evidence key ")+esc(x.key)+'</p>'+
+        (x.scope?'<p style="overflow-wrap:anywhere">'+t("原批次 · ","Earlier batch · ")+esc(x.scope)+'</p>':"")+
         '<p>'+t("原语料版本 ","Earlier corpus edition ")+esc(x.edition || "—")+' · '+
         t("原证明依据版本 ","Earlier proof version ")+esc(x.basis?.state==="known"?x.basis.proof:
           t("未知","Unknown"))+'</p>'+
         (assessment?'<p>'+t("原判断　","Earlier assessment · ")+esc(assessment)+'</p>':"")+
         (x.reason?'<p><b>'+t("原意见","Earlier comment")+'</b>\n'+esc(x.reason)+'</p>':"")+
+        (x.references?'<p>'+t("原依据 · ","Earlier references · ")+esc(x.references)+'</p>':"")+
         (x.preparation?'<p><b>'+t("原 AI 备料 · 未核实","Earlier AI notes · unverified")+'</b>\n'+esc(x.preparation)+'</p>':"")+
         (reportedSources(x).length?sourceClaimsNote(reportedSources(x)):
           '<p>'+t("原证明来源未核实；不以当前 main 链接替代历史证据。","Original proof source is unverified; current main links are not historical evidence.")+'</p>')+
@@ -471,10 +491,33 @@
     }
     function controls(){
       const draft=drafts.get(batch[i].id);
+      if(follow)$("refs").required=!!draft?.choice && draft.choice!=="unknown";
       $("handoff").disabled=!draft?.reason.trim();
       $("finish").disabled=$("copy").disabled=!valid(draft);
       $("finish").textContent=unverified(batch[i])?t("保存未核草稿","Save unverified draft"):
         draft?.finished ? t("继续下一题 →","Continue →") : t("记下这一题","Save this answer");
+    }
+    function reasonPanel(r){
+      if(!follow)return "";
+      const change=follow.changes[r.id], c=follow.comparison, gap=follow.coverage;
+      const lines=[r.id+" · "+c.before+" → "+c.after,
+        (change.oldKey || t("新增","New"))+" → "+r.key,
+        ...change.material.map(x=>t("材料变化 · ","Changed field · ")+x),
+        ...change.added.map(x=>t("新增证明 · ","Added proof · ")+x),
+        ...change.paths.map(x=>t("依赖路径 · ","Dependency · ")+x.join(" → "))];
+      for(const side of ["before","after"]){
+        const label=side==="before"?t("变更前","Before"):t("变更后","After");
+        for(const item of change.bindings?.[side] || []){
+          const relation=item.relation==="binding_dependency"?t("绑定依赖","Binding dependency"):
+            t("模型候选（未确认依赖）","Model candidate (dependency not confirmed)");
+          lines.push([label,relation,item.binding,item.path.join(" → "),item.reasons.join(", ")].join(" · "));
+        }
+      }
+      if(!gap.compared_declarations || gap.unlinked[r.id] || gap.unresolved[r.id])
+        lines.push(t("声明覆盖不完整，不能排除其他影响。","Declaration coverage is incomplete. Other effects remain possible."));
+      if(follow.excluded.length)lines.push(t("未入包题数 · ","Excluded questions · ")+follow.excluded.length);
+      return '<aside style="overflow-wrap:anywhere"><h3>'+t("需要重新核对","Recheck requested")+
+        '</h3>'+lines.map(x=>'<p>'+esc(x)+'</p>').join("")+'</aside>';
     }
     function show(){
       const r=batch[i];
@@ -495,7 +538,7 @@
       }
       $("answerForm").hidden=closed(r);
       const draft=drafts.get(r.id);
-      $("case").innerHTML='<h2 tabindex="-1">'+(r.sides?t("两条规定能同时遵守吗？","Can both rules be followed?"):questions[groupOf(r)])+'</h2><h3>'+esc(r.title)+'</h3>'+
+      $("case").innerHTML='<h2 tabindex="-1">'+(r.sides?t("两条规定能同时遵守吗？","Can both rules be followed?"):questions[groupOf(r)])+'</h2><h3>'+esc(r.title)+'</h3>'+reasonPanel(r)+
         '<p>'+esc(r.sides ? r.actor : r.headline)+(r.date?'　·　'+t("所列版本施行日 ","Listed edition effective ")+esc(r.date):"")+'</p>'+detail(r)+earlierNote(r)+sourceClaimsNote(draft?.sourceClaims);
       $("post").innerHTML=feedback(r);
       $("materials").hidden=!draft?.preparation;
@@ -503,6 +546,7 @@
       $("decision").innerHTML='<legend>'+t("你的判断","Your assessment")+'</legend>'+choices(r).map(([v,s])=>
         '<label><input type="radio" name="decision" value="'+v+'"'+(draft?.choice===v?" checked":"")+'><span>'+s+'</span></label>').join("");
       $("why").value=draft?.reason || "";
+      if(follow)$("refs").value=draft?.references || "";
       controls();
     }
     function start(target){
@@ -520,8 +564,10 @@
       const row=batch[i], id=row.id, choice=$("decision").querySelector(":checked")?.value || "", reason=$("why").value;
       clearCopy();
       if(drafts.get(id)?.finished || done.has(completionKey(row))) remember(row,false);
-      if(choice || reason || drafts.get(id)?.preparation) drafts.set(id,{...drafts.get(id),id,key:row.key,
-        ...association(row),choice,reason,finished:false});
+      const references=follow ? $("refs").value : "";
+      if(choice || reason || references || drafts.get(id)?.preparation)
+        drafts.set(id,{...drafts.get(id),id,key:row.key,...association(row),choice,reason,finished:false,
+          ...(follow ? {references,scope:follow.scope} : {})});
       else drafts.delete(id);
       if(unverified(row))unverifiedNotice();
       dirty=true; $("message").textContent=t("尚未导出","Not exported"); progress(); controls();
@@ -608,15 +654,41 @@
       const r=batch[i], x=drafts.get(r.id);
       return copyText([...context(r),choices(r).find(c=>c[0]===x.choice)[1],x.reason].join("\n"));
     };
+    function download(name, text, type){
+      const a=document.createElement("a");
+      a.href=URL.createObjectURL(new Blob([text],{type}));
+      a.download=name;a.click();
+      setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+    }
+    function exportResults(){
+      const rows=[];
+      let bytes=new Blob([JSON.stringify({version,records:[]})]).size+1;
+      for(const row of records){
+        const x=drafts.get(row.id);
+        if(!x?.finished || !valid(x)){
+          $("message").textContent=t("请先完成并保存整批题目。缺少 ","Save every answer first. Missing ")+row.id;
+          return;
+        }
+        const sources=(x.references || "").split("\n").map(v=>v.trim()).filter(Boolean);
+        const budget=follow.changes[x.id].budget;
+        const text=[x.reason,...sources.map(v=>"· "+v)].join("\n");
+        bytes+=budget.size+new Blob([JSON.stringify(text)]).size;
+        if(text.length+budget.units>10000 || bytes>5000000){
+          $("message").textContent=t("请缩短理由和依据，再导出。超限位置 ",
+            "Shorten reasons and references before export. Limit reached at ")+row.id;
+          return;
+        }
+        rows.push(JSON.stringify({id:x.id,key:x.key,assessment:x.choice,reason:x.reason,sources}));
+      }
+      download("results.jsonl",rows.join("\n")+"\n","application/x-ndjson");
+      $("message").textContent=t("请用原题包回收，另存记录以便恢复。","Import with the original batch. Export notes separately to resume.");
+    }
     $("save").onclick=()=>{
       const payload={version,records:[...drafts.values()].map(x=>{
         const row=ids.get(x.id);
         return {...x,law:row.title,question:title(row),sources:row.sides?row.sides.map(s=>s.url):[row.url || row.proof]};
       })};
-      const a=document.createElement("a");
-      a.href=URL.createObjectURL(new Blob([JSON.stringify(payload,null,2)],{type:"application/json"}));
-      a.download="legal-review-"+data.date+".json";a.click();
-      setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+      download("legal-review-"+data.date+".json",JSON.stringify(payload,null,2),"application/json");
       dirty=false; $("message").textContent=t("已导出","Exported");
     };
     $("load").onclick=()=>$("file").click();
@@ -636,13 +708,16 @@
           if(!validRecord(x,r,edition))throw Error();
           const claims=reportedSources(x);
           const record={id:x.id,key:x.key,edition,basis:x.basis,choice:x.choice,reason:x.reason,
-            finished:x.finished,preparation:x.preparation,sourceClaims:claims.length?claims:undefined};
+            scope:x.scope,references:x.references,finished:x.finished,preparation:x.preparation,sourceClaims:claims.length?claims:undefined};
           if(!r){fileOnly.set(x.id,record);continue;}
-          const canReuse=reusable(x,r,edition);
+          // A matching proof does not identify the dependency path of this batch.
+          const sameScope=x.scope===follow?.scope;
+          const canReuse=sameScope && reusable(x,r,edition);
+          if(canReuse && x.finished && !valid(x))throw Error();
           const active=canReuse && needsProof(r)?{...record,...association(r)}:record;
           // A legacy unfinished preparation may be used as unverified research,
           // never as a human answer and never stamped with the current proof.
-          const preparationOnly=!closed(r) && x.key===r.key && edition===r.edition && !x.finished && !!x.preparation &&
+          const preparationOnly=sameScope && !closed(r) && x.key===r.key && edition===r.edition && !x.finished && !!x.preparation &&
             ((!canReuse && (!x.basis || x.basis.state==="unknown")) || (!x.choice && !x.reason && canReuse));
           if(preparationOnly){
             research.set(x.id,{...active,basis:canReuse?x.basis:undefined,choice:"",reason:"",finished:false});

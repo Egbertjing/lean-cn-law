@@ -1,0 +1,110 @@
+[
+  {
+    "law_id": "cn_06_008",
+    "article": "7",
+    "module": "CnLaw.Semantics.Social.MineSafety.Production",
+    "theorem": "CnLaw.Semantics.MineSafety.Production.all_stages"
+  },
+  {
+    "law_id": "cn_06_008",
+    "article": "8",
+    "module": "CnLaw.Semantics.Social.MineSafety.Production",
+    "theorem": "CnLaw.Semantics.MineSafety.Production.review_iff"
+  },
+  {
+    "law_id": "cn_06_008",
+    "article": "8",
+    "module": "CnLaw.Semantics.Social.MineSafety.Production",
+    "theorem": "CnLaw.Semantics.MineSafety.Production.approval_cannot_cure"
+  },
+  {
+    "law_id": "cn_06_008",
+    "article": "12",
+    "module": "CnLaw.Semantics.Social.MineSafety.Production",
+    "theorem": "CnLaw.Semantics.MineSafety.Production.prior_approval"
+  },
+  {
+    "law_id": "cn_06_008",
+    "article": "12",
+    "module": "CnLaw.Semantics.Social.MineSafety.Production",
+    "theorem": "CnLaw.Semantics.MineSafety.Production.barred_despite_inspection"
+  },
+  {
+    "law_id": "cn_06_008",
+    "article": "12",
+    "module": "CnLaw.Semantics.Social.MineSafety.Production",
+    "theorem": "CnLaw.Semantics.MineSafety.Production.organizer_difference"
+  },
+  {
+    "law_id": "cn_06_008",
+    "article": "24",
+    "module": "CnLaw.Semantics.Social.MineSafety.Production",
+    "theorem": "CnLaw.Semantics.MineSafety.Production.voice_despite_absence"
+  },
+  {
+    "law_id": "cn_06_008",
+    "article": "26",
+    "module": "CnLaw.Semantics.Social.MineSafety.Production",
+    "theorem": "CnLaw.Semantics.MineSafety.Production.special_work_iff"
+  },
+  {
+    "law_id": "cn_06_008",
+    "article": "26",
+    "module": "CnLaw.Semantics.Social.MineSafety.Production",
+    "theorem": "CnLaw.Semantics.MineSafety.Production.special_scope"
+  },
+  {
+    "law_id": "cn_06_008",
+    "article": "27",
+    "module": "CnLaw.Semantics.Social.MineSafety.Production",
+    "theorem": "CnLaw.Semantics.MineSafety.Production.director_iff"
+  },
+  {
+    "law_id": "cn_06_008",
+    "article": "29",
+    "module": "CnLaw.Semantics.Social.MineSafety.Production",
+    "theorem": "CnLaw.Semantics.MineSafety.Production.hiring_vs_assignment"
+  },
+  {
+    "law_id": "cn_06_008",
+    "article": "29",
+    "module": "CnLaw.Semantics.Social.MineSafety.Production",
+    "theorem": "CnLaw.Semantics.MineSafety.Production.protected_groups"
+  },
+  {
+    "law_id": "cn_06_008",
+    "article": "29",
+    "module": "CnLaw.Semantics.Social.MineSafety.Production",
+    "theorem": "CnLaw.Semantics.MineSafety.Production.underground_required"
+  },
+  {
+    "law_id": "cn_06_008",
+    "article": "36",
+    "module": "CnLaw.Semantics.Social.MineSafety.Production",
+    "theorem": "CnLaw.Semantics.MineSafety.Production.inconsistent_accident"
+  },
+  {
+    "law_id": "cn_06_008",
+    "article": "36",
+    "module": "CnLaw.Semantics.Social.MineSafety.Production",
+    "theorem": "CnLaw.Semantics.MineSafety.Production.rescue_without_casualties"
+  },
+  {
+    "law_id": "cn_06_008",
+    "article": "36",
+    "module": "CnLaw.Semantics.Social.MineSafety.Production",
+    "theorem": "CnLaw.Semantics.MineSafety.Production.dual_report"
+  },
+  {
+    "law_id": "cn_06_008",
+    "article": "36",
+    "module": "CnLaw.Semantics.Social.MineSafety.Production",
+    "theorem": "CnLaw.Semantics.MineSafety.Production.coal_without_casualties"
+  },
+  {
+    "law_id": "cn_06_008",
+    "article": "39",
+    "module": "CnLaw.Semantics.Social.MineSafety.Production",
+    "theorem": "CnLaw.Semantics.MineSafety.Production.prevention_no_substitute"
+  }
+]

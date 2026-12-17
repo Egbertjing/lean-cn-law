@@ -1,0 +1,74 @@
+[
+  {
+    "law_id": "cn_04_027",
+    "article": "17",
+    "module": "CnLaw.Semantics.Administrative.Lawyer.FirmFormation",
+    "theorem": "CnLaw.Semantics.Administrative.Lawyer.FirmFormation.common_iff"
+  },
+  {
+    "law_id": "cn_04_027",
+    "article": "17",
+    "module": "CnLaw.Semantics.Administrative.Lawyer.FirmFormation",
+    "theorem": "CnLaw.Semantics.Administrative.Lawyer.FirmFormation.unknown_suspension_not_cleared"
+  },
+  {
+    "law_id": "cn_04_027",
+    "article": "18",
+    "module": "CnLaw.Semantics.Administrative.Lawyer.FirmFormation",
+    "theorem": "CnLaw.Semantics.Administrative.Lawyer.FirmFormation.partnership_iff"
+  },
+  {
+    "law_id": "cn_04_027",
+    "article": "18",
+    "module": "CnLaw.Semantics.Administrative.Lawyer.FirmFormation",
+    "theorem": "CnLaw.Semantics.Administrative.Lawyer.FirmFormation.two_partners_insufficient"
+  },
+  {
+    "law_id": "cn_04_027",
+    "article": "18",
+    "module": "CnLaw.Semantics.Administrative.Lawyer.FirmFormation",
+    "theorem": "CnLaw.Semantics.Administrative.Lawyer.FirmFormation.partnership_at_minima"
+  },
+  {
+    "law_id": "cn_04_027",
+    "article": "19",
+    "module": "CnLaw.Semantics.Administrative.Lawyer.FirmFormation",
+    "theorem": "CnLaw.Semantics.Administrative.Lawyer.FirmFormation.individual_iff"
+  },
+  {
+    "law_id": "cn_04_027",
+    "article": "19",
+    "module": "CnLaw.Semantics.Administrative.Lawyer.FirmFormation",
+    "theorem": "CnLaw.Semantics.Administrative.Lawyer.FirmFormation.four_years_distinguish_forms"
+  },
+  {
+    "law_id": "cn_04_027",
+    "article": "19",
+    "module": "CnLaw.Semantics.Administrative.Lawyer.FirmFormation",
+    "theorem": "CnLaw.Semantics.Administrative.Lawyer.FirmFormation.five_years_preserve_common"
+  },
+  {
+    "law_id": "cn_04_027",
+    "article": "19",
+    "module": "CnLaw.Semantics.Administrative.Lawyer.FirmFormation",
+    "theorem": "CnLaw.Semantics.Administrative.Lawyer.FirmFormation.suspension_blocks_both"
+  },
+  {
+    "law_id": "cn_04_027",
+    "article": "22",
+    "module": "CnLaw.Semantics.Administrative.Lawyer.FirmFormation",
+    "theorem": "CnLaw.Semantics.Administrative.Lawyer.FirmFormation.branch_threshold_iff"
+  },
+  {
+    "law_id": "cn_04_027",
+    "article": "22",
+    "module": "CnLaw.Semantics.Administrative.Lawyer.FirmFormation",
+    "theorem": "CnLaw.Semantics.Administrative.Lawyer.FirmFormation.branch_nineteen_twenty"
+  },
+  {
+    "law_id": "cn_04_027",
+    "article": "22",
+    "module": "CnLaw.Semantics.Administrative.Lawyer.FirmFormation",
+    "theorem": "CnLaw.Semantics.Administrative.Lawyer.FirmFormation.branch_age_unknown"
+  }
+]

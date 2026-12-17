@@ -176,6 +176,57 @@ class NormGoldEvalTest(unittest.TestCase):
         errors = evaluate(pilot[:1], [], self.index)["errors"]
         self.assertEqual(errors, [dict(side="gold", line=1, field="model", code="expected_hand_label")])
 
+    def test_by_kind_misclassification_and_duplicate(self):
+        gold = [self.certificate, self.transfer]
+        predictions = [self.a, self.a, dict(self.b, kind="permission")]
+        normal = self.score(gold, predictions)
+        self.assertNotIn("by_kind", normal)
+        report = evaluate(lines(gold), lines(predictions), self.index, by_kind=True)
+        self.assertEqual(report["scope"], "all_input_rows_by_kind")
+        reordered = evaluate(lines(gold[::-1]), lines(predictions[::-1]), self.index, by_kind=True)
+        self.assertEqual(report, reordered)
+        duty, permission = (report["by_kind"][k] for k in ("duty", "permission"))
+        self.counts(duty, 1, 1, 1)
+        self.counts(permission, 0, 1, 0)
+        self.assertEqual(duty["f1"]["value"], "1/2")
+        self.assertIsNone(permission["recall"]["value"])
+        self.assertEqual(report["micro"]["f1"]["value"], "2/5")
+        self.assertEqual(report["macro_f1"], "1/4")
+        for name in ("tp", "fp", "fn"):
+            self.assertEqual(report["micro"][name], normal[name])
+            self.assertEqual(sum(v[name] for v in report["by_kind"].values()), normal[name])
+
+    def test_by_kind_scope_and_empty_inputs(self):
+        wrong_date = dict(self.a, as_of="2025-09-02")
+        for gold, predictions, counts in (([self.certificate], [wrong_date], (0, 1, 1)),
+                                          ([self.certificate], [], (0, 0, 1)),
+                                          ([], [self.a, self.a], (0, 2, 0))):
+            with self.subTest(counts=counts):
+                result = evaluate(lines(gold), lines(predictions), self.index, by_kind=True)
+                self.counts(result["by_kind"]["duty"], *counts)
+                self.assertEqual(result["macro_f1"], "0")
+        empty = evaluate([], [], self.index, by_kind=True)
+        self.assertEqual(empty["by_kind"], {})
+        self.assertIsNone(empty["micro"]["f1"]["value"])
+        self.assertIsNone(empty["macro_f1"])
+
+    def test_by_kind_cli_and_invalid_inputs(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            gold = Path(tmp) / "gold.jsonl"
+            predictions = Path(tmp) / "predictions.jsonl"
+            gold.write_text(lines([self.certificate])[0], encoding="utf-8")
+            cmd = [sys.executable, str(ROOT / "scripts/norm_gold_eval.py"), "--by-kind",
+                   "--gold", str(gold), "--predictions", str(predictions)]
+            for data, status in ((lines([self.a])[0], 0), ("{", 1)):
+                predictions.write_text(data, encoding="utf-8")
+                proc = subprocess.run(cmd, capture_output=True)
+                self.assertEqual(proc.returncode, status, proc.stderr)
+                result = json.loads(proc.stdout)
+                if status:
+                    self.assertEqual(set(result), {"errors"})
+                else:
+                    self.assertEqual(result["by_kind"]["duty"]["f1"]["value"], "1")
+
     def test_cli_writes_only_stdout_and_fails_closed(self):
         with tempfile.TemporaryDirectory() as tmp:
             gold = Path(tmp) / "gold.jsonl"

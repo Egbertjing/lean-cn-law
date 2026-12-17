@@ -93,6 +93,12 @@
     "law_id": "cn_04_030",
     "article": "34",
     "module": "CnLaw.Semantics.Administrative.FirearmsControl.EntryExit",
+    "theorem": "CnLaw.Semantics.FirearmsControl.art34_alternative_candidates_disagree"
+  },
+  {
+    "law_id": "cn_04_030",
+    "article": "34",
+    "module": "CnLaw.Semantics.Administrative.FirearmsControl.EntryExit",
     "theorem": "CnLaw.Semantics.FirearmsControl.art34_candidates_unverified"
   },
   {

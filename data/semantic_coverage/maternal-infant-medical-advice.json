@@ -1,0 +1,86 @@
+[
+  {
+    "law_id": "cn_06_011",
+    "article": "8",
+    "module": "CnLaw.Semantics.Social.MaternalInfantHealth.MedicalAdvice",
+    "theorem": "CnLaw.Semantics.Social.MaternalInfantHealth.MedicalAdvice.complete_iff"
+  },
+  {
+    "law_id": "cn_06_011",
+    "article": "8",
+    "module": "CnLaw.Semantics.Social.MaternalInfantHealth.MedicalAdvice",
+    "theorem": "CnLaw.Semantics.Social.MaternalInfantHealth.MedicalAdvice.outstanding_iff"
+  },
+  {
+    "law_id": "cn_06_011",
+    "article": "9",
+    "module": "CnLaw.Semantics.Social.MaternalInfantHealth.MedicalAdvice",
+    "theorem": "CnLaw.Semantics.Social.MaternalInfantHealth.MedicalAdvice.defer_iff"
+  },
+  {
+    "law_id": "cn_06_011",
+    "article": "9",
+    "module": "CnLaw.Semantics.Social.MaternalInfantHealth.MedicalAdvice",
+    "theorem": "CnLaw.Semantics.Social.MaternalInfantHealth.MedicalAdvice.advice_missing"
+  },
+  {
+    "law_id": "cn_06_011",
+    "article": "16",
+    "module": "CnLaw.Semantics.Social.MaternalInfantHealth.MedicalAdvice",
+    "theorem": "CnLaw.Semantics.Social.MaternalInfantHealth.MedicalAdvice.suspicion_and_basis"
+  },
+  {
+    "law_id": "cn_06_011",
+    "article": "16",
+    "module": "CnLaw.Semantics.Social.MaternalInfantHealth.MedicalAdvice",
+    "theorem": "CnLaw.Semantics.Social.MaternalInfantHealth.MedicalAdvice.measures_basis_iff"
+  },
+  {
+    "law_id": "cn_06_011",
+    "article": "17",
+    "module": "CnLaw.Semantics.Social.MaternalInfantHealth.MedicalAdvice",
+    "theorem": "CnLaw.Semantics.Social.MaternalInfantHealth.MedicalAdvice.diagnosis_iff"
+  },
+  {
+    "law_id": "cn_06_011",
+    "article": "18",
+    "module": "CnLaw.Semantics.Social.MaternalInfantHealth.MedicalAdvice",
+    "theorem": "CnLaw.Semantics.Social.MaternalInfantHealth.MedicalAdvice.advice_iff"
+  },
+  {
+    "law_id": "cn_06_011",
+    "article": "17",
+    "module": "CnLaw.Semantics.Social.MaternalInfantHealth.MedicalAdvice",
+    "theorem": "CnLaw.Semantics.Social.MaternalInfantHealth.MedicalAdvice.suspicion_before_diagnosis"
+  },
+  {
+    "law_id": "cn_06_011",
+    "article": "18",
+    "module": "CnLaw.Semantics.Social.MaternalInfantHealth.MedicalAdvice",
+    "theorem": "CnLaw.Semantics.Social.MaternalInfantHealth.MedicalAdvice.health_risk_decides"
+  },
+  {
+    "law_id": "cn_06_011",
+    "article": "19",
+    "module": "CnLaw.Semantics.Social.MaternalInfantHealth.MedicalAdvice",
+    "theorem": "CnLaw.Semantics.Social.MaternalInfantHealth.MedicalAdvice.consent_iff"
+  },
+  {
+    "law_id": "cn_06_011",
+    "article": "19",
+    "module": "CnLaw.Semantics.Social.MaternalInfantHealth.MedicalAdvice",
+    "theorem": "CnLaw.Semantics.Social.MaternalInfantHealth.MedicalAdvice.capacity_pending"
+  },
+  {
+    "law_id": "cn_06_011",
+    "article": "19",
+    "module": "CnLaw.Semantics.Social.MaternalInfantHealth.MedicalAdvice",
+    "theorem": "CnLaw.Semantics.Social.MaternalInfantHealth.MedicalAdvice.advice_without_signature"
+  },
+  {
+    "law_id": "cn_06_011",
+    "article": "19",
+    "module": "CnLaw.Semantics.Social.MaternalInfantHealth.MedicalAdvice",
+    "theorem": "CnLaw.Semantics.Social.MaternalInfantHealth.MedicalAdvice.guardian_signature"
+  }
+]

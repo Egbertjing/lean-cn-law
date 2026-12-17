@@ -122,6 +122,32 @@ class LiveTests(BindingFixture):
                 patch.object(driver, "execution_supported", return_value=False):
             self.assertEqual(driver.recompute(output), report["compare"])
 
+    def test_desk_preserves_binding_only_reasons(self):
+        import review_desk
+
+        self.bindings[0]["edition"] = "CONTROLLED-v2"
+        after = self.changed(graph=False, source=None)
+        report, output = self.run_live(after)
+        self.assertEqual(report["status"], "review_required")
+        page = review_desk.from_artifact(self.current, output, self.base, after, output / "bundle")
+        self.assertEqual(page["followUp"]["changes"]["main"]["bindings"],
+                         report["compare"]["affected"]["main"]["bindings"])
+
+    def test_desk_rejects_incomplete_binding_report_even_with_question(self):
+        import review_desk
+
+        self.bindings.append(dict(self.bindings[0], declaration="Example.unlinked"))
+        self.graph["Example.unlinked"] = fixtures.declaration()
+        self.base = self.changed(graph=False, source=None)
+        for binding in self.bindings:
+            binding["edition"] = "CONTROLLED-v2"
+        after = self.changed(graph=False, source=None)
+        report, output = self.run_live(after)
+        self.assertEqual(report["status"], "incomplete")
+        self.assertGreater(report["packet_count"], 0)
+        with self.assertRaisesRegex(ValueError, "incomplete evidence"):
+            review_desk.from_artifact(self.current, output, self.base, after, output / "bundle")
+
     def test_binding_only_change_survives_filter_and_recomputes(self):
         self.bindings[0]["edition"] = "CONTROLLED-v2"
         after = self.changed(graph=False, source=None)

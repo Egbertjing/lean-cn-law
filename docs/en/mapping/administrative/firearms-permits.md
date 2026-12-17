@@ -1,0 +1,19 @@
+## Authority, certificates and territorial restrictions under the Firearms Control Law
+
+Selected provisions of Articles 6–12 of the [Firearms Control Law of the PRC](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_03a88157bf8a49c19f6b35a2e3ce5c19.html) (`cn_04_030`). The [NPC list of laws in force](https://www.npc.gov.cn/c2/c30834/202603/P020260316580245162685.pdf#page=12) records the second amendment, [effective](https://slhp.ezhou.gov.cn/zwgk/zc/qt/202110/t20211022_434577.html) on 2015-04-24. Checked on 2026-12-17 against the State Administration for Market Regulation text. The quoted passages match the pinned mirror (`lexifina/china-law@8cfb75cf/法律/枪支管理法`). The introductory line of Article 6(1) ends with a half-width colon online and a full-width colon in the mirror. Only item (1) is quoted from that paragraph.
+
+Module `CnLaw.Semantics.Administrative.FirearmsControl.Permits`, namespace `CnLaw.Semantics.FirearmsControl.Permits`.
+
+| Article | Facts that affect the result | Theorems |
+| --- | --- | --- |
+| 6(1)(1) | Competitive shooting organizations require provincial sports approval. Commercial ranges require provincial public security approval. Neither substitutes for the other. | `qualification_iff` |
+| 7(1)–(2) | For official firearms, review and issuance each require the national or provincial public security authority. The test checks categories only. It assumes no identity requirement and establishes no particular jurisdiction. | `official_pair_iff` |
+| 8(1)–(2) | Beyond Article 6, the national sports authority proposes for competitive organizations and provincial public security refers for commercial ranges. Both require national public security approval. Provincial issuance of a possession certificate is checked separately at allocation. | `competitive_iff`, `commercial_iff`, `sport_limits` |
+| 9 | For hunting grounds, check the forestry approval document, public security review and issuance of a purchase certificate by the public security authority of a city divided into districts. The first two levels are verified externally and include the provincial level and above. | `ground_iff` |
+| 10(2) | Approval by the accepting authority triggers a duty to refer to the public security authority of a city divided into districts. Check referral after approval separately from issuance. Paragraph 1 documents and filing destination are outside scope. | `referral_iff`, `city_unresolved` |
+| 11 | For a unit or individual who purchased a hunting or tranquilizer gun, the deadline concerns filing for a possession certificate with the original purchase certificate issuer. The inclusive limit admits 0, 29 and 30 counted days. Day 31 is late. | `filing_iff`, `filing_edges`, `missing_days`, `outside_scope` |
+| 12(1)–(2) | For civilian firearms allocated to commercial ranges or hunting grounds, check removal from the respective premises. Following Article 6(2), pair hunters with hunting areas and herders with pastoral areas for hunting guns. | `venue_ban_iff`, `region_ban_iff`, `unverified_subject` |
+
+An unverified subject, object or inconsistent record leaves the case unresolved. Article 11 uses legally counted days after purchase. Zero means no day has yet counted. Starting rules, calendars and extensions require external verification. With an unknown count, a confirmed wrong recipient still defeats the combined test. Otherwise the result remains unresolved. Article 12 establishes no general permission to carry.
+
+For Articles 9 and 10, the existing national audit theorem `tcm_art28_and_firearms_art30_prefecture_city_gap` addresses divisions without a corresponding municipal authority. Verify substitute jurisdiction separately and leave the municipal step unresolved when evidence is missing. Approval still triggers the referral duty even if the destination remains unresolved. No new legislative defect is asserted.

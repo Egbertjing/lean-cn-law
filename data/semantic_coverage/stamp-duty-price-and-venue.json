@@ -1,0 +1,98 @@
+[
+  {
+    "law_id": "cn_05_063",
+    "article": "6",
+    "module": "CnLaw.Semantics.Economic.StampDuty.PriceAndVenue",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.PriceAndVenue.settled_value_controls"
+  },
+  {
+    "law_id": "cn_05_063",
+    "article": "6",
+    "module": "CnLaw.Semantics.Economic.StampDuty.PriceAndVenue",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.PriceAndVenue.settlement_missing"
+  },
+  {
+    "law_id": "cn_05_063",
+    "article": "6",
+    "module": "CnLaw.Semantics.Economic.StampDuty.PriceAndVenue",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.PriceAndVenue.controlled_price_only"
+  },
+  {
+    "law_id": "cn_05_063",
+    "article": "6",
+    "module": "CnLaw.Semantics.Economic.StampDuty.PriceAndVenue",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.PriceAndVenue.settlement_unavailable_iff"
+  },
+  {
+    "law_id": "cn_05_063",
+    "article": "7",
+    "module": "CnLaw.Semantics.Economic.StampDuty.PriceAndVenue",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.PriceAndVenue.previous_close_first"
+  },
+  {
+    "law_id": "cn_05_063",
+    "article": "7",
+    "module": "CnLaw.Semantics.Economic.StampDuty.PriceAndVenue",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.PriceAndVenue.face_only_without_close"
+  },
+  {
+    "law_id": "cn_05_063",
+    "article": "7",
+    "module": "CnLaw.Semantics.Economic.StampDuty.PriceAndVenue",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.PriceAndVenue.valuation_missing_iff"
+  },
+  {
+    "law_id": "cn_05_063",
+    "article": "12",
+    "module": "CnLaw.Semantics.Economic.StampDuty.PriceAndVenue",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.PriceAndVenue.medical_exemption_iff"
+  },
+  {
+    "law_id": "cn_05_063",
+    "article": "12",
+    "module": "CnLaw.Semantics.Economic.StampDuty.PriceAndVenue",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.PriceAndVenue.seller_not_buyer"
+  },
+  {
+    "law_id": "cn_05_063",
+    "article": "12",
+    "module": "CnLaw.Semantics.Economic.StampDuty.PriceAndVenue",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.PriceAndVenue.electronic_order_iff"
+  },
+  {
+    "law_id": "cn_05_063",
+    "article": "12",
+    "module": "CnLaw.Semantics.Economic.StampDuty.PriceAndVenue",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.PriceAndVenue.counterparty_unresolved"
+  },
+  {
+    "law_id": "cn_05_063",
+    "article": "13",
+    "module": "CnLaw.Semantics.Economic.StampDuty.PriceAndVenue",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.PriceAndVenue.realty_override"
+  },
+  {
+    "law_id": "cn_05_063",
+    "article": "13",
+    "module": "CnLaw.Semantics.Economic.StampDuty.PriceAndVenue",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.PriceAndVenue.personal_venue_iff"
+  },
+  {
+    "law_id": "cn_05_063",
+    "article": "13",
+    "module": "CnLaw.Semantics.Economic.StampDuty.PriceAndVenue",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.PriceAndVenue.entity_location"
+  },
+  {
+    "law_id": "cn_05_063",
+    "article": "14",
+    "module": "CnLaw.Semantics.Economic.StampDuty.PriceAndVenue",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.PriceAndVenue.agent_or_self"
+  },
+  {
+    "law_id": "cn_05_063",
+    "article": "14",
+    "module": "CnLaw.Semantics.Economic.StampDuty.PriceAndVenue",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.PriceAndVenue.agent_unresolved"
+  }
+]

@@ -1,0 +1,104 @@
+[
+  {
+    "law_id": "cn_04_014",
+    "article": "14",
+    "module": "CnLaw.Semantics.Administrative.ActiveOfficers.Service",
+    "theorem": "CnLaw.Semantics.Administrative.ActiveOfficers.Service.outside_divergence"
+  },
+  {
+    "law_id": "cn_04_014",
+    "article": "14",
+    "module": "CnLaw.Semantics.Administrative.ActiveOfficers.Service",
+    "theorem": "CnLaw.Semantics.Administrative.ActiveOfficers.Service.regiment_special"
+  },
+  {
+    "law_id": "cn_04_014",
+    "article": "15",
+    "module": "CnLaw.Semantics.Administrative.ActiveOfficers.Service",
+    "theorem": "CnLaw.Semantics.Administrative.ActiveOfficers.Service.outside_referral"
+  },
+  {
+    "law_id": "cn_04_014",
+    "article": "14",
+    "module": "CnLaw.Semantics.Administrative.ActiveOfficers.Service",
+    "theorem": "CnLaw.Semantics.Administrative.ActiveOfficers.Service.increment_iff"
+  },
+  {
+    "law_id": "cn_04_014",
+    "article": "14",
+    "module": "CnLaw.Semantics.Administrative.ActiveOfficers.Service",
+    "theorem": "CnLaw.Semantics.Administrative.ActiveOfficers.Service.increment_edges"
+  },
+  {
+    "law_id": "cn_04_014",
+    "article": "16",
+    "module": "CnLaw.Semantics.Administrative.ActiveOfficers.Service",
+    "theorem": "CnLaw.Semantics.Administrative.ActiveOfficers.Service.posting_missing"
+  },
+  {
+    "law_id": "cn_04_014",
+    "article": "43",
+    "module": "CnLaw.Semantics.Administrative.ActiveOfficers.Service",
+    "theorem": "CnLaw.Semantics.Administrative.ActiveOfficers.Service.ordinary_minima"
+  },
+  {
+    "law_id": "cn_04_014",
+    "article": "44",
+    "module": "CnLaw.Semantics.Administrative.ActiveOfficers.Service",
+    "theorem": "CnLaw.Semantics.Administrative.ActiveOfficers.Service.minimum_edges"
+  },
+  {
+    "law_id": "cn_04_014",
+    "article": "43",
+    "module": "CnLaw.Semantics.Administrative.ActiveOfficers.Service",
+    "theorem": "CnLaw.Semantics.Administrative.ActiveOfficers.Service.minimum_missing"
+  },
+  {
+    "law_id": "cn_04_014",
+    "article": "46",
+    "module": "CnLaw.Semantics.Administrative.ActiveOfficers.Service",
+    "theorem": "CnLaw.Semantics.Administrative.ActiveOfficers.Service.direct_ages"
+  },
+  {
+    "law_id": "cn_04_014",
+    "article": "46",
+    "module": "CnLaw.Semantics.Administrative.ActiveOfficers.Service",
+    "theorem": "CnLaw.Semantics.Administrative.ActiveOfficers.Service.regiment_gap"
+  },
+  {
+    "law_id": "cn_04_014",
+    "article": "46",
+    "module": "CnLaw.Semantics.Administrative.ActiveOfficers.Service",
+    "theorem": "CnLaw.Semantics.Administrative.ActiveOfficers.Service.divergence_reaches_duty"
+  },
+  {
+    "law_id": "cn_04_014",
+    "article": "16",
+    "module": "CnLaw.Semantics.Administrative.ActiveOfficers.Service",
+    "theorem": "CnLaw.Semantics.Administrative.ActiveOfficers.Service.senior_extension"
+  },
+  {
+    "law_id": "cn_04_014",
+    "article": "46",
+    "module": "CnLaw.Semantics.Administrative.ActiveOfficers.Service",
+    "theorem": "CnLaw.Semantics.Administrative.ActiveOfficers.Service.duty_edges"
+  },
+  {
+    "law_id": "cn_04_014",
+    "article": "46",
+    "module": "CnLaw.Semantics.Administrative.ActiveOfficers.Service",
+    "theorem": "CnLaw.Semantics.Administrative.ActiveOfficers.Service.duty_unknown"
+  },
+  {
+    "law_id": "cn_04_014",
+    "article": "46",
+    "module": "CnLaw.Semantics.Administrative.ActiveOfficers.Service",
+    "theorem": "CnLaw.Semantics.Administrative.ActiveOfficers.Service.other_missing"
+  },
+  {
+    "law_id": "cn_04_014",
+    "article": "16",
+    "module": "CnLaw.Semantics.Administrative.ActiveOfficers.Service",
+    "theorem": "CnLaw.Semantics.Administrative.ActiveOfficers.Service.technical_baselines"
+  }
+]

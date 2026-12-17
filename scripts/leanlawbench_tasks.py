@@ -43,19 +43,11 @@ def paragraphs():
     from evaluate_elements import load_reference, location
 
     laws = {s["law_id"]: s for s in rt.decode(source.INDEX.read_bytes())["statutes"]}
-    deep = {(law, str(number).replace("_", "-"), para): value
-            for (law, number, para), value in source.deep_paragraphs(list(laws.values())).items()}
     for row in load_reference(source.SOURCE.read_bytes(), laws):
         if row["split"] != "core":
             continue
         law, article, para = location(row)
         key = f"paragraph/{law}/{article}/{para}"
-        match = deep.get((law, article, para))
-        check(match is not None, "missing_source", key)
-        p, corpus, path = match
-        check(not p.items and p.text == row["text"] and
-              (corpus, path, p.line_no) == (row["corpus_id"], row["corpus_path"], row["corpus_line"]),
-              "source_drift", key)
         ref = {k: row[k] for k in ("law_id", "title", "effective_date", "article", "para", "text")}
         ref["department"] = laws[law]["department"]
         task = spec(key, "extract_elements", "paragraph", dict(fields=list(source.FIELDS)))

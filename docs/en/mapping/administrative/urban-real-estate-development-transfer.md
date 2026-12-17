@@ -1,0 +1,24 @@
+## Delayed development, transfer restrictions and mortgage disposal
+
+The [Urban Real Estate Administration Law of the People’s Republic of China](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/zfjcs/art/2023/art_4f2801aad61c4e44b2d65ac46811b29f.html) (`cn_04_021`) was amended for the third time on 2019-08-26. The [amending decision](https://policy.mofcom.gov.cn/claw/clawContent.shtml?id=68137) took effect on 2020-01-01. The quoted passages match `lexifina/china-law@8cfb75cf/法律/城市房地产管理法`. A search on 2026-12-17 found no decision after 2026-08-28 amending or repealing this law.
+
+Module and namespace: `CnLaw.Semantics.Administrative.UrbanRealEstate.DevelopmentTransfer`. Only the tests listed below are covered. For Article 38, 1.1 and 1.3 denote items 1 and 3 of paragraph 1.
+
+| Article | Facts that change the result | Theorems |
+| --- | --- | --- |
+| 26 | For a granted development still unstarted after the contractual date, 12 and 24 completed calendar months meet the respective time thresholds for a fee and uncompensated recovery. Delay caused by force majeure, government or departmental action, or indispensable preparatory work excludes both. | `idle_thresholds`, `delay_exception`, `idle_missing`, `idle_uncertain` |
+| 26 | The 20% ceiling is inclusive. In fen, 5 times the proposed fee may not exceed the grant premium. | `cap_edges` |
+| 39(1)–(2) | Full contractual payment, a land use certificate and development as agreed are cumulative. Housing construction meets the investment test at 25% of total development investment. Tract development requires readiness for industrial or other construction use. A completed house also requires an ownership certificate. | `investment_exact`, `investment_edges`, `transfer_iff` |
+| 38(1.1, 1.3) | Failure of Article 39 on a grant transfer and actual lawful recovery are separate bars. Where both project tests apply, sufficient housing investment cannot cure missing tract readiness. Reaching the recovery threshold does not establish recovery. | `tract_bar`, `recovery_distinct` |
+| 40(1)–(2) | Allocation transfers require submission to the competent government under State Council rules. With approval and no waiver, the transferee completes grant formalities and pays the premium. A valid waiver shifts land revenue handling to the transferor, who must remit it to the state or otherwise handle it as prescribed. | `ordinary_allocation`, `waiver_switch` |
+| 41 | A signed written transfer contract must state how the land use right was acquired. | `contract_iff` |
+| 51 | For mortgaged property on allocated land, a lawful auction and prior payment of the premium equivalent from its proceeds satisfy the sequencing requirement. | `priority_iff` |
+| 52 | Houses added after signing are outside the mortgage. They may lawfully be sold together when auction of the mortgaged property is needed. The mortgagee has no priority over the added houses’ proceeds. | `separate_proceeds` |
+| 62(1)–(2) | Mortgage registration and registration of a subsequent transfer are separate duties. The latter test checks acquisition of both the land use right and house ownership by the same person through the same disposal. | `conveyance_iff`, `inconsistent_disposal` |
+
+### Reading the results
+
+- Article 26 takes externally verified completed calendar months, using 0 before or on the contractual date. Starting dates and extensions are assessed separately. If elapsed time is missing, non-commencement is confirmed and all exceptions are ruled out, both timing tests remain unresolved. At two years both minima can be met. This does not establish that the measures can be combined. [Articles 14 and 15 of the Measures for the Disposal of Idle Land](https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/flfggz/gz/bmgz/202004/t20200423_3727922.htm) separately address the rate, approvals and notice of hearing rights.
+- Under Article 39, applicability is assessed for each project category. A total of 0 or missing evidence leaves the ratio unresolved. A known failure of another necessary condition still defeats compliance. Article 45 uses the housing offered for presale. The existing `Presale` module covers that test and Article 68 liability.
+- A refusal paired with a valid waiver under Article 40 leaves both subsequent duties unresolved. Denial of a lawful auction coupled with payment from that lawful auction under Article 51 leaves sequencing unresolved. Denial of a mortgage coupled with acquisition through its disposal under Article 62 leaves both duties unresolved. Article 51 does not guarantee surplus proceeds. Article 62 tests triggers only. The local government at or above county level designates the mortgage registration department.
+- Unverified facts remain unresolved. The model does not determine contract validity, all transfer bars, completion of registration or the final outcome in an individual case.

@@ -1,0 +1,98 @@
+[
+  {
+    "law_id": "cn_06_015",
+    "article": "44",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.Diagnosis",
+    "theorem": "CnLaw.Semantics.Social.OccupationalDisease.Diagnosis.venue_iff"
+  },
+  {
+    "law_id": "cn_06_015",
+    "article": "46",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.Diagnosis",
+    "theorem": "CnLaw.Semantics.Social.OccupationalDisease.Diagnosis.diagnosis_outstanding"
+  },
+  {
+    "law_id": "cn_06_015",
+    "article": "46",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.Diagnosis",
+    "theorem": "CnLaw.Semantics.Social.OccupationalDisease.Diagnosis.unknown_evidence"
+  },
+  {
+    "law_id": "cn_06_015",
+    "article": "46",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.Diagnosis",
+    "theorem": "CnLaw.Semantics.Social.OccupationalDisease.Diagnosis.certificate_iff"
+  },
+  {
+    "law_id": "cn_06_015",
+    "article": "47",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.Diagnosis",
+    "theorem": "CnLaw.Semantics.Social.OccupationalDisease.Diagnosis.organization_iff"
+  },
+  {
+    "law_id": "cn_06_015",
+    "article": "48",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.Diagnosis",
+    "theorem": "CnLaw.Semantics.Social.OccupationalDisease.Diagnosis.referral_iff"
+  },
+  {
+    "law_id": "cn_06_015",
+    "article": "48",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.Diagnosis",
+    "theorem": "CnLaw.Semantics.Social.OccupationalDisease.Diagnosis.disputed_before_receipt"
+  },
+  {
+    "law_id": "cn_06_015",
+    "article": "48",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.Diagnosis",
+    "theorem": "CnLaw.Semantics.Social.OccupationalDisease.Diagnosis.referral_not_diagnosis"
+  },
+  {
+    "law_id": "cn_06_015",
+    "article": "47",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.Diagnosis",
+    "theorem": "CnLaw.Semantics.Social.OccupationalDisease.Diagnosis.distinct_limits"
+  },
+  {
+    "law_id": "cn_06_015",
+    "article": "48",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.Diagnosis",
+    "theorem": "CnLaw.Semantics.Social.OccupationalDisease.Diagnosis.missing_days"
+  },
+  {
+    "law_id": "cn_06_015",
+    "article": "52",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.Diagnosis",
+    "theorem": "CnLaw.Semantics.Social.OccupationalDisease.Diagnosis.organize_review_iff"
+  },
+  {
+    "law_id": "cn_06_015",
+    "article": "52",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.Diagnosis",
+    "theorem": "CnLaw.Semantics.Social.OccupationalDisease.Diagnosis.objection_alone"
+  },
+  {
+    "law_id": "cn_06_015",
+    "article": "52",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.Diagnosis",
+    "theorem": "CnLaw.Semantics.Social.OccupationalDisease.Diagnosis.no_leap"
+  },
+  {
+    "law_id": "cn_06_015",
+    "article": "52",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.Diagnosis",
+    "theorem": "CnLaw.Semantics.Social.OccupationalDisease.Diagnosis.municipal_required"
+  },
+  {
+    "law_id": "cn_06_015",
+    "article": "55",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.Diagnosis",
+    "theorem": "CnLaw.Semantics.Social.OccupationalDisease.Diagnosis.bar_iff"
+  },
+  {
+    "law_id": "cn_06_015",
+    "article": "55",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.Diagnosis",
+    "theorem": "CnLaw.Semantics.Social.OccupationalDisease.Diagnosis.prohibited_acts"
+  }
+]

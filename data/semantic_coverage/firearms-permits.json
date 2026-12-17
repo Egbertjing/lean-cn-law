@@ -1,0 +1,92 @@
+[
+  {
+    "law_id": "cn_04_030",
+    "article": "6",
+    "module": "CnLaw.Semantics.Administrative.FirearmsControl.Permits",
+    "theorem": "CnLaw.Semantics.FirearmsControl.Permits.qualification_iff"
+  },
+  {
+    "law_id": "cn_04_030",
+    "article": "8",
+    "module": "CnLaw.Semantics.Administrative.FirearmsControl.Permits",
+    "theorem": "CnLaw.Semantics.FirearmsControl.Permits.competitive_iff"
+  },
+  {
+    "law_id": "cn_04_030",
+    "article": "8",
+    "module": "CnLaw.Semantics.Administrative.FirearmsControl.Permits",
+    "theorem": "CnLaw.Semantics.FirearmsControl.Permits.commercial_iff"
+  },
+  {
+    "law_id": "cn_04_030",
+    "article": "8",
+    "module": "CnLaw.Semantics.Administrative.FirearmsControl.Permits",
+    "theorem": "CnLaw.Semantics.FirearmsControl.Permits.sport_limits"
+  },
+  {
+    "law_id": "cn_04_030",
+    "article": "7",
+    "module": "CnLaw.Semantics.Administrative.FirearmsControl.Permits",
+    "theorem": "CnLaw.Semantics.FirearmsControl.Permits.official_pair_iff"
+  },
+  {
+    "law_id": "cn_04_030",
+    "article": "9",
+    "module": "CnLaw.Semantics.Administrative.FirearmsControl.Permits",
+    "theorem": "CnLaw.Semantics.FirearmsControl.Permits.ground_iff"
+  },
+  {
+    "law_id": "cn_04_030",
+    "article": "10",
+    "module": "CnLaw.Semantics.Administrative.FirearmsControl.Permits",
+    "theorem": "CnLaw.Semantics.FirearmsControl.Permits.referral_iff"
+  },
+  {
+    "law_id": "cn_04_030",
+    "article": "10",
+    "module": "CnLaw.Semantics.Administrative.FirearmsControl.Permits",
+    "theorem": "CnLaw.Semantics.FirearmsControl.Permits.city_unresolved"
+  },
+  {
+    "law_id": "cn_04_030",
+    "article": "11",
+    "module": "CnLaw.Semantics.Administrative.FirearmsControl.Permits",
+    "theorem": "CnLaw.Semantics.FirearmsControl.Permits.filing_iff"
+  },
+  {
+    "law_id": "cn_04_030",
+    "article": "11",
+    "module": "CnLaw.Semantics.Administrative.FirearmsControl.Permits",
+    "theorem": "CnLaw.Semantics.FirearmsControl.Permits.filing_edges"
+  },
+  {
+    "law_id": "cn_04_030",
+    "article": "11",
+    "module": "CnLaw.Semantics.Administrative.FirearmsControl.Permits",
+    "theorem": "CnLaw.Semantics.FirearmsControl.Permits.missing_days"
+  },
+  {
+    "law_id": "cn_04_030",
+    "article": "11",
+    "module": "CnLaw.Semantics.Administrative.FirearmsControl.Permits",
+    "theorem": "CnLaw.Semantics.FirearmsControl.Permits.outside_scope"
+  },
+  {
+    "law_id": "cn_04_030",
+    "article": "12",
+    "module": "CnLaw.Semantics.Administrative.FirearmsControl.Permits",
+    "theorem": "CnLaw.Semantics.FirearmsControl.Permits.venue_ban_iff"
+  },
+  {
+    "law_id": "cn_04_030",
+    "article": "12",
+    "module": "CnLaw.Semantics.Administrative.FirearmsControl.Permits",
+    "theorem": "CnLaw.Semantics.FirearmsControl.Permits.region_ban_iff"
+  },
+  {
+    "law_id": "cn_04_030",
+    "article": "12",
+    "module": "CnLaw.Semantics.Administrative.FirearmsControl.Permits",
+    "theorem": "CnLaw.Semantics.FirearmsControl.Permits.unverified_subject"
+  }
+]

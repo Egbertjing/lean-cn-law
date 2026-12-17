@@ -11,35 +11,35 @@
     }
   },
   "summary": {
-    "total_deduplicated": 732,
+    "total_deduplicated": 737,
     "confirmed_total": 16,
     "confirmed_by_taxonomy": {
       "legislativeDefect": 4,
       "interpretiveGap": 7,
       "constructiveLeave": 5
     },
-    "candidate_to_review_total": 716,
-    "candidate_with_lean_proof": 506,
+    "candidate_to_review_total": 721,
+    "candidate_with_lean_proof": 511,
     "candidate_doctrinal_only": 210,
-    "total_with_lean_proof": 522,
-    "review_progress_pct": 2.19,
+    "total_with_lean_proof": 527,
+    "review_progress_pct": 2.17,
     "raw_channel_counts": {
       "core_deep_audit": 22,
       "national_semantic_300": 393,
       "national_z3_300": 36,
       "national_static_300": 137,
-      "deep_semantics_exposed": 43,
+      "deep_semantics_exposed": 48,
       "admin_regs_z3": 95,
       "ji_static_audit": 80
     },
-    "raw_total_before_dedup": 806,
+    "raw_total_before_dedup": 811,
     "deduplicated_merged_count": 74,
     "channel_dedup_presence": {
       "core_deep_audit": 22,
       "national_semantic_300": 393,
       "national_z3_300": 32,
       "national_static_300": 134,
-      "deep_semantics_exposed": 37,
+      "deep_semantics_exposed": 42,
       "admin_regs_z3": 95,
       "ji_static_audit": 80
     },
@@ -49,8 +49,8 @@
     "admin_regs_z3_proved_raw": 95,
     "ji_static_proved_raw": 71,
     "ji_static_mechanical_raw": 9,
-    "deep_semantics_exposed_scanned": 43,
-    "deep_semantics_exposed_new_unique": 16
+    "deep_semantics_exposed_scanned": 48,
+    "deep_semantics_exposed_new_unique": 21
   },
   "by_department": [
     {
@@ -107,10 +107,10 @@
       "slug": "economic",
       "issue_number": 445,
       "issue_url": "https://github.com/lean-cn-law/lean-cn-law/issues/445",
-      "total": 161,
+      "total": 166,
       "confirmed": 2,
-      "candidate_to_review": 159,
-      "candidate_with_lean_proof": 114,
+      "candidate_to_review": 164,
+      "candidate_with_lean_proof": 119,
       "candidate_doctrinal_only": 45
     },
     {
@@ -12114,6 +12114,48 @@
       "lean_file_url": "https://github.com/lean-cn-law/lean-cn-law/blob/main/CnLaw/Findings/NationalAudit/Economic.lean"
     },
     {
+      "id": "deep_semantics_exposed:4da6ba8d3893",
+      "primary_id": "4da6ba8d3893",
+      "review_bucket": "candidate_to_review",
+      "taxonomy": null,
+      "law": "关于推动解决政府采购异常低价问题的通知",
+      "articles": [],
+      "citation_zh": "《关于推动解决政府采购异常低价问题的通知》",
+      "department": "经济法",
+      "department_en": "Economic Law",
+      "topic_class": "obligation_or_ambiguity_gap",
+      "topic_label_zh": "权利义务、解释口径或救济空白",
+      "topic_label_en": "Obligation, Ambiguity, or Remedy Gap",
+      "priority": "high",
+      "title_zh": "次低报价是否去重会改变第 2 目触发结果",
+      "summary_zh": "次低报价是否去重会改变第 2 目触发结果。四份报价为 46、46、99、100， 按投标人计次时无一命中该项，按不同价格计次时两个 46 都低于 49.5。仅比较本项。",
+      "summary_en": "",
+      "counterexample_zh": "",
+      "quote": "",
+      "official_url": "",
+      "has_lean_proof": true,
+      "lean_file": "CnLaw/Semantics/Economic/GovernmentProcurement/Deepen/LowPrice.lean",
+      "lean_files": [
+        "CnLaw/Semantics/Economic/GovernmentProcurement/Deepen/LowPrice.lean"
+      ],
+      "lean_theorems": [
+        "RuleGauge.Deepen.LowPrice.tie_readings_diverge"
+      ],
+      "source_channels": [
+        "deep_semantics_exposed"
+      ],
+      "source_ids": [
+        {
+          "channel": "deep_semantics_exposed",
+          "id": "4da6ba8d3893"
+        }
+      ],
+      "review_url": "https://github.com/lean-cn-law/lean-cn-law/issues/445",
+      "department_issue_url": "https://github.com/lean-cn-law/lean-cn-law/issues/445",
+      "review_form_url": "https://github.com/lean-cn-law/lean-cn-law/issues/new?template=legal_review.yml&title=%5B%E6%B3%95%E5%AD%A6%E5%A4%8D%E6%A0%B8%5D%20%E3%80%8A%E5%85%B3%E4%BA%8E%E6%8E%A8%E5%8A%A8%E8%A7%A3%E5%86%B3%E6%94%BF%E5%BA%9C%E9%87%87%E8%B4%AD%E5%BC%82%E5%B8%B8%E4%BD%8E%E4%BB%B7%E9%97%AE%E9%A2%98%E7%9A%84%E9%80%9A%E7%9F%A5%E3%80%8B%20%284da6ba8d3893%29",
+      "lean_file_url": "https://github.com/lean-cn-law/lean-cn-law/blob/main/CnLaw/Semantics/Economic/GovernmentProcurement/Deepen/LowPrice.lean"
+    },
+    {
       "id": "national_semantic_300:22653b4b0a82",
       "primary_id": "22653b4b0a82",
       "review_bucket": "candidate_to_review",
@@ -13044,6 +13086,50 @@
       "lean_file_url": "https://github.com/lean-cn-law/lean-cn-law/blob/main/CnLaw/Findings/AdminRegsZ3Discoveries.lean"
     },
     {
+      "id": "deep_semantics_exposed:ee076dd8886c",
+      "primary_id": "ee076dd8886c",
+      "review_bucket": "candidate_to_review",
+      "taxonomy": null,
+      "law": "政府采购法",
+      "articles": [
+        36
+      ],
+      "citation_zh": "《政府采购法》第36条",
+      "department": "经济法",
+      "department_en": "Economic Law",
+      "topic_class": "obligation_or_ambiguity_gap",
+      "topic_label_zh": "权利义务、解释口径或救济空白",
+      "topic_label_en": "Obligation, Ambiguity, or Remedy Gap",
+      "priority": "high",
+      "title_zh": "《中华人民共和国政府采购法》第三十六条的实质响应家数存在口径分歧",
+      "summary_zh": "《中华人民共和国政府采购法》第三十六条的实质响应家数存在口径分歧。 与财政部令第 87 号的品牌规则衔接时，固定三份通过审查的投标和两种品牌。 仅比较单一产品货物的综合评分法，见复核编号 17。",
+      "summary_en": "",
+      "counterexample_zh": "",
+      "quote": "",
+      "official_url": "",
+      "has_lean_proof": true,
+      "lean_file": "CnLaw/Semantics/Economic/GovernmentProcurement/Readings.lean",
+      "lean_files": [
+        "CnLaw/Semantics/Economic/GovernmentProcurement/Readings.lean"
+      ],
+      "lean_theorems": [
+        "RuleGauge.Readings.brand_count"
+      ],
+      "source_channels": [
+        "deep_semantics_exposed"
+      ],
+      "source_ids": [
+        {
+          "channel": "deep_semantics_exposed",
+          "id": "ee076dd8886c"
+        }
+      ],
+      "review_url": "https://github.com/lean-cn-law/lean-cn-law/issues/445",
+      "department_issue_url": "https://github.com/lean-cn-law/lean-cn-law/issues/445",
+      "review_form_url": "https://github.com/lean-cn-law/lean-cn-law/issues/new?template=legal_review.yml&title=%5B%E6%B3%95%E5%AD%A6%E5%A4%8D%E6%A0%B8%5D%20%E3%80%8A%E6%94%BF%E5%BA%9C%E9%87%87%E8%B4%AD%E6%B3%95%E3%80%8B%E7%AC%AC36%E6%9D%A1%20%28ee076dd8886c%29",
+      "lean_file_url": "https://github.com/lean-cn-law/lean-cn-law/blob/main/CnLaw/Semantics/Economic/GovernmentProcurement/Readings.lean"
+    },
+    {
       "id": "national_semantic_300:32d43b807ea8",
       "primary_id": "32d43b807ea8",
       "review_bucket": "candidate_to_review",
@@ -13095,6 +13181,138 @@
       "department_issue_url": "https://github.com/lean-cn-law/lean-cn-law/issues/445",
       "review_form_url": "https://github.com/lean-cn-law/lean-cn-law/issues/new?template=legal_review.yml&title=%5B%E6%B3%95%E5%AD%A6%E5%A4%8D%E6%A0%B8%5D%20%E3%80%8A%E6%94%BF%E5%BA%9C%E9%87%87%E8%B4%AD%E6%B3%95%E3%80%8B%E7%AC%AC43%E6%9D%A1%20%2832d43b807ea8%29",
       "lean_file_url": "https://github.com/lean-cn-law/lean-cn-law/blob/main/CnLaw/Findings/NationalAudit/Economic.lean"
+    },
+    {
+      "id": "deep_semantics_exposed:86faff39e00b",
+      "primary_id": "86faff39e00b",
+      "review_bucket": "candidate_to_review",
+      "taxonomy": null,
+      "law": "政府采购法实施条例",
+      "articles": [
+        19
+      ],
+      "citation_zh": "《政府采购法实施条例》第19条",
+      "department": "经济法",
+      "department_en": "Economic Law",
+      "topic_class": "procedure_or_limitation_clash",
+      "topic_label_zh": "程序期限或救济衔接冲突",
+      "topic_label_en": "Procedural / Limitation Clash",
+      "priority": "high",
+      "title_zh": "第十九条第二款的禁入期满与重大违法记录回看",
+      "summary_zh": "第十九条第二款的禁入期满与重大违法记录回看。禁入至 2025-01-01、2024 年同一违法另处 300 万元罚款， 2026-06-01 起算时，本库读法判不合格，期满即可参加的读法判合格。",
+      "summary_en": "",
+      "counterexample_zh": "",
+      "quote": "",
+      "official_url": "",
+      "has_lean_proof": true,
+      "lean_file": "CnLaw/Semantics/Economic/GovernmentProcurement/Party/Qualification.lean",
+      "lean_files": [
+        "CnLaw/Semantics/Economic/GovernmentProcurement/Party/Qualification.lean"
+      ],
+      "lean_theorems": [
+        "RuleGauge.Party.expiry_readings_diverge"
+      ],
+      "source_channels": [
+        "deep_semantics_exposed"
+      ],
+      "source_ids": [
+        {
+          "channel": "deep_semantics_exposed",
+          "id": "86faff39e00b"
+        }
+      ],
+      "review_url": "https://github.com/lean-cn-law/lean-cn-law/issues/445",
+      "department_issue_url": "https://github.com/lean-cn-law/lean-cn-law/issues/445",
+      "review_form_url": "https://github.com/lean-cn-law/lean-cn-law/issues/new?template=legal_review.yml&title=%5B%E6%B3%95%E5%AD%A6%E5%A4%8D%E6%A0%B8%5D%20%E3%80%8A%E6%94%BF%E5%BA%9C%E9%87%87%E8%B4%AD%E6%B3%95%E5%AE%9E%E6%96%BD%E6%9D%A1%E4%BE%8B%E3%80%8B%E7%AC%AC19%E6%9D%A1%20%2886faff39e00b%29",
+      "lean_file_url": "https://github.com/lean-cn-law/lean-cn-law/blob/main/CnLaw/Semantics/Economic/GovernmentProcurement/Party/Qualification.lean"
+    },
+    {
+      "id": "deep_semantics_exposed:c03c6b53c06f",
+      "primary_id": "c03c6b53c06f",
+      "review_bucket": "candidate_to_review",
+      "taxonomy": null,
+      "law": "政府采购法实施条例",
+      "articles": [
+        25
+      ],
+      "citation_zh": "《政府采购法实施条例》第25条",
+      "department": "经济法",
+      "department_en": "Economic Law",
+      "topic_class": "obligation_or_ambiguity_gap",
+      "topic_label_zh": "权利义务、解释口径或救济空白",
+      "topic_label_en": "Obligation, Ambiguity, or Remedy Gap",
+      "priority": "high",
+      "title_zh": "《中华人民共和国政府采购法实施条例》第二十五条所列工程采购方式存在口径分歧",
+      "summary_zh": "《中华人民共和国政府采购法实施条例》第二十五条所列工程采购方式存在口径分歧。 对照财库〔2014〕214号，讨论依法无须招标的工程，见复核编号 124。此处只比较能否列为备选方式，不推定项目满足各项资格条件。",
+      "summary_en": "",
+      "counterexample_zh": "",
+      "quote": "",
+      "official_url": "",
+      "has_lean_proof": true,
+      "lean_file": "CnLaw/Semantics/Economic/GovernmentProcurement/Readings.lean",
+      "lean_files": [
+        "CnLaw/Semantics/Economic/GovernmentProcurement/Readings.lean"
+      ],
+      "lean_theorems": [
+        "RuleGauge.Readings.works_consultation"
+      ],
+      "source_channels": [
+        "deep_semantics_exposed"
+      ],
+      "source_ids": [
+        {
+          "channel": "deep_semantics_exposed",
+          "id": "c03c6b53c06f"
+        }
+      ],
+      "review_url": "https://github.com/lean-cn-law/lean-cn-law/issues/445",
+      "department_issue_url": "https://github.com/lean-cn-law/lean-cn-law/issues/445",
+      "review_form_url": "https://github.com/lean-cn-law/lean-cn-law/issues/new?template=legal_review.yml&title=%5B%E6%B3%95%E5%AD%A6%E5%A4%8D%E6%A0%B8%5D%20%E3%80%8A%E6%94%BF%E5%BA%9C%E9%87%87%E8%B4%AD%E6%B3%95%E5%AE%9E%E6%96%BD%E6%9D%A1%E4%BE%8B%E3%80%8B%E7%AC%AC25%E6%9D%A1%20%28c03c6b53c06f%29",
+      "lean_file_url": "https://github.com/lean-cn-law/lean-cn-law/blob/main/CnLaw/Semantics/Economic/GovernmentProcurement/Readings.lean"
+    },
+    {
+      "id": "deep_semantics_exposed:6f276cb08c66",
+      "primary_id": "6f276cb08c66",
+      "review_bucket": "candidate_to_review",
+      "taxonomy": null,
+      "law": "政府采购法实施条例",
+      "articles": [
+        68
+      ],
+      "citation_zh": "《政府采购法实施条例》第68条",
+      "department": "经济法",
+      "department_en": "Economic Law",
+      "topic_class": "obligation_or_ambiguity_gap",
+      "topic_label_zh": "权利义务、解释口径或救济空白",
+      "topic_label_en": "Obligation, Ambiguity, or Remedy Gap",
+      "priority": "high",
+      "title_zh": "《中华人民共和国政府采购法实施条例》第六十八条第八项的警告条件存在口径分歧",
+      "summary_zh": "《中华人民共和国政府采购法实施条例》第六十八条第八项的警告条件存在口径分歧。 与财政部令第 94 号的答复规则对照，固定超过答复期、无答复、无合理说明、情节不严重，见复核编号 52。 两条路径均明确给出结果，排除把待查当作不警告。",
+      "summary_en": "",
+      "counterexample_zh": "",
+      "quote": "",
+      "official_url": "",
+      "has_lean_proof": true,
+      "lean_file": "CnLaw/Semantics/Economic/GovernmentProcurement/Readings.lean",
+      "lean_files": [
+        "CnLaw/Semantics/Economic/GovernmentProcurement/Readings.lean"
+      ],
+      "lean_theorems": [
+        "RuleGauge.Readings.warning_for_silence"
+      ],
+      "source_channels": [
+        "deep_semantics_exposed"
+      ],
+      "source_ids": [
+        {
+          "channel": "deep_semantics_exposed",
+          "id": "6f276cb08c66"
+        }
+      ],
+      "review_url": "https://github.com/lean-cn-law/lean-cn-law/issues/445",
+      "department_issue_url": "https://github.com/lean-cn-law/lean-cn-law/issues/445",
+      "review_form_url": "https://github.com/lean-cn-law/lean-cn-law/issues/new?template=legal_review.yml&title=%5B%E6%B3%95%E5%AD%A6%E5%A4%8D%E6%A0%B8%5D%20%E3%80%8A%E6%94%BF%E5%BA%9C%E9%87%87%E8%B4%AD%E6%B3%95%E5%AE%9E%E6%96%BD%E6%9D%A1%E4%BE%8B%E3%80%8B%E7%AC%AC68%E6%9D%A1%20%286f276cb08c66%29",
+      "lean_file_url": "https://github.com/lean-cn-law/lean-cn-law/blob/main/CnLaw/Semantics/Economic/GovernmentProcurement/Readings.lean"
     },
     {
       "id": "national_semantic_300:4f55cd5c2a78",

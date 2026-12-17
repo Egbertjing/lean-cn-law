@@ -92,3 +92,24 @@ These 32 historical survivors passed both local checks and the downstream checks
 - `complete_no_new_rejection` means both versions passed a nonempty plan.
 - `downstream_proof_rejected` requires a passing baseline and local mutant, with the first failure attributable to a downstream proof. Remaining calls stop by protocol.
 - `incomplete` preserves baseline or local failure, timeout, environment errors, unconfirmed loading or coverage gaps. Inspect calls, reasons and skipped steps under `records`, then consult the numbered logs.
+
+## Comparing two collections
+
+Start with the files above. Use another trusted, clean checkout of the same commit with built dependencies. Keep the absolute path in `OUT`. The index runs the existing downstream verifier on both directories. Only use a checkout whose scripts you trust.
+
+```sh
+BASE=$(git rev-parse HEAD)
+python3 scripts/downstream_evidence.py collect --base "$BASE" --tasks "$OUT/tasks.json" --out "$OUT/repeat" > "$OUT/repeated.json"
+python3 scripts/semantic_survivor_feedback.py > "$OUT/probe.json"
+python3 scripts/semantic_counterexample_agent.py > "$OUT/search.json"
+python3 scripts/leanlawbench_tasks.py join "$OUT/probe.json" "$OUT/search.json" > "$OUT/join.json"
+python3 scripts/bench_execution_index.py --checkout "$PWD" --base "$BASE" \
+  --tasks "$OUT/tasks.json" --receipt "$OUT/receipt.json" --run "$OUT/run" "$OUT/repeat" \
+  --probe "$OUT/probe.json" --search "$OUT/search.json" --join "$OUT/join.json" > "$OUT/index.json"
+```
+
+In `mutation.comparison`, check `incomplete` even when `changed` is empty. The index rejects duplicate run IDs and different plans or budgets. It compares the baseline and mutant separately, including call order within each record, the first rejection location, coverage gaps and reasons for skipped calls. A stop can shift later call numbers, so absolute numbers and timings do not enter the comparison. Two matching records cannot establish who executed them.
+
+`mutation.first_run_view` joins the first collection to reported behavior and proofs. The optional `--supplement` uses the same format as `bench_evidence_view.py`. Check `paused` for conflicting claims. A skipped call marked `protocol_stop` does not count as executed.
+
+Each optional `--replay FILE` takes one [#2246](https://github.com/lean-cn-law/lean-cn-law/pull/2246) `lean-proposal-replay/2` report. The index checks the six-task receipt, frozen events and job keys against the supplied environment and root digests. It does not rebuild the import graph or rerun Lean. These entries stay under `holdout` as reported observations, separate from the 32 mutations. The index grants no cache reuse or legal approval.

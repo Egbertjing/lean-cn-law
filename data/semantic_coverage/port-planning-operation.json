@@ -1,0 +1,98 @@
+[
+  {
+    "law_id": "cn_05_034",
+    "article": "11",
+    "module": "CnLaw.Semantics.Economic.Ports.PlanningOperation",
+    "theorem": "CnLaw.Semantics.Ports.PlanningOperation.approval_routes"
+  },
+  {
+    "law_id": "cn_05_034",
+    "article": "11",
+    "module": "CnLaw.Semantics.Economic.Ports.PlanningOperation",
+    "theorem": "CnLaw.Semantics.Ports.PlanningOperation.prior_review"
+  },
+  {
+    "law_id": "cn_05_034",
+    "article": "11",
+    "module": "CnLaw.Semantics.Economic.Ports.PlanningOperation",
+    "theorem": "CnLaw.Semantics.Ports.PlanningOperation.overlapping_designations"
+  },
+  {
+    "law_id": "cn_05_034",
+    "article": "13",
+    "module": "CnLaw.Semantics.Economic.Ports.PlanningOperation",
+    "theorem": "CnLaw.Semantics.Ports.PlanningOperation.separate_routes"
+  },
+  {
+    "law_id": "cn_05_034",
+    "article": "13",
+    "module": "CnLaw.Semantics.Economic.Ports.PlanningOperation",
+    "theorem": "CnLaw.Semantics.Ports.PlanningOperation.exemption_iff"
+  },
+  {
+    "law_id": "cn_05_034",
+    "article": "13",
+    "module": "CnLaw.Semantics.Economic.Ports.PlanningOperation",
+    "theorem": "CnLaw.Semantics.Ports.PlanningOperation.approval_not_interchangeable"
+  },
+  {
+    "law_id": "cn_05_034",
+    "article": "23",
+    "module": "CnLaw.Semantics.Economic.Ports.PlanningOperation",
+    "theorem": "CnLaw.Semantics.Ports.PlanningOperation.qualification_iff"
+  },
+  {
+    "law_id": "cn_05_034",
+    "article": "24",
+    "module": "CnLaw.Semantics.Economic.Ports.PlanningOperation",
+    "theorem": "CnLaw.Semantics.Ports.PlanningOperation.deadlines"
+  },
+  {
+    "law_id": "cn_05_034",
+    "article": "24",
+    "module": "CnLaw.Semantics.Economic.Ports.PlanningOperation",
+    "theorem": "CnLaw.Semantics.Ports.PlanningOperation.missing_times"
+  },
+  {
+    "law_id": "cn_05_034",
+    "article": "24",
+    "module": "CnLaw.Semantics.Economic.Ports.PlanningOperation",
+    "theorem": "CnLaw.Semantics.Ports.PlanningOperation.different_results"
+  },
+  {
+    "law_id": "cn_05_034",
+    "article": "24",
+    "module": "CnLaw.Semantics.Economic.Ports.PlanningOperation",
+    "theorem": "CnLaw.Semantics.Ports.PlanningOperation.refusal_steps"
+  },
+  {
+    "law_id": "cn_05_034",
+    "article": "35",
+    "module": "CnLaw.Semantics.Economic.Ports.PlanningOperation",
+    "theorem": "CnLaw.Semantics.Ports.PlanningOperation.reporting"
+  },
+  {
+    "law_id": "cn_05_034",
+    "article": "35",
+    "module": "CnLaw.Semantics.Economic.Ports.PlanningOperation",
+    "theorem": "CnLaw.Semantics.Ports.PlanningOperation.response_limit"
+  },
+  {
+    "law_id": "cn_05_034",
+    "article": "35",
+    "module": "CnLaw.Semantics.Economic.Ports.PlanningOperation",
+    "theorem": "CnLaw.Semantics.Ports.PlanningOperation.unknown_duration"
+  },
+  {
+    "law_id": "cn_05_034",
+    "article": "37",
+    "module": "CnLaw.Semantics.Economic.Ports.PlanningOperation",
+    "theorem": "CnLaw.Semantics.Ports.PlanningOperation.exception_iff"
+  },
+  {
+    "law_id": "cn_05_034",
+    "article": "37",
+    "module": "CnLaw.Semantics.Economic.Ports.PlanningOperation",
+    "theorem": "CnLaw.Semantics.Ports.PlanningOperation.prohibition_iff"
+  }
+]

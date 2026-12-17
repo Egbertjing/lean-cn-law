@@ -194,6 +194,28 @@ class EntryTests(unittest.TestCase):
 
 
 class QueueTests(unittest.TestCase):
+    @patch.object(brief, "_gh_request")
+    def test_queue_size_must_stay_stable_across_pages(self, request):
+        def page(total, keys, cursor=None, project=False):
+            key = "fullDatabaseId" if project else "url"
+            items = {"totalCount": total, "nodes": [{key: k} for k in keys],
+                     "pageInfo": {"hasNextPage": bool(cursor), "endCursor": cursor}}
+            data = {"organization": {"projectV2": {"items": items}}} if project else {
+                "repository": {"items": items}}
+            return {"data": data}, {}
+
+        for source in ("issues", "prs", "discussions", "project"):
+            for initial in (51, 52, 53):
+                with self.subTest(source=source, initial=initial):
+                    project = source == "project"
+                    request.side_effect = [page(initial, map(str, range(50)), "next", project),
+                                           page(52, ["50", "51"], project=project)]
+                    if initial == 52:
+                        self.assertEqual(len(brief.fetch_queue(source, "test")), 52)
+                    else:
+                        with self.assertRaises(ValueError):
+                            brief.fetch_queue(source, "test")
+
     def test_board_keeps_pending_legal_work_separate_from_pr_state(self):
         def card(number, status, **opts):
             return {"fullDatabaseId": str(number), "updatedAt": "now", "isArchived": False,

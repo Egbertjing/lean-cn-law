@@ -1,0 +1,122 @@
+[
+  {
+    "law_id": "cn_03_020",
+    "article": "2",
+    "module": "CnLaw.Semantics.CivilCommercial.Bankruptcy.PetitionReview",
+    "theorem": "CnLaw.Semantics.Bankruptcy.PetitionReview.cause_iff"
+  },
+  {
+    "law_id": "cn_03_020",
+    "article": "2",
+    "module": "CnLaw.Semantics.CivilCommercial.Bankruptcy.PetitionReview",
+    "theorem": "CnLaw.Semantics.Bankruptcy.PetitionReview.rescue_absent"
+  },
+  {
+    "law_id": "cn_03_020",
+    "article": "7",
+    "module": "CnLaw.Semantics.CivilCommercial.Bankruptcy.PetitionReview",
+    "theorem": "CnLaw.Semantics.Bankruptcy.PetitionReview.risk_only"
+  },
+  {
+    "law_id": "cn_03_020",
+    "article": "7",
+    "module": "CnLaw.Semantics.CivilCommercial.Bankruptcy.PetitionReview",
+    "theorem": "CnLaw.Semantics.Bankruptcy.PetitionReview.unpaid_only"
+  },
+  {
+    "law_id": "cn_03_020",
+    "article": "10",
+    "module": "CnLaw.Semantics.CivilCommercial.Bankruptcy.PetitionReview",
+    "theorem": "CnLaw.Semantics.Bankruptcy.PetitionReview.notice_limits"
+  },
+  {
+    "law_id": "cn_03_020",
+    "article": "10",
+    "module": "CnLaw.Semantics.CivilCommercial.Bankruptcy.PetitionReview",
+    "theorem": "CnLaw.Semantics.Bankruptcy.PetitionReview.permission_iff"
+  },
+  {
+    "law_id": "cn_03_020",
+    "article": "10",
+    "module": "CnLaw.Semantics.CivilCommercial.Bankruptcy.PetitionReview",
+    "theorem": "CnLaw.Semantics.Bankruptcy.PetitionReview.ordinary_limits"
+  },
+  {
+    "law_id": "cn_03_020",
+    "article": "10",
+    "module": "CnLaw.Semantics.CivilCommercial.Bankruptcy.PetitionReview",
+    "theorem": "CnLaw.Semantics.Bankruptcy.PetitionReview.extended_limits"
+  },
+  {
+    "law_id": "cn_03_020",
+    "article": "10",
+    "module": "CnLaw.Semantics.CivilCommercial.Bankruptcy.PetitionReview",
+    "theorem": "CnLaw.Semantics.Bankruptcy.PetitionReview.extension_uncertain"
+  },
+  {
+    "law_id": "cn_03_020",
+    "article": "10",
+    "module": "CnLaw.Semantics.CivilCommercial.Bankruptcy.PetitionReview",
+    "theorem": "CnLaw.Semantics.Bankruptcy.PetitionReview.unsupported_extension"
+  },
+  {
+    "law_id": "cn_03_020",
+    "article": "10",
+    "module": "CnLaw.Semantics.CivilCommercial.Bankruptcy.PetitionReview",
+    "theorem": "CnLaw.Semantics.Bankruptcy.PetitionReview.missing_clocks"
+  },
+  {
+    "law_id": "cn_03_020",
+    "article": "11",
+    "module": "CnLaw.Semantics.CivilCommercial.Bankruptcy.PetitionReview",
+    "theorem": "CnLaw.Semantics.Bankruptcy.PetitionReview.service_limits"
+  },
+  {
+    "law_id": "cn_03_020",
+    "article": "12",
+    "module": "CnLaw.Semantics.CivilCommercial.Bankruptcy.PetitionReview",
+    "theorem": "CnLaw.Semantics.Bankruptcy.PetitionReview.missing_service"
+  },
+  {
+    "law_id": "cn_03_020",
+    "article": "70",
+    "module": "CnLaw.Semantics.CivilCommercial.Bankruptcy.PetitionReview",
+    "theorem": "CnLaw.Semantics.Bankruptcy.PetitionReview.stake_unknown"
+  },
+  {
+    "law_id": "cn_03_020",
+    "article": "70",
+    "module": "CnLaw.Semantics.CivilCommercial.Bankruptcy.PetitionReview",
+    "theorem": "CnLaw.Semantics.Bankruptcy.PetitionReview.stake_iff"
+  },
+  {
+    "law_id": "cn_03_020",
+    "article": "70",
+    "module": "CnLaw.Semantics.CivilCommercial.Bankruptcy.PetitionReview",
+    "theorem": "CnLaw.Semantics.Bankruptcy.PetitionReview.conversion_iff"
+  },
+  {
+    "law_id": "cn_03_020",
+    "article": "70",
+    "module": "CnLaw.Semantics.CivilCommercial.Bankruptcy.PetitionReview",
+    "theorem": "CnLaw.Semantics.Bankruptcy.PetitionReview.one_fen"
+  },
+  {
+    "law_id": "cn_03_020",
+    "article": "95",
+    "module": "CnLaw.Semantics.CivilCommercial.Bankruptcy.PetitionReview",
+    "theorem": "CnLaw.Semantics.Bankruptcy.PetitionReview.settlement_iff"
+  },
+  {
+    "law_id": "cn_03_020",
+    "article": "95",
+    "module": "CnLaw.Semantics.CivilCommercial.Bankruptcy.PetitionReview",
+    "theorem": "CnLaw.Semantics.Bankruptcy.PetitionReview.different_origins"
+  },
+  {
+    "law_id": "cn_03_020",
+    "article": "70",
+    "module": "CnLaw.Semantics.CivilCommercial.Bankruptcy.PetitionReview",
+    "theorem": "CnLaw.Semantics.Bankruptcy.PetitionReview.inconsistent_record"
+  }
+]

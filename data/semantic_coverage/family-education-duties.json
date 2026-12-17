@@ -1,0 +1,110 @@
+[
+  {
+    "law_id": "cn_06_028",
+    "article": "19",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.Duties",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.Duties.participation_iff"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "19",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.Duties",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.Duties.community_no_offer"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "21",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.Duties",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.Duties.inquiry_complete_iff"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "21",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.Duties",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.Duties.inquiry_trigger_iff"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "21",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.Duties",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.Duties.mental_state_gap"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "29",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.Duties",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.Duties.timely_without_targeted"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "29",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.Duties",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.Duties.timely_gap_iff"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "29",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.Duties",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.Duties.targeted_gap_iff"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "31",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.Duties",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.Duties.training_iff"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "31",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.Duties",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.Duties.disguised_only"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "31",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.Duties",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.Duties.agency_unverified"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "34",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.Duties",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.Duties.divorce_duty_iff"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "34",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.Duties",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.Duties.both_spouses_iff"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "36",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.Duties",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.Duties.formation_iff"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "42",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.Duties",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.Duties.support_iff"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "42",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.Duties",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.Duties.support_gap_iff"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "42",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.Duties",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.Duties.guidance_pending"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "42",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.Duties",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.Duties.community_distinction"
+  }
+]

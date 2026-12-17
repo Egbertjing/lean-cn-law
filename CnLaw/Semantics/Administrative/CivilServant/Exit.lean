@@ -46,7 +46,8 @@ theorem resignation_windows (d : Nat) (l : FactStatus) :
     resignation.expected .established l (some d) .undetermined =
       (if d ≤ 30 then .established else if 90 < d then .negated else l, .undetermined) := by
   by_cases h : d ≤ 30
-  · simp [resignation, inScope, testCount, h, FactStatus.or, FactStatus.ofBool]
+  · have k : d ≤ 90 := by omega
+    cases l <;> simp [resignation, inScope, testCount, h, k] <;> rfl
   by_cases k : d ≤ 90
   · cases l <;> simp [resignation, inScope, testCount, h, k, Nat.not_lt.mpr k] <;> rfl
   cases l <;> simp [resignation, inScope, testCount, h, k, Nat.lt_of_not_ge k] <;> rfl
@@ -457,7 +458,11 @@ theorem appeal_limits (n d : Nat) :
     appeal.expected .established .established (some n) (some d) =
       (if 31 ≤ n then .negated else .established,
        if d ≤ 60 ∨ (n ≤ 30 ∧ d ≤ 60 + n) then .established else .negated) := by
-  cases n <;> simp [appeal, testCount, FactStatus.ofBool, FactStatus.and] <;> grind
+  have combine (x y : Bool) :
+      (FactStatus.ofBool x).and (.ofBool y) = .ofBool (x && y) := by
+    cases x <;> cases y <;> rfl
+  cases n <;> simp [appeal, testCount, FactStatus.established_and, combine] <;>
+    simp [FactStatus.ofBool] <;> grind
 
 theorem extension_requires_both (n : Nat) (c p : FactStatus) :
     (appeal.expected c p (some (n+1)) none).1 = .established ↔

@@ -1,0 +1,122 @@
+[
+  {
+    "law_id": "cn_03_004",
+    "article": "14",
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.JointWork",
+    "theorem": "CnLaw.Semantics.JointWork.cannot_block_iff"
+  },
+  {
+    "law_id": "cn_03_004",
+    "article": "14",
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.JointWork",
+    "theorem": "CnLaw.Semantics.JointWork.text_difference"
+  },
+  {
+    "law_id": "cn_03_004",
+    "article": "18",
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.EmploymentWork",
+    "theorem": "CnLaw.Semantics.EmploymentWork.ordinary_iff"
+  },
+  {
+    "law_id": "cn_03_004",
+    "article": "18",
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.EmploymentWork",
+    "theorem": "CnLaw.Semantics.EmploymentWork.split_iff"
+  },
+  {
+    "law_id": "cn_03_004",
+    "article": "18",
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.CopyrightOwnership",
+    "theorem": "CnLaw.Semantics.CopyrightOwnership.unknown_work"
+  },
+  {
+    "law_id": "cn_03_004",
+    "article": "18",
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.CopyrightOwnership",
+    "theorem": "CnLaw.Semantics.CopyrightOwnership.ordinary_bar"
+  },
+  {
+    "law_id": "cn_03_004",
+    "article": "18",
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.CopyrightOwnership",
+    "theorem": "CnLaw.Semantics.CopyrightOwnership.anniversary"
+  },
+  {
+    "law_id": "cn_03_004",
+    "article": "18",
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.CopyrightOwnership",
+    "theorem": "CnLaw.Semantics.CopyrightOwnership.closing_minute"
+  },
+  {
+    "law_id": "cn_03_004",
+    "article": "18",
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.CopyrightOwnership",
+    "theorem": "CnLaw.Semantics.CopyrightOwnership.invalid_delivery"
+  },
+  {
+    "law_id": "cn_03_004",
+    "article": "19",
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.CopyrightOwnership",
+    "theorem": "CnLaw.Semantics.CopyrightOwnership.commission_owner"
+  },
+  {
+    "law_id": "cn_03_004",
+    "article": "19",
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.CopyrightOwnership",
+    "theorem": "CnLaw.Semantics.CopyrightOwnership.commission_pending"
+  },
+  {
+    "law_id": "cn_03_004",
+    "article": "20",
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.CopyrightOwnership",
+    "theorem": "CnLaw.Semantics.CopyrightOwnership.transferred_commission"
+  },
+  {
+    "law_id": "cn_03_004",
+    "article": "20",
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.CopyrightOwnership",
+    "theorem": "CnLaw.Semantics.CopyrightOwnership.display_only"
+  },
+  {
+    "law_id": "cn_03_004",
+    "article": "20",
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.CopyrightOwnership",
+    "theorem": "CnLaw.Semantics.CopyrightOwnership.exhibition_iff"
+  },
+  {
+    "law_id": "cn_03_004",
+    "article": "24",
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.CopyrightOwnership",
+    "theorem": "CnLaw.Semantics.CopyrightOwnership.performance_iff"
+  },
+  {
+    "law_id": "cn_03_004",
+    "article": "24",
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.CopyrightOwnership",
+    "theorem": "CnLaw.Semantics.CopyrightOwnership.accessible_iff"
+  },
+  {
+    "law_id": "cn_03_004",
+    "article": "24",
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.CopyrightOwnership",
+    "theorem": "CnLaw.Semantics.CopyrightOwnership.independent_limits"
+  },
+  {
+    "law_id": "cn_03_004",
+    "article": "42",
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.CopyrightOwnership",
+    "theorem": "CnLaw.Semantics.CopyrightOwnership.recording_routes"
+  },
+  {
+    "law_id": "cn_03_004",
+    "article": "46",
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.CopyrightOwnership",
+    "theorem": "CnLaw.Semantics.CopyrightOwnership.broadcast_fee"
+  },
+  {
+    "law_id": "cn_03_004",
+    "article": "46",
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.CopyrightOwnership",
+    "theorem": "CnLaw.Semantics.CopyrightOwnership.unresolved_use"
+  }
+]

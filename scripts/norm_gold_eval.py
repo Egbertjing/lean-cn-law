@@ -23,6 +23,11 @@ refs 逐字段精确相等才命中。字符串保留空白，列表保留顺序
 recall = TP / 参考条数，value 为精确分数或整数的字符串，零分母为 null。
 退出码 0 表示评测完成（含多报或漏报），1 表示输入无效。结果只反映
 给定样本上的字段一致性，不能证明法律解释正确或代表全库精度。
+
+可选 --by-kind 输出按规范类型分组的摘要，替代默认逐行报告。匹配仍要求
+同位置整条规则完全相等，不是只比类型；类型错报分别计入预测类型的 FP、
+参考类型的 FN。micro 先汇总再计分，macro_f1 对任一侧出现过的类型等权
+平均；只出现在一侧的类型 F1 为 0，两侧皆空时 macro_f1 为 null。
 """
 import argparse
 from collections import defaultdict
@@ -117,11 +122,39 @@ def ratio(hits, total):
     return dict(numerator=hits, denominator=total, value=str(Fraction(hits, total)) if total else None)
 
 
-def evaluate(gold_lines, prediction_lines, index):
+def kind_summary(gold, predictions):
+    # Per kind: exact hits, annotated rows, predicted rows (including duplicates).
+    counts = defaultdict(lambda: [0, 0, 0])
+    for pos, rules in gold.items():
+        predicted = predictions.get(pos, {})
+        for key in rules:
+            counts[key[0]][0] += key in predicted
+            counts[key[0]][1] += 1
+    for rules in predictions.values():
+        for key, lines in rules.items():
+            counts[key[0]][2] += len(lines)
+
+    def metrics(hits, annotated, proposed):
+        return dict(tp=hits, fp=proposed - hits, fn=annotated - hits,
+                    precision=ratio(hits, proposed), recall=ratio(hits, annotated),
+                    f1=ratio(2 * hits, annotated + proposed))
+
+    by_kind = {k: metrics(*counts[k]) for k in sorted(counts)}
+    totals = [sum(row[i] for row in counts.values()) for i in range(3)]
+    # Every observed kind has a nonzero annotated + proposed denominator.
+    f1s = [Fraction(2 * hits, annotated + proposed) for hits, annotated, proposed in counts.values()]
+    macro = sum(f1s) / len(f1s) if f1s else None
+    return dict(scope="all_input_rows_by_kind", by_kind=by_kind, micro=metrics(*totals),
+                macro_f1=str(macro) if macro is not None else None)
+
+
+def evaluate(gold_lines, prediction_lines, index, *, by_kind=False):
     gold, gold_errors = group(gold_lines, index, "gold")
     predictions, prediction_errors = group(prediction_lines, index, "prediction")
     if gold_errors or prediction_errors:
         return {"errors": gold_errors + prediction_errors}
+    if by_kind:
+        return kind_summary(gold, predictions)
 
     positions = [score_position(p, gold.get(p, {}), predictions.get(p, {}))
                  for p in sorted(gold.keys() | predictions.keys())]
@@ -136,10 +169,12 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--gold", type=Path, required=True, help="independently hand-labelled Norm JSONL")
     parser.add_argument("--predictions", type=Path, required=True, help="predicted Norm JSONL")
+    parser.add_argument("--by-kind", action="store_true",
+                        help="summarize exact rule matches by Norm kind instead of listing rows")
     args = parser.parse_args()
     try:
         with args.gold.open("rb") as gold, args.predictions.open("rb") as predictions:
-            report = evaluate(gold, predictions, CorpusIndex())
+            report = evaluate(gold, predictions, CorpusIndex(), by_kind=args.by_kind)
     except (OSError, ValueError) as exc:
         parser.exit(1, f"{parser.prog}: {exc}\n")
     # Error fields can contain arbitrary input keys, even on a legacy Windows pipe.

@@ -1,0 +1,110 @@
+[
+  {
+    "law_id": "cn_08_003",
+    "article": "2",
+    "module": "CnLaw.Semantics.Criminal.AntiOrganizedCrime.Prevention",
+    "theorem": "CnLaw.Semantics.AntiOrganizedCrime.Prevention.evil_iff"
+  },
+  {
+    "law_id": "cn_08_003",
+    "article": "2",
+    "module": "CnLaw.Semantics.Criminal.AntiOrganizedCrime.Prevention",
+    "theorem": "CnLaw.Semantics.AntiOrganizedCrime.Prevention.organized_iff"
+  },
+  {
+    "law_id": "cn_08_003",
+    "article": "2",
+    "module": "CnLaw.Semantics.Criminal.AntiOrganizedCrime.Prevention",
+    "theorem": "CnLaw.Semantics.AntiOrganizedCrime.Prevention.inconsistent_group"
+  },
+  {
+    "law_id": "cn_08_003",
+    "article": "2",
+    "module": "CnLaw.Semantics.Criminal.AntiOrganizedCrime.Prevention",
+    "theorem": "CnLaw.Semantics.AntiOrganizedCrime.Prevention.distinct_groups"
+  },
+  {
+    "law_id": "cn_08_003",
+    "article": "23",
+    "module": "CnLaw.Semantics.Criminal.AntiOrganizedCrime.Prevention",
+    "theorem": "CnLaw.Semantics.AntiOrganizedCrime.Prevention.online_iff"
+  },
+  {
+    "law_id": "cn_08_003",
+    "article": "11",
+    "module": "CnLaw.Semantics.Criminal.AntiOrganizedCrime.Prevention",
+    "theorem": "CnLaw.Semantics.AntiOrganizedCrime.Prevention.campus_iff"
+  },
+  {
+    "law_id": "cn_08_003",
+    "article": "15",
+    "module": "CnLaw.Semantics.Criminal.AntiOrganizedCrime.Prevention",
+    "theorem": "CnLaw.Semantics.AntiOrganizedCrime.Prevention.management_iff"
+  },
+  {
+    "law_id": "cn_08_003",
+    "article": "19",
+    "module": "CnLaw.Semantics.Criminal.AntiOrganizedCrime.Prevention",
+    "theorem": "CnLaw.Semantics.AntiOrganizedCrime.Prevention.ceiling_iff"
+  },
+  {
+    "law_id": "cn_08_003",
+    "article": "19",
+    "module": "CnLaw.Semantics.Criminal.AntiOrganizedCrime.Prevention",
+    "theorem": "CnLaw.Semantics.AntiOrganizedCrime.Prevention.ceiling_edges"
+  },
+  {
+    "law_id": "cn_08_003",
+    "article": "19",
+    "module": "CnLaw.Semantics.Criminal.AntiOrganizedCrime.Prevention",
+    "theorem": "CnLaw.Semantics.AntiOrganizedCrime.Prevention.reporting_iff"
+  },
+  {
+    "law_id": "cn_08_003",
+    "article": "19",
+    "module": "CnLaw.Semantics.Criminal.AntiOrganizedCrime.Prevention",
+    "theorem": "CnLaw.Semantics.AntiOrganizedCrime.Prevention.missing_term"
+  },
+  {
+    "law_id": "cn_08_003",
+    "article": "19",
+    "module": "CnLaw.Semantics.Criminal.AntiOrganizedCrime.Prevention",
+    "theorem": "CnLaw.Semantics.AntiOrganizedCrime.Prevention.outside_reporting"
+  },
+  {
+    "law_id": "cn_08_003",
+    "article": "45",
+    "module": "CnLaw.Semantics.Criminal.AntiOrganizedCrime.Prevention",
+    "theorem": "CnLaw.Semantics.AntiOrganizedCrime.Prevention.recovery_iff"
+  },
+  {
+    "law_id": "cn_08_003",
+    "article": "45",
+    "module": "CnLaw.Semantics.Criminal.AntiOrganizedCrime.Prevention",
+    "theorem": "CnLaw.Semantics.AntiOrganizedCrime.Prevention.proof_limits"
+  },
+  {
+    "law_id": "cn_08_003",
+    "article": "49",
+    "module": "CnLaw.Semantics.Criminal.AntiOrganizedCrime.Prevention",
+    "theorem": "CnLaw.Semantics.AntiOrganizedCrime.Prevention.objection_iff"
+  },
+  {
+    "law_id": "cn_08_003",
+    "article": "49",
+    "module": "CnLaw.Semantics.Criminal.AntiOrganizedCrime.Prevention",
+    "theorem": "CnLaw.Semantics.AntiOrganizedCrime.Prevention.recourse_iff"
+  },
+  {
+    "law_id": "cn_08_003",
+    "article": "49",
+    "module": "CnLaw.Semantics.Criminal.AntiOrganizedCrime.Prevention",
+    "theorem": "CnLaw.Semantics.AntiOrganizedCrime.Prevention.inconsistent_record"
+  },
+  {
+    "law_id": "cn_08_003",
+    "article": "49",
+    "module": "CnLaw.Semantics.Criminal.AntiOrganizedCrime.Prevention",
+    "theorem": "CnLaw.Semantics.AntiOrganizedCrime.Prevention.separate_remedies"
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "goods": true,
+  "weight": 50,
+  "discount": 10,
+  "unit": 1,
+  "bids": [
+    {
+      "id": 1,
+      "brand": 1,
+      "price": 100,
+      "quality": 35,
+      "sme": false
+    },
+    {
+      "id": 2,
+      "brand": 1,
+      "price": 125,
+      "quality": 44,
+      "sme": false
+    },
+    {
+      "id": 3,
+      "brand": 2,
+      "price": 110,
+      "quality": 20,
+      "sme": false
+    },
+    {
+      "id": 4,
+      "brand": 3,
+      "price": 120,
+      "quality": 20,
+      "sme": false
+    }
+  ]
+}

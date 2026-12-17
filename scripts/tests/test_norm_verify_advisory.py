@@ -1014,3 +1014,57 @@ class NormVerifyAdvisoryTest(unittest.TestCase):
                 for source in ("corpus/alias/../../../outside.md", "corpus/missing/../x.md"):
                     with self.subTest(source=source), self.assertRaisesRegex(ValueError, "invalid corpus"):
                         render_argument({"text": source}, out)
+
+    def test_text_mapping_inventory_is_invariant_under_binding_order(self):
+        from generation.build_norm_verify import text_mapping_inventory
+
+        bindings = [
+            {
+                "directModel": True,
+                "registration": "registered",
+                "law": "cn_01_001",
+                "edition": "2018-03-11",
+                "article": 128,
+                "suffix": 0,
+                "paragraph": "1",
+                "quotation": "中华人民共和国人民法院是国家的审判机关。",
+                "module": "CnLaw.Semantics.Constitutional.Court.Demo",
+                "declaration": "CnLaw.Semantics.Constitutional.Court.Demo.m1",
+                "mappedText": [{"terms": ["人民法院"]}],
+            },
+            {
+                "directModel": True,
+                "registration": "registered",
+                "law": "cn_01_001",
+                "edition": "2018-03-11",
+                "article": 2,
+                "suffix": 0,
+                "paragraph": "1",
+                "quotation": "中华人民共和国的一切权力属于人民。",
+                "module": "CnLaw.Semantics.Constitution.Art2",
+                "declaration": "CnLaw.Semantics.Constitution.Art2.m2",
+                "mappedText": [{"terms": ["人民"]}],
+            },
+            {
+                "directModel": True,
+                "registration": "registered",
+                "law": "cn_01_001",
+                "edition": "2018-03-11",
+                "article": 128,
+                "suffix": 0,
+                "paragraph": "1",
+                "quotation": "人民法院",
+                "module": "CnLaw.Semantics.Administrative.Agency.Demo",
+                "declaration": "CnLaw.Semantics.Administrative.Agency.Demo.m3",
+                "mappedText": [{"terms": ["人民法院"]}],
+            },
+        ]
+        forward = text_mapping_inventory(bindings, include_terms=True)
+        reversed_order = text_mapping_inventory(list(reversed(bindings)), include_terms=True)
+        rotated = text_mapping_inventory([bindings[2], bindings[0], bindings[1]], include_terms=True)
+        self.assertEqual(forward, reversed_order)
+        self.assertEqual(forward, rotated)
+        self.assertEqual(
+            [tuple(row["key"]) for row in forward],
+            sorted(tuple(row["key"]) for row in forward),
+        )

@@ -11,7 +11,10 @@ from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import test_review_followup as fixtures
 import build_review as review
+import review_desk
 import review_exchange as exchange
 import review_impact as impact
 import review_queue as queue
@@ -43,6 +46,34 @@ def unlinked(rid, **extra):
                     evidence=dict(files=[], sources=[["scan", rid]], theorems=[]), **extra)
 
 
+class PublicationTests(fixtures.ReplayFixture):
+    def test_anonymous_prior_material_cannot_be_restored_as_an_original(self):
+        public = deepcopy(self.current)
+        self.reopen_current()
+        self.save_fixture()
+        before = self.commit(["docs/review/links/reopened.jsonl", "data/replay-fixture.json"])
+        self.current = public
+        after = self.changed()
+        _, output = self.replay(before, after)
+        self.assertIn("main", json.loads((output / "before.json").read_bytes())["withheld"])
+        with self.assertRaisesRegex(ValueError, "anonymous comparison"):
+            review_desk.from_artifact(public, output, before, after, output / "bundle")
+
+    def test_verified_publication_checks_the_interval_and_current_material(self):
+        after = self.changed()
+        _, output = self.replay(self.base, after)
+        bundle = output / "bundle"
+        selected = review_desk.from_artifact(self.current, output, self.base, after, bundle)
+        self.assertEqual([x["id"] for x in selected["pilot"]], ["main"])
+        with self.assertRaises(ValueError):
+            review_desk.from_artifact(self.current, output, after, self.base, bundle)
+        with self.assertRaises(ValueError):
+            review_desk.from_artifact(data(question("other")), output, self.base, after, bundle)
+        (output / "before.json").unlink()
+        with self.assertRaises((RuntimeError, OSError)):
+            review_desk.from_artifact(self.current, output, self.base, after, bundle)
+
+
 class QueueTests(unittest.TestCase):
     def setUp(self):
         self.old = data(question("main"), question("control"))
@@ -55,6 +86,33 @@ class QueueTests(unittest.TestCase):
     def build(self, packets=None):
         return queue.build_queue(self.before, self.after, self.report,
                                  exchange.packets(self.current) if packets is None else packets)
+
+    def test_desk_selects_only_current_packets_and_checks_complete_bundle(self):
+        manifest, packets = queue.build_bundle(self.before, self.after, None, exchange.packets(self.current))
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp) / "bundle"
+            queue.write_bundle(folder, manifest, packets)
+
+            def select():
+                return review_desk.select(self.current, self.before, self.after, folder)
+
+            selected = select()
+            self.assertEqual(list(exchange.packets(selected)), packets)
+            self.assertEqual([x["id"] for x in selected["pilot"]], ["main"])
+            self.assertEqual(selected["followUp"]["changes"]["main"]["material"],
+                             ["primary.headline", "primary.summary"])
+            original = (folder / "questions.jsonl").read_text(encoding="utf-8")
+            for bad in ("", original * 2, review.canonical(dict(packets[0], line=999)),
+                        review.canonical(next(exchange.packets(self.old))),
+                        original + review.canonical(list(exchange.packets(self.current))[1])):
+                (folder / "questions.jsonl").write_text(bad, encoding="utf-8")
+                with self.assertRaises(ValueError):
+                    select()
+            (folder / "questions.jsonl").write_text(original, encoding="utf-8")
+            manifest["queue"][0]["material"] = []
+            (folder / "manifest.json").write_text(review.canonical(manifest), encoding="utf-8")
+            with self.assertRaises(ValueError):
+                select()
 
     def test_one_changed_primary_has_current_material_and_public_fields(self):
         expected_key = review.digest(review.canonical(self.after["questions"]["main"]))[:24]

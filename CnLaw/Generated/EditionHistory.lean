@@ -96,8 +96,10 @@ def editionVersion_personal_injury_interp : Version := ⟨"personal_injury_inter
 def editionVersion_personal_pension_measures : Version := ⟨"personal_pension_measures", "personal_pension_measures", "75e7db53d86755a34e78d6ecee2c554dca9f7fea9bf6d526757fe0a1230aeb2d", 20221026, none⟩
 def editionVersion_personal_pension_tax_notice : Version := ⟨"personal_pension_tax_notice", "personal_pension_tax_notice", "80e66cc3276b4d1fcec739c514ff8459a8ddf71b7064749c35b2194dac3b4a97", 20240101, none⟩
 def editionVersion_personal_pension_withdrawal_notice : Version := ⟨"personal_pension_withdrawal_notice", "personal_pension_withdrawal_notice", "8259b1d2ddee86eaa0a0ff3fb004aa2f750c277187faeab31c5222a5353aca9a", 20250901, none⟩
+def editionVersion_private_fund_regulation : Version := ⟨"private_fund_regulation", "private_fund_regulation", "d6f4a1c970446c1a4364839aa17fec33976fb4b56e34c88e782a4d7dbb558309", 20230901, none⟩
 def editionVersion_private_lending_interp : Version := ⟨"private_lending_interp", "private_lending_interp", "55572d29a91cbc092d11bc4183a7857fbe4187e1cebc3bab0871a4b04dd6bcdc", 20210101, none⟩
 def editionVersion_property_service_interp : Version := ⟨"property_service_interp", "property_service_interp", "f9a65c06dfeb9dd1d0cf95657a7c573787d667325c74add1bd6ba7e228b6c90d", 20210101, none⟩
+def editionVersion_public_fund_operation_measures : Version := ⟨"public_fund_operation_measures", "public_fund_operation_measures", "2f3d6f300a80f24ece269ebc1052777eb321359a95333f97813fb90d901a4bed", 20140808, none⟩
 def editionVersion_public_institution_absence : Version := ⟨"public_institution_absence", "public_institution_absence", "63746b8668a9485eaf88e9ba68c044cff816dc6c3509b58c2c7c85b16b39b2b1", 20140701, none⟩
 def editionVersion_public_institution_article_16 : Version := ⟨"public_institution_article_16", "public_institution_article_16", "42d27f418460e4763e4909b7cd70b42f8df2679d9c0f0fa14563fea7d87763fc", 20140701, none⟩
 def editionVersion_public_institution_personnel : Version := ⟨"public_institution_personnel", "public_institution_personnel", "d038ae1f57c928c028b45aff7df108a9d7a5f864d8d4d4a22a18fa0a62c589ef", 20140701, none⟩
@@ -233,8 +235,10 @@ def versions : List Version := [
   editionVersion_personal_pension_measures,
   editionVersion_personal_pension_tax_notice,
   editionVersion_personal_pension_withdrawal_notice,
+  editionVersion_private_fund_regulation,
   editionVersion_private_lending_interp,
   editionVersion_property_service_interp,
+  editionVersion_public_fund_operation_measures,
   editionVersion_public_institution_absence,
   editionVersion_public_institution_article_16,
   editionVersion_public_institution_personnel,

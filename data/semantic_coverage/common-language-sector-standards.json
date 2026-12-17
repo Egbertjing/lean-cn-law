@@ -1,0 +1,110 @@
+[
+  {
+    "law_id": "cn_02_036",
+    "article": "10",
+    "module": "CnLaw.Semantics.Constitutional.CommonLanguage.SectorStandards",
+    "theorem": "CnLaw.Semantics.CommonLanguage.SectorStandards.official_default"
+  },
+  {
+    "law_id": "cn_02_036",
+    "article": "10",
+    "module": "CnLaw.Semantics.Constitutional.CommonLanguage.SectorStandards",
+    "theorem": "CnLaw.Semantics.CommonLanguage.SectorStandards.official_defer"
+  },
+  {
+    "law_id": "cn_02_036",
+    "article": "11",
+    "module": "CnLaw.Semantics.Constitutional.CommonLanguage.SectorStandards",
+    "theorem": "CnLaw.Semantics.CommonLanguage.SectorStandards.teaching_scope"
+  },
+  {
+    "law_id": "cn_02_036",
+    "article": "11",
+    "module": "CnLaw.Semantics.Constitutional.CommonLanguage.SectorStandards",
+    "theorem": "CnLaw.Semantics.CommonLanguage.SectorStandards.textbook_scope"
+  },
+  {
+    "law_id": "cn_02_036",
+    "article": "12",
+    "module": "CnLaw.Semantics.Constitutional.CommonLanguage.SectorStandards",
+    "theorem": "CnLaw.Semantics.CommonLanguage.SectorStandards.annotation_trigger"
+  },
+  {
+    "law_id": "cn_02_036",
+    "article": "12",
+    "module": "CnLaw.Semantics.Constitutional.CommonLanguage.SectorStandards",
+    "theorem": "CnLaw.Semantics.CommonLanguage.SectorStandards.publication_independent"
+  },
+  {
+    "law_id": "cn_02_036",
+    "article": "13",
+    "module": "CnLaw.Semantics.Constitutional.CommonLanguage.SectorStandards",
+    "theorem": "CnLaw.Semantics.CommonLanguage.SectorStandards.approval_required"
+  },
+  {
+    "law_id": "cn_02_036",
+    "article": "13",
+    "module": "CnLaw.Semantics.Constitutional.CommonLanguage.SectorStandards",
+    "theorem": "CnLaw.Semantics.CommonLanguage.SectorStandards.approval_missing"
+  },
+  {
+    "law_id": "cn_02_036",
+    "article": "14",
+    "module": "CnLaw.Semantics.Constitutional.CommonLanguage.SectorStandards",
+    "theorem": "CnLaw.Semantics.CommonLanguage.SectorStandards.prominence_trigger"
+  },
+  {
+    "law_id": "cn_02_036",
+    "article": "14",
+    "module": "CnLaw.Semantics.Constitutional.CommonLanguage.SectorStandards",
+    "theorem": "CnLaw.Semantics.CommonLanguage.SectorStandards.concurrent_text"
+  },
+  {
+    "law_id": "cn_02_036",
+    "article": "14",
+    "module": "CnLaw.Semantics.Constitutional.CommonLanguage.SectorStandards",
+    "theorem": "CnLaw.Semantics.CommonLanguage.SectorStandards.prominence_matters"
+  },
+  {
+    "law_id": "cn_02_036",
+    "article": "14",
+    "module": "CnLaw.Semantics.Constitutional.CommonLanguage.SectorStandards",
+    "theorem": "CnLaw.Semantics.CommonLanguage.SectorStandards.display_defer"
+  },
+  {
+    "law_id": "cn_02_036",
+    "article": "17",
+    "module": "CnLaw.Semantics.Constitutional.CommonLanguage.SectorStandards",
+    "theorem": "CnLaw.Semantics.CommonLanguage.SectorStandards.digital_trigger"
+  },
+  {
+    "law_id": "cn_02_036",
+    "article": "17",
+    "module": "CnLaw.Semantics.Constitutional.CommonLanguage.SectorStandards",
+    "theorem": "CnLaw.Semantics.CommonLanguage.SectorStandards.product_independent"
+  },
+  {
+    "law_id": "cn_02_036",
+    "article": "17",
+    "module": "CnLaw.Semantics.Constitutional.CommonLanguage.SectorStandards",
+    "theorem": "CnLaw.Semantics.CommonLanguage.SectorStandards.app_service"
+  },
+  {
+    "law_id": "cn_02_036",
+    "article": "21",
+    "module": "CnLaw.Semantics.Constitutional.CommonLanguage.SectorStandards",
+    "theorem": "CnLaw.Semantics.CommonLanguage.SectorStandards.training_scope"
+  },
+  {
+    "law_id": "cn_02_036",
+    "article": "21",
+    "module": "CnLaw.Semantics.Constitutional.CommonLanguage.SectorStandards",
+    "theorem": "CnLaw.Semantics.CommonLanguage.SectorStandards.teacher_grade_unknown"
+  },
+  {
+    "law_id": "cn_02_036",
+    "article": "21",
+    "module": "CnLaw.Semantics.Constitutional.CommonLanguage.SectorStandards",
+    "theorem": "CnLaw.Semantics.CommonLanguage.SectorStandards.ability_without_listed_role"
+  }
+]

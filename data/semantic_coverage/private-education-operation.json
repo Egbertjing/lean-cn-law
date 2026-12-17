@@ -1,0 +1,98 @@
+[
+  {
+    "law_id": "cn_04_040",
+    "article": "17",
+    "module": "CnLaw.Semantics.Administrative.PrivateEducation.Operation",
+    "theorem": "CnLaw.Semantics.PrivateEducation.Operation.decision_windows"
+  },
+  {
+    "law_id": "cn_04_040",
+    "article": "17",
+    "module": "CnLaw.Semantics.Administrative.PrivateEducation.Operation",
+    "theorem": "CnLaw.Semantics.PrivateEducation.Operation.bad_dates"
+  },
+  {
+    "law_id": "cn_04_040",
+    "article": "18",
+    "module": "CnLaw.Semantics.Administrative.PrivateEducation.Operation",
+    "theorem": "CnLaw.Semantics.PrivateEducation.Operation.follow_up_iff"
+  },
+  {
+    "law_id": "cn_04_040",
+    "article": "18",
+    "module": "CnLaw.Semantics.Administrative.PrivateEducation.Operation",
+    "theorem": "CnLaw.Semantics.PrivateEducation.Operation.inconsistent_refusal"
+  },
+  {
+    "law_id": "cn_04_040",
+    "article": "19",
+    "module": "CnLaw.Semantics.Administrative.PrivateEducation.Operation",
+    "theorem": "CnLaw.Semantics.PrivateEducation.Operation.prohibition_iff"
+  },
+  {
+    "law_id": "cn_04_040",
+    "article": "19",
+    "module": "CnLaw.Semantics.Administrative.PrivateEducation.Operation",
+    "theorem": "CnLaw.Semantics.PrivateEducation.Operation.compulsory_pending"
+  },
+  {
+    "law_id": "cn_04_040",
+    "article": "21",
+    "module": "CnLaw.Semantics.Administrative.PrivateEducation.Operation",
+    "theorem": "CnLaw.Semantics.PrivateEducation.Operation.composition_iff"
+  },
+  {
+    "law_id": "cn_04_040",
+    "article": "21",
+    "module": "CnLaw.Semantics.Administrative.PrivateEducation.Operation",
+    "theorem": "CnLaw.Semantics.PrivateEducation.Operation.fifth_year"
+  },
+  {
+    "law_id": "cn_04_040",
+    "article": "21",
+    "module": "CnLaw.Semantics.Administrative.PrivateEducation.Operation",
+    "theorem": "CnLaw.Semantics.PrivateEducation.Operation.missing_roster"
+  },
+  {
+    "law_id": "cn_04_040",
+    "article": "22",
+    "module": "CnLaw.Semantics.Administrative.PrivateEducation.Operation",
+    "theorem": "CnLaw.Semantics.PrivateEducation.Operation.vote_iff"
+  },
+  {
+    "law_id": "cn_04_040",
+    "article": "22",
+    "module": "CnLaw.Semantics.Administrative.PrivateEducation.Operation",
+    "theorem": "CnLaw.Semantics.PrivateEducation.Operation.vote_pending"
+  },
+  {
+    "law_id": "cn_04_040",
+    "article": "22",
+    "module": "CnLaw.Semantics.Administrative.PrivateEducation.Operation",
+    "theorem": "CnLaw.Semantics.PrivateEducation.Operation.attendance_trap"
+  },
+  {
+    "law_id": "cn_04_040",
+    "article": "36",
+    "module": "CnLaw.Semantics.Administrative.PrivateEducation.Operation",
+    "theorem": "CnLaw.Semantics.PrivateEducation.Operation.property_iff"
+  },
+  {
+    "law_id": "cn_04_040",
+    "article": "37",
+    "module": "CnLaw.Semantics.Administrative.PrivateEducation.Operation",
+    "theorem": "CnLaw.Semantics.PrivateEducation.Operation.all_assets"
+  },
+  {
+    "law_id": "cn_04_040",
+    "article": "38",
+    "module": "CnLaw.Semantics.Administrative.PrivateEducation.Operation",
+    "theorem": "CnLaw.Semantics.PrivateEducation.Operation.fee_duties"
+  },
+  {
+    "law_id": "cn_04_040",
+    "article": "38",
+    "module": "CnLaw.Semantics.Administrative.PrivateEducation.Operation",
+    "theorem": "CnLaw.Semantics.PrivateEducation.Operation.discretion_without_publication"
+  }
+]

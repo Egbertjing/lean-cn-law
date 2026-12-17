@@ -68,33 +68,15 @@ def CnLawNormVerify.TemporalValidity.snapshot_cn_02_055_2026_03_12 : CnLawNormVe
 #guard CnLawNormVerify.snapshotMatchesSource CnLawNormVerify.TemporalValidity.snapshot_cn_02_055_2026_03_12 CnLawNational.S.Constitutional.S055.statute "2026-07-01"
 #guard CnLawNational.S.Constitutional.S055.sha256 == "74b54ce64f52e540a1d684998aaf25ceb81d5a2ea650d97faccd7b2fbc0a45fd"
 
--- @norm-verify-text-mapping {"key":["cn_02_055","2026-03-12",62,0,"1","组织、策划、实施暴力恐怖活动、民族分裂活动或者宗教极端活动，构成犯罪的，依法追究刑事责任。"],"owners":["CnLaw.Semantics.Constitutional.EthnicUnity.LiabilityAndRemedies"],"spans":[[0,2],[3,5],[6,14],[15,21],[23,29]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_02_055","2026-03-12",59,0,"1","任何组织和个人以民族身份为由实施就业歧视、拒绝提供商品或者服务，或者实施法律法规禁止的其他歧视行为的，由县级以上民族工作、人力资源和社会保障、市场监管等有关部门按照职责责令改正；造成不良后果或者影响的，予以警告或者通报批评。法律法规另有处罚规定的，从其规定。"],"owners":["CnLaw.Semantics.Constitutional.EthnicUnity.LiabilityAndRemedies"],"spans":[[16,20],[21,31],[36,49],[56,60],[61,70],[71,75],[89,100],[101,111],[112,123],[124,128]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_02_055","2026-03-12",64,0,"1","省、自治区、直辖市和设区的市、自治州人民代表大会及其常务委员会，可以结合当地实际情况，制定促进民族团结进步的地方性法规。"],"owners":["CnLaw.Semantics.Constitutional.EthnicUnity.LiabilityAndRemedies"],"spans":[[0,1],[2,5],[6,9],[10,14],[15,24],[26,31]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_02_055","2026-03-12",61,0,"1","网络运营者违反本法规定，未履行管理责任的，由网信、电信、公安、国家安全、新闻出版、广播电视等有关主管部门按照职责责令改正；拒不改正或者情节严重的，依法给予处罚。"],"owners":["CnLaw.Semantics.Constitutional.EthnicUnity.LiabilityAndRemedies"],"spans":[[22,24],[25,27],[28,30],[31,35],[36,40],[41,45],[61,65],[67,72],[73,79]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_02_055","2026-03-12",60,0,"1","社会团体、企业事业组织和其他社会组织对在本单位内发生的破坏民族团结进步的行为，应当及时予以制止；未及时制止，造成不良后果或者影响的，由上级机关或者有关主管部门予以警告或者通报批评，并对直接负责的主管人员和其他直接责任人员依法追究法律责任。"],"owners":["CnLaw.Semantics.Constitutional.EthnicUnity.LiabilityAndRemedies"],"spans":[[0,4],[5,11],[12,18],[48,53],[54,65],[66,89],[90,118]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_02_055","2026-03-12",62,0,"2","煽动或者资助实施前款行为，构成犯罪的，依法追究刑事责任。"],"owners":["CnLaw.Semantics.Constitutional.EthnicUnity.LiabilityAndRemedies"],"spans":[[0,2],[4,6]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_02_055","2026-03-12",57,0,"1","国家机关及其工作人员不履行或者不正确履行本法规定职责的，或者对本法第五十八条、第五十九条、第六十条、第六十一条规定的违法行为未及时予以制止并依法予以处理的，由其主管部门或者有关机关责令改正；造成不良后果或者影响的，对负有责任的领导人员和直接责任人员依法给予处分；构成犯罪的，依法追究刑事责任。"],"owners":["CnLaw.Semantics.Constitutional.EthnicUnity.LiabilityAndRemedies"],"spans":[[33,38],[39,44],[45,49],[50,55],[95,106],[107,130],[131,136],[137,145]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_02_055","2026-03-12",54,0,"1","公民对破坏民族团结进步的行为有权进行投诉和举报，对国家机关及其工作人员不履行或者不正确履行铸牢中华民族共同体意识、促进民族团结进步法定职责的行为有权进行检举。"],"owners":["CnLaw.Semantics.Constitutional.EthnicUnity.LiabilityAndRemedies"],"spans":[[18,23],[76,78]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_02_055","2026-03-12",31,0,"2","网络运营者应当加强对其用户发布的信息的管理，发现含有前款规定的破坏民族团结进步内容的信息的，应当依法立即停止传输该信息，采取消除等处置措施，防止信息扩散，保存有关记录，并向有关主管部门报告。"],"owners":["CnLaw.Semantics.Constitutional.EthnicUnity.LiabilityAndRemedies"],"spans":[[50,59],[60,69],[70,76],[77,83],[85,94]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_02_033","2025-10-28",9,0,"1","村民委员会根据需要设人民调解、治安保卫、公共卫生、人居环境、老年人和妇女儿童工作等委员会。村民委员会成员可以兼任下属委员会的成员。人口少的村的村民委员会可以不设下属委员会，由村民委员会成员分工负责有关工作。"],"owners":["CnLaw.Semantics.Constitutional.GrassrootsAutonomy.Organizations"],"spans":[[2,5],[10,14],[15,19],[20,24],[25,29],[30,44],[45,64],[65,102]],"unmappedClauses":[]}
-
--- @norm-verify-text-mapping {"key":["cn_02_016","2025-10-28",9,0,"1","居民委员会根据需要设人民调解、治安保卫、公共卫生、环境和物业管理、老年人和妇女儿童工作等委员会。"],"owners":["CnLaw.Semantics.Constitutional.GrassrootsAutonomy.Organizations"],"spans":[[2,5],[10,14],[15,19],[20,24],[25,32],[33,47]],"unmappedClauses":[]}
-
 -- @norm-verify-text-mapping {"key":["cn_02_001","2022-03-11",85,0,"1","省、自治区的人民政府在必要的时候，经国务院批准，可以设立若干派出机关。"],"owners":["CnLaw.Semantics.Constitutional.LocalOrganization.DispatchedOrgans"],"spans":[[0,1],[2,5],[30,34]],"unmappedClauses":[]}
 
 -- @norm-verify-text-mapping {"key":["cn_02_001","2022-03-11",85,0,"2","县、自治县的人民政府在必要的时候，经省、自治区、直辖市的人民政府批准，可以设立若干区公所，作为它的派出机关。"],"owners":["CnLaw.Semantics.Constitutional.LocalOrganization.DispatchedOrgans"],"spans":[[0,1],[2,5],[41,44]],"unmappedClauses":[]}
 
 -- @norm-verify-text-mapping {"key":["cn_02_001","2022-03-11",85,0,"3","市辖区、不设区的市的人民政府，经上一级人民政府批准，可以设立若干街道办事处，作为它的派出机关。"],"owners":["CnLaw.Semantics.Constitutional.LocalOrganization.DispatchedOrgans"],"spans":[[0,3],[4,9],[32,37]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_02_016","2025-10-28",9,0,"1","居民委员会根据需要设人民调解、治安保卫、公共卫生、环境和物业管理、老年人和妇女儿童工作等委员会。"],"owners":["CnLaw.Semantics.Constitutional.GrassrootsAutonomy.Organizations"],"spans":[[2,5],[10,14],[15,19],[20,24],[25,32],[33,47]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_02_033","2025-10-28",9,0,"1","村民委员会根据需要设人民调解、治安保卫、公共卫生、人居环境、老年人和妇女儿童工作等委员会。村民委员会成员可以兼任下属委员会的成员。人口少的村的村民委员会可以不设下属委员会，由村民委员会成员分工负责有关工作。"],"owners":["CnLaw.Semantics.Constitutional.GrassrootsAutonomy.Organizations"],"spans":[[2,5],[10,14],[15,19],[20,24],[25,29],[30,44],[45,64],[65,102]],"unmappedClauses":[]}
 
 -- @norm-verify-text-mapping {"key":["cn_02_033","2025-10-28",18,0,"1","被开除中国共产党党籍，因犯罪受过刑事处罚，利用宗族或者黑恶势力从事非法活动，组织或者参加非法宗教活动或者邪教活动的，不得作为候选人。"],"owners":["CnLaw.Semantics.Constitutional.VillageElection.Procedure"],"spans":[[0,10],[11,20],[21,37],[38,56]],"unmappedClauses":[]}
 
@@ -103,6 +85,24 @@ def CnLawNormVerify.TemporalValidity.snapshot_cn_02_055_2026_03_12 : CnLawNormVe
 -- @norm-verify-text-mapping {"key":["cn_02_033","2025-10-28",23,0,"1","村民委员会成员出缺，可以由村民会议或者村民代表会议进行补选。"],"owners":["CnLaw.Semantics.Constitutional.VillageElection.Procedure"],"spans":[[13,17],[19,25]],"unmappedClauses":[]}
 
 -- @norm-verify-text-mapping {"key":["cn_02_033","2025-10-28",25,0,"2","村民会议由村民委员会召集。"],"owners":["CnLaw.Semantics.Constitutional.VillageElection.Procedure"],"spans":[[5,10]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_02_055","2026-03-12",31,0,"2","网络运营者应当加强对其用户发布的信息的管理，发现含有前款规定的破坏民族团结进步内容的信息的，应当依法立即停止传输该信息，采取消除等处置措施，防止信息扩散，保存有关记录，并向有关主管部门报告。"],"owners":["CnLaw.Semantics.Constitutional.EthnicUnity.LiabilityAndRemedies"],"spans":[[50,59],[60,69],[70,76],[77,83],[85,94]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_02_055","2026-03-12",54,0,"1","公民对破坏民族团结进步的行为有权进行投诉和举报，对国家机关及其工作人员不履行或者不正确履行铸牢中华民族共同体意识、促进民族团结进步法定职责的行为有权进行检举。"],"owners":["CnLaw.Semantics.Constitutional.EthnicUnity.LiabilityAndRemedies"],"spans":[[18,23],[76,78]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_02_055","2026-03-12",57,0,"1","国家机关及其工作人员不履行或者不正确履行本法规定职责的，或者对本法第五十八条、第五十九条、第六十条、第六十一条规定的违法行为未及时予以制止并依法予以处理的，由其主管部门或者有关机关责令改正；造成不良后果或者影响的，对负有责任的领导人员和直接责任人员依法给予处分；构成犯罪的，依法追究刑事责任。"],"owners":["CnLaw.Semantics.Constitutional.EthnicUnity.LiabilityAndRemedies"],"spans":[[33,38],[39,44],[45,49],[50,55],[95,106],[107,130],[131,136],[137,145]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_02_055","2026-03-12",59,0,"1","任何组织和个人以民族身份为由实施就业歧视、拒绝提供商品或者服务，或者实施法律法规禁止的其他歧视行为的，由县级以上民族工作、人力资源和社会保障、市场监管等有关部门按照职责责令改正；造成不良后果或者影响的，予以警告或者通报批评。法律法规另有处罚规定的，从其规定。"],"owners":["CnLaw.Semantics.Constitutional.EthnicUnity.LiabilityAndRemedies"],"spans":[[16,20],[21,31],[36,49],[56,60],[61,70],[71,75],[89,100],[101,111],[112,123],[124,128]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_02_055","2026-03-12",60,0,"1","社会团体、企业事业组织和其他社会组织对在本单位内发生的破坏民族团结进步的行为，应当及时予以制止；未及时制止，造成不良后果或者影响的，由上级机关或者有关主管部门予以警告或者通报批评，并对直接负责的主管人员和其他直接责任人员依法追究法律责任。"],"owners":["CnLaw.Semantics.Constitutional.EthnicUnity.LiabilityAndRemedies"],"spans":[[0,4],[5,11],[12,18],[48,53],[54,65],[66,89],[90,118]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_02_055","2026-03-12",61,0,"1","网络运营者违反本法规定，未履行管理责任的，由网信、电信、公安、国家安全、新闻出版、广播电视等有关主管部门按照职责责令改正；拒不改正或者情节严重的，依法给予处罚。"],"owners":["CnLaw.Semantics.Constitutional.EthnicUnity.LiabilityAndRemedies"],"spans":[[22,24],[25,27],[28,30],[31,35],[36,40],[41,45],[61,65],[67,72],[73,79]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_02_055","2026-03-12",62,0,"1","组织、策划、实施暴力恐怖活动、民族分裂活动或者宗教极端活动，构成犯罪的，依法追究刑事责任。"],"owners":["CnLaw.Semantics.Constitutional.EthnicUnity.LiabilityAndRemedies"],"spans":[[0,2],[3,5],[6,14],[15,21],[23,29]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_02_055","2026-03-12",62,0,"2","煽动或者资助实施前款行为，构成犯罪的，依法追究刑事责任。"],"owners":["CnLaw.Semantics.Constitutional.EthnicUnity.LiabilityAndRemedies"],"spans":[[0,2],[4,6]],"unmappedClauses":[]}
+
+-- @norm-verify-text-mapping {"key":["cn_02_055","2026-03-12",64,0,"1","省、自治区、直辖市和设区的市、自治州人民代表大会及其常务委员会，可以结合当地实际情况，制定促进民族团结进步的地方性法规。"],"owners":["CnLaw.Semantics.Constitutional.EthnicUnity.LiabilityAndRemedies"],"spans":[[0,1],[2,5],[6,9],[10,14],[15,24],[26,31]],"unmappedClauses":[]}
 
 section
 /-! 2023年《立法法》第105条第1款。全国性法律就同一事项的新一般规定与旧特别规定不一致且

@@ -1,0 +1,17 @@
+## Submitting facility plans and implementing national defense requirements
+
+The [National Defense Transportation Law of the People’s Republic of China](https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/202307/t20230724_3205417.html) was adopted on 2016-09-03 and took effect on 2017-01-01 (`cn_04_061`). The [National People’s Congress list of laws in force](https://www.npc.gov.cn/c2/c30834/202603/P020260316580245162685.pdf#page=14) lists this edition as administrative law entry 61. The provisions checked on the Beijing municipal government website match the repository snapshot.
+
+Module and namespace `CnLaw.Semantics.Administrative.DefenseTransport.ProjectProcedures`.
+
+| Provision | Question and result | Proof |
+| --- | --- | --- |
+| 16(1) | The defense transportation authority of a government at or above county level drafts the plan jointly with its transport department. Review by the development and reform department must precede submission to the government at that same level. Submission does not establish approval. | `plan_submission_iff`, `plan_order_boundary`, `plan_order_unknown` |
+| 26, 31 | The defense transportation authority at or above county level must promptly inform the relevant military authorities about facility construction or the basic information it holds on civilian vehicles, vessels and other means of transport. It must seek their views and propose projects after consolidation. Consultation does not require assent. | `facility_proposal_iff`, `proposal_order_boundary`, `proposals_missing_order` |
+| 29(1), 31 | Based on defense needs, the national defense transportation authority determines categories and scope jointly with the relevant State Council and military departments. Timely public disclosure is checked separately and cannot replace project notification. | `public_scope_iff`, `publication_separate`, `carrier_proposal_and_publication` |
+| 27(1) | For covered facility projects, the relevant government’s defense transportation authority works with its development and reform, finance and transport departments and the relevant military authorities to settle details with the project owner. | `facility_terms_iff` |
+| 32, 27(1) | For covered civilian transport projects, the defense transportation authority at or above county level works with its finance and transport departments and the relevant military authorities to settle details with the citizens and organizations concerned and sign an agreement. Once the three common parties participate and terms are settled, the facility test still depends on development and reform participation and the civilian transport test on signature. | `carrier_terms_iff`, `distinct_requirements`, `unconfirmed_lead` |
+
+Each check concerns a single matter. Performance remains undetermined unless the lead authority and applicable scope are confirmed. County level qualifies. Identity, level, same-level relationships, project coverage and timeliness require external evidence. Roles reflect statutory functions. Extra participants are allowed by the test, and other rules may require a facility agreement.
+
+The model compares the positions of two events that occurred. Simultaneous or reversed events fail strict precedence. Missing order evidence leaves that condition unresolved, though a separate known failure can defeat the combined test. The model does not compute dates or decide the remaining paragraphs of Article 16, requisition, contract validity or liability.

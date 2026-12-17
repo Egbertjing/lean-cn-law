@@ -1,0 +1,74 @@
+[
+  {
+    "law_id": "cn_04_023",
+    "article": "9",
+    "module": "CnLaw.Semantics.Administrative.PeoplePolice.Powers",
+    "theorem": "CnLaw.Semantics.PeoplePolice.Powers.continuation_iff"
+  },
+  {
+    "law_id": "cn_04_023",
+    "article": "9",
+    "module": "CnLaw.Semantics.Administrative.PeoplePolice.Powers",
+    "theorem": "CnLaw.Semantics.PeoplePolice.Powers.notice_iff"
+  },
+  {
+    "law_id": "cn_04_023",
+    "article": "9",
+    "module": "CnLaw.Semantics.Administrative.PeoplePolice.Powers",
+    "theorem": "CnLaw.Semantics.PeoplePolice.Powers.ceiling_iff"
+  },
+  {
+    "law_id": "cn_04_023",
+    "article": "9",
+    "module": "CnLaw.Semantics.Administrative.PeoplePolice.Powers",
+    "theorem": "CnLaw.Semantics.PeoplePolice.Powers.decision_and_release"
+  },
+  {
+    "law_id": "cn_04_023",
+    "article": "13",
+    "module": "CnLaw.Semantics.Administrative.PeoplePolice.Powers",
+    "theorem": "CnLaw.Semantics.PeoplePolice.Powers.passage_iff"
+  },
+  {
+    "law_id": "cn_04_023",
+    "article": "13",
+    "module": "CnLaw.Semantics.Administrative.PeoplePolice.Powers",
+    "theorem": "CnLaw.Semantics.PeoplePolice.Powers.compensation_iff"
+  },
+  {
+    "law_id": "cn_04_023",
+    "article": "13",
+    "module": "CnLaw.Semantics.Administrative.PeoplePolice.Powers",
+    "theorem": "CnLaw.Semantics.PeoplePolice.Powers.use_without_loss"
+  },
+  {
+    "law_id": "cn_04_023",
+    "article": "19",
+    "module": "CnLaw.Semantics.Administrative.PeoplePolice.Powers",
+    "theorem": "CnLaw.Semantics.PeoplePolice.Powers.emergency_iff"
+  },
+  {
+    "law_id": "cn_04_023",
+    "article": "32",
+    "module": "CnLaw.Semantics.Administrative.PeoplePolice.Powers",
+    "theorem": "CnLaw.Semantics.PeoplePolice.Powers.objection_limits"
+  },
+  {
+    "law_id": "cn_04_023",
+    "article": "33",
+    "module": "CnLaw.Semantics.Administrative.PeoplePolice.Powers",
+    "theorem": "CnLaw.Semantics.PeoplePolice.Powers.refusal_report_iff"
+  },
+  {
+    "law_id": "cn_04_023",
+    "article": "33",
+    "module": "CnLaw.Semantics.Administrative.PeoplePolice.Powers",
+    "theorem": "CnLaw.Semantics.PeoplePolice.Powers.mistake_vs_excess"
+  },
+  {
+    "law_id": "cn_04_023",
+    "article": "48",
+    "module": "CnLaw.Semantics.Administrative.PeoplePolice.Powers",
+    "theorem": "CnLaw.Semantics.PeoplePolice.Powers.measure_iff"
+  }
+]

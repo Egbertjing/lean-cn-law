@@ -142,5 +142,95 @@
     "article": "61",
     "module": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.MemberAssembly",
     "theorem": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.art61_boundary"
+  },
+  {
+    "law_id": "cn_03_024",
+    "article": "27",
+    "module": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.MemberAssembly",
+    "theorem": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.candidate_disagree_literal_supervisory"
+  },
+  {
+    "law_id": "cn_03_024",
+    "article": "27",
+    "module": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.MemberAssembly",
+    "theorem": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.candidate_disagree_literal_ordered"
+  },
+  {
+    "law_id": "cn_03_024",
+    "article": "27",
+    "module": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.MemberAssembly",
+    "theorem": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.candidate_disagree_literal_self"
+  },
+  {
+    "law_id": "cn_03_024",
+    "article": "27",
+    "module": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.MemberAssembly",
+    "theorem": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.candidate_disagree_literal_representative"
+  },
+  {
+    "law_id": "cn_03_024",
+    "article": "27",
+    "module": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.MemberAssembly",
+    "theorem": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.candidate_disagree_charter_supervisory"
+  },
+  {
+    "law_id": "cn_03_024",
+    "article": "27",
+    "module": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.MemberAssembly",
+    "theorem": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.candidate_disagree_charter_ordered"
+  },
+  {
+    "law_id": "cn_03_024",
+    "article": "27",
+    "module": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.MemberAssembly",
+    "theorem": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.candidate_disagree_charter_self"
+  },
+  {
+    "law_id": "cn_03_024",
+    "article": "27",
+    "module": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.MemberAssembly",
+    "theorem": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.candidate_disagree_charter_representative"
+  },
+  {
+    "law_id": "cn_03_024",
+    "article": "27",
+    "module": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.MemberAssembly",
+    "theorem": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.candidate_disagree_supervisory_ordered"
+  },
+  {
+    "law_id": "cn_03_024",
+    "article": "27",
+    "module": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.MemberAssembly",
+    "theorem": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.candidate_disagree_supervisory_self"
+  },
+  {
+    "law_id": "cn_03_024",
+    "article": "27",
+    "module": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.MemberAssembly",
+    "theorem": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.candidate_disagree_supervisory_representative"
+  },
+  {
+    "law_id": "cn_03_024",
+    "article": "27",
+    "module": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.MemberAssembly",
+    "theorem": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.candidate_disagree_ordered_self"
+  },
+  {
+    "law_id": "cn_03_024",
+    "article": "27",
+    "module": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.MemberAssembly",
+    "theorem": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.candidate_disagree_ordered_representative"
+  },
+  {
+    "law_id": "cn_03_024",
+    "article": "27",
+    "module": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.MemberAssembly",
+    "theorem": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.candidate_disagree_self_representative"
+  },
+  {
+    "law_id": "cn_03_024",
+    "article": "27",
+    "module": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.MemberAssembly",
+    "theorem": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.candidate_disagree_literal_charter_compact"
   }
 ]

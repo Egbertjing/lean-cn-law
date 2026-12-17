@@ -1,0 +1,122 @@
+[
+  {
+    "law_id": "cn_07_016",
+    "article": "9",
+    "module": "CnLaw.Semantics.Ecology.IslandProtection.PlanningAndWorks",
+    "theorem": "CnLaw.Semantics.IslandProtection.PlanningAndWorks.national_route"
+  },
+  {
+    "law_id": "cn_07_016",
+    "article": "10",
+    "module": "CnLaw.Semantics.Ecology.IslandProtection.PlanningAndWorks",
+    "theorem": "CnLaw.Semantics.IslandProtection.PlanningAndWorks.provincial_route"
+  },
+  {
+    "law_id": "cn_07_016",
+    "article": "10",
+    "module": "CnLaw.Semantics.Ecology.IslandProtection.PlanningAndWorks",
+    "theorem": "CnLaw.Semantics.IslandProtection.PlanningAndWorks.municipal_content"
+  },
+  {
+    "law_id": "cn_07_016",
+    "article": "24",
+    "module": "CnLaw.Semantics.Ecology.IslandProtection.PlanningAndWorks",
+    "theorem": "CnLaw.Semantics.IslandProtection.PlanningAndWorks.assessment_iff"
+  },
+  {
+    "law_id": "cn_07_016",
+    "article": "24",
+    "module": "CnLaw.Semantics.Ecology.IslandProtection.PlanningAndWorks",
+    "theorem": "CnLaw.Semantics.IslandProtection.PlanningAndWorks.capacity_pending"
+  },
+  {
+    "law_id": "cn_07_016",
+    "article": "25",
+    "module": "CnLaw.Semantics.Ecology.IslandProtection.PlanningAndWorks",
+    "theorem": "CnLaw.Semantics.IslandProtection.PlanningAndWorks.sequence_iff"
+  },
+  {
+    "law_id": "cn_07_016",
+    "article": "25",
+    "module": "CnLaw.Semantics.Ecology.IslandProtection.PlanningAndWorks",
+    "theorem": "CnLaw.Semantics.IslandProtection.PlanningAndWorks.simultaneous_still_needs_plan"
+  },
+  {
+    "law_id": "cn_07_016",
+    "article": "26",
+    "module": "CnLaw.Semantics.Ecology.IslandProtection.PlanningAndWorks",
+    "theorem": "CnLaw.Semantics.IslandProtection.PlanningAndWorks.demolition_iff"
+  },
+  {
+    "law_id": "cn_07_016",
+    "article": "16",
+    "module": "CnLaw.Semantics.Ecology.IslandProtection.PlanningAndWorks",
+    "theorem": "CnLaw.Semantics.IslandProtection.PlanningAndWorks.reserve_ban_iff"
+  },
+  {
+    "law_id": "cn_07_016",
+    "article": "27",
+    "module": "CnLaw.Semantics.Ecology.IslandProtection.PlanningAndWorks",
+    "theorem": "CnLaw.Semantics.IslandProtection.PlanningAndWorks.application_iff"
+  },
+  {
+    "law_id": "cn_07_016",
+    "article": "27",
+    "module": "CnLaw.Semantics.Ecology.IslandProtection.PlanningAndWorks",
+    "theorem": "CnLaw.Semantics.IslandProtection.PlanningAndWorks.other_coast_change"
+  },
+  {
+    "law_id": "cn_07_016",
+    "article": "27",
+    "module": "CnLaw.Semantics.Ecology.IslandProtection.PlanningAndWorks",
+    "theorem": "CnLaw.Semantics.IslandProtection.PlanningAndWorks.paperwork_iff"
+  },
+  {
+    "law_id": "cn_07_016",
+    "article": "27",
+    "module": "CnLaw.Semantics.Ecology.IslandProtection.PlanningAndWorks",
+    "theorem": "CnLaw.Semantics.IslandProtection.PlanningAndWorks.approval_does_not_displace_ban"
+  },
+  {
+    "law_id": "cn_07_016",
+    "article": "37",
+    "module": "CnLaw.Semantics.Ecology.IslandProtection.PlanningAndWorks",
+    "theorem": "CnLaw.Semantics.IslandProtection.PlanningAndWorks.delineation_iff"
+  },
+  {
+    "law_id": "cn_07_016",
+    "article": "37",
+    "module": "CnLaw.Semantics.Ecology.IslandProtection.PlanningAndWorks",
+    "theorem": "CnLaw.Semantics.IslandProtection.PlanningAndWorks.zone_scope_iff"
+  },
+  {
+    "law_id": "cn_07_016",
+    "article": "37",
+    "module": "CnLaw.Semantics.Ecology.IslandProtection.PlanningAndWorks",
+    "theorem": "CnLaw.Semantics.IslandProtection.PlanningAndWorks.exception_iff"
+  },
+  {
+    "law_id": "cn_07_016",
+    "article": "37",
+    "module": "CnLaw.Semantics.Ecology.IslandProtection.PlanningAndWorks",
+    "theorem": "CnLaw.Semantics.IslandProtection.PlanningAndWorks.inconsistent_consent"
+  },
+  {
+    "law_id": "cn_07_016",
+    "article": "37",
+    "module": "CnLaw.Semantics.Ecology.IslandProtection.PlanningAndWorks",
+    "theorem": "CnLaw.Semantics.IslandProtection.PlanningAndWorks.nonwork_risk"
+  },
+  {
+    "law_id": "cn_07_016",
+    "article": "37",
+    "module": "CnLaw.Semantics.Ecology.IslandProtection.PlanningAndWorks",
+    "theorem": "CnLaw.Semantics.IslandProtection.PlanningAndWorks.consent_alone_insufficient"
+  },
+  {
+    "law_id": "cn_07_016",
+    "article": "37",
+    "module": "CnLaw.Semantics.Ecology.IslandProtection.PlanningAndWorks",
+    "theorem": "CnLaw.Semantics.IslandProtection.PlanningAndWorks.filing_cannot_replace_consent"
+  }
+]

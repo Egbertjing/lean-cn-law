@@ -2,9 +2,12 @@ import json
 from pathlib import Path
 import sys
 import unittest
+from types import SimpleNamespace
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import evaluate_elements as e
+from parsers import ArticleId, Paragraph
 
 
 class ElementTests(unittest.TestCase):
@@ -124,3 +127,55 @@ class ElementTests(unittest.TestCase):
                 source = "\n".join(map(json.dumps, mutated)).encode()
                 with self.assertRaisesRegex(ValueError, error):
                     e.load_reference(source, laws)
+
+    def test_blind_export_checks_the_last_core_text_before_writing_any_rows(self):
+        rows = [json.loads(line) for line in e.REF.read_bytes().splitlines()]
+        last = next(row for row in reversed(rows) if row["split"] == "core")
+        last["text"] += "!"
+        with (
+            patch.object(e, "REF") as source,
+            patch.object(sys, "argv", ["evaluate_elements.py", "--blind"]),
+            patch.object(sys, "stdout") as output,
+            patch.object(e, "export") as export,
+        ):
+            source.read_bytes.return_value = "\n".join(map(json.dumps, rows)).encode()
+            locator = "/".join(map(str, e.location(last)))
+            with self.assertRaisesRegex(ValueError, f"source_drift paragraph/{locator}"):
+                e.main()
+            output.buffer.write.assert_not_called()
+            export.assert_not_called()
+
+    def test_core_provenance_is_checked_even_without_predictions(self):
+        laws = {r["law_id"]: r for r in json.loads(e.INDEX.read_bytes())["statutes"]}
+        first, rest = e.REF.read_bytes().split(b"\n", 1)
+        row = json.loads(first)
+        for change in ({"text": row["text"] + " "}, {"corpus_id": "other"}, {"corpus_path": "other.md"},
+                       {"corpus_line": row["corpus_line"] + 1}, {"corpus_line": float(row["corpus_line"])}):
+            with self.subTest(change=change), self.assertRaisesRegex(ValueError, "source_drift paragraph/cn_03_001/1221/1"):
+                e.load_reference(json.dumps({**row, **change}).encode() + b"\n" + rest, laws)
+        with self.assertRaisesRegex(ValueError, "invalid reference article"):
+            e.load_reference(json.dumps({**row, "article": "122１"}).encode() + b"\n" + rest, laws)
+        with patch.object(e.source, "deep_paragraphs", return_value={}), self.assertRaisesRegex(ValueError, "missing_source"):
+            e.load_reference(e.REF.read_bytes(), laws)
+
+    def test_mirror_binds_supplement_independently_of_prediction_quotes(self):
+        paragraph = Paragraph(2, self.row["text"], line_no=7)
+        article = SimpleNamespace(article_no=ArticleId(3, 1), paragraphs=[paragraph], source_file="law/3-1.md")
+        statute = SimpleNamespace(mirror_path="law", articles={article.article_no: article})
+        laws = {self.law: {"law_id": self.law, "mirror_path": statute.mirror_path}}
+        row = {**self.row, "split": "supplement", "mirror_path": article.source_file, "line": 7}
+        with patch.object(e, "verify_pinned_mirror"), patch.object(e, "load_live_300_complete", return_value=[statute]):
+            self.assertEqual(e.source_check(Path(), laws, {}, [row]), 0)
+            self.assertEqual(e.source_check(Path(), laws, {self.slot: [self.rule]}, [row]), 1)
+            for change in ({"text": self.rule[-1]}, {"line": 8}, {"mirror_path": "other.md"}):
+                with self.subTest(change=change), self.assertRaisesRegex(ValueError, "source_drift"):
+                    e.source_check(Path(), laws, {}, [{**row, **change}])
+            with self.assertRaisesRegex(ValueError, "missing mirror paragraph"):
+                e.source_check(Path(), laws, {}, [{**row, "para": 3}])
+            paragraph.items.append("（一）列项")
+            with self.assertRaisesRegex(ValueError, "source_drift"):
+                e.source_check(Path(), laws, {}, [row])
+            item_rule = [*self.rule[:-1], "（一）列项"]
+            self.assertEqual(e.source_check(Path(), laws, {self.slot: [item_rule]}), 1)
+            with self.assertRaisesRegex(ValueError, "compiled quote outside source"):
+                e.source_check(Path(), laws, {self.slot: [[*self.rule[:-1], "乙"]]})

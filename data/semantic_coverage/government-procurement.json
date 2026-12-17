@@ -1,0 +1,488 @@
+[
+  {
+    "law_id": "cn_05_032",
+    "article": "2",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Route.Scope",
+    "theorem": "RuleGauge.Route.coverage_iff"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "4",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Route.Scope",
+    "theorem": "RuleGauge.Route.tender_route_iff"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "5",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Route.Organization",
+    "theorem": "RuleGauge.Route.barriers_block"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "6",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Route.General",
+    "theorem": "RuleGauge.Route.approvedBudget_iff"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "7",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Deepen.Basics",
+    "theorem": "RuleGauge.Deepen.Basics.catalogue_needs_both"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "8",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Agreement",
+    "theorem": "RuleGauge.Agreement.local_limit_authority"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "10",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Route.Scope",
+    "theorem": "RuleGauge.Route.domestic_exceptions"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "11",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Route.Organization",
+    "theorem": "RuleGauge.Route.national_medium_iff"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "12",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Route.Organization",
+    "theorem": "RuleGauge.Route.recuse_independent"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "15",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Party.Actors",
+    "theorem": "RuleGauge.Party.purchaser_iff"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "16",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Formal.Basics",
+    "theorem": "RuleGauge.Formal.Basics.center_tier"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "17",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Deepen.Basics",
+    "theorem": "RuleGauge.Deepen.Basics.below_every_below_average"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "18",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Route.Organization",
+    "theorem": "RuleGauge.Route.in_catalogue_self_iff"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "19",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Party.Actors",
+    "theorem": "RuleGauge.Party.imposed_noncompliant"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "20",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Contest.Agency",
+    "theorem": "RuleGauge.Contest.mandate_iff"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "21",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Party.Actors",
+    "theorem": "RuleGauge.Party.supplier_forms"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "22",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Party.Qualification",
+    "theorem": "RuleGauge.Party.qualified_iff"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "23",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Party.Qualification",
+    "theorem": "RuleGauge.Party.basis_iff"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "24",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Party.Joint",
+    "theorem": "RuleGauge.Party.weak_member_sinks"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "25",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Party.Actors",
+    "theorem": "RuleGauge.Party.named_bribe_suffices"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "26",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Route.Methods",
+    "theorem": "RuleGauge.Route.listed_iff"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Route.Choice",
+    "theorem": "RuleGauge.Route.threshold_needs_approval"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "28",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Route.Methods",
+    "theorem": "RuleGauge.Route.deemed_split_is_evasion"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "29",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Route.Methods",
+    "theorem": "RuleGauge.Route.invitation_iff"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "30",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Route.Methods",
+    "theorem": "RuleGauge.Route.negotiation_iff"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "31",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Route.Choice",
+    "theorem": "RuleGauge.Route.topUp_capacity"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Route.Choice",
+    "theorem": "RuleGauge.Route.inquiry_goods"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "33",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Formal.Contract",
+    "theorem": "RuleGauge.Formal.Contract.listed_project_has_funds"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "34",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Agreement",
+    "theorem": "RuleGauge.Agreement.invitation_iff"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "35",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Fulfil.Procedure",
+    "theorem": "RuleGauge.Fulfil.material_timing"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "36",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Abandon.Ground",
+    "theorem": "RuleGauge.Abandon.halted_iff"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "37",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Abandon.Destination",
+    "theorem": "RuleGauge.Abandon.no_switch_without_approval"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "38",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Fulfil.Procedure",
+    "theorem": "RuleGauge.Fulfil.panel_threshold"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "40",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Fulfil.Procedure",
+    "theorem": "RuleGauge.Fulfil.panel_rounding"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "41",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Fulfil.Contract",
+    "theorem": "RuleGauge.Fulfil.acceptance_items"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "42",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Fulfil.Contract",
+    "theorem": "RuleGauge.Fulfil.archive_floor"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "43",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Fulfil.Contract",
+    "theorem": "RuleGauge.Fulfil.agent_needs_power"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "44",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Fulfil.Contract",
+    "theorem": "RuleGauge.Fulfil.unwritten_fails"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "45",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Formal.Contract",
+    "theorem": "RuleGauge.Formal.Contract.mandatory_iff"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "46",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Fulfil.Contract",
+    "theorem": "RuleGauge.Fulfil.signing_on_timely"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "47",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Fulfil.Contract",
+    "theorem": "RuleGauge.Fulfil.distinct_filing_clocks"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "48",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Fulfil.Contract",
+    "theorem": "RuleGauge.Fulfil.no_dilution"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "49",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Fulfil.Contract",
+    "theorem": "RuleGauge.Fulfil.addition_capacity"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "50",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Deepen.Contract",
+    "theorem": "RuleGauge.Deepen.Contract.harmful_must_act"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "51",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Deepen.ContestLaw",
+    "theorem": "RuleGauge.Deepen.ContestLaw.inquiry51_last_day"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "52",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Contest.Procedure",
+    "theorem": "RuleGauge.Contest.challenge_gate"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "53",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Deepen.ContestLaw",
+    "theorem": "RuleGauge.Deepen.ContestLaw.served53_iff"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "54",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Deepen.ContestLaw",
+    "theorem": "RuleGauge.Deepen.ContestLaw.agency_answers54"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "55",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Contest.Procedure",
+    "theorem": "RuleGauge.Contest.answered_not_early"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "56",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Deepen.ContestLaw",
+    "theorem": "RuleGauge.Deepen.ContestLaw.decision56_on_time"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "57",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Contest.Calendar",
+    "theorem": "RuleGauge.Contest.suspension_capped"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "58",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Contest.Calendar",
+    "theorem": "RuleGauge.Contest.overdue_relief"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "59",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Deepen.ContestLaw",
+    "theorem": "RuleGauge.Deepen.ContestLaw.findings59_iff"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "60",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Formal.ContestCore",
+    "theorem": "RuleGauge.Formal.ContestCore.oversight_founder_both"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "61",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Deepen.ContestLaw",
+    "theorem": "RuleGauge.Deepen.ContestLaw.conduct61_overlap"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "62",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Deepen.ContestLaw",
+    "theorem": "RuleGauge.Deepen.ContestLaw.items62_within"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "63",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Formal.ContestCore",
+    "theorem": "RuleGauge.Formal.ContestCore.result_duty_after_completion"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "64",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Deepen.ContestLaw",
+    "theorem": "RuleGauge.Deepen.ContestLaw.method64_reaches71"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "65",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Deepen.ContestLaw",
+    "theorem": "RuleGauge.Deepen.ContestLaw.route65_split"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "66",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Deepen.ContestLaw",
+    "theorem": "RuleGauge.Deepen.ContestLaw.items66_within"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "67",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Deepen.ContestLaw",
+    "theorem": "RuleGauge.Deepen.ContestLaw.non_finance67"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "68",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Deepen.ContestLaw",
+    "theorem": "RuleGauge.Deepen.ContestLaw.auditee68_named"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "69",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Deepen.ContestLaw",
+    "theorem": "RuleGauge.Deepen.ContestLaw.monitored69_iff"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "70",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Formal.ContestCore",
+    "theorem": "RuleGauge.Formal.ContestCore.report_open_to_all"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "71",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Formal.ContestCore",
+    "theorem": "RuleGauge.Formal.ContestCore.fine71_iff"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "72",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Deepen.ContestLaw",
+    "theorem": "RuleGauge.Deepen.ContestLaw.crime72"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "73",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Deepen.ContestLaw",
+    "theorem": "RuleGauge.Deepen.ContestLaw.law73_no_fallback"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "74",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Deepen.ContestLaw",
+    "theorem": "RuleGauge.Deepen.ContestLaw.trigger74_breaches18"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "75",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Formal.ContestCore",
+    "theorem": "RuleGauge.Formal.ContestCore.standard_always_due"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "76",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Formal.ContestCore",
+    "theorem": "RuleGauge.Formal.ContestCore.forgery_no_period"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "77",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Contest.Liability",
+    "theorem": "RuleGauge.Contest.invalid_listed"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "78",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Formal.ContestCore",
+    "theorem": "RuleGauge.Formal.ContestCore.bar78_iff"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "79",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Contest.Liability",
+    "theorem": "RuleGauge.Contest.civil_gate"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "80",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Formal.ContestCore",
+    "theorem": "RuleGauge.Formal.ContestCore.liab80_within_77"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "81",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Deepen.ContestLaw",
+    "theorem": "RuleGauge.Deepen.ContestLaw.late_decision81"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "82",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Formal.ContestCore",
+    "theorem": "RuleGauge.Formal.ContestCore.revoke82_gate"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "83",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Formal.ContestCore",
+    "theorem": "RuleGauge.Formal.ContestCore.discipline83_iff"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "84",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Route.General",
+    "theorem": "RuleGauge.Route.loanTerm_iff"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "85",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Route.General",
+    "theorem": "RuleGauge.Route.force_majeure_outside_all"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "86",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Route.General",
+    "theorem": "RuleGauge.Route.military_outside"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "88",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.Route.General",
+    "theorem": "RuleGauge.Route.in_force_boundaries"
+  }
+]

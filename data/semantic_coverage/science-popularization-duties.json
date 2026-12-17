@@ -1,0 +1,122 @@
+[
+  {
+    "law_id": "cn_06_017",
+    "article": "20",
+    "module": "CnLaw.Semantics.Social.SciencePopularization.Duties",
+    "theorem": "CnLaw.Semantics.SciencePopularization.university_iff"
+  },
+  {
+    "law_id": "cn_06_017",
+    "article": "22",
+    "module": "CnLaw.Semantics.Social.SciencePopularization.Duties",
+    "theorem": "CnLaw.Semantics.SciencePopularization.organization_iff"
+  },
+  {
+    "law_id": "cn_06_017",
+    "article": "22",
+    "module": "CnLaw.Semantics.Social.SciencePopularization.Duties",
+    "theorem": "CnLaw.Semantics.SciencePopularization.capacity_only_for_setting"
+  },
+  {
+    "law_id": "cn_06_017",
+    "article": "40",
+    "module": "CnLaw.Semantics.Social.SciencePopularization.Duties",
+    "theorem": "CnLaw.Semantics.SciencePopularization.participation_iff"
+  },
+  {
+    "law_id": "cn_06_017",
+    "article": "40",
+    "module": "CnLaw.Semantics.Social.SciencePopularization.Duties",
+    "theorem": "CnLaw.Semantics.SciencePopularization.senior_still_obliged"
+  },
+  {
+    "law_id": "cn_06_017",
+    "article": "35",
+    "module": "CnLaw.Semantics.Social.SciencePopularization.Duties",
+    "theorem": "CnLaw.Semantics.SciencePopularization.quality_iff"
+  },
+  {
+    "law_id": "cn_06_017",
+    "article": "36",
+    "module": "CnLaw.Semantics.Social.SciencePopularization.Duties",
+    "theorem": "CnLaw.Semantics.SciencePopularization.clarification_iff"
+  },
+  {
+    "law_id": "cn_06_017",
+    "article": "36",
+    "module": "CnLaw.Semantics.Social.SciencePopularization.Duties",
+    "theorem": "CnLaw.Semantics.SciencePopularization.discovery_without_wide_spread"
+  },
+  {
+    "law_id": "cn_06_017",
+    "article": "36",
+    "module": "CnLaw.Semantics.Social.SciencePopularization.Duties",
+    "theorem": "CnLaw.Semantics.SciencePopularization.distinct_evidence"
+  },
+  {
+    "law_id": "cn_06_017",
+    "article": "44",
+    "module": "CnLaw.Semantics.Social.SciencePopularization.Duties",
+    "theorem": "CnLaw.Semantics.SciencePopularization.funding_separate"
+  },
+  {
+    "law_id": "cn_06_017",
+    "article": "44",
+    "module": "CnLaw.Semantics.Social.SciencePopularization.Duties",
+    "theorem": "CnLaw.Semantics.SciencePopularization.conflicting_levels"
+  },
+  {
+    "law_id": "cn_06_017",
+    "article": "46",
+    "module": "CnLaw.Semantics.Social.SciencePopularization.Duties",
+    "theorem": "CnLaw.Semantics.SciencePopularization.funding_is_not_construction"
+  },
+  {
+    "law_id": "cn_06_017",
+    "article": "46",
+    "module": "CnLaw.Semantics.Social.SciencePopularization.Duties",
+    "theorem": "CnLaw.Semantics.SciencePopularization.access_iff"
+  },
+  {
+    "law_id": "cn_06_017",
+    "article": "46",
+    "module": "CnLaw.Semantics.Social.SciencePopularization.Duties",
+    "theorem": "CnLaw.Semantics.SciencePopularization.authorization_pending"
+  },
+  {
+    "law_id": "cn_06_017",
+    "article": "46",
+    "module": "CnLaw.Semantics.Social.SciencePopularization.Duties",
+    "theorem": "CnLaw.Semantics.SciencePopularization.subsidy_iff"
+  },
+  {
+    "law_id": "cn_06_017",
+    "article": "46",
+    "module": "CnLaw.Semantics.Social.SciencePopularization.Duties",
+    "theorem": "CnLaw.Semantics.SciencePopularization.aid_does_not_waive"
+  },
+  {
+    "law_id": "cn_06_017",
+    "article": "47",
+    "module": "CnLaw.Semantics.Social.SciencePopularization.Duties",
+    "theorem": "CnLaw.Semantics.SciencePopularization.resources_iff"
+  },
+  {
+    "law_id": "cn_06_017",
+    "article": "47",
+    "module": "CnLaw.Semantics.Social.SciencePopularization.Duties",
+    "theorem": "CnLaw.Semantics.SciencePopularization.vocational_only"
+  },
+  {
+    "law_id": "cn_06_017",
+    "article": "51",
+    "module": "CnLaw.Semantics.Social.SciencePopularization.Duties",
+    "theorem": "CnLaw.Semantics.SciencePopularization.project_iff"
+  },
+  {
+    "law_id": "cn_06_017",
+    "article": "51",
+    "module": "CnLaw.Semantics.Social.SciencePopularization.Duties",
+    "theorem": "CnLaw.Semantics.SciencePopularization.secrecy_boundary"
+  }
+]

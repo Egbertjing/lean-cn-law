@@ -1,0 +1,98 @@
+[
+  {
+    "law_id": "cn_07_011",
+    "article": "15",
+    "module": "CnLaw.Semantics.Ecology.EnergySaving.Management",
+    "theorem": "CnLaw.Semantics.EnergySaving.Management.standards_stages"
+  },
+  {
+    "law_id": "cn_07_011",
+    "article": "15",
+    "module": "CnLaw.Semantics.Ecology.EnergySaving.Management",
+    "theorem": "CnLaw.Semantics.EnergySaving.Management.distinct_grounds"
+  },
+  {
+    "law_id": "cn_07_011",
+    "article": "27",
+    "module": "CnLaw.Semantics.Ecology.EnergySaving.Management",
+    "theorem": "CnLaw.Semantics.EnergySaving.Management.records_iff"
+  },
+  {
+    "law_id": "cn_07_011",
+    "article": "52",
+    "module": "CnLaw.Semantics.Ecology.EnergySaving.Management",
+    "theorem": "CnLaw.Semantics.EnergySaving.Management.key_bands"
+  },
+  {
+    "law_id": "cn_07_011",
+    "article": "52",
+    "module": "CnLaw.Semantics.Ecology.EnergySaving.Management",
+    "theorem": "CnLaw.Semantics.EnergySaving.Management.key_edges"
+  },
+  {
+    "law_id": "cn_07_011",
+    "article": "52",
+    "module": "CnLaw.Semantics.Ecology.EnergySaving.Management",
+    "theorem": "CnLaw.Semantics.EnergySaving.Management.designated"
+  },
+  {
+    "law_id": "cn_07_011",
+    "article": "52",
+    "module": "CnLaw.Semantics.Ecology.EnergySaving.Management",
+    "theorem": "CnLaw.Semantics.EnergySaving.Management.unknown_consumption"
+  },
+  {
+    "law_id": "cn_07_011",
+    "article": "53",
+    "module": "CnLaw.Semantics.Ecology.EnergySaving.Management",
+    "theorem": "CnLaw.Semantics.EnergySaving.Management.annual_iff"
+  },
+  {
+    "law_id": "cn_07_011",
+    "article": "55",
+    "module": "CnLaw.Semantics.Ecology.EnergySaving.Management",
+    "theorem": "CnLaw.Semantics.EnergySaving.Management.staffing_iff"
+  },
+  {
+    "law_id": "cn_07_011",
+    "article": "55",
+    "module": "CnLaw.Semantics.Ecology.EnergySaving.Management",
+    "theorem": "CnLaw.Semantics.EnergySaving.Management.second_filing"
+  },
+  {
+    "law_id": "cn_07_011",
+    "article": "55",
+    "module": "CnLaw.Semantics.Ecology.EnergySaving.Management",
+    "theorem": "CnLaw.Semantics.EnergySaving.Management.outside_scope"
+  },
+  {
+    "law_id": "cn_07_011",
+    "article": "68",
+    "module": "CnLaw.Semantics.Ecology.EnergySaving.Management",
+    "theorem": "CnLaw.Semantics.EnergySaving.Management.referral_iff"
+  },
+  {
+    "law_id": "cn_07_011",
+    "article": "68",
+    "module": "CnLaw.Semantics.Ecology.EnergySaving.Management",
+    "theorem": "CnLaw.Semantics.EnergySaving.Management.nonproductive"
+  },
+  {
+    "law_id": "cn_07_011",
+    "article": "82",
+    "module": "CnLaw.Semantics.Ecology.EnergySaving.Management",
+    "theorem": "CnLaw.Semantics.EnergySaving.Management.response_steps"
+  },
+  {
+    "law_id": "cn_07_011",
+    "article": "82",
+    "module": "CnLaw.Semantics.Ecology.EnergySaving.Management",
+    "theorem": "CnLaw.Semantics.EnergySaving.Management.inaccurate_report"
+  },
+  {
+    "law_id": "cn_07_011",
+    "article": "82",
+    "module": "CnLaw.Semantics.Ecology.EnergySaving.Management",
+    "theorem": "CnLaw.Semantics.EnergySaving.Management.fine_conditions"
+  }
+]

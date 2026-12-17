@@ -92,3 +92,24 @@ python3 scripts/downstream_evidence.py verify --base "$BASE" --tasks "$OUT/tasks
 - `complete_no_new_rejection` 表示非空计划中原版和变体均通过。
 - `downstream_proof_rejected` 要求原版全过、变体局部通过，首次失败能归属到下游证明。后缀按协议停跑。
 - `incomplete` 保留基线失败、局部失败、超时、环境问题、加载未证或覆盖缺口。先查 `records` 的调用、原因和未跑项，再按编号回查原始日志。
+
+## 比较两次采集
+
+沿用上一步的文件和 `OUT` 绝对路径。另选同一提交、已构建依赖的干净检出运行。索引会调用该检出中的下游核验脚本，分别核对两个运行目录，请先确认脚本可信。
+
+```sh
+BASE=$(git rev-parse HEAD)
+python3 scripts/downstream_evidence.py collect --base "$BASE" --tasks "$OUT/tasks.json" --out "$OUT/repeat" > "$OUT/repeated.json"
+python3 scripts/semantic_survivor_feedback.py > "$OUT/probe.json"
+python3 scripts/semantic_counterexample_agent.py > "$OUT/search.json"
+python3 scripts/leanlawbench_tasks.py join "$OUT/probe.json" "$OUT/search.json" > "$OUT/join.json"
+python3 scripts/bench_execution_index.py --checkout "$PWD" --base "$BASE" \
+  --tasks "$OUT/tasks.json" --receipt "$OUT/receipt.json" --run "$OUT/run" "$OUT/repeat" \
+  --probe "$OUT/probe.json" --search "$OUT/search.json" --join "$OUT/join.json" > "$OUT/index.json"
+```
+
+在 `mutation.comparison` 中，即使 `changed` 为空，也要查看 `incomplete`。两次运行编号相同、计划或预算不同时，工具拒绝比较。逐题分别比较原版和变体，检查每条记录内部的调用顺序、首拒位置、覆盖缺口与未执行原因。前题停跑会改变后续调用的绝对序号，因此比较时忽略绝对序号和耗时。两份记录一致也无法证明执行者身份。
+
+`mutation.first_run_view` 把第一次采集与上报的行为和证明逐题关联。可选的 `--supplement` 沿用 `bench_evidence_view.py` 的格式。冲突题见 `paused`。标为 `protocol_stop` 的未跑项不计入执行数。
+
+每个可选的 `--replay FILE` 读取一份 [#2246](https://github.com/lean-cn-law/lean-cn-law/pull/2246) 的 `lean-proposal-replay/2` 报告。工具核对六题回执、冻结事件，并根据报告提供的环境和根节点摘要检查任务键。它不重建导入图，也不重跑 Lean。回放结果以报告值单列在 `holdout`，与 32 道变异题分开。索引不能授权缓存复用或代替法学复核。

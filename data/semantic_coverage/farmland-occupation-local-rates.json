@@ -1,0 +1,110 @@
+[
+  {
+    "law_id": "cn_05_053",
+    "article": "3",
+    "module": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates",
+    "theorem": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates.charge_unavailable"
+  },
+  {
+    "law_id": "cn_05_053",
+    "article": "3",
+    "module": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates",
+    "theorem": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates.exact_charge"
+  },
+  {
+    "law_id": "cn_05_053",
+    "article": "3",
+    "module": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates",
+    "theorem": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates.proportional_area"
+  },
+  {
+    "law_id": "cn_05_053",
+    "article": "4",
+    "module": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates",
+    "theorem": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates.band_unavailable"
+  },
+  {
+    "law_id": "cn_05_053",
+    "article": "4",
+    "module": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates",
+    "theorem": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates.band_boundaries"
+  },
+  {
+    "law_id": "cn_05_053",
+    "article": "4",
+    "module": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates",
+    "theorem": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates.above_three"
+  },
+  {
+    "law_id": "cn_05_053",
+    "article": "5",
+    "module": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates",
+    "theorem": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates.uplift_unavailable"
+  },
+  {
+    "law_id": "cn_05_053",
+    "article": "5",
+    "module": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates",
+    "theorem": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates.uplift_iff"
+  },
+  {
+    "law_id": "cn_05_053",
+    "article": "5",
+    "module": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates",
+    "theorem": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates.half_mu_excluded"
+  },
+  {
+    "law_id": "cn_05_053",
+    "article": "5",
+    "module": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates",
+    "theorem": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates.uplift_cap"
+  },
+  {
+    "law_id": "cn_05_053",
+    "article": "7",
+    "module": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates",
+    "theorem": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates.relocation_partition"
+  },
+  {
+    "law_id": "cn_05_053",
+    "article": "7",
+    "module": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates",
+    "theorem": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates.relocation_full_iff"
+  },
+  {
+    "law_id": "cn_05_053",
+    "article": "7",
+    "module": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates",
+    "theorem": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates.relocation_excess"
+  },
+  {
+    "law_id": "cn_05_053",
+    "article": "8",
+    "module": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates",
+    "theorem": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates.supplemental_iff"
+  },
+  {
+    "law_id": "cn_05_053",
+    "article": "8",
+    "module": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates",
+    "theorem": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates.changed_use_pending"
+  },
+  {
+    "law_id": "cn_05_053",
+    "article": "12",
+    "module": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates",
+    "theorem": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates.reduction_unavailable"
+  },
+  {
+    "law_id": "cn_05_053",
+    "article": "12",
+    "module": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates",
+    "theorem": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates.reduction_limits"
+  },
+  {
+    "law_id": "cn_05_053",
+    "article": "12",
+    "module": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates",
+    "theorem": "CnLaw.Semantics.Economic.FarmlandOccupation.LocalRates.wrong_basis"
+  }
+]

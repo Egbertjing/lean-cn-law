@@ -1,0 +1,98 @@
+[
+  {
+    "law_id": "cn_07_004",
+    "article": "31",
+    "module": "CnLaw.Semantics.Ecology.Fisheries.Licensing",
+    "theorem": "CnLaw.Semantics.Fisheries.Licensing.premature_iff"
+  },
+  {
+    "law_id": "cn_07_004",
+    "article": "32",
+    "module": "CnLaw.Semantics.Ecology.Fisheries.Licensing",
+    "theorem": "CnLaw.Semantics.Fisheries.Licensing.county_limit"
+  },
+  {
+    "law_id": "cn_07_004",
+    "article": "32",
+    "module": "CnLaw.Semantics.Ecology.Fisheries.Licensing",
+    "theorem": "CnLaw.Semantics.Fisheries.Licensing.special_levels"
+  },
+  {
+    "law_id": "cn_07_004",
+    "article": "32",
+    "module": "CnLaw.Semantics.Ecology.Fisheries.Licensing",
+    "theorem": "CnLaw.Semantics.Fisheries.Licensing.issuer_evidence"
+  },
+  {
+    "law_id": "cn_07_004",
+    "article": "32",
+    "module": "CnLaw.Semantics.Ecology.Fisheries.Licensing",
+    "theorem": "CnLaw.Semantics.Fisheries.Licensing.foreign_approval_iff"
+  },
+  {
+    "law_id": "cn_07_004",
+    "article": "33",
+    "module": "CnLaw.Semantics.Ecology.Fisheries.Licensing",
+    "theorem": "CnLaw.Semantics.Fisheries.Licensing.vessel_requirements"
+  },
+  {
+    "law_id": "cn_07_004",
+    "article": "33",
+    "module": "CnLaw.Semantics.Ecology.Fisheries.Licensing",
+    "theorem": "CnLaw.Semantics.Fisheries.Licensing.boatless_requirements"
+  },
+  {
+    "law_id": "cn_07_004",
+    "article": "33",
+    "module": "CnLaw.Semantics.Ecology.Fisheries.Licensing",
+    "theorem": "CnLaw.Semantics.Fisheries.Licensing.missing_document"
+  },
+  {
+    "law_id": "cn_07_004",
+    "article": "33",
+    "module": "CnLaw.Semantics.Ecology.Fisheries.Licensing",
+    "theorem": "CnLaw.Semantics.Fisheries.Licensing.local_quota"
+  },
+  {
+    "law_id": "cn_07_004",
+    "article": "34",
+    "module": "CnLaw.Semantics.Ecology.Fisheries.Licensing",
+    "theorem": "CnLaw.Semantics.Fisheries.Licensing.compliance_iff"
+  },
+  {
+    "law_id": "cn_07_004",
+    "article": "34",
+    "module": "CnLaw.Semantics.Ecology.Fisheries.Licensing",
+    "theorem": "CnLaw.Semantics.Fisheries.Licensing.outside_place"
+  },
+  {
+    "law_id": "cn_07_004",
+    "article": "35",
+    "module": "CnLaw.Semantics.Ecology.Fisheries.Licensing",
+    "theorem": "CnLaw.Semantics.Fisheries.Licensing.zone_iff"
+  },
+  {
+    "law_id": "cn_07_004",
+    "article": "35",
+    "module": "CnLaw.Semantics.Ecology.Fisheries.Licensing",
+    "theorem": "CnLaw.Semantics.Fisheries.Licensing.separate_limits"
+  },
+  {
+    "law_id": "cn_07_004",
+    "article": "36",
+    "module": "CnLaw.Semantics.Ecology.Fisheries.Licensing",
+    "theorem": "CnLaw.Semantics.Fisheries.Licensing.inspection_iff"
+  },
+  {
+    "law_id": "cn_07_004",
+    "article": "36",
+    "module": "CnLaw.Semantics.Ecology.Fisheries.Licensing",
+    "theorem": "CnLaw.Semantics.Fisheries.Licensing.inspection_scope"
+  },
+  {
+    "law_id": "cn_07_004",
+    "article": "36",
+    "module": "CnLaw.Semantics.Ecology.Fisheries.Licensing",
+    "theorem": "CnLaw.Semantics.Fisheries.Licensing.separate_steps"
+  }
+]

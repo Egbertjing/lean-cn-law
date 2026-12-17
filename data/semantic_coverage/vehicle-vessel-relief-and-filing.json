@@ -1,0 +1,86 @@
+[
+  {
+    "law_id": "cn_05_044",
+    "article": "4",
+    "module": "CnLaw.Semantics.Economic.VehicleVesselTax.ReliefAndFiling",
+    "theorem": "CnLaw.Semantics.Economic.VehicleVesselTax.ReliefAndFiling.national_ground_iff"
+  },
+  {
+    "law_id": "cn_05_044",
+    "article": "4",
+    "module": "CnLaw.Semantics.Economic.VehicleVesselTax.ReliefAndFiling",
+    "theorem": "CnLaw.Semantics.Economic.VehicleVesselTax.ReliefAndFiling.disaster_needs_hardship"
+  },
+  {
+    "law_id": "cn_05_044",
+    "article": "4",
+    "module": "CnLaw.Semantics.Economic.VehicleVesselTax.ReliefAndFiling",
+    "theorem": "CnLaw.Semantics.Economic.VehicleVesselTax.ReliefAndFiling.special_cause_only"
+  },
+  {
+    "law_id": "cn_05_044",
+    "article": "5",
+    "module": "CnLaw.Semantics.Economic.VehicleVesselTax.ReliefAndFiling",
+    "theorem": "CnLaw.Semantics.Economic.VehicleVesselTax.ReliefAndFiling.provincial_class_iff"
+  },
+  {
+    "law_id": "cn_05_044",
+    "article": "5",
+    "module": "CnLaw.Semantics.Economic.VehicleVesselTax.ReliefAndFiling",
+    "theorem": "CnLaw.Semantics.Economic.VehicleVesselTax.ReliefAndFiling.residence_not_enough"
+  },
+  {
+    "law_id": "cn_05_044",
+    "article": "5",
+    "module": "CnLaw.Semantics.Economic.VehicleVesselTax.ReliefAndFiling",
+    "theorem": "CnLaw.Semantics.Economic.VehicleVesselTax.ReliefAndFiling.public_transport_independent"
+  },
+  {
+    "law_id": "cn_05_044",
+    "article": "7",
+    "module": "CnLaw.Semantics.Economic.VehicleVesselTax.ReliefAndFiling",
+    "theorem": "CnLaw.Semantics.Economic.VehicleVesselTax.ReliefAndFiling.exempt_from_registration"
+  },
+  {
+    "law_id": "cn_05_044",
+    "article": "7",
+    "module": "CnLaw.Semantics.Economic.VehicleVesselTax.ReliefAndFiling",
+    "theorem": "CnLaw.Semantics.Economic.VehicleVesselTax.ReliefAndFiling.ordinary_location"
+  },
+  {
+    "law_id": "cn_05_044",
+    "article": "7",
+    "module": "CnLaw.Semantics.Economic.VehicleVesselTax.ReliefAndFiling",
+    "theorem": "CnLaw.Semantics.Economic.VehicleVesselTax.ReliefAndFiling.conflicting_locations"
+  },
+  {
+    "law_id": "cn_05_044",
+    "article": "7",
+    "module": "CnLaw.Semantics.Economic.VehicleVesselTax.ReliefAndFiling",
+    "theorem": "CnLaw.Semantics.Economic.VehicleVesselTax.ReliefAndFiling.coincident_locations"
+  },
+  {
+    "law_id": "cn_05_044",
+    "article": "10",
+    "module": "CnLaw.Semantics.Economic.VehicleVesselTax.ReliefAndFiling",
+    "theorem": "CnLaw.Semantics.Economic.VehicleVesselTax.ReliefAndFiling.submission_trigger"
+  },
+  {
+    "law_id": "cn_05_044",
+    "article": "10",
+    "module": "CnLaw.Semantics.Economic.VehicleVesselTax.ReliefAndFiling",
+    "theorem": "CnLaw.Semantics.Economic.VehicleVesselTax.ReliefAndFiling.checked_proof_iff"
+  },
+  {
+    "law_id": "cn_05_044",
+    "article": "10",
+    "module": "CnLaw.Semantics.Economic.VehicleVesselTax.ReliefAndFiling",
+    "theorem": "CnLaw.Semantics.Economic.VehicleVesselTax.ReliefAndFiling.proof_not_verification"
+  },
+  {
+    "law_id": "cn_05_044",
+    "article": "10",
+    "module": "CnLaw.Semantics.Economic.VehicleVesselTax.ReliefAndFiling",
+    "theorem": "CnLaw.Semantics.Economic.VehicleVesselTax.ReliefAndFiling.missing_both_proofs"
+  }
+]

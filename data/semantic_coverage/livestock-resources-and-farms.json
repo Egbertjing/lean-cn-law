@@ -1,0 +1,116 @@
+[
+  {
+    "law_id": "cn_05_037",
+    "article": "13",
+    "module": "CnLaw.Semantics.Economic.AnimalHusbandry.ResourcesAndFarms",
+    "theorem": "CnLaw.Semantics.AnimalHusbandry.ResourcesAndFarms.register_steps"
+  },
+  {
+    "law_id": "cn_05_037",
+    "article": "15",
+    "module": "CnLaw.Semantics.Economic.AnimalHusbandry.ResourcesAndFarms",
+    "theorem": "CnLaw.Semantics.AnimalHusbandry.ResourcesAndFarms.interim_omission"
+  },
+  {
+    "law_id": "cn_05_037",
+    "article": "16",
+    "module": "CnLaw.Semantics.Economic.AnimalHusbandry.ResourcesAndFarms",
+    "theorem": "CnLaw.Semantics.AnimalHusbandry.ResourcesAndFarms.ordinary_import"
+  },
+  {
+    "law_id": "cn_05_037",
+    "article": "16",
+    "module": "CnLaw.Semantics.Economic.AnimalHusbandry.ResourcesAndFarms",
+    "theorem": "CnLaw.Semantics.AnimalHusbandry.ResourcesAndFarms.other_authority"
+  },
+  {
+    "law_id": "cn_05_037",
+    "article": "17",
+    "module": "CnLaw.Semantics.Economic.AnimalHusbandry.ResourcesAndFarms",
+    "theorem": "CnLaw.Semantics.AnimalHusbandry.ResourcesAndFarms.listed_routes"
+  },
+  {
+    "law_id": "cn_05_037",
+    "article": "17",
+    "module": "CnLaw.Semantics.Economic.AnimalHusbandry.ResourcesAndFarms",
+    "theorem": "CnLaw.Semantics.AnimalHusbandry.ResourcesAndFarms.unlisted_export"
+  },
+  {
+    "law_id": "cn_05_037",
+    "article": "17",
+    "module": "CnLaw.Semantics.Economic.AnimalHusbandry.ResourcesAndFarms",
+    "theorem": "CnLaw.Semantics.AnimalHusbandry.ResourcesAndFarms.benefit_steps"
+  },
+  {
+    "law_id": "cn_05_037",
+    "article": "17",
+    "module": "CnLaw.Semantics.Economic.AnimalHusbandry.ResourcesAndFarms",
+    "theorem": "CnLaw.Semantics.AnimalHusbandry.ResourcesAndFarms.inconsistent_sequence"
+  },
+  {
+    "law_id": "cn_05_037",
+    "article": "17",
+    "module": "CnLaw.Semantics.Economic.AnimalHusbandry.ResourcesAndFarms",
+    "theorem": "CnLaw.Semantics.AnimalHusbandry.ResourcesAndFarms.protection_and_ban"
+  },
+  {
+    "law_id": "cn_05_037",
+    "article": "39",
+    "module": "CnLaw.Semantics.Economic.AnimalHusbandry.ResourcesAndFarms",
+    "theorem": "CnLaw.Semantics.AnimalHusbandry.ResourcesAndFarms.facilities_complete"
+  },
+  {
+    "law_id": "cn_05_037",
+    "article": "41",
+    "module": "CnLaw.Semantics.Economic.AnimalHusbandry.ResourcesAndFarms",
+    "theorem": "CnLaw.Semantics.AnimalHusbandry.ResourcesAndFarms.records_complete"
+  },
+  {
+    "law_id": "cn_05_037",
+    "article": "41",
+    "module": "CnLaw.Semantics.Economic.AnimalHusbandry.ResourcesAndFarms",
+    "theorem": "CnLaw.Semantics.AnimalHusbandry.ResourcesAndFarms.uncertain_farm"
+  },
+  {
+    "law_id": "cn_05_037",
+    "article": "39",
+    "module": "CnLaw.Semantics.Economic.AnimalHusbandry.ResourcesAndFarms",
+    "theorem": "CnLaw.Semantics.AnimalHusbandry.ResourcesAndFarms.filing_and_code"
+  },
+  {
+    "law_id": "cn_05_037",
+    "article": "40",
+    "module": "CnLaw.Semantics.Economic.AnimalHusbandry.ResourcesAndFarms",
+    "theorem": "CnLaw.Semantics.AnimalHusbandry.ResourcesAndFarms.planning_and_law"
+  },
+  {
+    "law_id": "cn_05_037",
+    "article": "40",
+    "module": "CnLaw.Semantics.Economic.AnimalHusbandry.ResourcesAndFarms",
+    "theorem": "CnLaw.Semantics.AnimalHusbandry.ResourcesAndFarms.restricted_construction"
+  },
+  {
+    "law_id": "cn_05_037",
+    "article": "50",
+    "module": "CnLaw.Semantics.Economic.AnimalHusbandry.ResourcesAndFarms",
+    "theorem": "CnLaw.Semantics.AnimalHusbandry.ResourcesAndFarms.either_harmful_use"
+  },
+  {
+    "law_id": "cn_05_037",
+    "article": "62",
+    "module": "CnLaw.Semantics.Economic.AnimalHusbandry.ResourcesAndFarms",
+    "theorem": "CnLaw.Semantics.AnimalHusbandry.ResourcesAndFarms.both_distances"
+  },
+  {
+    "law_id": "cn_05_037",
+    "article": "62",
+    "module": "CnLaw.Semantics.Economic.AnimalHusbandry.ResourcesAndFarms",
+    "theorem": "CnLaw.Semantics.AnimalHusbandry.ResourcesAndFarms.metre_edges"
+  },
+  {
+    "law_id": "cn_05_037",
+    "article": "62",
+    "module": "CnLaw.Semantics.Economic.AnimalHusbandry.ResourcesAndFarms",
+    "theorem": "CnLaw.Semantics.AnimalHusbandry.ResourcesAndFarms.missing_distance"
+  }
+]

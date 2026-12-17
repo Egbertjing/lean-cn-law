@@ -1,0 +1,55 @@
+{
+  "fixtures": {
+    "markets": 72,
+    "rows": 271,
+    "sha256": "45f07a40feba95cb55cd2cef937e74cb45cc96071cb0a93c6a468a6d237fc318",
+    "brandTies": [
+      "brand_entry_p90",
+      "all_tie",
+      "three_way_brand_tie",
+      "tied_below_global",
+      "tie_break_by_entry"
+    ],
+    "globalTies": [
+      "brand_entry_p90",
+      "cross_d10_tie",
+      "cross_d15_tie",
+      "cross_d20_tie",
+      "adjusted_tie",
+      "all_tie",
+      "three_way_brand_tie",
+      "tie_break_by_entry"
+    ]
+  },
+  "lattice": {
+    "checked": {
+      "markets": 45056,
+      "rows": 214016
+    },
+    "entries": {
+      "tieToStrict": 0,
+      "entries": 33792,
+      "lowerBase": 19840,
+      "sameBase": 13952,
+      "strictBrandReversals": 200,
+      "strictGlobalReversalsToIncumbent": 200,
+      "strictToTie": 88
+    },
+    "discount": {
+      "individuals": 20480,
+      "sameStatus": 17920,
+      "steps": 5120,
+      "crossStatus": 12800
+    },
+    "unilateral": {
+      "steps": 5632,
+      "ownUnchanged": 3968
+    }
+  },
+  "sharpBoundary": {
+    "markets": 138,
+    "rows": 621,
+    "weights": 69
+  },
+  "rejectedControls": 15
+}

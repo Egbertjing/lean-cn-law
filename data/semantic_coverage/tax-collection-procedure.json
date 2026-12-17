@@ -1,0 +1,116 @@
+[
+  {
+    "law_id": "cn_05_012",
+    "article": "35",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.Procedure",
+    "theorem": "CnLaw.Semantics.TaxCollection.Procedure.assessment_iff"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "35",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.Procedure",
+    "theorem": "CnLaw.Semantics.TaxCollection.Procedure.accounting_grounds"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "35",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.Procedure",
+    "theorem": "CnLaw.Semantics.TaxCollection.Procedure.filing_steps"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "35",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.Procedure",
+    "theorem": "CnLaw.Semantics.TaxCollection.Procedure.low_without_proof"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "38",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.Procedure",
+    "theorem": "CnLaw.Semantics.TaxCollection.Procedure.preservation_iff"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "39",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.Procedure",
+    "theorem": "CnLaw.Semantics.TaxCollection.Procedure.compensation_iff"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "39",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.Procedure",
+    "theorem": "CnLaw.Semantics.TaxCollection.Procedure.conflicting_release"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "40",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.Procedure",
+    "theorem": "CnLaw.Semantics.TaxCollection.Procedure.enforcement_iff"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "40",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.Procedure",
+    "theorem": "CnLaw.Semantics.TaxCollection.Procedure.unknown_capacity"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "40",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.Procedure",
+    "theorem": "CnLaw.Semantics.TaxCollection.Procedure.essentials_protected"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "51",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.Procedure",
+    "theorem": "CnLaw.Semantics.TaxCollection.Procedure.refund_boundary"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "52",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.Procedure",
+    "theorem": "CnLaw.Semantics.TaxCollection.Procedure.no_surcharge"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "52",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.Procedure",
+    "theorem": "CnLaw.Semantics.TaxCollection.Procedure.missing_deadline"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "52",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.Procedure",
+    "theorem": "CnLaw.Semantics.TaxCollection.Procedure.extension_matters"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "52",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.Procedure",
+    "theorem": "CnLaw.Semantics.TaxCollection.Procedure.invalid_or_unconfirmed"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "52",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.Procedure",
+    "theorem": "CnLaw.Semantics.TaxCollection.Procedure.extension_days"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "52",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.Procedure",
+    "theorem": "CnLaw.Semantics.TaxCollection.Procedure.extension_fen"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "52",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.Procedure",
+    "theorem": "CnLaw.Semantics.TaxCollection.Procedure.beyond_five"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "52",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.Procedure",
+    "theorem": "CnLaw.Semantics.TaxCollection.Procedure.finding_required"
+  }
+]

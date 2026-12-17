@@ -10,6 +10,7 @@ import tempfile
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import build_defect_ledger
 import build_review as review
 import review_proof_version
 
@@ -17,7 +18,8 @@ import review_proof_version
 class ReviewTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.data = review.collect()
+        cls.ledger = build_defect_ledger.build_ledger(review.ROOT, include_source_proofs=True)
+        cls.data = review.collect(ledger=cls.ledger)
 
     def test_source_link_uses_live_section_after_block_comment(self):
         rel = Path("CnLawNational/S/Economic/S038.lean")
@@ -72,7 +74,7 @@ class ReviewTests(unittest.TestCase):
 
     def test_distinct_evidence(self):
         semantic, _, numeric, static = self.data["groups"]
-        ledger = json.loads(review.read(review.ROOT / "results/unified_defects_ledger.json"))
+        ledger = self.ledger
         merged = [r for r in semantic + numeric + static if r["dep"] != "行政法规"]
         self.assertEqual({r["id"] for r in merged}, {r["primary_id"] for r in ledger["items"]})
         self.assertEqual({i for r in merged for i in [r["id"], *r["aliases"]]},
@@ -89,10 +91,8 @@ class ReviewTests(unittest.TestCase):
         self.assertFalse(any("reviewStatus" in x for x in numeric))
 
     def test_month_boundary_scope_matches_live_ledger(self):
-        from build_defect_ledger import build_ledger
-
         cid = "896a74238945"
-        item = next(r for r in build_ledger()["items"] if r["primary_id"] == cid)
+        item = next(r for r in self.ledger["items"] if r["primary_id"] == cid)
         record = next(r for group in self.data["groups"] for r in group if r["id"] == cid)
         self.assertEqual(record["headline"], item["title_zh"])
         self.assertEqual(record["summary"], item["summary_zh"])
@@ -389,6 +389,62 @@ class ReviewTests(unittest.TestCase):
                                      f"--user-data-dir={tmp}/profile", "--dump-dom", page.as_uri()],
                                     check=True, capture_output=True, timeout=40)
             self.assertIn(b"<body>passed</body>", result.stdout[-300:], result.stderr[-500:])
+
+    def test_follow_up_isolates_same_key_history_and_exports_complete_results(self):
+        row = next(r for r in self.data["groups"][0] if review.available(r))
+        change = dict(oldKey=row["key"], material=[], paths=[["Example.main", "Example.helper"]], added=[],
+                      budget=dict(units=150, size=400))
+        change["bindings"] = {
+            side: [dict(relation=relation, binding="Example." + side, path=["Example.root", "Example.helper"],
+                        reasons=["binding_changed"])]
+            for side, relation in (("before", "binding_dependency"), ("after", "model_candidate"))}
+        context = dict(scope="a"*64, comparison=dict(before="a", after="b"), excluded=[],
+                       coverage=dict(compared_declarations=True, unlinked={}, unresolved={}),
+                       changes={row["id"]: change})
+        data = dict(self.data, groups=[[row], [], [], []], pilot=[row["id"]], practice=True, followUp=context)
+        probe = r"""
+        (async()=>{
+          const el=id=>document.getElementById(id), data=JSON.parse(el("review-data").textContent);
+          const {id,key}=data.groups[0][0];
+          const panel=el("case").querySelector("aside").textContent;
+          if(!panel.includes("Example.before") || !panel.includes("Example.after") ||
+             !/模型候选|Model candidate/.test(panel) || !/绑定依赖|Binding dependency/.test(panel))return;
+          const old={id,key,scope:"b".repeat(64),finished:true,choice:"unknown",reason:"earlier"};
+          const file=el("file");
+          Object.defineProperty(file,"files",{value:[{size:200,text:async()=>JSON.stringify({
+            version:"review-2/"+data.edition,records:[old]})}]});
+          await file.onchange();
+          old.references="another reference";
+          await file.onchange();
+          old.scope="c".repeat(64);
+          await file.onchange();
+          await file.onchange();
+          if(document.querySelectorAll("#earlier details").length!==3)return;
+          if(!el("earlier") || el("why").value || !el("save").disabled ||
+             !el("case").textContent.includes("Example.helper"))return;
+          let blob;
+          URL.createObjectURL=x=>{blob=x;return "blob:test";};
+          HTMLAnchorElement.prototype.click=()=>{};
+          el("results").click();
+          if(blob)return;
+          el("decision").querySelector("input[value=yes]").click();
+          el("why").value="current";el("why").oninput();
+          if(!el("finish").disabled)return;
+          el("refs").value="public reference";el("refs").oninput();
+          el("why").value="x".repeat(10000);el("why").oninput();
+          el("finish").click();el("results").click();
+          if(blob || !el("message").textContent.includes(id))return;
+          el("why").value="current";el("why").oninput();
+          el("finish").click();el("results").click();
+          const result=JSON.parse(await blob.text());
+          if(result.id===id && result.key===key && result.reason==="current" &&
+             result.assessment==="yes" && result.sources[0]==="public reference")
+            document.body.textContent="passed";
+        })();
+        """
+        for lang in ("zh", "en"):
+            with self.subTest(lang=lang):
+                self.run_pilot(data, probe, lang)
 
     def test_editorial_callout_and_scope_clarification(self):
         import build_site

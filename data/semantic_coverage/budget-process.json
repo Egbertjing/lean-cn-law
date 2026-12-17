@@ -1,0 +1,116 @@
+[
+  {
+    "law_id": "cn_05_019",
+    "article": "35",
+    "module": "CnLaw.Semantics.Economic.Budget.Process",
+    "theorem": "CnLaw.Semantics.Budget.Process.borrowing_iff"
+  },
+  {
+    "law_id": "cn_05_019",
+    "article": "35",
+    "module": "CnLaw.Semantics.Economic.Budget.Process",
+    "theorem": "CnLaw.Semantics.Budget.Process.ceiling_edges"
+  },
+  {
+    "law_id": "cn_05_019",
+    "article": "40",
+    "module": "CnLaw.Semantics.Economic.Budget.Process",
+    "theorem": "CnLaw.Semantics.Budget.Process.reserve_range"
+  },
+  {
+    "law_id": "cn_05_019",
+    "article": "40",
+    "module": "CnLaw.Semantics.Economic.Budget.Process",
+    "theorem": "CnLaw.Semantics.Budget.Process.reserve_edges"
+  },
+  {
+    "law_id": "cn_05_019",
+    "article": "44",
+    "module": "CnLaw.Semantics.Economic.Budget.Process",
+    "theorem": "CnLaw.Semantics.Budget.Process.draft_lead"
+  },
+  {
+    "law_id": "cn_05_019",
+    "article": "44",
+    "module": "CnLaw.Semantics.Economic.Budget.Process",
+    "theorem": "CnLaw.Semantics.Budget.Process.city_alternative"
+  },
+  {
+    "law_id": "cn_05_019",
+    "article": "52",
+    "module": "CnLaw.Semantics.Economic.Budget.Process",
+    "theorem": "CnLaw.Semantics.Budget.Process.reply_limits"
+  },
+  {
+    "law_id": "cn_05_019",
+    "article": "52",
+    "module": "CnLaw.Semantics.Economic.Budget.Process",
+    "theorem": "CnLaw.Semantics.Budget.Process.transfer_limits"
+  },
+  {
+    "law_id": "cn_05_019",
+    "article": "52",
+    "module": "CnLaw.Semantics.Economic.Budget.Process",
+    "theorem": "CnLaw.Semantics.Budget.Process.missing_interval"
+  },
+  {
+    "law_id": "cn_05_019",
+    "article": "66",
+    "module": "CnLaw.Semantics.Economic.Budget.Process",
+    "theorem": "CnLaw.Semantics.Budget.Process.excess_partition"
+  },
+  {
+    "law_id": "cn_05_019",
+    "article": "66",
+    "module": "CnLaw.Semantics.Economic.Budget.Process",
+    "theorem": "CnLaw.Semantics.Budget.Process.deficit_iff"
+  },
+  {
+    "law_id": "cn_05_019",
+    "article": "66",
+    "module": "CnLaw.Semantics.Economic.Budget.Process",
+    "theorem": "CnLaw.Semantics.Budget.Process.revenue_edges"
+  },
+  {
+    "law_id": "cn_05_019",
+    "article": "67",
+    "module": "CnLaw.Semantics.Economic.Budget.Process",
+    "theorem": "CnLaw.Semantics.Budget.Process.adjustment_iff"
+  },
+  {
+    "law_id": "cn_05_019",
+    "article": "69",
+    "module": "CnLaw.Semantics.Economic.Budget.Process",
+    "theorem": "CnLaw.Semantics.Budget.Process.revision_lead"
+  },
+  {
+    "law_id": "cn_05_019",
+    "article": "69",
+    "module": "CnLaw.Semantics.Economic.Budget.Process",
+    "theorem": "CnLaw.Semantics.Budget.Process.revision_missing"
+  },
+  {
+    "law_id": "cn_05_019",
+    "article": "69",
+    "module": "CnLaw.Semantics.Economic.Budget.Process",
+    "theorem": "CnLaw.Semantics.Budget.Process.approval_routes"
+  },
+  {
+    "law_id": "cn_05_019",
+    "article": "69",
+    "module": "CnLaw.Semantics.Economic.Budget.Process",
+    "theorem": "CnLaw.Semantics.Budget.Process.emergency_still_blocked"
+  },
+  {
+    "law_id": "cn_05_019",
+    "article": "71",
+    "module": "CnLaw.Semantics.Economic.Budget.Process",
+    "theorem": "CnLaw.Semantics.Budget.Process.transfer_exception"
+  },
+  {
+    "law_id": "cn_05_019",
+    "article": "71",
+    "module": "CnLaw.Semantics.Economic.Budget.Process",
+    "theorem": "CnLaw.Semantics.Budget.Process.matching_matters"
+  }
+]

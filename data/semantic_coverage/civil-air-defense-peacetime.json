@@ -1,0 +1,104 @@
+[
+  {
+    "law_id": "cn_04_031",
+    "article": "4",
+    "module": "CnLaw.Semantics.Administrative.PeacetimeCivilAirDefense.WorksAndNotices",
+    "theorem": "CnLaw.Semantics.CivilAirDefense.Peacetime.budget_split"
+  },
+  {
+    "law_id": "cn_04_031",
+    "article": "5",
+    "module": "CnLaw.Semantics.Administrative.PeacetimeCivilAirDefense.WorksAndNotices",
+    "theorem": "CnLaw.Semantics.CivilAirDefense.Peacetime.proceeds_iff"
+  },
+  {
+    "law_id": "cn_04_031",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.PeacetimeCivilAirDefense.WorksAndNotices",
+    "theorem": "CnLaw.Semantics.CivilAirDefense.Peacetime.upkeep_iff"
+  },
+  {
+    "law_id": "cn_04_031",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.PeacetimeCivilAirDefense.WorksAndNotices",
+    "theorem": "CnLaw.Semantics.CivilAirDefense.Peacetime.unused_project"
+  },
+  {
+    "law_id": "cn_04_031",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.PeacetimeCivilAirDefense.WorksAndNotices",
+    "theorem": "CnLaw.Semantics.CivilAirDefense.Peacetime.impairment_iff"
+  },
+  {
+    "law_id": "cn_04_031",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.PeacetimeCivilAirDefense.WorksAndNotices",
+    "theorem": "CnLaw.Semantics.CivilAirDefense.Peacetime.rights_with_limit"
+  },
+  {
+    "law_id": "cn_04_031",
+    "article": "27",
+    "module": "CnLaw.Semantics.Administrative.PeacetimeCivilAirDefense.WorksAndNotices",
+    "theorem": "CnLaw.Semantics.CivilAirDefense.Peacetime.work_iff"
+  },
+  {
+    "law_id": "cn_04_031",
+    "article": "28",
+    "module": "CnLaw.Semantics.Administrative.PeacetimeCivilAirDefense.WorksAndNotices",
+    "theorem": "CnLaw.Semantics.CivilAirDefense.Peacetime.removal_iff"
+  },
+  {
+    "law_id": "cn_04_031",
+    "article": "28",
+    "module": "CnLaw.Semantics.Administrative.PeacetimeCivilAirDefense.WorksAndNotices",
+    "theorem": "CnLaw.Semantics.CivilAirDefense.Peacetime.payment_without_approval"
+  },
+  {
+    "law_id": "cn_04_031",
+    "article": "28",
+    "module": "CnLaw.Semantics.Administrative.PeacetimeCivilAirDefense.WorksAndNotices",
+    "theorem": "CnLaw.Semantics.CivilAirDefense.Peacetime.approval_without_performance"
+  },
+  {
+    "law_id": "cn_04_031",
+    "article": "35",
+    "module": "CnLaw.Semantics.Administrative.PeacetimeCivilAirDefense.WorksAndNotices",
+    "theorem": "CnLaw.Semantics.CivilAirDefense.Peacetime.host_cannot_self_authorize"
+  },
+  {
+    "law_id": "cn_04_031",
+    "article": "35",
+    "module": "CnLaw.Semantics.Administrative.PeacetimeCivilAirDefense.WorksAndNotices",
+    "theorem": "CnLaw.Semantics.CivilAirDefense.Peacetime.notice_iff"
+  },
+  {
+    "law_id": "cn_04_031",
+    "article": "35",
+    "module": "CnLaw.Semantics.Administrative.PeacetimeCivilAirDefense.WorksAndNotices",
+    "theorem": "CnLaw.Semantics.CivilAirDefense.Peacetime.short_notice"
+  },
+  {
+    "law_id": "cn_04_031",
+    "article": "35",
+    "module": "CnLaw.Semantics.Administrative.PeacetimeCivilAirDefense.WorksAndNotices",
+    "theorem": "CnLaw.Semantics.CivilAirDefense.Peacetime.no_interval"
+  },
+  {
+    "law_id": "cn_04_031",
+    "article": "35",
+    "module": "CnLaw.Semantics.Administrative.PeacetimeCivilAirDefense.WorksAndNotices",
+    "theorem": "CnLaw.Semantics.CivilAirDefense.Peacetime.notice_edges"
+  },
+  {
+    "law_id": "cn_04_031",
+    "article": "35",
+    "module": "CnLaw.Semantics.Administrative.PeacetimeCivilAirDefense.WorksAndNotices",
+    "theorem": "CnLaw.Semantics.CivilAirDefense.Peacetime.organizer_edges"
+  },
+  {
+    "law_id": "cn_04_031",
+    "article": "35",
+    "module": "CnLaw.Semantics.Administrative.PeacetimeCivilAirDefense.WorksAndNotices",
+    "theorem": "CnLaw.Semantics.CivilAirDefense.Peacetime.unknown_actor"
+  }
+]

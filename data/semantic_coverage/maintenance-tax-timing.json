@@ -1,0 +1,98 @@
+[
+  {
+    "law_id": "cn_05_057",
+    "article": "1",
+    "module": "CnLaw.Semantics.Economic.Taxation.MaintenanceTaxTiming",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.MaintenanceTaxTiming.taxpayer_iff"
+  },
+  {
+    "law_id": "cn_05_057",
+    "article": "1",
+    "module": "CnLaw.Semantics.Economic.Taxation.MaintenanceTaxTiming",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.MaintenanceTaxTiming.either_tax_suffices"
+  },
+  {
+    "law_id": "cn_05_057",
+    "article": "6",
+    "module": "CnLaw.Semantics.Economic.Taxation.MaintenanceTaxTiming",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.MaintenanceTaxTiming.discretion_iff"
+  },
+  {
+    "law_id": "cn_05_057",
+    "article": "6",
+    "module": "CnLaw.Semantics.Economic.Taxation.MaintenanceTaxTiming",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.MaintenanceTaxTiming.reporting_iff"
+  },
+  {
+    "law_id": "cn_05_057",
+    "article": "6",
+    "module": "CnLaw.Semantics.Economic.Taxation.MaintenanceTaxTiming",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.MaintenanceTaxTiming.authority_without_measure"
+  },
+  {
+    "law_id": "cn_05_057",
+    "article": "6",
+    "module": "CnLaw.Semantics.Economic.Taxation.MaintenanceTaxTiming",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.MaintenanceTaxTiming.uncertain_report"
+  },
+  {
+    "law_id": "cn_05_057",
+    "article": "7",
+    "module": "CnLaw.Semantics.Economic.Taxation.MaintenanceTaxTiming",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.MaintenanceTaxTiming.timing_iff"
+  },
+  {
+    "law_id": "cn_05_057",
+    "article": "7",
+    "module": "CnLaw.Semantics.Economic.Taxation.MaintenanceTaxTiming",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.MaintenanceTaxTiming.paired_iff"
+  },
+  {
+    "law_id": "cn_05_057",
+    "article": "7",
+    "module": "CnLaw.Semantics.Economic.Taxation.MaintenanceTaxTiming",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.MaintenanceTaxTiming.swapped_dates"
+  },
+  {
+    "law_id": "cn_05_057",
+    "article": "7",
+    "module": "CnLaw.Semantics.Economic.Taxation.MaintenanceTaxTiming",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.MaintenanceTaxTiming.separate_dates"
+  },
+  {
+    "law_id": "cn_05_057",
+    "article": "7",
+    "module": "CnLaw.Semantics.Economic.Taxation.MaintenanceTaxTiming",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.MaintenanceTaxTiming.payment_unverified"
+  },
+  {
+    "law_id": "cn_05_057",
+    "article": "7",
+    "module": "CnLaw.Semantics.Economic.Taxation.MaintenanceTaxTiming",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.MaintenanceTaxTiming.missing_date"
+  },
+  {
+    "law_id": "cn_05_057",
+    "article": "8",
+    "module": "CnLaw.Semantics.Economic.Taxation.MaintenanceTaxTiming",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.MaintenanceTaxTiming.agent_iff"
+  },
+  {
+    "law_id": "cn_05_057",
+    "article": "8",
+    "module": "CnLaw.Semantics.Economic.Taxation.MaintenanceTaxTiming",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.MaintenanceTaxTiming.consumption_gap_iff"
+  },
+  {
+    "law_id": "cn_05_057",
+    "article": "8",
+    "module": "CnLaw.Semantics.Economic.Taxation.MaintenanceTaxTiming",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.MaintenanceTaxTiming.distinct_roles"
+  },
+  {
+    "law_id": "cn_05_057",
+    "article": "8",
+    "module": "CnLaw.Semantics.Economic.Taxation.MaintenanceTaxTiming",
+    "theorem": "CnLaw.Semantics.Economic.Taxation.MaintenanceTaxTiming.one_gap_only"
+  }
+]

@@ -1,0 +1,104 @@
+[
+  {
+    "law_id": "cn_05_047",
+    "article": "8",
+    "module": "CnLaw.Semantics.Economic.AssetAppraisal.Practice",
+    "theorem": "CnLaw.Semantics.Economic.AssetAppraisal.Practice.appraiser_iff"
+  },
+  {
+    "law_id": "cn_05_047",
+    "article": "8",
+    "module": "CnLaw.Semantics.Economic.AssetAppraisal.Practice",
+    "theorem": "CnLaw.Semantics.Economic.AssetAppraisal.Practice.other_iff"
+  },
+  {
+    "law_id": "cn_05_047",
+    "article": "8",
+    "module": "CnLaw.Semantics.Economic.AssetAppraisal.Practice",
+    "theorem": "CnLaw.Semantics.Economic.AssetAppraisal.Practice.unresolved_iff"
+  },
+  {
+    "law_id": "cn_05_047",
+    "article": "5",
+    "module": "CnLaw.Semantics.Economic.AssetAppraisal.Practice",
+    "theorem": "CnLaw.Semantics.Economic.AssetAppraisal.Practice.affiliation_iff"
+  },
+  {
+    "law_id": "cn_05_047",
+    "article": "14",
+    "module": "CnLaw.Semantics.Economic.AssetAppraisal.Practice",
+    "theorem": "CnLaw.Semantics.Economic.AssetAppraisal.Practice.concurrent_iff"
+  },
+  {
+    "law_id": "cn_05_047",
+    "article": "5",
+    "module": "CnLaw.Semantics.Economic.AssetAppraisal.Practice",
+    "theorem": "CnLaw.Semantics.Economic.AssetAppraisal.Practice.missing_count"
+  },
+  {
+    "law_id": "cn_05_047",
+    "article": "14",
+    "module": "CnLaw.Semantics.Economic.AssetAppraisal.Practice",
+    "theorem": "CnLaw.Semantics.Economic.AssetAppraisal.Practice.practice_boundary"
+  },
+  {
+    "law_id": "cn_05_047",
+    "article": "14",
+    "module": "CnLaw.Semantics.Economic.AssetAppraisal.Practice",
+    "theorem": "CnLaw.Semantics.Economic.AssetAppraisal.Practice.unhandled_iff"
+  },
+  {
+    "law_id": "cn_05_047",
+    "article": "20",
+    "module": "CnLaw.Semantics.Economic.AssetAppraisal.Practice",
+    "theorem": "CnLaw.Semantics.Economic.AssetAppraisal.Practice.issue_iff"
+  },
+  {
+    "law_id": "cn_05_047",
+    "article": "14",
+    "module": "CnLaw.Semantics.Economic.AssetAppraisal.Practice",
+    "theorem": "CnLaw.Semantics.Economic.AssetAppraisal.Practice.signature_iff"
+  },
+  {
+    "law_id": "cn_05_047",
+    "article": "20",
+    "module": "CnLaw.Semantics.Economic.AssetAppraisal.Practice",
+    "theorem": "CnLaw.Semantics.Economic.AssetAppraisal.Practice.signed_before_issue"
+  },
+  {
+    "law_id": "cn_05_047",
+    "article": "18",
+    "module": "CnLaw.Semantics.Economic.AssetAppraisal.Practice",
+    "theorem": "CnLaw.Semantics.Economic.AssetAppraisal.Practice.refusal_iff"
+  },
+  {
+    "law_id": "cn_05_047",
+    "article": "19",
+    "module": "CnLaw.Semantics.Economic.AssetAppraisal.Practice",
+    "theorem": "CnLaw.Semantics.Economic.AssetAppraisal.Practice.termination_iff"
+  },
+  {
+    "law_id": "cn_05_047",
+    "article": "18",
+    "module": "CnLaw.Semantics.Economic.AssetAppraisal.Practice",
+    "theorem": "CnLaw.Semantics.Economic.AssetAppraisal.Practice.parties_unverified"
+  },
+  {
+    "law_id": "cn_05_047",
+    "article": "19",
+    "module": "CnLaw.Semantics.Economic.AssetAppraisal.Practice",
+    "theorem": "CnLaw.Semantics.Economic.AssetAppraisal.Practice.withheld_only"
+  },
+  {
+    "law_id": "cn_05_047",
+    "article": "30",
+    "module": "CnLaw.Semantics.Economic.AssetAppraisal.Practice",
+    "theorem": "CnLaw.Semantics.Economic.AssetAppraisal.Practice.explanation_iff"
+  },
+  {
+    "law_id": "cn_05_047",
+    "article": "30",
+    "module": "CnLaw.Semantics.Economic.AssetAppraisal.Practice",
+    "theorem": "CnLaw.Semantics.Economic.AssetAppraisal.Practice.other_request"
+  }
+]

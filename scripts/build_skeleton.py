@@ -116,6 +116,7 @@ MODULE_NAMES: Dict[str, str] = {
     "labor_arbitration_case_rules": "LaborArbitrationCaseRules",
     "migrant_worker_wage_payment_regulation": "MigrantWorkerWagePaymentRegulation",
     "sme_payment_regulation": "SmePaymentRegulation",
+    "private_fund_regulation": "PrivateFundRegulation",
     "network_data_security_regulation": "NetworkDataSecurityRegulation",
     "enterprise_annuity_fund": "EnterpriseAnnuityFund",
     "enterprise_annuity_measures": "EnterpriseAnnuityMeasures",
@@ -155,6 +156,7 @@ MODULE_NAMES: Dict[str, str] = {
     "work_injury_regulation_article_17": "WorkInjuryRegulationArticle17",
     "public_institution_personnel_interp": "PublicInstitutionPersonnelInterp",
     "beneficial_ownership_measures": "BeneficialOwnershipMeasures",
+    "public_fund_operation_measures": "PublicFundOperationMeasures",
 }
 
 MODULE_NAMES.update(civil_modules())

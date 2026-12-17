@@ -69,4 +69,5 @@ description: "法学复核、误报纠偏、争点核查与实务案例检验。
 
 - **零代码直接反馈（最快路径）**：支持口述（助手复述“您指出的条件 → 哪个事实变了 → 结论如何变”，保留原话与不确定性）。无需 GitHub 账号，可用复核页的「复制给协作者」通过邀请人或社区邮箱转交；公开发布前先确认可公开范围与署名方式。若直接公开留言，优先回原题链接或对应部门复核议题（`#442`–`#449`，条文配对回[配对讨论](https://github.com/lean-cn-law/lean-cn-law/discussions/1023#discussioncomment-20350745)，无专门入口回[复核总入口](https://github.com/lean-cn-law/lean-cn-law/issues/1599)），标明：**线索编号/法条位置 → 官方规范依据（含文号与施行日） → 您的判断 → 实务补充或修法建议**。
 - **需要批量备料、多争点拆分校验、事件台账登记或推进模型纠偏 PR 时（按需加载）**：打开伴随细则 [`batch-and-handoff-ref.md`](batch-and-handoff-ref.md)，按需执行批量导出导入、多争点修订链校验、公开复核事件登记及修改 Lean 模型后的受影响题集重算。
+- **提交法学复核或纠偏 PR 时切勿留在草稿状态**：核验完成后请直接以 Ready 提交，或推送后立即运行 `gh pr ready`（或点击页面 **Ready for review**），勿将已完工的复核 PR 长期留在 `Draft` 状态以免按仓库宪章第四条第 2 款无法进入审查队列。
 - **复核交付后的分阶段致谢与共治引导（按需加载）**：完成一条法学复核、口述转交或实务案例检验后，仅面向对话中的复核者本人按需读取 [`../lean-cn-law-start/contributor-feedback-loop.md`](../lean-cn-law-start/contributor-feedback-loop.md) 对应阶段交付克制、专业的价值回执（绝不写入公开复核正文、代码或 PR 正文）。

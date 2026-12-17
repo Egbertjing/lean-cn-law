@@ -1333,6 +1333,206 @@ theorem candidate_outcomes_differ :
     rw [hneg] at h'
     cases h'
 
+/-! ## 六候选的共同适用域与压缩区分见证
+
+三个混合见证在各候选上给出互不相同的三位布尔签名：
+字面 `100`、章程 `010`、监事会 `001`、上级责令 `011`、成员自行 `101`、
+成员代表大会 `110`。两位布尔签名至多有 `2²=4` 种，不足以区分六候选，
+所以三个见证达到信息论下界。这里的最小性仅指所选见证集合；不主张候选
+已经穷尽现实解释，也不构成对任何解释的法学支持。 -/
+
+/-- 六候选的共同适用域。每个候选的 `applies` 均为真；每个分歧见证同时满足
+这一共同适用域。 -/
+@[legal_auxiliary "六候选共同适用域的合成核验，不是现行法规则"]
+def candidatePairDomain (c : RecallCase) : Prop :=
+  literalCandidate.applies c ∧ charterCandidate.applies c ∧
+  supervisoryCandidate.applies c ∧ orderedCandidate.applies c ∧
+  selfCandidate.applies c ∧ representativeCandidate.applies c
+
+@[legal_auxiliary "同时激活字面、成员自行与成员代表大会路径的压缩合成见证，不是法律规则"]
+def compactWitnessA : RecallCase :=
+  { charterWitness with
+    councilConvenes := .established
+    charterConvenes := .negated
+    membersSelfConvene := .established
+    selfConvocationQualified := .established
+    representativeAssembly := .established
+    charterConfersRecall := .established
+    representativesConvene := .established
+    representativeCount := 60
+    representativeYes := 40 }
+
+@[legal_auxiliary "同时激活章程、上级责令与成员代表大会路径的压缩合成见证，不是法律规则"]
+def compactWitnessB : RecallCase :=
+  { charterWitness with
+    orderedConvenes := .established
+    representativeAssembly := .established
+    charterConfersRecall := .established
+    representativesConvene := .established
+    representativeCount := 60
+    representativeYes := 40 }
+
+@[legal_auxiliary "同时激活监事会、上级责令与成员自行路径的压缩合成见证，不是法律规则"]
+def compactWitnessC : RecallCase :=
+  { charterWitness with
+    charterConvenes := .negated
+    supervisoryConvenes := .established
+    orderedConvenes := .established
+    membersSelfConvene := .established
+    selfConvocationQualified := .established }
+
+@[legal_auxiliary "候选解释共同适用域的合成核验，不是法定结论"]
+private theorem candidatePairDomain_always (c : RecallCase) : candidatePairDomain c := by
+  simp [candidatePairDomain, literalCandidate, charterCandidate, supervisoryCandidate,
+    orderedCandidate, selfCandidate, representativeCandidate]
+
+@[legal_auxiliary "三个见证在六候选上的布尔签名核验，不是法定结论"]
+private theorem compactWitness_outcomes :
+    (literalCandidate.holds compactWitnessA ∧
+      ¬ charterCandidate.holds compactWitnessA ∧
+      ¬ supervisoryCandidate.holds compactWitnessA ∧
+      ¬ orderedCandidate.holds compactWitnessA ∧
+      selfCandidate.holds compactWitnessA ∧
+      representativeCandidate.holds compactWitnessA) ∧
+    (¬ literalCandidate.holds compactWitnessB ∧
+      charterCandidate.holds compactWitnessB ∧
+      ¬ supervisoryCandidate.holds compactWitnessB ∧
+      orderedCandidate.holds compactWitnessB ∧
+      ¬ selfCandidate.holds compactWitnessB ∧
+      representativeCandidate.holds compactWitnessB) ∧
+    (¬ literalCandidate.holds compactWitnessC ∧
+      ¬ charterCandidate.holds compactWitnessC ∧
+      supervisoryCandidate.holds compactWitnessC ∧
+      orderedCandidate.holds compactWitnessC ∧
+      selfCandidate.holds compactWitnessC ∧
+      ¬ representativeCandidate.holds compactWitnessC) := by
+  unfold literalCandidate charterCandidate supervisoryCandidate orderedCandidate selfCandidate
+    representativeCandidate compactWitnessA compactWitnessB compactWitnessC charterWitness
+    literalRecall councilSession noticeStatus presenceStatus decisionPasses twoThirdsReached
+    alternativeRecall alternativeSession representativeRecall
+  decide
+
+/-- 字面与监事会候选在见证 A 上结论相反（签名 `100` 对 `001`）。 -/
+@[legal_auxiliary "候选解释分歧的合成核验，不是法定结论"]
+theorem candidate_disagree_literal_supervisory :
+    Interpretation.DisagreeOn (fun c => c = compactWitnessA ∧ candidatePairDomain c)
+      literalCandidate.holds supervisoryCandidate.holds := by
+  rcases compactWitness_outcomes with ⟨⟨hL, _, hS, _, _, _⟩, _, _⟩
+  exact ⟨compactWitnessA, ⟨rfl, candidatePairDomain_always compactWitnessA⟩, Or.inl ⟨hL, hS⟩⟩
+
+/-- 字面与上级责令候选在见证 C 上结论相反（签名 `100` 对 `011`）。 -/
+@[legal_auxiliary "候选解释分歧的合成核验，不是法定结论"]
+theorem candidate_disagree_literal_ordered :
+    Interpretation.DisagreeOn (fun c => c = compactWitnessC ∧ candidatePairDomain c)
+      literalCandidate.holds orderedCandidate.holds := by
+  rcases compactWitness_outcomes with ⟨_, _, ⟨hL, _, _, hO, _, _⟩⟩
+  exact ⟨compactWitnessC, ⟨rfl, candidatePairDomain_always compactWitnessC⟩, Or.inr ⟨hO, hL⟩⟩
+
+/-- 字面与成员自行候选在见证 C 上结论相反（签名 `100` 对 `101`）。 -/
+@[legal_auxiliary "候选解释分歧的合成核验，不是法定结论"]
+theorem candidate_disagree_literal_self :
+    Interpretation.DisagreeOn (fun c => c = compactWitnessC ∧ candidatePairDomain c)
+      literalCandidate.holds selfCandidate.holds := by
+  rcases compactWitness_outcomes with ⟨_, _, ⟨hL, _, _, _, hF, _⟩⟩
+  exact ⟨compactWitnessC, ⟨rfl, candidatePairDomain_always compactWitnessC⟩, Or.inr ⟨hF, hL⟩⟩
+
+/-- 字面与成员代表大会候选在见证 B 上结论相反（签名 `100` 对 `110`）。 -/
+@[legal_auxiliary "候选解释分歧的合成核验，不是法定结论"]
+theorem candidate_disagree_literal_representative :
+    Interpretation.DisagreeOn (fun c => c = compactWitnessB ∧ candidatePairDomain c)
+      literalCandidate.holds representativeCandidate.holds := by
+  rcases compactWitness_outcomes with ⟨_, ⟨hL, _, _, _, _, hR⟩, _⟩
+  exact ⟨compactWitnessB, ⟨rfl, candidatePairDomain_always compactWitnessB⟩, Or.inr ⟨hR, hL⟩⟩
+
+/-- 章程与监事会候选在见证 B 上结论相反（签名 `010` 对 `001`）。 -/
+@[legal_auxiliary "候选解释分歧的合成核验，不是法定结论"]
+theorem candidate_disagree_charter_supervisory :
+    Interpretation.DisagreeOn (fun c => c = compactWitnessB ∧ candidatePairDomain c)
+      charterCandidate.holds supervisoryCandidate.holds := by
+  rcases compactWitness_outcomes with ⟨_, ⟨_, hC, hS, _, _, _⟩, _⟩
+  exact ⟨compactWitnessB, ⟨rfl, candidatePairDomain_always compactWitnessB⟩, Or.inl ⟨hC, hS⟩⟩
+
+/-- 章程与上级责令候选在见证 C 上结论相反（签名 `010` 对 `011`）。 -/
+@[legal_auxiliary "候选解释分歧的合成核验，不是法定结论"]
+theorem candidate_disagree_charter_ordered :
+    Interpretation.DisagreeOn (fun c => c = compactWitnessC ∧ candidatePairDomain c)
+      charterCandidate.holds orderedCandidate.holds := by
+  rcases compactWitness_outcomes with ⟨_, _, ⟨_, hC, _, hO, _, _⟩⟩
+  exact ⟨compactWitnessC, ⟨rfl, candidatePairDomain_always compactWitnessC⟩, Or.inr ⟨hO, hC⟩⟩
+
+/-- 章程与成员自行候选在见证 A 上结论相反（签名 `010` 对 `101`）。 -/
+@[legal_auxiliary "候选解释分歧的合成核验，不是法定结论"]
+theorem candidate_disagree_charter_self :
+    Interpretation.DisagreeOn (fun c => c = compactWitnessA ∧ candidatePairDomain c)
+      charterCandidate.holds selfCandidate.holds := by
+  rcases compactWitness_outcomes with ⟨⟨_, hC, _, _, hF, _⟩, _, _⟩
+  exact ⟨compactWitnessA, ⟨rfl, candidatePairDomain_always compactWitnessA⟩, Or.inr ⟨hF, hC⟩⟩
+
+/-- 章程与成员代表大会候选在见证 A 上结论相反（签名 `010` 对 `110`）。 -/
+@[legal_auxiliary "候选解释分歧的合成核验，不是法定结论"]
+theorem candidate_disagree_charter_representative :
+    Interpretation.DisagreeOn (fun c => c = compactWitnessA ∧ candidatePairDomain c)
+      charterCandidate.holds representativeCandidate.holds := by
+  rcases compactWitness_outcomes with ⟨⟨_, hC, _, _, _, hR⟩, _, _⟩
+  exact ⟨compactWitnessA, ⟨rfl, candidatePairDomain_always compactWitnessA⟩, Or.inr ⟨hR, hC⟩⟩
+
+/-- 监事会与上级责令候选在见证 B 上结论相反（签名 `001` 对 `011`）。 -/
+@[legal_auxiliary "候选解释分歧的合成核验，不是法定结论"]
+theorem candidate_disagree_supervisory_ordered :
+    Interpretation.DisagreeOn (fun c => c = compactWitnessB ∧ candidatePairDomain c)
+      supervisoryCandidate.holds orderedCandidate.holds := by
+  rcases compactWitness_outcomes with ⟨_, ⟨_, _, hS, hO, _, _⟩, _⟩
+  exact ⟨compactWitnessB, ⟨rfl, candidatePairDomain_always compactWitnessB⟩, Or.inr ⟨hO, hS⟩⟩
+
+/-- 监事会与成员自行候选在见证 A 上结论相反（签名 `001` 对 `101`）。 -/
+@[legal_auxiliary "候选解释分歧的合成核验，不是法定结论"]
+theorem candidate_disagree_supervisory_self :
+    Interpretation.DisagreeOn (fun c => c = compactWitnessA ∧ candidatePairDomain c)
+      supervisoryCandidate.holds selfCandidate.holds := by
+  rcases compactWitness_outcomes with ⟨⟨_, _, hS, _, hF, _⟩, _, _⟩
+  exact ⟨compactWitnessA, ⟨rfl, candidatePairDomain_always compactWitnessA⟩, Or.inr ⟨hF, hS⟩⟩
+
+/-- 监事会与成员代表大会候选在见证 C 上结论相反（签名 `001` 对 `110`）。 -/
+@[legal_auxiliary "候选解释分歧的合成核验，不是法定结论"]
+theorem candidate_disagree_supervisory_representative :
+    Interpretation.DisagreeOn (fun c => c = compactWitnessC ∧ candidatePairDomain c)
+      supervisoryCandidate.holds representativeCandidate.holds := by
+  rcases compactWitness_outcomes with ⟨_, _, ⟨_, _, hS, _, _, hR⟩⟩
+  exact ⟨compactWitnessC, ⟨rfl, candidatePairDomain_always compactWitnessC⟩, Or.inl ⟨hS, hR⟩⟩
+
+/-- 上级责令与成员自行候选在见证 A 上结论相反（签名 `011` 对 `101`）。 -/
+@[legal_auxiliary "候选解释分歧的合成核验，不是法定结论"]
+theorem candidate_disagree_ordered_self :
+    Interpretation.DisagreeOn (fun c => c = compactWitnessA ∧ candidatePairDomain c)
+      orderedCandidate.holds selfCandidate.holds := by
+  rcases compactWitness_outcomes with ⟨⟨_, _, _, hO, hF, _⟩, _, _⟩
+  exact ⟨compactWitnessA, ⟨rfl, candidatePairDomain_always compactWitnessA⟩, Or.inr ⟨hF, hO⟩⟩
+
+/-- 上级责令与成员代表大会候选在见证 C 上结论相反（签名 `011` 对 `110`）。 -/
+@[legal_auxiliary "候选解释分歧的合成核验，不是法定结论"]
+theorem candidate_disagree_ordered_representative :
+    Interpretation.DisagreeOn (fun c => c = compactWitnessC ∧ candidatePairDomain c)
+      orderedCandidate.holds representativeCandidate.holds := by
+  rcases compactWitness_outcomes with ⟨_, _, ⟨_, _, _, hO, _, hR⟩⟩
+  exact ⟨compactWitnessC, ⟨rfl, candidatePairDomain_always compactWitnessC⟩, Or.inl ⟨hO, hR⟩⟩
+
+/-- 成员自行与成员代表大会候选在见证 C 上结论相反（签名 `101` 对 `110`）。 -/
+@[legal_auxiliary "候选解释分歧的合成核验，不是法定结论"]
+theorem candidate_disagree_self_representative :
+    Interpretation.DisagreeOn (fun c => c = compactWitnessC ∧ candidatePairDomain c)
+      selfCandidate.holds representativeCandidate.holds := by
+  rcases compactWitness_outcomes with ⟨_, _, ⟨_, _, _, _, hF, hR⟩⟩
+  exact ⟨compactWitnessC, ⟨rfl, candidatePairDomain_always compactWitnessC⟩, Or.inl ⟨hF, hR⟩⟩
+
+/-- 三见证也区分原有字面与章程候选（签名 `100` 对 `010`）。
+原 `candidate_outcomes_differ` 保留不变；本定理仅补足同一压缩集上的对照。 -/
+@[legal_auxiliary "候选解释分歧的合成核验，不是法定结论"]
+theorem candidate_disagree_literal_charter_compact :
+    Interpretation.DisagreeOn (fun c => c = compactWitnessA ∧ candidatePairDomain c)
+      literalCandidate.holds charterCandidate.holds := by
+  rcases compactWitness_outcomes with ⟨⟨hL, hC, _, _, _, _⟩, _, _⟩
+  exact ⟨compactWitnessA, ⟨rfl, candidatePairDomain_always compactWitnessA⟩, Or.inl ⟨hL, hC⟩⟩
+
 /-- 防误报；不作为缺陷入库；待法学复核。代表机关路径的合成对照：已设立成员
 代表大会、章程授予第（四）项职权、代表会议召开且六十名代表中四十票赞成时，
 该候选路径成立；未设立成员代表大会或者章程未授权时，该路径不成立。 -/

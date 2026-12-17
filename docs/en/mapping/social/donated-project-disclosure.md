@@ -1,0 +1,23 @@
+## Donated projects, completion notices and disclosure
+
+[Public Welfare Donations Law of the People’s Republic of China](https://pjzx.mof.gov.cn/zhengceguiding/201212/t20121225_720768.htm) (adopted 1999-06-28, effective 1999-09-01, `cn_06_014`). Module and namespace `CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure`.
+
+Article 13 concerns public welfare construction projects funded by donations. Evaluate contract terms, approval procedures, organization and quality separately. Check notice gaps after completion as of the observation date. No extra deadline, finding of unlawful delay or decision on contract validity is supplied.
+
+For the same recipient, Article 19 covers two internal systems. Article 20 paragraph 1 covers reports to the relevant government departments for one year and the power to audit finances. Article 22 covers public disclosure. Record evidence for each audience separately and keep unknown facts unresolved. Necessity for an audit is external and establishes no actual audit.
+
+| Provision and proof | Facts and conclusion | Theorem |
+| --- | --- | --- |
+| [Art. 13](../../../../CnLaw/Semantics/Social/PublicWelfareDonation/ProjectDisclosure.lean#L50) | The signed agreement must address funding, construction, management and use. | `CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure.contract_iff` |
+| [Art. 13](../../../../CnLaw/Semantics/Social/PublicWelfareDonation/ProjectDisclosure.lean#L57) | The recipient must complete approval procedures, organize work alone or with the donor, and meet national quality standards. | `CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure.execution_iff` |
+| [Art. 13](../../../../CnLaw/Semantics/Social/PublicWelfareDonation/ProjectDisclosure.lean#L64) | A signed agreement without terms on use is incomplete. | `CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure.missing_use_terms` |
+| [Art. 13](../../../../CnLaw/Semantics/Social/PublicWelfareDonation/ProjectDisclosure.lean#L70) | Joint organization suffices for the organizer requirement. Approval procedures and quality remain to be checked. | `CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure.joint_organization` |
+| [Art. 13](../../../../CnLaw/Semantics/Social/PublicWelfareDonation/ProjectDisclosure.lean#L76) | Organization by the donor alone falls outside both routes. | `CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure.donor_alone` |
+| [Art. 13](../../../../CnLaw/Semantics/Social/PublicWelfareDonation/ProjectDisclosure.lean#L101) | After completion a missing report to the donor on construction, spending or quality acceptance leaves a gap. | `CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure.notice_gap_iff` |
+| [Art. 13](../../../../CnLaw/Semantics/Social/PublicWelfareDonation/ProjectDisclosure.lean#L109) | With acceptance information missing, completion determines whether the gap has arisen. | `CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure.missing_acceptance` |
+| [Art. 19](../../../../CnLaw/Semantics/Social/PublicWelfareDonation/ProjectDisclosure.lean#L123) | The recipient needs sound systems for accounting and for use of donated property. | `CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure.governance_iff` |
+| [Art. 20](../../../../CnLaw/Semantics/Social/PublicWelfareDonation/ProjectDisclosure.lean#L143) | The annual government report must cover both use and management for the same year. | `CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure.annual_report_iff` |
+| [Art. 20](../../../../CnLaw/Semantics/Social/PublicWelfareDonation/ProjectDisclosure.lean#L148) | An incomplete report alone cannot establish a need to audit. A complete report does not preclude a necessary audit. | `CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure.audit_independence` |
+| [Art. 22](../../../../CnLaw/Semantics/Social/PublicWelfareDonation/ProjectDisclosure.lean#L165) | Public disclosure must cover receipt, use and management. | `CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure.disclosure_iff` |
+| [Art. 22](../../../../CnLaw/Semantics/Social/PublicWelfareDonation/ProjectDisclosure.lean#L170) | Even with the donor and government informed and use and management disclosed, public disclosure still depends on receipt information. | `CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure.separate_audiences` |
+| [Art. 22](../../../../CnLaw/Semantics/Social/PublicWelfareDonation/ProjectDisclosure.lean#L176) | Full publication may coexist with missing use information for government and missing spending information for the donor. | `CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure.publication_alone` |

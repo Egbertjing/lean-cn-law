@@ -1,0 +1,110 @@
+[
+  {
+    "law_id": "cn_06_018",
+    "article": "10",
+    "module": "CnLaw.Semantics.Social.LaborContractFormation.Terms",
+    "theorem": "CnLaw.Semantics.Social.LaborContractFormation.Terms.written_window"
+  },
+  {
+    "law_id": "cn_06_018",
+    "article": "14",
+    "module": "CnLaw.Semantics.Social.LaborContractFormation.Terms",
+    "theorem": "CnLaw.Semantics.Social.LaborContractFormation.Terms.reform_overlap"
+  },
+  {
+    "law_id": "cn_06_018",
+    "article": "14",
+    "module": "CnLaw.Semantics.Social.LaborContractFormation.Terms",
+    "theorem": "CnLaw.Semantics.Social.LaborContractFormation.Terms.uncertain_years"
+  },
+  {
+    "law_id": "cn_06_018",
+    "article": "14",
+    "module": "CnLaw.Semantics.Social.LaborContractFormation.Terms",
+    "theorem": "CnLaw.Semantics.Social.LaborContractFormation.Terms.open_term_iff"
+  },
+  {
+    "law_id": "cn_06_018",
+    "article": "14",
+    "module": "CnLaw.Semantics.Social.LaborContractFormation.Terms",
+    "theorem": "CnLaw.Semantics.Social.LaborContractFormation.Terms.fixed_request"
+  },
+  {
+    "law_id": "cn_06_018",
+    "article": "19",
+    "module": "CnLaw.Semantics.Social.LaborContractFormation.Terms",
+    "theorem": "CnLaw.Semantics.Social.LaborContractFormation.Terms.probation_bands"
+  },
+  {
+    "law_id": "cn_06_018",
+    "article": "19",
+    "module": "CnLaw.Semantics.Social.LaborContractFormation.Terms",
+    "theorem": "CnLaw.Semantics.Social.LaborContractFormation.Terms.probation_limits"
+  },
+  {
+    "law_id": "cn_06_018",
+    "article": "21",
+    "module": "CnLaw.Semantics.Social.LaborContractFormation.Terms",
+    "theorem": "CnLaw.Semantics.Social.LaborContractFormation.Terms.dismissal_limits"
+  },
+  {
+    "law_id": "cn_06_018",
+    "article": "23",
+    "module": "CnLaw.Semantics.Social.LaborContractFormation.Terms",
+    "theorem": "CnLaw.Semantics.Social.LaborContractFormation.Terms.monthly_terms"
+  },
+  {
+    "law_id": "cn_06_018",
+    "article": "24",
+    "module": "CnLaw.Semantics.Social.LaborContractFormation.Terms",
+    "theorem": "CnLaw.Semantics.Social.LaborContractFormation.Terms.restriction_scope"
+  },
+  {
+    "law_id": "cn_06_018",
+    "article": "24",
+    "module": "CnLaw.Semantics.Social.LaborContractFormation.Terms",
+    "theorem": "CnLaw.Semantics.Social.LaborContractFormation.Terms.restriction_limit"
+  },
+  {
+    "law_id": "cn_06_018",
+    "article": "41",
+    "module": "CnLaw.Semantics.Social.LaborContractFormation.Terms",
+    "theorem": "CnLaw.Semantics.Social.LaborContractFormation.Terms.scale_exact"
+  },
+  {
+    "law_id": "cn_06_018",
+    "article": "41",
+    "module": "CnLaw.Semantics.Social.LaborContractFormation.Terms",
+    "theorem": "CnLaw.Semantics.Social.LaborContractFormation.Terms.scale_transition"
+  },
+  {
+    "law_id": "cn_06_018",
+    "article": "41",
+    "module": "CnLaw.Semantics.Social.LaborContractFormation.Terms",
+    "theorem": "CnLaw.Semantics.Social.LaborContractFormation.Terms.grounds_iff"
+  },
+  {
+    "law_id": "cn_06_018",
+    "article": "41",
+    "module": "CnLaw.Semantics.Social.LaborContractFormation.Terms",
+    "theorem": "CnLaw.Semantics.Social.LaborContractFormation.Terms.procedure_iff"
+  },
+  {
+    "law_id": "cn_06_018",
+    "article": "41",
+    "module": "CnLaw.Semantics.Social.LaborContractFormation.Terms",
+    "theorem": "CnLaw.Semantics.Social.LaborContractFormation.Terms.missing_evidence"
+  },
+  {
+    "law_id": "cn_06_018",
+    "article": "41",
+    "module": "CnLaw.Semantics.Social.LaborContractFormation.Terms",
+    "theorem": "CnLaw.Semantics.Social.LaborContractFormation.Terms.priority_iff"
+  },
+  {
+    "law_id": "cn_06_018",
+    "article": "41",
+    "module": "CnLaw.Semantics.Social.LaborContractFormation.Terms",
+    "theorem": "CnLaw.Semantics.Social.LaborContractFormation.Terms.priority_conflict"
+  }
+]

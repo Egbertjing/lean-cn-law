@@ -613,6 +613,22 @@ private def art34Feasible (c : Art34Case) : Prop :=
   c.intendsExport = .established ∧ c.removalNeededForExport = .established ∧
   c.removedFromMission = .established ∧ c.mfaExportNotified = .established
 
+/-- 第34条同案比较的压缩合成见证（外交部特别安排为真，转交托运与另行许可为假）。
+它同时否定两个替代读法，用于与其他见证区分五个候选，不是个案事实认定。 -/
+@[legal_auxiliary "第34条同案分歧对照的压缩合成事实夹具，不是个案事实认定"]
+private def art34WitnessMfaOnly : Art34Case :=
+  { art34Witness with
+    consignmentOrTransfer := .negated
+    separateExitPermit := .negated }
+
+/-- 第34条同案比较的压缩合成见证（转交托运为真，特别安排与另行许可为假）。
+它同时否定两个替代读法，用于与其他见证区分五个候选，不是个案事实认定。 -/
+@[legal_auxiliary "第34条同案分歧对照的压缩合成事实夹具，不是个案事实认定"]
+private def art34WitnessConsignmentOnly : Art34Case :=
+  { art34Witness with
+    mfaSpecialArrangement := .negated
+    separateExitPermit := .negated }
+
 /-- 第34条同一合成场景下，五候选读法两两与严格字面读法分歧；严格字面读法不通过。防误报；不作为缺陷入库；待法学复核。 -/
 theorem art34_candidates_disagree :
     art34Feasible art34Witness ∧
@@ -637,6 +653,63 @@ theorem art34_candidates_disagree :
     simp [art34ExitPermitCandidate, art34Witness]
   · simp [art34Rule, assessArt34, art34Witness, FactStatus.not, FactStatus.or, FactStatus.and]
   · simp [art34Rule, assessArt34, art34Witness, FactStatus.not, FactStatus.or, FactStatus.and]
+
+/-- 第34条四个替代读法之间的六对分歧。两个混合见证连同原 `art34Witness`
+使五个候选在三个事实上的布尔签名分别为：严格字面 `000`、日常携带 `111`、
+特别安排 `110`、转交托运 `101`、另行许可 `100`；签名互异，故少于三个
+布尔见证不足以区分五候选（`2² < 5`）。三事实仍全部属于同一限定域。
+防误报；不作为缺陷入库；待法学复核。 -/
+theorem art34_alternative_candidates_disagree :
+    art34Feasible art34WitnessMfaOnly ∧
+    art34Feasible art34WitnessConsignmentOnly ∧
+    DisagreeOn art34Feasible art34DailyCarryCandidate.holds
+      art34MfaArrangementCandidate.holds ∧
+    DisagreeOn art34Feasible art34DailyCarryCandidate.holds
+      art34ConsignmentCandidate.holds ∧
+    DisagreeOn art34Feasible art34DailyCarryCandidate.holds
+      art34ExitPermitCandidate.holds ∧
+    DisagreeOn art34Feasible art34MfaArrangementCandidate.holds
+      art34ConsignmentCandidate.holds ∧
+    DisagreeOn art34Feasible art34MfaArrangementCandidate.holds
+      art34ExitPermitCandidate.holds ∧
+    DisagreeOn art34Feasible art34ConsignmentCandidate.holds
+      art34ExitPermitCandidate.holds ∧
+    ¬ art34LiteralCandidate.holds art34WitnessMfaOnly ∧
+    ¬ art34LiteralCandidate.holds art34WitnessConsignmentOnly := by
+  have hMfa : art34Feasible art34WitnessMfaOnly := by
+    simp [art34Feasible, art34WitnessMfaOnly, art34Witness]
+  have hConsignment : art34Feasible art34WitnessConsignmentOnly := by
+    simp [art34Feasible, art34WitnessConsignmentOnly, art34Witness]
+  have hDailyMfa : art34DailyCarryCandidate.holds art34WitnessMfaOnly := by
+    simp [art34DailyCarryCandidate, art34WitnessMfaOnly, art34Witness]
+  have hMfaMfa : art34MfaArrangementCandidate.holds art34WitnessMfaOnly := by
+    simp [art34MfaArrangementCandidate, art34WitnessMfaOnly, art34Witness]
+  have hConsignmentMfa : ¬ art34ConsignmentCandidate.holds art34WitnessMfaOnly := by
+    simp [art34ConsignmentCandidate, art34WitnessMfaOnly, art34Witness]
+  have hExitMfa : ¬ art34ExitPermitCandidate.holds art34WitnessMfaOnly := by
+    simp [art34ExitPermitCandidate, art34WitnessMfaOnly, art34Witness]
+  have hDailyConsignment : art34DailyCarryCandidate.holds art34WitnessConsignmentOnly := by
+    simp [art34DailyCarryCandidate, art34WitnessConsignmentOnly, art34Witness]
+  have hMfaConsignment : ¬ art34MfaArrangementCandidate.holds art34WitnessConsignmentOnly := by
+    simp [art34MfaArrangementCandidate, art34WitnessConsignmentOnly, art34Witness]
+  have hConsignmentConsignment :
+      art34ConsignmentCandidate.holds art34WitnessConsignmentOnly := by
+    simp [art34ConsignmentCandidate, art34WitnessConsignmentOnly, art34Witness]
+  have hExitConsignment : ¬ art34ExitPermitCandidate.holds art34WitnessConsignmentOnly := by
+    simp [art34ExitPermitCandidate, art34WitnessConsignmentOnly, art34Witness]
+  refine ⟨hMfa, hConsignment, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_⟩
+  · exact ⟨art34WitnessConsignmentOnly, hConsignment,
+      Or.inl ⟨hDailyConsignment, hMfaConsignment⟩⟩
+  · exact ⟨art34WitnessMfaOnly, hMfa, Or.inl ⟨hDailyMfa, hConsignmentMfa⟩⟩
+  · exact ⟨art34WitnessMfaOnly, hMfa, Or.inl ⟨hDailyMfa, hExitMfa⟩⟩
+  · exact ⟨art34WitnessMfaOnly, hMfa, Or.inl ⟨hMfaMfa, hConsignmentMfa⟩⟩
+  · exact ⟨art34WitnessMfaOnly, hMfa, Or.inl ⟨hMfaMfa, hExitMfa⟩⟩
+  · exact ⟨art34WitnessConsignmentOnly, hConsignment,
+      Or.inl ⟨hConsignmentConsignment, hExitConsignment⟩⟩
+  · simp [art34LiteralCandidate, art34Rule, assessArt34, art34WitnessMfaOnly, art34Witness,
+      FactStatus.not, FactStatus.or, FactStatus.and]
+  · simp [art34LiteralCandidate, art34Rule, assessArt34, art34WitnessConsignmentOnly,
+      art34Witness, FactStatus.not, FactStatus.or, FactStatus.and]
 
 /-- 第34条五候选解释全部未核验且均不进入现行规则集。防误报；不作为缺陷入库；待法学复核。 -/
 theorem art34_candidates_unverified :

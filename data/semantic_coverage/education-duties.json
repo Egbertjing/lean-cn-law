@@ -1,0 +1,92 @@
+[
+  {
+    "law_id": "cn_04_024",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.Education.Duties",
+    "theorem": "CnLaw.Semantics.Education.Duties.violation_iff"
+  },
+  {
+    "law_id": "cn_04_024",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.Education.Duties",
+    "theorem": "CnLaw.Semantics.Education.Duties.unknown_participation"
+  },
+  {
+    "law_id": "cn_04_024",
+    "article": "27",
+    "module": "CnLaw.Semantics.Administrative.Education.Duties",
+    "theorem": "CnLaw.Semantics.Education.Duties.basics_iff"
+  },
+  {
+    "law_id": "cn_04_024",
+    "article": "27",
+    "module": "CnLaw.Semantics.Administrative.Education.Duties",
+    "theorem": "CnLaw.Semantics.Education.Duties.conditions_and_ban"
+  },
+  {
+    "law_id": "cn_04_024",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.Education.Duties",
+    "theorem": "CnLaw.Semantics.Education.Duties.fee_duty_iff"
+  },
+  {
+    "law_id": "cn_04_024",
+    "article": "43",
+    "module": "CnLaw.Semantics.Administrative.Education.Duties",
+    "theorem": "CnLaw.Semantics.Education.Duties.remedies_iff"
+  },
+  {
+    "law_id": "cn_04_024",
+    "article": "43",
+    "module": "CnLaw.Semantics.Administrative.Education.Duties",
+    "theorem": "CnLaw.Semantics.Education.Duties.objection_alone"
+  },
+  {
+    "law_id": "cn_04_024",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.Education.Duties",
+    "theorem": "CnLaw.Semantics.Education.Duties.growth_iff"
+  },
+  {
+    "law_id": "cn_04_024",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.Education.Duties",
+    "theorem": "CnLaw.Semantics.Education.Duties.growth_limits"
+  },
+  {
+    "law_id": "cn_04_024",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.Education.Duties",
+    "theorem": "CnLaw.Semantics.Education.Duties.missing_growth"
+  },
+  {
+    "law_id": "cn_04_024",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.Education.Duties",
+    "theorem": "CnLaw.Semantics.Education.Duties.missing_comparison_with_trends"
+  },
+  {
+    "law_id": "cn_04_024",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.Education.Duties",
+    "theorem": "CnLaw.Semantics.Education.Duties.pay_independent"
+  },
+  {
+    "law_id": "cn_04_024",
+    "article": "78",
+    "module": "CnLaw.Semantics.Administrative.Education.Duties",
+    "theorem": "CnLaw.Semantics.Education.Duties.fee_roles"
+  },
+  {
+    "law_id": "cn_04_024",
+    "article": "78",
+    "module": "CnLaw.Semantics.Administrative.Education.Duties",
+    "theorem": "CnLaw.Semantics.Education.Duties.disclosure_and_refund"
+  },
+  {
+    "law_id": "cn_04_024",
+    "article": "78",
+    "module": "CnLaw.Semantics.Administrative.Education.Duties",
+    "theorem": "CnLaw.Semantics.Education.Duties.unverified_roles"
+  }
+]

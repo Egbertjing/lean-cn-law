@@ -1,0 +1,74 @@
+[
+  {
+    "law_id": "cn_04_076",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.Physicians.ClinicalConsent",
+    "theorem": "CnLaw.Semantics.Administrative.Physicians.ClinicalConsent.specific_consent_iff"
+  },
+  {
+    "law_id": "cn_04_076",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.Physicians.ClinicalConsent",
+    "theorem": "CnLaw.Semantics.Administrative.Physicians.ClinicalConsent.inappropriate_uses_relative"
+  },
+  {
+    "law_id": "cn_04_076",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.Physicians.ClinicalConsent",
+    "theorem": "CnLaw.Semantics.Administrative.Physicians.ClinicalConsent.relative_cannot_replace_patient"
+  },
+  {
+    "law_id": "cn_04_076",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.Physicians.ClinicalConsent",
+    "theorem": "CnLaw.Semantics.Administrative.Physicians.ClinicalConsent.research_iff"
+  },
+  {
+    "law_id": "cn_04_076",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.Physicians.ClinicalConsent",
+    "theorem": "CnLaw.Semantics.Administrative.Physicians.ClinicalConsent.review_cannot_replace_writing"
+  },
+  {
+    "law_id": "cn_04_076",
+    "article": "27",
+    "module": "CnLaw.Semantics.Administrative.Physicians.ClinicalConsent",
+    "theorem": "CnLaw.Semantics.Administrative.Physicians.ClinicalConsent.immediate_route_iff"
+  },
+  {
+    "law_id": "cn_04_076",
+    "article": "27",
+    "module": "CnLaw.Semantics.Administrative.Physicians.ClinicalConsent",
+    "theorem": "CnLaw.Semantics.Administrative.Physicians.ClinicalConsent.refusal_independent_of_approval"
+  },
+  {
+    "law_id": "cn_04_076",
+    "article": "27",
+    "module": "CnLaw.Semantics.Administrative.Physicians.ClinicalConsent",
+    "theorem": "CnLaw.Semantics.Administrative.Physicians.ClinicalConsent.delegate_preserves_unknown_opinion"
+  },
+  {
+    "law_id": "cn_04_076",
+    "article": "27",
+    "module": "CnLaw.Semantics.Administrative.Physicians.ClinicalConsent",
+    "theorem": "CnLaw.Semantics.Administrative.Physicians.ClinicalConsent.refusal_without_immediate_route"
+  },
+  {
+    "law_id": "cn_04_076",
+    "article": "29",
+    "module": "CnLaw.Semantics.Administrative.Physicians.ClinicalConsent",
+    "theorem": "CnLaw.Semantics.Administrative.Physicians.ClinicalConsent.unlisted_use_iff"
+  },
+  {
+    "law_id": "cn_04_076",
+    "article": "29",
+    "module": "CnLaw.Semantics.Administrative.Physicians.ClinicalConsent",
+    "theorem": "CnLaw.Semantics.Administrative.Physicians.ClinicalConsent.evidence_still_required"
+  },
+  {
+    "law_id": "cn_04_076",
+    "article": "29",
+    "module": "CnLaw.Semantics.Administrative.Physicians.ClinicalConsent",
+    "theorem": "CnLaw.Semantics.Administrative.Physicians.ClinicalConsent.relative_path_does_not_supply_patient_consent"
+  }
+]

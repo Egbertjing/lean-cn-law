@@ -606,3 +606,143 @@ class ReviewEvidenceV2Tests(unittest.TestCase):
         self.assertFalse(by_num[41]["independent_converged_head"])
         self.assertEqual(by_num[41]["high_impact_audit"], "UNKNOWN")
         self.assertEqual(rsi.review_stage(by_num[41]), "High-impact audit unknown")
+
+    def test_stale_cr_deadlock_detected_fail_closed_without_weakening_review_stage(self):
+        stale_cr = self.review(login="old-reviewer", state="CHANGES_REQUESTED", head=OLD, body="")
+        stale_cr["submittedAt"] = "2026-12-14T10:00:00Z"
+
+        def make_node(*reviews, opinions=None, threads=None, threads_truncated=False, head_date="2026-12-15T12:00:00Z"):
+            node = self.node(*reviews)
+            node["latestOpinionatedReviews"]["nodes"] = list(opinions or [])
+            node["reviewThreads"] = {
+                "pageInfo": {"hasNextPage": threads_truncated},
+                "nodes": list(threads or []),
+            }
+            node["commits"]["nodes"][0]["commit"]["oid"] = HEAD
+            node["commits"]["nodes"][0]["commit"]["committedDate"] = head_date
+            return node
+
+        # 1. V1 converged on current HEAD + stale old-SHA CR + 0 unresolved threads -> Bucket 1, review_stage stays blocked
+        node_v1 = make_node(self.review(login="r2", body=AUDIT), opinions=[stale_cr], threads=[{"isResolved": True}])
+        meta_v1 = rsi._review_metadata(node_v1, files=["docs/ROADMAP.md"], files_complete=True)
+        self.assertFalse(meta_v1["independent_converged_head"])
+        self.assertEqual(rsi.review_stage(meta_v1), "Changes requested")
+        self.assertTrue(meta_v1["stale_changes_requested_only"])
+        self.assertTrue(meta_v1["current_head_audit_converged"])
+        self.assertFalse(meta_v1["has_current_head_objection"])
+        self.assertEqual(meta_v1["unresolved_review_threads"], 0)
+        self.assertEqual(meta_v1["latest_changes_requested_at"], "2026-12-14T10:00:00Z")
+        self.assertEqual(meta_v1["head_revised_at"], "2026-12-15T12:00:00Z")
+
+        # 2. V2 converged on non-high-impact path vs missing High-Impact on high-impact path
+        node_v2 = make_node(self.review(login="r2", body=AUDIT_V2), opinions=[stale_cr])
+        meta_v2_ok = rsi._review_metadata(node_v2, files=["docs/ROADMAP.md"], files_complete=True)
+        self.assertTrue(meta_v2_ok["current_head_audit_converged"])
+        meta_v2_hi_missing = rsi._review_metadata(node_v2, files=[".github/workflows/ci.yml"], files_complete=True)
+        self.assertFalse(meta_v2_hi_missing["current_head_audit_converged"])
+        meta_v2_unknown_files = rsi._review_metadata(node_v2, files=[], files_complete=False)
+        self.assertFalse(meta_v2_unknown_files["current_head_audit_converged"])
+
+        # 3. Formal APPROVED on current HEAD + stale old-SHA CR -> Bucket 1
+        head_approval = self.review(login="r2", state="APPROVED", head=HEAD, body="")
+        node_approved = make_node(opinions=[stale_cr, head_approval])
+        meta_approved = rsi._review_metadata(node_approved)
+        self.assertTrue(meta_approved["approved_head"])
+        self.assertTrue(meta_approved["stale_changes_requested_only"])
+        self.assertFalse(meta_approved["has_current_head_objection"])
+
+        # Verify through compute_rsi_metrics
+        snap = {
+            "repo": "other/repo",
+            "generated_at": "2026-12-16T12:00:00Z",
+            "open_prs": [
+                {"number": 1, "draft": False, "author": "a", "labels": [], **meta_v1},
+                {"number": 2, "draft": False, "author": "a", "labels": [], **meta_v2_ok},
+                {"number": 3, "draft": False, "author": "a", "labels": [], **meta_v2_hi_missing},
+                {"number": 4, "draft": False, "author": "a", "labels": [], **meta_v2_unknown_files},
+                {"number": 5, "draft": False, "author": "a", "labels": [], **meta_approved},
+            ],
+        }
+        metrics = rsi.compute_rsi_metrics(snap)
+        self.assertEqual(metrics.backlog_triage["converged_blocked_by_stale_cr"], [1, 2, 5])
+        # PRs already converged/approved on HEAD must not also appear as waiting for re-review;
+        # PRs 3 & 4 lack valid convergence so they still wait for re-review (>12h since 2026-12-15T12:00Z).
+        self.assertEqual(metrics.backlog_triage["author_revised_waiting_rereview"], [3, 4])
+
+        # 4. Fail-closed negative controls must NEVER enter converged_blocked_by_stale_cr
+        current_head_cr = self.review(login="r3", state="CHANGES_REQUESTED", head=HEAD, body="")
+        missing_sha_cr = dict(stale_cr, commit=None)
+        bot_head_cr = self.review(login="ci-bot", kind="Bot", state="CHANGES_REQUESTED", head=HEAD, body="")
+        head_objection = self.review(login="r3", body=AUDIT_V2.replace("- **Safety**: PASS", "- **Safety**: BLOCK"))
+        neg_nodes = [
+            ("CR on current HEAD", make_node(self.review(login="r2", body=AUDIT), opinions=[current_head_cr])),
+            ("CR with missing commit SHA", make_node(self.review(login="r2", body=AUDIT), opinions=[missing_sha_cr])),
+            ("Bot CR on current HEAD", make_node(opinions=[stale_cr, head_approval, bot_head_cr])),
+            ("Current-HEAD BLOCK objection", make_node(self.review(login="r2", body=AUDIT), head_objection, opinions=[stale_cr, head_approval])),
+            ("Unresolved review thread", make_node(self.review(login="r2", body=AUDIT), opinions=[stale_cr], threads=[{"isResolved": False}])),
+            ("Truncated reviewThreads", make_node(self.review(login="r2", body=AUDIT), opinions=[stale_cr], threads_truncated=True)),
+            ("Self-authored VERDICT: CONVERGED", make_node(self.review(login="Sample-Author", body=AUDIT), opinions=[stale_cr])),
+        ]
+        for key in ("review_threads_complete", "unresolved_review_threads", "has_current_head_objection"):
+            with self.subTest(missing=key):
+                row = dict(snap["open_prs"][0])
+                row.pop(key)
+                partial = rsi.compute_rsi_metrics({**snap, "open_prs": [row]})
+                self.assertEqual(partial.backlog_triage["converged_blocked_by_stale_cr"], [])
+
+        missing_time = dict(stale_cr)
+        missing_time.pop("submittedAt")
+        for opinion in (missing_time, dict(stale_cr, submittedAt="invalid"), dict(stale_cr, submittedAt="2026-12-14")):
+            with self.subTest(cr=opinion):
+                unknown = rsi._review_metadata(make_node(opinions=[stale_cr, dict(
+                    opinion, author={"__typename": "User", "login": "other-reviewer"}
+                )]))
+                partial = rsi.compute_rsi_metrics({**snap, "open_prs": [{"number": 6, **unknown}]})
+                self.assertEqual(partial.backlog_triage["author_revised_waiting_rereview"], [])
+                self.assertEqual(rsi.review_stage(unknown), "Changes requested")
+
+        neg_nodes.append(("Unknown review thread", make_node(opinions=[stale_cr, head_approval], threads=[None])))
+        no_threads = make_node(opinions=[stale_cr, head_approval])
+        no_threads.pop("reviewThreads")
+        neg_nodes.append(("Missing reviewThreads", no_threads))
+
+        for oid in (OLD, None):
+            wrong_ci = make_node(opinions=[stale_cr, head_approval])
+            wrong_ci["commits"]["nodes"][0]["commit"]["oid"] = oid
+            neg_nodes.append((f"CI not bound to HEAD: {oid}", wrong_ci))
+
+        abbreviated = dict(stale_cr, commit={"oid": HEAD[:8]})
+        neg_nodes.append(("Abbreviated CR commit", make_node(opinions=[abbreviated, head_approval])))
+        unknown_page = make_node(opinions=[stale_cr, head_approval])
+        unknown_page["commits"]["nodes"][0]["commit"]["statusCheckRollup"]["contexts"].pop("pageInfo")
+        neg_nodes.append(("Unknown CI pagination", unknown_page))
+
+        for nodes in (None, [None]):
+            incomplete = make_node(opinions=[stale_cr, head_approval])
+            if nodes is None:
+                incomplete["reviews"].pop("nodes")
+            else:
+                incomplete["reviews"]["nodes"] = nodes
+            neg_nodes.append((f"Incomplete review history: {nodes}", incomplete))
+
+        with self.subTest(case="Local date is not a revision timestamp"):
+            undated = rsi._review_metadata(make_node(opinions=[stale_cr], head_date="2026-12-15"))
+            self.assertNotIn("head_revised_at", undated)
+
+        # Also test truncated latestOpinionatedReviews and truncated reviews
+        trunc_op = make_node(self.review(login="r2", body=AUDIT), opinions=[stale_cr])
+        trunc_op["latestOpinionatedReviews"]["pageInfo"]["hasNextPage"] = True
+        neg_nodes.append(("Truncated latestOpinionatedReviews", trunc_op))
+        trunc_rev = make_node(self.review(login="r2", body=AUDIT), opinions=[stale_cr, head_approval])
+        trunc_rev["reviews"]["pageInfo"]["hasPreviousPage"] = True
+        neg_nodes.append(("Truncated reviews", trunc_rev))
+
+        for label, neg_node in neg_nodes:
+            with self.subTest(case=label):
+                meta = rsi._review_metadata(neg_node, files=["docs/ROADMAP.md"], files_complete=True)
+                m = rsi.compute_rsi_metrics({
+                    "repo": "other/repo",
+                    "generated_at": "2026-12-16T12:00:00Z",
+                    "open_prs": [{"number": 99, "draft": False, "author": "sample-author", "labels": [], **meta}],
+                })
+                self.assertEqual(m.backlog_triage["converged_blocked_by_stale_cr"], [])

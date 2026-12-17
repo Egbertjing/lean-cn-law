@@ -265,20 +265,43 @@ def _lean_name(name):
     return checked
 
 
+def _binding_term(name, module):
+    """Only allow Lean's exact module-private encoding, never arbitrary terms."""
+    if not name.startswith("_private."):
+        return "_root_." + _lean_name(name)
+    prefix = f"_private.{module}.0."
+    if not name.startswith(prefix):
+        raise ValueError("private declaration module mismatch")
+    local = name[len(prefix):]
+    _lean_name(local)
+    return f"bindingPrivate% {json.dumps(module)} {json.dumps(local)}"
+
+
+_PRIVATE_TERM = """
+open Lean Elab Term
+elab "bindingPrivate% " m:str n:str : term => do
+  let fullName := mkPrivateNameCore m.getString.toName n.getString.toName
+  unless (← getEnv).contains fullName do throwError "unknown private declaration"
+  Lean.Meta.mkConstWithFreshMVarLevels fullName
+"""
+
+
 def _readings(bindings):
     """Read compiled values using only validated names, never law text."""
-    tokens = {b["declaration"]: _lean_name(b["declaration"]) for b in bindings}
     module_tokens = {b["module"]: _lean_name(b["module"]) for b in bindings}
+    tokens = {b["declaration"]: _binding_term(b["declaration"], b["module"]) for b in bindings}
     models = [b for b in bindings if b["kind"] in MODEL_KINDS]
     if not models:
         return list(bindings)
     declarations = [(b["declaration"], tokens[b["declaration"]]) for b in models]
     modules = sorted({module_tokens[b["module"]] for b in models})
     lines = ["import CnLawNormVerify.ReviewReadings", *(f"import {m}" for m in modules)]
+    if any(name.startswith("_private.") for name, _ in declarations):
+        lines.append(_PRIVATE_TERM)
     for name, token in declarations:
         lines.append(
             "#eval _root_.CnLawNormVerify.ReviewReadings.emit "
-            f"{json.dumps(name, ensure_ascii=False)} (_root_.{token})"
+            f"{json.dumps(name, ensure_ascii=False)} ({token})"
         )
     diagnostic = _run(["lake", "build", "CnLawNormVerify.ReviewReadings"])
     if diagnostic:

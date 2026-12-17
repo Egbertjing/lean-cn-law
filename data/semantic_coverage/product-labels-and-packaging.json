@@ -1,0 +1,86 @@
+[
+  {
+    "law_id": "cn_05_013",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.ProductQuality.Labels",
+    "theorem": "CnLaw.Semantics.Economic.ProductQuality.Labels.omission_iff"
+  },
+  {
+    "law_id": "cn_05_013",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.ProductQuality.Labels",
+    "theorem": "CnLaw.Semantics.Economic.ProductQuality.Labels.unpacked_difference"
+  },
+  {
+    "law_id": "cn_05_013",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.ProductQuality.Labels",
+    "theorem": "CnLaw.Semantics.Economic.ProductQuality.Labels.gap_iff"
+  },
+  {
+    "law_id": "cn_05_013",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.ProductQuality.Labels",
+    "theorem": "CnLaw.Semantics.Economic.ProductQuality.Labels.advance_not_warning"
+  },
+  {
+    "law_id": "cn_05_013",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.ProductQuality.Labels",
+    "theorem": "CnLaw.Semantics.Economic.ProductQuality.Labels.alternative_warning"
+  },
+  {
+    "law_id": "cn_05_013",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.ProductQuality.Labels",
+    "theorem": "CnLaw.Semantics.Economic.ProductQuality.Labels.missing_label"
+  },
+  {
+    "law_id": "cn_05_013",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.ProductQuality.Labels",
+    "theorem": "CnLaw.Semantics.Economic.ProductQuality.Labels.existing_label"
+  },
+  {
+    "law_id": "cn_05_013",
+    "article": "28",
+    "module": "CnLaw.Semantics.Economic.ProductQuality.Labels",
+    "theorem": "CnLaw.Semantics.Economic.ProductQuality.Labels.packaging_iff"
+  },
+  {
+    "law_id": "cn_05_013",
+    "article": "28",
+    "module": "CnLaw.Semantics.Economic.ProductQuality.Labels",
+    "theorem": "CnLaw.Semantics.Economic.ProductQuality.Labels.upright_needs_precautions"
+  },
+  {
+    "law_id": "cn_05_013",
+    "article": "36",
+    "module": "CnLaw.Semantics.Economic.ProductQuality.Labels",
+    "theorem": "CnLaw.Semantics.Economic.ProductQuality.Labels.seller_iff"
+  },
+  {
+    "law_id": "cn_05_013",
+    "article": "36",
+    "module": "CnLaw.Semantics.Economic.ProductQuality.Labels",
+    "theorem": "CnLaw.Semantics.Economic.ProductQuality.Labels.seller_exemption"
+  },
+  {
+    "law_id": "cn_05_013",
+    "article": "54",
+    "module": "CnLaw.Semantics.Economic.ProductQuality.Labels",
+    "theorem": "CnLaw.Semantics.Economic.ProductQuality.Labels.seller_implies_correction"
+  },
+  {
+    "law_id": "cn_05_013",
+    "article": "54",
+    "module": "CnLaw.Semantics.Economic.ProductQuality.Labels",
+    "theorem": "CnLaw.Semantics.Economic.ProductQuality.Labels.packaged_without_label"
+  },
+  {
+    "law_id": "cn_05_013",
+    "article": "54",
+    "module": "CnLaw.Semantics.Economic.ProductQuality.Labels",
+    "theorem": "CnLaw.Semantics.Economic.ProductQuality.Labels.storage_gap_alone"
+  }
+]

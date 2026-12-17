@@ -1,0 +1,134 @@
+[
+  {
+    "law_id": "cn_02_018",
+    "article": "5",
+    "module": "CnLaw.Semantics.Constitutional.NationalFlag.Display",
+    "theorem": "CnLaw.Semantics.NationalFlag.Display.daily_grounds"
+  },
+  {
+    "law_id": "cn_02_018",
+    "article": "5",
+    "module": "CnLaw.Semantics.Constitutional.NationalFlag.Display",
+    "theorem": "CnLaw.Semantics.NationalFlag.Display.airport_or_post"
+  },
+  {
+    "law_id": "cn_02_018",
+    "article": "15",
+    "module": "CnLaw.Semantics.Constitutional.NationalFlag.Display",
+    "theorem": "CnLaw.Semantics.NationalFlag.Display.mourning_grounds"
+  },
+  {
+    "law_id": "cn_02_018",
+    "article": "15",
+    "module": "CnLaw.Semantics.Constitutional.NationalFlag.Display",
+    "theorem": "CnLaw.Semantics.NationalFlag.Display.memorial_or_casualties"
+  },
+  {
+    "law_id": "cn_02_018",
+    "article": "15",
+    "module": "CnLaw.Semantics.Constitutional.NationalFlag.Display",
+    "theorem": "CnLaw.Semantics.NationalFlag.Display.approval_iff"
+  },
+  {
+    "law_id": "cn_02_018",
+    "article": "15",
+    "module": "CnLaw.Semantics.Constitutional.NationalFlag.Display",
+    "theorem": "CnLaw.Semantics.NationalFlag.Display.schedule_without_approval"
+  },
+  {
+    "law_id": "cn_02_018",
+    "article": "16",
+    "module": "CnLaw.Semantics.Constitutional.NationalFlag.Display",
+    "theorem": "CnLaw.Semantics.NationalFlag.Display.covering_iff"
+  },
+  {
+    "law_id": "cn_02_018",
+    "article": "16",
+    "module": "CnLaw.Semantics.Constitutional.NationalFlag.Display",
+    "theorem": "CnLaw.Semantics.NationalFlag.Display.fourth_item"
+  },
+  {
+    "law_id": "cn_02_018",
+    "article": "17",
+    "module": "CnLaw.Semantics.Constitutional.NationalFlag.Display",
+    "theorem": "CnLaw.Semantics.NationalFlag.Display.placement_iff"
+  },
+  {
+    "law_id": "cn_02_018",
+    "article": "18",
+    "module": "CnLaw.Semantics.Constitutional.NationalFlag.Display",
+    "theorem": "CnLaw.Semantics.NationalFlag.Display.sequence_iff"
+  },
+  {
+    "law_id": "cn_02_018",
+    "article": "18",
+    "module": "CnLaw.Semantics.Constitutional.NationalFlag.Display",
+    "theorem": "CnLaw.Semantics.NationalFlag.Display.third_neighbors"
+  },
+  {
+    "law_id": "cn_02_018",
+    "article": "18",
+    "module": "CnLaw.Semantics.Constitutional.NationalFlag.Display",
+    "theorem": "CnLaw.Semantics.NationalFlag.Display.invalid_measurement"
+  },
+  {
+    "law_id": "cn_02_018",
+    "article": "18",
+    "module": "CnLaw.Semantics.Constitutional.NationalFlag.Display",
+    "theorem": "CnLaw.Semantics.NationalFlag.Display.missing_measurement"
+  },
+  {
+    "law_id": "cn_02_018",
+    "article": "19",
+    "module": "CnLaw.Semantics.Constitutional.NationalFlag.Display",
+    "theorem": "CnLaw.Semantics.NationalFlag.Display.flag_ban_iff"
+  },
+  {
+    "law_id": "cn_02_018",
+    "article": "20",
+    "module": "CnLaw.Semantics.Constitutional.NationalFlag.Display",
+    "theorem": "CnLaw.Semantics.NationalFlag.Display.use_ban_iff"
+  },
+  {
+    "law_id": "cn_02_018",
+    "article": "20",
+    "module": "CnLaw.Semantics.Constitutional.NationalFlag.Display",
+    "theorem": "CnLaw.Semantics.NationalFlag.Display.funeral_overlap"
+  },
+  {
+    "law_id": "cn_02_018",
+    "article": "23",
+    "module": "CnLaw.Semantics.Constitutional.NationalFlag.Display",
+    "theorem": "CnLaw.Semantics.NationalFlag.Display.common_iff"
+  },
+  {
+    "law_id": "cn_02_018",
+    "article": "23",
+    "module": "CnLaw.Semantics.Constitutional.NationalFlag.Display",
+    "theorem": "CnLaw.Semantics.NationalFlag.Display.route_split"
+  },
+  {
+    "law_id": "cn_02_018",
+    "article": "23",
+    "module": "CnLaw.Semantics.Constitutional.NationalFlag.Display",
+    "theorem": "CnLaw.Semantics.NationalFlag.Display.faded_without_intent"
+  },
+  {
+    "law_id": "cn_02_018",
+    "article": "23",
+    "module": "CnLaw.Semantics.Constitutional.NationalFlag.Display",
+    "theorem": "CnLaw.Semantics.NationalFlag.Display.detention_iff"
+  },
+  {
+    "law_id": "cn_02_018",
+    "article": "23",
+    "module": "CnLaw.Semantics.Constitutional.NationalFlag.Display",
+    "theorem": "CnLaw.Semantics.NationalFlag.Display.detention_missing"
+  },
+  {
+    "law_id": "cn_02_018",
+    "article": "23",
+    "module": "CnLaw.Semantics.Constitutional.NationalFlag.Display",
+    "theorem": "CnLaw.Semantics.NationalFlag.Display.detention_edges"
+  }
+]

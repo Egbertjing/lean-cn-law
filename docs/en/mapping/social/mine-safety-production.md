@@ -1,0 +1,30 @@
+---
+
+## Starting mine operations, assigning workers and restarting after accidents
+
+[PRC Mine Safety Law](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_a0a7d16765044801bd54f837b5303aa5.html) · cn_06_008 · [List of laws in force](https://www.npc.gov.cn/c2/c30834/202603/P020260316580245162685.pdf#page=23) · Article 50 originally took effect on 1993-05-01. The [amending decision](https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/FLFG/201601/t20160112_26500.html) took effect on 2009-08-27. The passages cited from the Act matched the pinned mirror on 2026-12-17.
+
+Module `CnLaw.Semantics.Social.MineSafety.Production` · Namespace `CnLaw.Semantics.MineSafety.Production`
+
+Use evidence for the same project, person or accident. An inapplicable, inconsistent or unverified subject or setting leaves the case undetermined. Unknown evidence does not count as a negative, although one known failure defeats a conjunction. Meeting a prerequisite grants no permission. Digits after a dot denote paragraphs.
+
+| Provision | Facts that change the result | Theorems |
+| --- | --- | --- |
+| 7 | Safety facilities must match the main works at design, construction and entry into production and use. A mismatch at any stage defeats the combined test. | `all_stages` |
+| 8.1–2 | Both safety rules and industry specifications apply. Approval cannot cure noncompliance or replace participation by the labour authority in design review. | `review_iff`, `approval_cannot_cure` |
+| 12.1–2 | Approval must precede construction and the work must follow the approved design. Check inspection by the competent authority and participation by the labour authority separately. Failure to meet standards bars acceptance and production even after inspection. | `prior_approval`, `barred_despite_inspection` |
+| 12.2 | If the project owner arranges acceptance and the facilities pass before use without inspection by the competent authority, the Work Safety Law test succeeds and the mine statute’s procedure fails. Both tests can also succeed together. | `organizer_difference`, `pass_before_use` |
+| 24.2 | At a mine enterprise meeting on work safety, absence of a union representative leaves the participation requirement unmet. The union retains its right to comment and make suggestions. | `voice_despite_absence` |
+| 26.1–2 | Before starting special work, employees need safety education and training, specialized training, a passing assessment and the operating certificate. A mismatched or uncertain role leaves this test undetermined. | `special_work_iff`, `special_scope` |
+| 27.1 | A mine director must undergo assessment, have safety expertise and be able both to lead safe production and to handle accidents. Assessment alone does not establish those capacities. | `director_iff` |
+| 29.1–2 | Test hiring a minor for underground labour separately from assigning a female employee to it. For an existing female employee who is a minor, a new underground assignment alone triggers only the assignment bar in this transaction. Surface work falls outside these two bars. Other restrictions need separate review. | `hiring_vs_assignment`, `protected_groups`, `underground_required` |
+| 36 | A mine accident calls for immediate rescue even if casualties are unknown. In that case the casualty reporting trigger remains open. With casualties, both authorities must receive immediate, truthful reports. Denying the accident while confirming casualties from it leaves all three outputs undetermined. | `inconsistent_accident`, `rescue_without_casualties`, `dual_report` |
+| 36 | A coal mine production safety accident without casualties does not trigger this casualty clause but does trigger reporting under the coal mine regulation. | `coal_without_casualties` |
+| 39 | Establishing causes and proposing safeguards cannot replace removing site hazards before restarting. Unverified clearance leaves this prerequisite undetermined. | `prevention_no_substitute` |
+
+### Related rules
+
+- The [Work Safety Law](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/tzsbs/art/2023/art_ccdfbf1b0ad247f882cc82512e057c6d.html) as amended effective 2021-09-01 distinguishes departmental review, construction to approved designs and acceptance organized by the project owner under regulatory oversight in Articles 33 and 34. The comparison models the first sentence of Article 34.2. Article 27.2 requires principal officers and safety managers of mines to pass assessment. Undergoing assessment alone does not prove a director passed.
+- The [Coal Mine Safety Regulation](https://www.chinamine-safety.gov.cn/zfxxgk/fdzdgknr/zcfg/xzfg/202602/t20260203_594029.shtml), effective 2024-05-01, specifies provincial review and owner responsibility for organizing acceptance and its results in Articles 14 and 16. The difference in roles awaits legal review. The model infers neither priority nor transfer of powers. Article 48 adds procedures after a shutdown for rectification. Removing hazards under Article 39 is only a prerequisite.
+- Article 83 of the Work Safety Law separately addresses personnel at the scene and the officer receiving the report. Article 59.1 of the coal regulation requires reports to local emergency management, the department supervising coal mine safety and the local mine safety inspectorate. The comparison tests only the enterprise’s reporting trigger. Article 36 returns rescue duty, casualty reporting duty, and whether reporting was both required and performed as specified. A negative last result alone cannot establish failure to report. Immediacy is assessed externally without a fixed hour count.
+- The national audit already addresses responsibility for investigating ordinary accidents under Article 37. Article 60 of the coal regulation allocates investigations by severity. The national mine safety inspectorate and its local offices organize the investigation and handling of major, relatively major and ordinary accidents in accordance with the Regulations on the Reporting, Investigation and Handling of Production Safety Accidents. This topic does not repeat or register Article 37 or directly apply the prior result to coal mines.

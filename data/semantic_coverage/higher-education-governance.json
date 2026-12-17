@@ -1,0 +1,110 @@
+[
+  {
+    "law_id": "cn_04_035",
+    "article": "17",
+    "module": "CnLaw.Semantics.Administrative.HigherEducation.Governance",
+    "theorem": "CnLaw.Semantics.HigherEducation.Governance.missing_duration"
+  },
+  {
+    "law_id": "cn_04_035",
+    "article": "17",
+    "module": "CnLaw.Semantics.Administrative.HigherEducation.Governance",
+    "theorem": "CnLaw.Semantics.HigherEducation.Governance.exact_ranges"
+  },
+  {
+    "law_id": "cn_04_035",
+    "article": "17",
+    "module": "CnLaw.Semantics.Administrative.HigherEducation.Governance",
+    "theorem": "CnLaw.Semantics.HigherEducation.Governance.endpoints"
+  },
+  {
+    "law_id": "cn_04_035",
+    "article": "17",
+    "module": "CnLaw.Semantics.Administrative.HigherEducation.Governance",
+    "theorem": "CnLaw.Semantics.HigherEducation.Governance.adjustment_independent"
+  },
+  {
+    "law_id": "cn_04_035",
+    "article": "39",
+    "module": "CnLaw.Semantics.Administrative.HigherEducation.Governance",
+    "theorem": "CnLaw.Semantics.HigherEducation.Governance.distinct_regimes"
+  },
+  {
+    "law_id": "cn_04_035",
+    "article": "39",
+    "module": "CnLaw.Semantics.Administrative.HigherEducation.Governance",
+    "theorem": "CnLaw.Semantics.HigherEducation.Governance.ambiguous_sponsor"
+  },
+  {
+    "law_id": "cn_04_035",
+    "article": "41",
+    "module": "CnLaw.Semantics.Administrative.HigherEducation.Governance",
+    "theorem": "CnLaw.Semantics.HigherEducation.Governance.divided_powers"
+  },
+  {
+    "law_id": "cn_04_035",
+    "article": "41",
+    "module": "CnLaw.Semantics.Administrative.HigherEducation.Governance",
+    "theorem": "CnLaw.Semantics.HigherEducation.Governance.outside_state_regime"
+  },
+  {
+    "law_id": "cn_04_035",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.HigherEducation.Governance",
+    "theorem": "CnLaw.Semantics.HigherEducation.Governance.committee_routes"
+  },
+  {
+    "law_id": "cn_04_035",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.HigherEducation.Governance",
+    "theorem": "CnLaw.Semantics.HigherEducation.Governance.unresolved_matter"
+  },
+  {
+    "law_id": "cn_04_035",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.HigherEducation.Governance",
+    "theorem": "CnLaw.Semantics.HigherEducation.Governance.handling_is_not_identification"
+  },
+  {
+    "law_id": "cn_04_035",
+    "article": "47",
+    "module": "CnLaw.Semantics.Administrative.HigherEducation.Governance",
+    "theorem": "CnLaw.Semantics.HigherEducation.Governance.cumulative_basics"
+  },
+  {
+    "law_id": "cn_04_035",
+    "article": "47",
+    "module": "CnLaw.Semantics.Administrative.HigherEducation.Governance",
+    "theorem": "CnLaw.Semantics.HigherEducation.Governance.senior_conditions"
+  },
+  {
+    "law_id": "cn_04_035",
+    "article": "47",
+    "module": "CnLaw.Semantics.Administrative.HigherEducation.Governance",
+    "theorem": "CnLaw.Semantics.HigherEducation.Governance.missing_rank"
+  },
+  {
+    "law_id": "cn_04_035",
+    "article": "48",
+    "module": "CnLaw.Semantics.Administrative.HigherEducation.Governance",
+    "theorem": "CnLaw.Semantics.HigherEducation.Governance.appointment_checks"
+  },
+  {
+    "law_id": "cn_04_035",
+    "article": "48",
+    "module": "CnLaw.Semantics.Administrative.HigherEducation.Governance",
+    "theorem": "CnLaw.Semantics.HigherEducation.Governance.signatures_without_review"
+  },
+  {
+    "law_id": "cn_04_035",
+    "article": "51",
+    "module": "CnLaw.Semantics.Administrative.HigherEducation.Governance",
+    "theorem": "CnLaw.Semantics.HigherEducation.Governance.assessment_and_use"
+  },
+  {
+    "law_id": "cn_04_035",
+    "article": "51",
+    "module": "CnLaw.Semantics.Administrative.HigherEducation.Governance",
+    "theorem": "CnLaw.Semantics.HigherEducation.Governance.use_unverified"
+  }
+]

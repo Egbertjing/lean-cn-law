@@ -1,0 +1,146 @@
+[
+  {
+    "law_id": "cn_05_045",
+    "article": "35",
+    "module": "CnLaw.Semantics.Economic.Tourism.ContractPerformance",
+    "theorem": "CnLaw.Semantics.Tourism.ContractPerformance.low_price_iff"
+  },
+  {
+    "law_id": "cn_05_045",
+    "article": "35",
+    "module": "CnLaw.Semantics.Economic.Tourism.ContractPerformance",
+    "theorem": "CnLaw.Semantics.Tourism.ContractPerformance.independent_grounds"
+  },
+  {
+    "law_id": "cn_05_045",
+    "article": "35",
+    "module": "CnLaw.Semantics.Economic.Tourism.ContractPerformance",
+    "theorem": "CnLaw.Semantics.Tourism.ContractPerformance.linked_request_window"
+  },
+  {
+    "law_id": "cn_05_045",
+    "article": "35",
+    "module": "CnLaw.Semantics.Economic.Tourism.PackageTourContract",
+    "theorem": "CnLaw.Semantics.PackageTourContract.arrangement_exception_iff"
+  },
+  {
+    "law_id": "cn_05_045",
+    "article": "35",
+    "module": "CnLaw.Semantics.Economic.Tourism.PackageTourContract",
+    "theorem": "CnLaw.Semantics.PackageTourContract.shopping_last_day"
+  },
+  {
+    "law_id": "cn_05_045",
+    "article": "58",
+    "module": "CnLaw.Semantics.Economic.Tourism.ContractPerformance",
+    "theorem": "CnLaw.Semantics.Tourism.ContractPerformance.written_complete_iff"
+  },
+  {
+    "law_id": "cn_05_045",
+    "article": "58",
+    "module": "CnLaw.Semantics.Economic.Tourism.ContractPerformance",
+    "theorem": "CnLaw.Semantics.Tourism.ContractPerformance.explanation_iff"
+  },
+  {
+    "law_id": "cn_05_045",
+    "article": "63",
+    "module": "CnLaw.Semantics.Economic.Tourism.ContractPerformance",
+    "theorem": "CnLaw.Semantics.Tourism.ContractPerformance.notice_days"
+  },
+  {
+    "law_id": "cn_05_045",
+    "article": "63",
+    "module": "CnLaw.Semantics.Economic.Tourism.ContractPerformance",
+    "theorem": "CnLaw.Semantics.Tourism.ContractPerformance.consent_routes"
+  },
+  {
+    "law_id": "cn_05_045",
+    "article": "63",
+    "module": "CnLaw.Semantics.Economic.Tourism.PackageTourContract",
+    "theorem": "CnLaw.Semantics.PackageTourContract.notice_input_boundary"
+  },
+  {
+    "law_id": "cn_05_045",
+    "article": "63",
+    "module": "CnLaw.Semantics.Economic.Tourism.PackageTourContract",
+    "theorem": "CnLaw.Semantics.PackageTourContract.shortfall_full_refund"
+  },
+  {
+    "law_id": "cn_05_045",
+    "article": "64",
+    "module": "CnLaw.Semantics.Economic.Tourism.PackageTourContract",
+    "theorem": "CnLaw.Semantics.PackageTourContract.refusal_bar_iff"
+  },
+  {
+    "law_id": "cn_05_045",
+    "article": "64",
+    "module": "CnLaw.Semantics.Economic.Tourism.PackageTourContract",
+    "theorem": "CnLaw.Semantics.PackageTourContract.allocation_conserves"
+  },
+  {
+    "law_id": "cn_05_045",
+    "article": "64",
+    "module": "CnLaw.Semantics.Economic.Tourism.PackageTourContract",
+    "theorem": "CnLaw.Semantics.PackageTourContract.transfer_missing_evidence"
+  },
+  {
+    "law_id": "cn_05_045",
+    "article": "69",
+    "module": "CnLaw.Semantics.Economic.Tourism.ContractPerformance",
+    "theorem": "CnLaw.Semantics.Tourism.ContractPerformance.reception_iff"
+  },
+  {
+    "law_id": "cn_05_045",
+    "article": "69",
+    "module": "CnLaw.Semantics.Economic.Tourism.ContractPerformance",
+    "theorem": "CnLaw.Semantics.Tourism.ContractPerformance.reception_floor"
+  },
+  {
+    "law_id": "cn_05_045",
+    "article": "69",
+    "module": "CnLaw.Semantics.Economic.Tourism.ContractPerformance",
+    "theorem": "CnLaw.Semantics.Tourism.ContractPerformance.reception_scope"
+  },
+  {
+    "law_id": "cn_05_045",
+    "article": "70",
+    "module": "CnLaw.Semantics.Economic.Tourism.ContractPerformance",
+    "theorem": "CnLaw.Semantics.Tourism.ContractPerformance.activity_liability_iff"
+  },
+  {
+    "law_id": "cn_05_045",
+    "article": "70",
+    "module": "CnLaw.Semantics.Economic.Tourism.ContractPerformance",
+    "theorem": "CnLaw.Semantics.Tourism.ContractPerformance.competing_causes"
+  },
+  {
+    "law_id": "cn_05_045",
+    "article": "70",
+    "module": "CnLaw.Semantics.Economic.Tourism.PackageTourContract",
+    "theorem": "CnLaw.Semantics.PackageTourContract.ordinary_ground_iff"
+  },
+  {
+    "law_id": "cn_05_045",
+    "article": "70",
+    "module": "CnLaw.Semantics.Economic.Tourism.PackageTourContract",
+    "theorem": "CnLaw.Semantics.PackageTourContract.ordinary_pending_iff"
+  },
+  {
+    "law_id": "cn_05_045",
+    "article": "71",
+    "module": "CnLaw.Semantics.Economic.Tourism.ContractPerformance",
+    "theorem": "CnLaw.Semantics.Tourism.ContractPerformance.breach_recourse"
+  },
+  {
+    "law_id": "cn_05_045",
+    "article": "71",
+    "module": "CnLaw.Semantics.Economic.Tourism.ContractPerformance",
+    "theorem": "CnLaw.Semantics.Tourism.ContractPerformance.choice_iff"
+  },
+  {
+    "law_id": "cn_05_045",
+    "article": "71",
+    "module": "CnLaw.Semantics.Economic.Tourism.ContractPerformance",
+    "theorem": "CnLaw.Semantics.Tourism.ContractPerformance.injury_routes"
+  }
+]

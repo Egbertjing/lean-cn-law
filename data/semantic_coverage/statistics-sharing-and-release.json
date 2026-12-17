@@ -1,0 +1,86 @@
+[
+  {
+    "law_id": "cn_05_003",
+    "article": "23",
+    "module": "CnLaw.Semantics.Economic.Statistics.Sharing",
+    "theorem": "CnLaw.Semantics.Economic.Statistics.Sharing.retention_iff"
+  },
+  {
+    "law_id": "cn_05_003",
+    "article": "23",
+    "module": "CnLaw.Semantics.Economic.Statistics.Sharing",
+    "theorem": "CnLaw.Semantics.Economic.Statistics.Sharing.sharing_implies_retention"
+  },
+  {
+    "law_id": "cn_05_003",
+    "article": "23",
+    "module": "CnLaw.Semantics.Economic.Statistics.Sharing",
+    "theorem": "CnLaw.Semantics.Economic.Statistics.Sharing.township_only"
+  },
+  {
+    "law_id": "cn_05_003",
+    "article": "25",
+    "module": "CnLaw.Semantics.Economic.Statistics.Sharing",
+    "theorem": "CnLaw.Semantics.Economic.Statistics.Sharing.provide_iff"
+  },
+  {
+    "law_id": "cn_05_003",
+    "article": "25",
+    "module": "CnLaw.Semantics.Economic.Statistics.Sharing",
+    "theorem": "CnLaw.Semantics.Economic.Statistics.Sharing.report_iff"
+  },
+  {
+    "law_id": "cn_05_003",
+    "article": "25",
+    "module": "CnLaw.Semantics.Economic.Statistics.Sharing",
+    "theorem": "CnLaw.Semantics.Economic.Statistics.Sharing.different_level"
+  },
+  {
+    "law_id": "cn_05_003",
+    "article": "25",
+    "module": "CnLaw.Semantics.Economic.Statistics.Sharing",
+    "theorem": "CnLaw.Semantics.Economic.Statistics.Sharing.overlapping_material"
+  },
+  {
+    "law_id": "cn_05_003",
+    "article": "25",
+    "module": "CnLaw.Semantics.Economic.Statistics.Sharing",
+    "theorem": "CnLaw.Semantics.Economic.Statistics.Sharing.inbound_iff"
+  },
+  {
+    "law_id": "cn_05_003",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.Statistics.Sharing",
+    "theorem": "CnLaw.Semantics.Economic.Statistics.Sharing.publisher_iff"
+  },
+  {
+    "law_id": "cn_05_003",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.Statistics.Sharing",
+    "theorem": "CnLaw.Semantics.Economic.Statistics.Sharing.report_does_not_transfer"
+  },
+  {
+    "law_id": "cn_05_003",
+    "article": "29",
+    "module": "CnLaw.Semantics.Economic.Statistics.Sharing",
+    "theorem": "CnLaw.Semantics.Economic.Statistics.Sharing.public_duty_iff"
+  },
+  {
+    "law_id": "cn_05_003",
+    "article": "29",
+    "module": "CnLaw.Semantics.Economic.Statistics.Sharing",
+    "theorem": "CnLaw.Semantics.Economic.Statistics.Sharing.confidentiality_pending"
+  },
+  {
+    "law_id": "cn_05_003",
+    "article": "29",
+    "module": "CnLaw.Semantics.Economic.Statistics.Sharing",
+    "theorem": "CnLaw.Semantics.Economic.Statistics.Sharing.protected_department_data"
+  },
+  {
+    "law_id": "cn_05_003",
+    "article": "29",
+    "module": "CnLaw.Semantics.Economic.Statistics.Sharing",
+    "theorem": "CnLaw.Semantics.Economic.Statistics.Sharing.internal_only"
+  }
+]

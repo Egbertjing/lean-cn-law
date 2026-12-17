@@ -1,0 +1,104 @@
+[
+  {
+    "law_id": "cn_06_021",
+    "article": "7",
+    "module": "CnLaw.Semantics.Social.MilitaryInsurance.Benefits",
+    "theorem": "CnLaw.Semantics.MilitaryInsurance.Benefits.outside_case"
+  },
+  {
+    "law_id": "cn_06_021",
+    "article": "7",
+    "module": "CnLaw.Semantics.Social.MilitaryInsurance.Benefits",
+    "theorem": "CnLaw.Semantics.MilitaryInsurance.Benefits.death_iff"
+  },
+  {
+    "law_id": "cn_06_021",
+    "article": "8",
+    "module": "CnLaw.Semantics.Social.MilitaryInsurance.Benefits",
+    "theorem": "CnLaw.Semantics.MilitaryInsurance.Benefits.disability_iff"
+  },
+  {
+    "law_id": "cn_06_021",
+    "article": "8",
+    "module": "CnLaw.Semantics.Social.MilitaryInsurance.Benefits",
+    "theorem": "CnLaw.Semantics.MilitaryInsurance.Benefits.illness_only"
+  },
+  {
+    "law_id": "cn_06_021",
+    "article": "9",
+    "module": "CnLaw.Semantics.Social.MilitaryInsurance.Benefits",
+    "theorem": "CnLaw.Semantics.MilitaryInsurance.Benefits.grade_matters"
+  },
+  {
+    "law_id": "cn_06_021",
+    "article": "10",
+    "module": "CnLaw.Semantics.Social.MilitaryInsurance.Benefits",
+    "theorem": "CnLaw.Semantics.MilitaryInsurance.Benefits.exclusion_clear_iff"
+  },
+  {
+    "law_id": "cn_06_021",
+    "article": "10",
+    "module": "CnLaw.Semantics.Social.MilitaryInsurance.Benefits",
+    "theorem": "CnLaw.Semantics.MilitaryInsurance.Benefits.exclusion_of_cause"
+  },
+  {
+    "law_id": "cn_06_021",
+    "article": "10",
+    "module": "CnLaw.Semantics.Social.MilitaryInsurance.Benefits",
+    "theorem": "CnLaw.Semantics.MilitaryInsurance.Benefits.both_blocked"
+  },
+  {
+    "law_id": "cn_06_021",
+    "article": "11",
+    "module": "CnLaw.Semantics.Social.MilitaryInsurance.Benefits",
+    "theorem": "CnLaw.Semantics.MilitaryInsurance.Benefits.relapse_iff"
+  },
+  {
+    "law_id": "cn_06_021",
+    "article": "11",
+    "module": "CnLaw.Semantics.Social.MilitaryInsurance.Benefits",
+    "theorem": "CnLaw.Semantics.MilitaryInsurance.Benefits.inconsistent_relapse"
+  },
+  {
+    "law_id": "cn_06_021",
+    "article": "16",
+    "module": "CnLaw.Semantics.Social.MilitaryInsurance.Benefits",
+    "theorem": "CnLaw.Semantics.MilitaryInsurance.Benefits.transfer_complete_iff"
+  },
+  {
+    "law_id": "cn_06_021",
+    "article": "16",
+    "module": "CnLaw.Semantics.Social.MilitaryInsurance.Benefits",
+    "theorem": "CnLaw.Semantics.MilitaryInsurance.Benefits.pension_missing_iff"
+  },
+  {
+    "law_id": "cn_06_021",
+    "article": "16",
+    "module": "CnLaw.Semantics.Social.MilitaryInsurance.Benefits",
+    "theorem": "CnLaw.Semantics.MilitaryInsurance.Benefits.pension_without_completion"
+  },
+  {
+    "law_id": "cn_06_021",
+    "article": "49",
+    "module": "CnLaw.Semantics.Social.MilitaryInsurance.Benefits",
+    "theorem": "CnLaw.Semantics.MilitaryInsurance.Benefits.unemployment_missing_iff"
+  },
+  {
+    "law_id": "cn_06_021",
+    "article": "49",
+    "module": "CnLaw.Semantics.Social.MilitaryInsurance.Benefits",
+    "theorem": "CnLaw.Semantics.MilitaryInsurance.Benefits.participation_matters"
+  },
+  {
+    "law_id": "cn_06_021",
+    "article": "49",
+    "module": "CnLaw.Semantics.Social.MilitaryInsurance.Benefits",
+    "theorem": "CnLaw.Semantics.MilitaryInsurance.Benefits.inconsistent_contributions"
+  },
+  {
+    "law_id": "cn_06_021",
+    "article": "49",
+    "module": "CnLaw.Semantics.Social.MilitaryInsurance.Benefits",
+    "theorem": "CnLaw.Semantics.MilitaryInsurance.Benefits.service_omitted_iff"
+  }
+]

@@ -1,4 +1,5 @@
 name: Review evidence follow-up (advisory)
+run-name: review-followup ${{ github.event.before || inputs.before }} ${{ github.event.after || inputs.after }}
 
 on:
   push:
@@ -237,16 +238,25 @@ jobs:
           output = temp / "review-followup-public"
           key = os.environ.get("ARTIFACT_KEY", "")
           complete = False
+          inbox = None
           try:
               if os.environ.get("COMPARE_OUTCOME") not in {"success", "failure"}:
                   raise ValueError("Comparison did not run")
               sys.path.insert(0, str(Path("scripts").resolve()))
               from review_followup import prepare_publication
+              from review_inbox import task_index
+              verified = []
               complete = prepare_publication(output, temp / "review-followup-setup-cost.json",
-                                             key, os.environ.get("COMPARE_OUTCOME"))
+                                             key, os.environ.get("COMPARE_OUTCOME"),
+                                             on_verified=lambda m, q: verified.append(task_index(m, q)))
+              if complete and verified[0]["tasks"]:
+                  from review_followup import write_json
+                  write_json(output / "inbox.json", verified[0])
+                  inbox = verified[0]
           except (ImportError, OSError, ValueError, RuntimeError, TypeError, KeyError):
               # Checkout, an interrupted writer, or offline verification may have failed.
               # Never upload a partial success report under a reusable name.
+              complete = False
               output = temp / "review-followup-fallback"
           name = ("review-followup-" + key if complete else
                   "review-followup-incomplete-" + os.environ["GITHUB_RUN_ID"] + "-" + os.environ["GITHUB_RUN_ATTEMPT"])
@@ -254,6 +264,10 @@ jobs:
               out.write("name=" + name + "\npath=" + str(output) + "\n")
           with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
               summary.write((output / "summary.md").read_text(encoding="utf-8"))
+              if inbox:
+                  summary.write(f"\n## 工作台待领取 · {len(inbox['tasks'])} 题\n\n"
+                                "下载本次公开产物，核对来源和区间后按 docs/review/workbench-inbox.md 接收。"
+                                "任务索引 inbox.json，原题 bundle/questions.jsonl。未通知或代替任何人领取。\n")
           PY
 
       - name: Upload public replay evidence

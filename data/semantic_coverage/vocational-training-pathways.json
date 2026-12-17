@@ -1,0 +1,80 @@
+[
+  {
+    "law_id": "cn_04_029",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.VocationalEducation.TrainingPathways",
+    "theorem": "CnLaw.Semantics.Administrative.VocationalEducation.TrainingPathways.technical_gap_iff"
+  },
+  {
+    "law_id": "cn_04_029",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.VocationalEducation.TrainingPathways",
+    "theorem": "CnLaw.Semantics.Administrative.VocationalEducation.TrainingPathways.specified_gap_iff"
+  },
+  {
+    "law_id": "cn_04_029",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.VocationalEducation.TrainingPathways",
+    "theorem": "CnLaw.Semantics.Administrative.VocationalEducation.TrainingPathways.overlapping_trades"
+  },
+  {
+    "law_id": "cn_04_029",
+    "article": "28",
+    "module": "CnLaw.Semantics.Administrative.VocationalEducation.TrainingPathways",
+    "theorem": "CnLaw.Semantics.Administrative.VocationalEducation.TrainingPathways.joint_gap_iff"
+  },
+  {
+    "law_id": "cn_04_029",
+    "article": "28",
+    "module": "CnLaw.Semantics.Administrative.VocationalEducation.TrainingPathways",
+    "theorem": "CnLaw.Semantics.Administrative.VocationalEducation.TrainingPathways.mandate_gap_iff"
+  },
+  {
+    "law_id": "cn_04_029",
+    "article": "28",
+    "module": "CnLaw.Semantics.Administrative.VocationalEducation.TrainingPathways",
+    "theorem": "CnLaw.Semantics.Administrative.VocationalEducation.TrainingPathways.signed_without_terms"
+  },
+  {
+    "law_id": "cn_04_029",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.VocationalEducation.TrainingPathways",
+    "theorem": "CnLaw.Semantics.Administrative.VocationalEducation.TrainingPathways.apprenticeship_gap_iff"
+  },
+  {
+    "law_id": "cn_04_029",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.VocationalEducation.TrainingPathways",
+    "theorem": "CnLaw.Semantics.Administrative.VocationalEducation.TrainingPathways.no_joint_recruitment"
+  },
+  {
+    "law_id": "cn_04_029",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.VocationalEducation.TrainingPathways",
+    "theorem": "CnLaw.Semantics.Administrative.VocationalEducation.TrainingPathways.distinct_agreements"
+  },
+  {
+    "law_id": "cn_04_029",
+    "article": "51",
+    "module": "CnLaw.Semantics.Administrative.VocationalEducation.TrainingPathways",
+    "theorem": "CnLaw.Semantics.Administrative.VocationalEducation.TrainingPathways.training_certificate_iff"
+  },
+  {
+    "law_id": "cn_04_029",
+    "article": "51",
+    "module": "CnLaw.Semantics.Administrative.VocationalEducation.TrainingPathways",
+    "theorem": "CnLaw.Semantics.Administrative.VocationalEducation.TrainingPathways.certificate_without_required_qualification"
+  },
+  {
+    "law_id": "cn_04_029",
+    "article": "51",
+    "module": "CnLaw.Semantics.Administrative.VocationalEducation.TrainingPathways",
+    "theorem": "CnLaw.Semantics.Administrative.VocationalEducation.TrainingPathways.credit_route_iff"
+  },
+  {
+    "law_id": "cn_04_029",
+    "article": "51",
+    "module": "CnLaw.Semantics.Administrative.VocationalEducation.TrainingPathways",
+    "theorem": "CnLaw.Semantics.Administrative.VocationalEducation.TrainingPathways.credit_tracks_recognition"
+  }
+]

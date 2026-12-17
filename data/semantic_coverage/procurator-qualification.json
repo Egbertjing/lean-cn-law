@@ -1,0 +1,116 @@
+[
+  {
+    "law_id": "cn_02_027",
+    "article": "14",
+    "module": "CnLaw.Semantics.Constitutional.ProcuratorOffice.SelectionAndRecusal",
+    "theorem": "CnLaw.Semantics.ProcuratorOffice.SelectionAndRecusal.nomination_iff"
+  },
+  {
+    "law_id": "cn_02_027",
+    "article": "15",
+    "module": "CnLaw.Semantics.Constitutional.ProcuratorOffice.SelectionAndRecusal",
+    "theorem": "CnLaw.Semantics.ProcuratorOffice.SelectionAndRecusal.years_iff"
+  },
+  {
+    "law_id": "cn_02_027",
+    "article": "15",
+    "module": "CnLaw.Semantics.Constitutional.ProcuratorOffice.SelectionAndRecusal",
+    "theorem": "CnLaw.Semantics.ProcuratorOffice.SelectionAndRecusal.selection_iff"
+  },
+  {
+    "law_id": "cn_02_027",
+    "article": "15",
+    "module": "CnLaw.Semantics.Constitutional.ProcuratorOffice.SelectionAndRecusal",
+    "theorem": "CnLaw.Semantics.ProcuratorOffice.SelectionAndRecusal.missing_years"
+  },
+  {
+    "law_id": "cn_02_027",
+    "article": "18",
+    "module": "CnLaw.Semantics.Constitutional.ProcuratorOffice.SelectionAndRecusal",
+    "theorem": "CnLaw.Semantics.ProcuratorOffice.SelectionAndRecusal.approval_iff"
+  },
+  {
+    "law_id": "cn_02_027",
+    "article": "18",
+    "module": "CnLaw.Semantics.Constitutional.ProcuratorOffice.SelectionAndRecusal",
+    "theorem": "CnLaw.Semantics.ProcuratorOffice.SelectionAndRecusal.election_alone"
+  },
+  {
+    "law_id": "cn_02_027",
+    "article": "18",
+    "module": "CnLaw.Semantics.Constitutional.ProcuratorOffice.SelectionAndRecusal",
+    "theorem": "CnLaw.Semantics.ProcuratorOffice.SelectionAndRecusal.disputed_approval"
+  },
+  {
+    "law_id": "cn_02_027",
+    "article": "21",
+    "module": "CnLaw.Semantics.Constitutional.ProcuratorOffice.SelectionAndRecusal",
+    "theorem": "CnLaw.Semantics.ProcuratorOffice.SelectionAndRecusal.motion_iff"
+  },
+  {
+    "law_id": "cn_02_027",
+    "article": "22",
+    "module": "CnLaw.Semantics.Constitutional.ProcuratorOffice.SelectionAndRecusal",
+    "theorem": "CnLaw.Semantics.ProcuratorOffice.SelectionAndRecusal.correction_iff"
+  },
+  {
+    "law_id": "cn_02_027",
+    "article": "22",
+    "module": "CnLaw.Semantics.Constitutional.ProcuratorOffice.SelectionAndRecusal",
+    "theorem": "CnLaw.Semantics.ProcuratorOffice.SelectionAndRecusal.contradictory_discovery"
+  },
+  {
+    "law_id": "cn_02_027",
+    "article": "24",
+    "module": "CnLaw.Semantics.Constitutional.ProcuratorOffice.SelectionAndRecusal",
+    "theorem": "CnLaw.Semantics.ProcuratorOffice.SelectionAndRecusal.generation_boundary"
+  },
+  {
+    "law_id": "cn_02_027",
+    "article": "24",
+    "module": "CnLaw.Semantics.Constitutional.ProcuratorOffice.SelectionAndRecusal",
+    "theorem": "CnLaw.Semantics.ProcuratorOffice.SelectionAndRecusal.missing_generation"
+  },
+  {
+    "law_id": "cn_02_027",
+    "article": "24",
+    "module": "CnLaw.Semantics.Constitutional.ProcuratorOffice.SelectionAndRecusal",
+    "theorem": "CnLaw.Semantics.ProcuratorOffice.SelectionAndRecusal.kin_iff"
+  },
+  {
+    "law_id": "cn_02_027",
+    "article": "24",
+    "module": "CnLaw.Semantics.Constitutional.ProcuratorOffice.SelectionAndRecusal",
+    "theorem": "CnLaw.Semantics.ProcuratorOffice.SelectionAndRecusal.peer_difference"
+  },
+  {
+    "law_id": "cn_02_027",
+    "article": "24",
+    "module": "CnLaw.Semantics.Constitutional.ProcuratorOffice.SelectionAndRecusal",
+    "theorem": "CnLaw.Semantics.ProcuratorOffice.SelectionAndRecusal.leadership_pairs"
+  },
+  {
+    "law_id": "cn_02_027",
+    "article": "24",
+    "module": "CnLaw.Semantics.Constitutional.ProcuratorOffice.SelectionAndRecusal",
+    "theorem": "CnLaw.Semantics.ProcuratorOffice.SelectionAndRecusal.inconsistent_location"
+  },
+  {
+    "law_id": "cn_02_027",
+    "article": "25",
+    "module": "CnLaw.Semantics.Constitutional.ProcuratorOffice.SelectionAndRecusal",
+    "theorem": "CnLaw.Semantics.ProcuratorOffice.SelectionAndRecusal.recusal_iff"
+  },
+  {
+    "law_id": "cn_02_027",
+    "article": "25",
+    "module": "CnLaw.Semantics.Constitutional.ProcuratorOffice.SelectionAndRecusal",
+    "theorem": "CnLaw.Semantics.ProcuratorOffice.SelectionAndRecusal.paid_difference"
+  },
+  {
+    "law_id": "cn_02_027",
+    "article": "25",
+    "module": "CnLaw.Semantics.Constitutional.ProcuratorOffice.SelectionAndRecusal",
+    "theorem": "CnLaw.Semantics.ProcuratorOffice.SelectionAndRecusal.outside_subject"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "law_id": "cn_04_064",
+    "article": "55",
+    "module": "CnLaw.Semantics.Administrative.PublicCulture.FundingOversight",
+    "theorem": "CnLaw.Semantics.Administrative.PublicCulture.FundingOversight.funding_breach_iff"
+  },
+  {
+    "law_id": "cn_04_064",
+    "article": "55",
+    "module": "CnLaw.Semantics.Administrative.PublicCulture.FundingOversight",
+    "theorem": "CnLaw.Semantics.Administrative.PublicCulture.FundingOversight.funding_clear_iff"
+  },
+  {
+    "law_id": "cn_04_064",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.PublicCulture.FundingOversight",
+    "theorem": "CnLaw.Semantics.Administrative.PublicCulture.FundingOversight.assessment_iff"
+  },
+  {
+    "law_id": "cn_04_064",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.PublicCulture.FundingOversight",
+    "theorem": "CnLaw.Semantics.Administrative.PublicCulture.FundingOversight.feedback_cannot_replace_participation"
+  },
+  {
+    "law_id": "cn_04_064",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.PublicCulture.FundingOversight",
+    "theorem": "CnLaw.Semantics.Administrative.PublicCulture.FundingOversight.decision_basis_pending"
+  },
+  {
+    "law_id": "cn_04_064",
+    "article": "57",
+    "module": "CnLaw.Semantics.Administrative.PublicCulture.FundingOversight",
+    "theorem": "CnLaw.Semantics.Administrative.PublicCulture.FundingOversight.openness_iff"
+  },
+  {
+    "law_id": "cn_04_064",
+    "article": "57",
+    "module": "CnLaw.Semantics.Administrative.PublicCulture.FundingOversight",
+    "theorem": "CnLaw.Semantics.Administrative.PublicCulture.FundingOversight.participation_does_not_discharge_openness"
+  },
+  {
+    "law_id": "cn_04_064",
+    "article": "58",
+    "module": "CnLaw.Semantics.Administrative.PublicCulture.FundingOversight",
+    "theorem": "CnLaw.Semantics.Administrative.PublicCulture.FundingOversight.omission_discipline_iff"
+  },
+  {
+    "law_id": "cn_04_064",
+    "article": "58",
+    "module": "CnLaw.Semantics.Administrative.PublicCulture.FundingOversight",
+    "theorem": "CnLaw.Semantics.Administrative.PublicCulture.FundingOversight.omission_without_seriousness"
+  },
+  {
+    "law_id": "cn_04_064",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.PublicCulture.FundingOversight",
+    "theorem": "CnLaw.Semantics.Administrative.PublicCulture.FundingOversight.funding_correction_iff"
+  },
+  {
+    "law_id": "cn_04_064",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.PublicCulture.FundingOversight",
+    "theorem": "CnLaw.Semantics.Administrative.PublicCulture.FundingOversight.funding_discipline_iff"
+  },
+  {
+    "law_id": "cn_04_064",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.PublicCulture.FundingOversight",
+    "theorem": "CnLaw.Semantics.Administrative.PublicCulture.FundingOversight.prohibition_wider_than_correction"
+  },
+  {
+    "law_id": "cn_04_064",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.PublicCulture.FundingOversight",
+    "theorem": "CnLaw.Semantics.Administrative.PublicCulture.FundingOversight.unknown_responsibility"
+  }
+]

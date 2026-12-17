@@ -1,0 +1,116 @@
+[
+  {
+    "law_id": "cn_09_007",
+    "article": "5",
+    "module": "CnLaw.Semantics.Procedural.LaborArbitration.MediationAccess",
+    "theorem": "CnLaw.Semantics.LaborArbitration.MediationAccess.direct_iff"
+  },
+  {
+    "law_id": "cn_09_007",
+    "article": "5",
+    "module": "CnLaw.Semantics.Procedural.LaborArbitration.MediationAccess",
+    "theorem": "CnLaw.Semantics.LaborArbitration.MediationAccess.early_failure"
+  },
+  {
+    "law_id": "cn_09_007",
+    "article": "6",
+    "module": "CnLaw.Semantics.Procedural.LaborArbitration.MediationAccess",
+    "theorem": "CnLaw.Semantics.LaborArbitration.MediationAccess.evidence_iff"
+  },
+  {
+    "law_id": "cn_09_007",
+    "article": "14",
+    "module": "CnLaw.Semantics.Procedural.LaborArbitration.MediationAccess",
+    "theorem": "CnLaw.Semantics.LaborArbitration.MediationAccess.elapsed_iff"
+  },
+  {
+    "law_id": "cn_09_007",
+    "article": "14",
+    "module": "CnLaw.Semantics.Procedural.LaborArbitration.MediationAccess",
+    "theorem": "CnLaw.Semantics.LaborArbitration.MediationAccess.fifteen_days"
+  },
+  {
+    "law_id": "cn_09_007",
+    "article": "14",
+    "module": "CnLaw.Semantics.Procedural.LaborArbitration.MediationAccess",
+    "theorem": "CnLaw.Semantics.LaborArbitration.MediationAccess.form_iff"
+  },
+  {
+    "law_id": "cn_09_007",
+    "article": "14",
+    "module": "CnLaw.Semantics.Procedural.LaborArbitration.MediationAccess",
+    "theorem": "CnLaw.Semantics.LaborArbitration.MediationAccess.mixed_signatures"
+  },
+  {
+    "law_id": "cn_09_007",
+    "article": "15",
+    "module": "CnLaw.Semantics.Procedural.LaborArbitration.MediationAccess",
+    "theorem": "CnLaw.Semantics.LaborArbitration.MediationAccess.default_iff"
+  },
+  {
+    "law_id": "cn_09_007",
+    "article": "15",
+    "module": "CnLaw.Semantics.Procedural.LaborArbitration.MediationAccess",
+    "theorem": "CnLaw.Semantics.LaborArbitration.MediationAccess.binding_pending"
+  },
+  {
+    "law_id": "cn_09_007",
+    "article": "16",
+    "module": "CnLaw.Semantics.Procedural.LaborArbitration.MediationAccess",
+    "theorem": "CnLaw.Semantics.LaborArbitration.MediationAccess.order_iff"
+  },
+  {
+    "law_id": "cn_09_007",
+    "article": "16",
+    "module": "CnLaw.Semantics.Procedural.LaborArbitration.MediationAccess",
+    "theorem": "CnLaw.Semantics.LaborArbitration.MediationAccess.party_pending"
+  },
+  {
+    "law_id": "cn_09_007",
+    "article": "16",
+    "module": "CnLaw.Semantics.Procedural.LaborArbitration.MediationAccess",
+    "theorem": "CnLaw.Semantics.LaborArbitration.MediationAccess.document_matters"
+  },
+  {
+    "law_id": "cn_09_007",
+    "article": "29",
+    "module": "CnLaw.Semantics.Procedural.LaborArbitration.MediationAccess",
+    "theorem": "CnLaw.Semantics.LaborArbitration.MediationAccess.suit_iff"
+  },
+  {
+    "law_id": "cn_09_007",
+    "article": "29",
+    "module": "CnLaw.Semantics.Procedural.LaborArbitration.MediationAccess",
+    "theorem": "CnLaw.Semantics.LaborArbitration.MediationAccess.waiting_boundary"
+  },
+  {
+    "law_id": "cn_09_007",
+    "article": "29",
+    "module": "CnLaw.Semantics.Procedural.LaborArbitration.MediationAccess",
+    "theorem": "CnLaw.Semantics.LaborArbitration.MediationAccess.unknown_days"
+  },
+  {
+    "law_id": "cn_09_007",
+    "article": "29",
+    "module": "CnLaw.Semantics.Procedural.LaborArbitration.MediationAccess",
+    "theorem": "CnLaw.Semantics.LaborArbitration.MediationAccess.refusal_and_conflict"
+  },
+  {
+    "law_id": "cn_09_007",
+    "article": "39",
+    "module": "CnLaw.Semantics.Procedural.LaborArbitration.MediationAccess",
+    "theorem": "CnLaw.Semantics.LaborArbitration.MediationAccess.tribunal_iff"
+  },
+  {
+    "law_id": "cn_09_007",
+    "article": "39",
+    "module": "CnLaw.Semantics.Procedural.LaborArbitration.MediationAccess",
+    "theorem": "CnLaw.Semantics.LaborArbitration.MediationAccess.no_order"
+  },
+  {
+    "law_id": "cn_09_007",
+    "article": "39",
+    "module": "CnLaw.Semantics.Procedural.LaborArbitration.MediationAccess",
+    "theorem": "CnLaw.Semantics.LaborArbitration.MediationAccess.unsupported_order"
+  }
+]

@@ -45,6 +45,15 @@ Briefly state the goal, linked source (Project #1 / Issue / Discussion), and fal
 - [ ] 法学复核、立法技术与双语研究文档（Doctrinal Review & Bilingual Docs）
 - [ ] 仓库基建、自动化脚本与测试（Tooling, CI & Tests）
 
+## 送审状态 / Ready-for-Review Status
+
+> [!IMPORTANT]
+> **完成本地自检后请直接以 Ready 提交**，勿顺手挂 `--draft`；如使用草稿模式开发，推送完成后必须运行 `gh pr ready` 或点击 **Ready for review**，否则按 [`AGENTS.md`](https://github.com/lean-cn-law/lean-cn-law/blob/main/AGENTS.md) 第四条第 2 款不会被自动审查或合入。
+>
+> Open completed PRs directly as Ready instead of passing `--draft`. If you develop in draft mode, run `gh pr ready` or click **Ready for review** after pushing; per `AGENTS.md` Art. 4.2, maintainers will not auto-review or merge Draft PRs.
+
+- [ ] **已确认送审状态**（Ready for review）：完成本地自检后已直接以 Ready 提交，或已将草稿转为 `Ready for review`
+
 ## 批量粒度与零冲突热点隔离 / Batch Granularity & Zero-Conflict Isolation
 - [ ] **按法/按章合批（Batch Granularity）**：同一部法律、同一章节或同一专题的规则已合并至本专题 PR 或清晰拆分为 Stacked PR 链（非单条微 PR 刷屏；独立缺陷证明或定向修补除外）
 - [ ] **专题 PR 零冲突隔离（Topic-PR Isolation）**：新语义模块置于 `CnLaw/Semantics/<Dept>/`，双语映射写入 `docs/mapping/<dept>/` 与 `docs/en/mapping/<dept>/`，独立专题笔记置于 `docs/topics/<dept>/`；**未手改**全仓自动生成热点文件（`CnLaw.lean`、`CnLaw/AxiomAudit.lean`、`results/unified_defects_ledger.json`、`site/assets/defects_ledger.json`、`site/assets/contributors.json`、`docs/{,en/}legal-mapping.md`、`docs/{,en/}STATUS.md`、`README*.md` 自动同步区块、`site/{,en/}index.html`、`site/{,en/}docs/dashboard.html`、`site/{,en/}defects/index.html`、`site/{,en/}research/phase-3.html`）
@@ -63,6 +72,11 @@ Briefly state the goal, linked source (Project #1 / Issue / Discussion), and fal
 ---
 
 ## 独立审查入口 / Independent Review
+
+作者准备好送审时，请[确认 PR 已转为 Ready](https://github.com/lean-cn-law/lean-cn-law/blob/main/.agents/skills/lean-cn-law-pr-repair/ready.md)。保留 Draft 时请注明剩余工作和送审条件。
+
+When submitting for review, confirm that the PR is ready on GitHub. If it stays in draft, state what remains and when it can be reviewed.
+
 > 本 PR 转为 `Ready for review` 后，由未参与撰写的独立审查者按 [`.agents/skills/lean-cn-law-pr-review/SKILL.md`](https://github.com/lean-cn-law/lean-cn-law/blob/main/.agents/skills/lean-cn-law-pr-review/SKILL.md) 与 [`protocol.md`](https://github.com/lean-cn-law/lean-cn-law/blob/main/.agents/skills/lean-cn-law-pr-review/protocol.md) 在 GitHub PR Review 中提交 `Independent PR Audit`（`Intent` / `System` / `Safety` + 按 diff 命中的专项 + 适用时的 `High-Impact`）。作者无需在 PR 正文预填审查结论。
 >
 > Once marked `Ready for review`, an independent non-author reviewer submits an `Independent PR Audit` review comment following [`.agents/skills/lean-cn-law-pr-review/SKILL.md`](https://github.com/lean-cn-law/lean-cn-law/blob/main/.agents/skills/lean-cn-law-pr-review/SKILL.md) and [`protocol.md`](https://github.com/lean-cn-law/lean-cn-law/blob/main/.agents/skills/lean-cn-law-pr-review/protocol.md). Authors should not pre-fill audit verdicts in the PR body.

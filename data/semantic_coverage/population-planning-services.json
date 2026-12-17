@@ -1,0 +1,116 @@
+[
+  {
+    "law_id": "cn_04_039",
+    "article": "18",
+    "module": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport",
+    "theorem": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport.count_boundary"
+  },
+  {
+    "law_id": "cn_04_039",
+    "article": "18",
+    "module": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport",
+    "theorem": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport.count_unknown"
+  },
+  {
+    "law_id": "cn_04_039",
+    "article": "18",
+    "module": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport",
+    "theorem": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport.maker_limits"
+  },
+  {
+    "law_id": "cn_04_039",
+    "article": "18",
+    "module": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport",
+    "theorem": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport.favorable_iff"
+  },
+  {
+    "law_id": "cn_04_039",
+    "article": "18",
+    "module": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport",
+    "theorem": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport.inconsistent_inputs"
+  },
+  {
+    "law_id": "cn_04_039",
+    "article": "18",
+    "module": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport",
+    "theorem": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport.beyond_three"
+  },
+  {
+    "law_id": "cn_04_039",
+    "article": "21",
+    "module": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport",
+    "theorem": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport.free_iff"
+  },
+  {
+    "law_id": "cn_04_039",
+    "article": "28",
+    "module": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport",
+    "theorem": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport.nursery_compliance"
+  },
+  {
+    "law_id": "cn_04_039",
+    "article": "28",
+    "module": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport",
+    "theorem": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport.filing_independent"
+  },
+  {
+    "law_id": "cn_04_039",
+    "article": "31",
+    "module": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport",
+    "theorem": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport.employer_iff"
+  },
+  {
+    "law_id": "cn_04_039",
+    "article": "31",
+    "module": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport",
+    "theorem": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport.issue_not_receipt"
+  },
+  {
+    "law_id": "cn_04_039",
+    "article": "31",
+    "module": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport",
+    "theorem": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport.continued_independent"
+  },
+  {
+    "law_id": "cn_04_039",
+    "article": "32",
+    "module": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport",
+    "theorem": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport.death_difference"
+  },
+  {
+    "law_id": "cn_04_039",
+    "article": "32",
+    "module": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport",
+    "theorem": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport.disability_suffices"
+  },
+  {
+    "law_id": "cn_04_039",
+    "article": "41",
+    "module": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport",
+    "theorem": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport.ban_iff"
+  },
+  {
+    "law_id": "cn_04_039",
+    "article": "41",
+    "module": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport",
+    "theorem": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport.ban_pending"
+  },
+  {
+    "law_id": "cn_04_039",
+    "article": "41",
+    "module": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport",
+    "theorem": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport.filing_no_immunity"
+  },
+  {
+    "law_id": "cn_04_039",
+    "article": "46",
+    "module": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport",
+    "theorem": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport.remedy_iff"
+  },
+  {
+    "law_id": "cn_04_039",
+    "article": "46",
+    "module": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport",
+    "theorem": "CnLaw.Semantics.Administrative.PopulationPlanningServices.FamilySupport.applicant_unknown"
+  }
+]

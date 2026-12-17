@@ -1,0 +1,74 @@
+[
+  {
+    "law_id": "cn_09_001",
+    "article": "39",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.DefenseMeeting",
+    "theorem": "CnLaw.Semantics.DefenseMeeting.permission_iff"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "39",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.CustodyLimits",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.CustodyLimits.notice_independent"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "79",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.CustodyLimits",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.CustodyLimits.measure_limits_iff"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "79",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.CustodyLimits",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.CustodyLimits.expiry_suffices"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "91",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.CustodyLimits",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.CustodyLimits.submission_iff"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "91",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.CustodyLimits",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.CustodyLimits.extended_iff"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "91",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.CustodyLimits",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.CustodyLimits.separate_clocks"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "119",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.CustodyLimits",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.CustodyLimits.summons_bands"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "156",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.CustodyLimits",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.CustodyLimits.initial_iff"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "158",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.CustodyLimits",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.CustodyLimits.provincial_iff"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "159",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.CustodyLimits",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.CustodyLimits.further_iff"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "159",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.CustodyLimits",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.CustodyLimits.final_stage_threshold"
+  }
+]

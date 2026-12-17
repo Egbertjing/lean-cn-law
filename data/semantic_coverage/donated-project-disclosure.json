@@ -1,0 +1,80 @@
+[
+  {
+    "law_id": "cn_06_014",
+    "article": "13",
+    "module": "CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure",
+    "theorem": "CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure.contract_iff"
+  },
+  {
+    "law_id": "cn_06_014",
+    "article": "13",
+    "module": "CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure",
+    "theorem": "CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure.execution_iff"
+  },
+  {
+    "law_id": "cn_06_014",
+    "article": "13",
+    "module": "CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure",
+    "theorem": "CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure.missing_use_terms"
+  },
+  {
+    "law_id": "cn_06_014",
+    "article": "13",
+    "module": "CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure",
+    "theorem": "CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure.joint_organization"
+  },
+  {
+    "law_id": "cn_06_014",
+    "article": "13",
+    "module": "CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure",
+    "theorem": "CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure.donor_alone"
+  },
+  {
+    "law_id": "cn_06_014",
+    "article": "13",
+    "module": "CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure",
+    "theorem": "CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure.notice_gap_iff"
+  },
+  {
+    "law_id": "cn_06_014",
+    "article": "13",
+    "module": "CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure",
+    "theorem": "CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure.missing_acceptance"
+  },
+  {
+    "law_id": "cn_06_014",
+    "article": "19",
+    "module": "CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure",
+    "theorem": "CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure.governance_iff"
+  },
+  {
+    "law_id": "cn_06_014",
+    "article": "20",
+    "module": "CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure",
+    "theorem": "CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure.annual_report_iff"
+  },
+  {
+    "law_id": "cn_06_014",
+    "article": "20",
+    "module": "CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure",
+    "theorem": "CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure.audit_independence"
+  },
+  {
+    "law_id": "cn_06_014",
+    "article": "22",
+    "module": "CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure",
+    "theorem": "CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure.disclosure_iff"
+  },
+  {
+    "law_id": "cn_06_014",
+    "article": "22",
+    "module": "CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure",
+    "theorem": "CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure.separate_audiences"
+  },
+  {
+    "law_id": "cn_06_014",
+    "article": "22",
+    "module": "CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure",
+    "theorem": "CnLaw.Semantics.Social.PublicWelfareDonation.ProjectDisclosure.publication_alone"
+  }
+]

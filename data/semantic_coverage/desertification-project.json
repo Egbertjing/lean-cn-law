@@ -1,0 +1,98 @@
+[
+  {
+    "law_id": "cn_07_012",
+    "article": "10",
+    "module": "CnLaw.Semantics.Ecology.Desertification.Project",
+    "theorem": "CnLaw.Semantics.Desertification.Project.planning_iff"
+  },
+  {
+    "law_id": "cn_07_012",
+    "article": "24",
+    "module": "CnLaw.Semantics.Ecology.Desertification.Project",
+    "theorem": "CnLaw.Semantics.Desertification.Project.support_iff"
+  },
+  {
+    "law_id": "cn_07_012",
+    "article": "25",
+    "module": "CnLaw.Semantics.Ecology.Desertification.Project",
+    "theorem": "CnLaw.Semantics.Desertification.Project.holder_scope"
+  },
+  {
+    "law_id": "cn_07_012",
+    "article": "25",
+    "module": "CnLaw.Semantics.Ecology.Desertification.Project",
+    "theorem": "CnLaw.Semantics.Desertification.Project.agreement_independent"
+  },
+  {
+    "law_id": "cn_07_012",
+    "article": "26",
+    "module": "CnLaw.Semantics.Ecology.Desertification.Project",
+    "theorem": "CnLaw.Semantics.Desertification.Project.prior_duty_iff"
+  },
+  {
+    "law_id": "cn_07_012",
+    "article": "27",
+    "module": "CnLaw.Semantics.Ecology.Desertification.Project",
+    "theorem": "CnLaw.Semantics.Desertification.Project.content_iff"
+  },
+  {
+    "law_id": "cn_07_012",
+    "article": "26",
+    "module": "CnLaw.Semantics.Ecology.Desertification.Project",
+    "theorem": "CnLaw.Semantics.Desertification.Project.filing_iff"
+  },
+  {
+    "law_id": "cn_07_012",
+    "article": "26",
+    "module": "CnLaw.Semantics.Ecology.Desertification.Project",
+    "theorem": "CnLaw.Semantics.Desertification.Project.missing_agreement"
+  },
+  {
+    "law_id": "cn_07_012",
+    "article": "26",
+    "module": "CnLaw.Semantics.Ecology.Desertification.Project",
+    "theorem": "CnLaw.Semantics.Desertification.Project.existing_right"
+  },
+  {
+    "law_id": "cn_07_012",
+    "article": "26",
+    "module": "CnLaw.Semantics.Ecology.Desertification.Project",
+    "theorem": "CnLaw.Semantics.Desertification.Project.outside_profit"
+  },
+  {
+    "law_id": "cn_07_012",
+    "article": "27",
+    "module": "CnLaw.Semantics.Ecology.Desertification.Project",
+    "theorem": "CnLaw.Semantics.Desertification.Project.water_consent"
+  },
+  {
+    "law_id": "cn_07_012",
+    "article": "34",
+    "module": "CnLaw.Semantics.Ecology.Desertification.Project",
+    "theorem": "CnLaw.Semantics.Desertification.Project.ceiling_iff"
+  },
+  {
+    "law_id": "cn_07_012",
+    "article": "34",
+    "module": "CnLaw.Semantics.Ecology.Desertification.Project",
+    "theorem": "CnLaw.Semantics.Desertification.Project.outside_ceiling"
+  },
+  {
+    "law_id": "cn_07_012",
+    "article": "34",
+    "module": "CnLaw.Semantics.Ecology.Desertification.Project",
+    "theorem": "CnLaw.Semantics.Desertification.Project.no_term"
+  },
+  {
+    "law_id": "cn_07_012",
+    "article": "34",
+    "module": "CnLaw.Semantics.Ecology.Desertification.Project",
+    "theorem": "CnLaw.Semantics.Desertification.Project.year_edges"
+  },
+  {
+    "law_id": "cn_07_012",
+    "article": "35",
+    "module": "CnLaw.Semantics.Ecology.Desertification.Project",
+    "theorem": "CnLaw.Semantics.Desertification.Project.compensation_iff"
+  }
+]

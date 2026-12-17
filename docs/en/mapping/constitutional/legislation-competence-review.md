@@ -1,0 +1,26 @@
+## Who may legislate first and who resolves conflicts?
+
+The [Legislation Law of the People’s Republic of China](https://hubca.miit.gov.cn/zwgk/zcwj/flfg/art/2023/art_617433c825534c34a1104d67a6254ba2.html) (cn_02_035) was amended for the second time on 2023-03-13. The [amendment](https://wb.flk.npc.gov.cn/flfg/PDF/e4ab62be00d1476d97f65aaa5b56c336.pdf#page=1) took effect on 2023-03-15. Checked on 2026-12-17, the quotations match the pinned mirror `lexifina/china-law@8cfb75cf/法律/立法法`. A search for amendments after 2026-08-28 found no later version. The [decision amending fifteen laws on 2026-11-06](https://www.sh.msa.gov.cn/hsfg/content.jspx?cid=5FF7C5BF513041BEE0630B4F0AC65B5F) does not concern this law.
+
+Module `CnLaw.Semantics.Constitutional.Legislation.CompetenceReview`, namespace `CnLaw.Semantics.Legislation.CompetenceReview`. Parentheses identify paragraphs, with items after the dot. Each query concerns one matter. Missing facts remain open unless other facts already decide the result.
+
+| Provision | Conditions and limits | Proofs |
+| --- | --- | --- |
+| 11(1.5) | Deprivation of political rights suffices. A compulsory measure or penalty must restrict personal liberty to qualify under this item. | `liberty_iff` |
+| 12 | Items 4 and 5 of Article 11 preclude delegation. Other reserved matters pass only if no law has been enacted and both judicial-system and further exclusions have been ruled out. Arbitration is not automatically classified as judicial. | `liberty_blocks_delegation`, `remaining_subject` |
+| 13(2) | The fifth anniversary meets the ceiling. Later expiry depends on evidence of a different provision in the decision. Missing evidence then leaves the test open, as do invalid or reversed dates. | `five_year_edges`, `invalid_term` |
+| 13(3) | Count back 6 calendar months from expiry. Inclusive and strict readings differ only on that day. Invalid dates or failed subtraction leave the test open. | `report_difference`, `missing_report_date`, `no_window` |
+| 81(1) | Urban and rural development and management, ecological conservation, historical and cultural preservation and grassroots governance are listed. A specific statutory rule controls. An incomplete search, or unresolved classification without further evidence where no override exists, leaves scope open. | `listed_and_override`, `scope_evidence` |
+| 82(2–3) | A city divided into districts must also show local conditions and need, absence of reservation, and no national law or administrative regulation already made. Enactment closes this route even before commencement. | `city_first_iff`, `no_city_shortcut` |
+| 104 | For past facts the bar remains if either a special provision or its purpose of better protecting the rights and interests of citizens, legal persons and other organizations is absent. One confirmed and one unknown leaves it open. Removing the bar alone does not decide application. | `past_bar_iff`, `incomplete_exception` |
+| 105(1–2) | The newer general and older special rules must conflict on the same matter and application must remain undecidable. The NPC Standing Committee adjudicates between laws, the State Council between administrative regulations. Missing evidence does not establish inability to decide. | `referral_iff`, `missing_priority` |
+
+### Can a short delegation leave time to report?
+
+The existing inclusive approach is tested alongside a strict reading. Add 5 calendar years to a reference day excluded from the period or subtract 6 calendar months from expiry. The calculation uses the last day of the target month if necessary and makes no holiday adjustment. On these assumptions, 2024-02-29 yields 2029-02-28 and 2029-03-01 exceeds the default ceiling.
+
+Expiry on 2024-08-31 gives a cutoff of 2024-02-29. Both readings accept a report 1 day earlier and reject one a day later. If authority begins on 2024-04-30, every report on or after that date is late. If authority begins on the cutoff, the inclusive reading still allows that day. Whether implementation can be reported then requires separate review. This supplements the [Article 13 short delegation review](../../../../reports/national_300_semantic_audit/02_constitutional_related.md#L77) and establishes timing only. Classification as a legislative defect remains open.
+
+### Limits
+
+Article 12 checks the subject of delegation by the National People’s Congress (NPC) or its Standing Committee to the State Council. Actual need, the decision and exercise of power require separate checks. Article 13 covers the ceiling and timing only, leaving substitute terms, report contents and renewal outside scope. Articles 81 and 82 concern subject matter and prior legislation by a district-divided city’s people’s congress or its standing committee. Starting authority, compatibility, approval and other routes are separate. Article 104 covers the listed instruments. Article 105 labels each route with its authority and requires an established trigger. Existing work covers the same-issuer principles of Article 103. Under Article 106 paragraph 1 item 1 the issuing body resolves a newer general and older special conflict for local regulations or rules from that same body. No duplicate entry is made.

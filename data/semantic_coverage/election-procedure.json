@@ -1,0 +1,110 @@
+[
+  {
+    "law_id": "cn_02_002",
+    "article": "28",
+    "module": "CnLaw.Semantics.Constitutional.Election.Procedure",
+    "theorem": "CnLaw.Semantics.Constitutional.Election.Procedure.publication_boundary"
+  },
+  {
+    "law_id": "cn_02_002",
+    "article": "29",
+    "module": "CnLaw.Semantics.Constitutional.Election.Procedure",
+    "theorem": "CnLaw.Semantics.Constitutional.Election.Procedure.complaint_decision_limits"
+  },
+  {
+    "law_id": "cn_02_002",
+    "article": "29",
+    "module": "CnLaw.Semantics.Constitutional.Election.Procedure",
+    "theorem": "CnLaw.Semantics.Constitutional.Election.Procedure.suit_boundary"
+  },
+  {
+    "law_id": "cn_02_002",
+    "article": "29",
+    "module": "CnLaw.Semantics.Constitutional.Election.Procedure",
+    "theorem": "CnLaw.Semantics.Constitutional.Election.Procedure.counting_difference"
+  },
+  {
+    "law_id": "cn_02_002",
+    "article": "30",
+    "module": "CnLaw.Semantics.Constitutional.Election.Procedure",
+    "theorem": "CnLaw.Semantics.Constitutional.Election.Procedure.nomination_iff"
+  },
+  {
+    "law_id": "cn_02_002",
+    "article": "30",
+    "module": "CnLaw.Semantics.Constitutional.Election.Procedure",
+    "theorem": "CnLaw.Semantics.Constitutional.Election.Procedure.nomination_unknown"
+  },
+  {
+    "law_id": "cn_02_002",
+    "article": "31",
+    "module": "CnLaw.Semantics.Constitutional.Election.Procedure",
+    "theorem": "CnLaw.Semantics.Constitutional.Election.Procedure.slate_bounds"
+  },
+  {
+    "law_id": "cn_02_002",
+    "article": "31",
+    "module": "CnLaw.Semantics.Constitutional.Election.Procedure",
+    "theorem": "CnLaw.Semantics.Constitutional.Election.Procedure.one_proposer_insufficient"
+  },
+  {
+    "law_id": "cn_02_002",
+    "article": "32",
+    "module": "CnLaw.Semantics.Constitutional.Election.Procedure",
+    "theorem": "CnLaw.Semantics.Constitutional.Election.Procedure.preliminary_route"
+  },
+  {
+    "law_id": "cn_02_002",
+    "article": "32",
+    "module": "CnLaw.Semantics.Constitutional.Election.Procedure",
+    "theorem": "CnLaw.Semantics.Constitutional.Election.Procedure.preliminary_cannot_reduce"
+  },
+  {
+    "law_id": "cn_02_002",
+    "article": "44",
+    "module": "CnLaw.Semantics.Constitutional.Election.Procedure",
+    "theorem": "CnLaw.Semantics.Constitutional.Election.Procedure.two_seat_capacity"
+  },
+  {
+    "law_id": "cn_02_002",
+    "article": "44",
+    "module": "CnLaw.Semantics.Constitutional.Election.Procedure",
+    "theorem": "CnLaw.Semantics.Constitutional.Election.Procedure.unanimous_rank"
+  },
+  {
+    "law_id": "cn_02_002",
+    "article": "45",
+    "module": "CnLaw.Semantics.Constitutional.Election.Procedure",
+    "theorem": "CnLaw.Semantics.Constitutional.Election.Procedure.revote_iff"
+  },
+  {
+    "law_id": "cn_02_002",
+    "article": "45",
+    "module": "CnLaw.Semantics.Constitutional.Election.Procedure",
+    "theorem": "CnLaw.Semantics.Constitutional.Election.Procedure.revote_unknown"
+  },
+  {
+    "law_id": "cn_02_002",
+    "article": "50",
+    "module": "CnLaw.Semantics.Constitutional.Election.Procedure",
+    "theorem": "CnLaw.Semantics.Constitutional.Election.Procedure.request_iff"
+  },
+  {
+    "law_id": "cn_02_002",
+    "article": "50",
+    "module": "CnLaw.Semantics.Constitutional.Election.Procedure",
+    "theorem": "CnLaw.Semantics.Constitutional.Election.Procedure.request_missing"
+  },
+  {
+    "law_id": "cn_02_002",
+    "article": "53",
+    "module": "CnLaw.Semantics.Constitutional.Election.Procedure",
+    "theorem": "CnLaw.Semantics.Constitutional.Election.Procedure.recall_boundary"
+  },
+  {
+    "law_id": "cn_02_002",
+    "article": "53",
+    "module": "CnLaw.Semantics.Constitutional.Election.Procedure",
+    "theorem": "CnLaw.Semantics.Constitutional.Election.Procedure.signatures_not_majority"
+  }
+]

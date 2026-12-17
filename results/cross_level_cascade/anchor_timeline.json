@@ -1,0 +1,603 @@
+{
+  "schema_version": "cnlaw.cross_level_cascade.v1",
+  "as_of": "2026-12-12",
+  "pinned_mirror_commit": "8cfb75cfc5f3fb8a27e225d57c8d5203f5c9c90f",
+  "repeal_anchors": [
+    {
+      "anchor_id": "eco_code_2026",
+      "anchor_kind": "statutory_codification_repeal",
+      "effective_date": "2026-08-15",
+      "effective_int": 20260815,
+      "title_zh": "《中华人民共和国生态环境法典》施行（第1242条废止10部单行环保法）",
+      "repealing_instrument": "《中华人民共和国生态环境法典》第1242条",
+      "department": "生态环境法",
+      "total_hits": 50,
+      "raw_upstream_hits": 57,
+      "excluded_repealed_source_hits": 7,
+      "by_tier": {
+        "national_law": 9,
+        "admin_regulation": 40,
+        "judicial_interpretation": 1
+      },
+      "enacting_basis_repealed_counts": {
+        "admin_regulation": 12,
+        "judicial_interpretation": 0
+      },
+      "distinct_downstream_instruments": {
+        "national_law": 8,
+        "admin_regulation": 15,
+        "judicial_interpretation": 1
+      },
+      "by_repealed_target": {
+        "海洋环境保护法": 17,
+        "环境保护法": 10,
+        "放射性污染防治法": 8,
+        "固体废物污染环境防治法": 6,
+        "水污染防治法": 4,
+        "环境影响评价法": 3,
+        "土壤污染防治法": 1,
+        "清洁生产促进法": 1
+      }
+    },
+    {
+      "anchor_id": "civil_code_2021",
+      "anchor_kind": "statutory_codification_repeal",
+      "effective_date": "2021-01-01",
+      "effective_int": 20210101,
+      "title_zh": "《中华人民共和国民法典》施行（第1260条废止9部单行民事法律）",
+      "repealing_instrument": "《中华人民共和国民法典》第1260条",
+      "department": "民法商法",
+      "total_hits": 25,
+      "raw_upstream_hits": 25,
+      "excluded_repealed_source_hits": 0,
+      "by_tier": {
+        "national_law": 14,
+        "admin_regulation": 3,
+        "judicial_interpretation": 8
+      },
+      "enacting_basis_repealed_counts": {
+        "admin_regulation": 0,
+        "judicial_interpretation": 3
+      },
+      "distinct_downstream_instruments": {
+        "national_law": 11,
+        "admin_regulation": 3,
+        "judicial_interpretation": 6
+      },
+      "by_repealed_target": {
+        "民法通则": 7,
+        "合同法": 5,
+        "继承法": 5,
+        "物权法": 3,
+        "担保法": 2,
+        "侵权责任法": 1,
+        "婚姻法": 1,
+        "民法总则": 1
+      }
+    },
+    {
+      "anchor_id": "supervision_law_2018",
+      "anchor_kind": "statutory_replacement_repeal",
+      "effective_date": "2018-03-20",
+      "effective_int": 20180320,
+      "title_zh": "《中华人民共和国监察法》施行（第69条废止《行政监察法》）",
+      "repealing_instrument": "《中华人民共和国监察法》第69条",
+      "department": "宪法相关法",
+      "total_hits": 5,
+      "raw_upstream_hits": 5,
+      "excluded_repealed_source_hits": 0,
+      "by_tier": {
+        "national_law": 0,
+        "admin_regulation": 5,
+        "judicial_interpretation": 0
+      },
+      "enacting_basis_repealed_counts": {
+        "admin_regulation": 0,
+        "judicial_interpretation": 0
+      },
+      "distinct_downstream_instruments": {
+        "national_law": 0,
+        "admin_regulation": 4,
+        "judicial_interpretation": 0
+      },
+      "by_repealed_target": {
+        "行政监察法": 5
+      }
+    },
+    {
+      "anchor_id": "business_tax_repeal_2017",
+      "anchor_kind": "admin_reg_repeal",
+      "effective_date": "2017-11-19",
+      "effective_int": 20171119,
+      "title_zh": "国务院令第691号施行（废止《营业税暂行条例》）",
+      "repealing_instrument": "国务院令第691号",
+      "department": "经济法",
+      "total_hits": 1,
+      "raw_upstream_hits": 1,
+      "excluded_repealed_source_hits": 0,
+      "by_tier": {
+        "national_law": 0,
+        "admin_regulation": 1,
+        "judicial_interpretation": 0
+      },
+      "enacting_basis_repealed_counts": {
+        "admin_regulation": 0,
+        "judicial_interpretation": 0
+      },
+      "distinct_downstream_instruments": {
+        "national_law": 0,
+        "admin_regulation": 1,
+        "judicial_interpretation": 0
+      },
+      "by_repealed_target": {
+        "营业税暂行条例": 1
+      }
+    },
+    {
+      "anchor_id": "female_labor_2012",
+      "anchor_kind": "admin_reg_repeal",
+      "effective_date": "2012-04-28",
+      "effective_int": 20120428,
+      "title_zh": "《女职工劳动保护特别规定》施行（废止1988年《女职工劳动保护规定》）",
+      "repealing_instrument": "《女职工劳动保护特别规定》",
+      "department": "社会法",
+      "total_hits": 1,
+      "raw_upstream_hits": 1,
+      "excluded_repealed_source_hits": 0,
+      "by_tier": {
+        "national_law": 0,
+        "admin_regulation": 1,
+        "judicial_interpretation": 0
+      },
+      "enacting_basis_repealed_counts": {
+        "admin_regulation": 0,
+        "judicial_interpretation": 0
+      },
+      "distinct_downstream_instruments": {
+        "national_law": 0,
+        "admin_regulation": 1,
+        "judicial_interpretation": 0
+      },
+      "by_repealed_target": {
+        "女职工劳动保护规定": 1
+      }
+    },
+    {
+      "anchor_id": "public_security_law_2006",
+      "anchor_kind": "statutory_replacement_repeal",
+      "effective_date": "2006-03-01",
+      "effective_int": 20060301,
+      "title_zh": "《中华人民共和国治安管理处罚法》施行（第119条废止《治安管理处罚条例》）",
+      "repealing_instrument": "《中华人民共和国治安管理处罚法》第119条",
+      "department": "行政法",
+      "total_hits": 8,
+      "raw_upstream_hits": 8,
+      "excluded_repealed_source_hits": 0,
+      "by_tier": {
+        "national_law": 0,
+        "admin_regulation": 7,
+        "judicial_interpretation": 1
+      },
+      "enacting_basis_repealed_counts": {
+        "admin_regulation": 0,
+        "judicial_interpretation": 0
+      },
+      "distinct_downstream_instruments": {
+        "national_law": 0,
+        "admin_regulation": 6,
+        "judicial_interpretation": 1
+      },
+      "by_repealed_target": {
+        "治安管理处罚条例": 8
+      }
+    }
+  ],
+  "institutional_reform_anchors": [
+    {
+      "anchor_id": "sc_reform_2023",
+      "anchor_kind": "institutional_reform",
+      "effective_date": "2023-05-18",
+      "effective_int": 20230518,
+      "title_zh": "2023年党和国家机构改革（2023-03-10 批准组建国家金融监督管理总局，2023-05-18 正式挂牌，不再保留银保监会）",
+      "basis_ref": "2023-03-10 第十四届全国人民代表大会第一次会议《关于国务院机构改革方案的决定》；2023-05-18 国家金融监督管理总局挂牌",
+      "total_hits": 2,
+      "known_mechanical_false_positives": 0,
+      "by_tier": {
+        "national_law": 0,
+        "admin_regulation": 0,
+        "judicial_interpretation": 2
+      },
+      "by_institution_mapping": {
+        "中国银行保险监督管理委员会 -> 国家金融监督管理总局": 2
+      }
+    },
+    {
+      "anchor_id": "sc_reform_2018",
+      "anchor_kind": "institutional_reform",
+      "effective_date": "2018-03-17",
+      "effective_int": 20180317,
+      "title_zh": "2018年国务院机构改革方案（十三届全国人大一次会议批准，组建市场监管、生态环境、应急管理、自然资源、卫健及国地税合并）",
+      "basis_ref": "2018-03-17 第十三届全国人民代表大会第一次会议《关于国务院机构改革方案的决定》",
+      "total_hits": 542,
+      "known_mechanical_false_positives": 1,
+      "by_tier": {
+        "national_law": 98,
+        "admin_regulation": 437,
+        "judicial_interpretation": 7
+      },
+      "by_institution_mapping": {
+        "工商行政管理部门 -> 市场监督管理部门": 335,
+        "工商行政管理机关 -> 市场监督管理部门": 68,
+        "安全生产监督管理部门 -> 应急管理部门": 62,
+        "环境保护行政主管部门 -> 生态环境主管部门": 57,
+        "质量技术监督部门 -> 市场监督管理部门": 7,
+        "国家税务局、地方税务局 -> 税务机关": 4,
+        "地方税务局 -> 税务机关": 2,
+        "食品药品监督管理部门 -> 市场监督管理部门/药品监督管理部门": 2,
+        "卫生和计划生育委员会 -> 卫生健康委员会": 1,
+        "国土资源行政主管部门 -> 自然资源主管部门": 1,
+        "国家工商行政管理总局 -> 国家市场监督管理总局": 1,
+        "环境保护部 -> 生态环境部": 1,
+        "计划生育行政部门 -> 卫生健康主管部门": 1
+      }
+    }
+  ],
+  "upper_law_amendment_dangling_targets": [
+    {
+      "target_short_title": "民事诉讼法",
+      "department": "诉讼与非诉讼程序法",
+      "total_hits": 19,
+      "excluded_repealed_source_hits": 0,
+      "by_tier": {
+        "national_law": 0,
+        "admin_regulation": 0,
+        "judicial_interpretation": 19
+      },
+      "edition_links_alignment": {
+        "total": 188,
+        "same_number": 61,
+        "renumbered": 80,
+        "text_changed": 19,
+        "no_window": 28
+      }
+    },
+    {
+      "target_short_title": "反不正当竞争法",
+      "department": "经济法",
+      "total_hits": 12,
+      "excluded_repealed_source_hits": 1,
+      "by_tier": {
+        "national_law": 0,
+        "admin_regulation": 0,
+        "judicial_interpretation": 12
+      },
+      "edition_links_alignment": {
+        "total": 11,
+        "same_number": 8,
+        "renumbered": 2,
+        "text_changed": 1,
+        "no_window": 0
+      }
+    },
+    {
+      "target_short_title": "公司法",
+      "department": "民法商法",
+      "total_hits": 6,
+      "excluded_repealed_source_hits": 0,
+      "by_tier": {
+        "national_law": 0,
+        "admin_regulation": 0,
+        "judicial_interpretation": 6
+      },
+      "edition_links_alignment": {
+        "total": 22,
+        "same_number": 0,
+        "renumbered": 2,
+        "text_changed": 20,
+        "no_window": 0
+      }
+    },
+    {
+      "target_short_title": "刑事诉讼法",
+      "department": "诉讼与非诉讼程序法",
+      "total_hits": 4,
+      "excluded_repealed_source_hits": 0,
+      "by_tier": {
+        "national_law": 0,
+        "admin_regulation": 0,
+        "judicial_interpretation": 4
+      },
+      "edition_links_alignment": {
+        "total": 25,
+        "same_number": 0,
+        "renumbered": 14,
+        "text_changed": 7,
+        "no_window": 4
+      }
+    },
+    {
+      "target_short_title": "仲裁法",
+      "department": "诉讼与非诉讼程序法",
+      "total_hits": 2,
+      "excluded_repealed_source_hits": 0,
+      "by_tier": {
+        "national_law": 0,
+        "admin_regulation": 0,
+        "judicial_interpretation": 2
+      },
+      "edition_links_alignment": {
+        "total": 11,
+        "same_number": 0,
+        "renumbered": 0,
+        "text_changed": 4,
+        "no_window": 7
+      }
+    },
+    {
+      "target_short_title": "海商法",
+      "department": "民法商法",
+      "total_hits": 2,
+      "excluded_repealed_source_hits": 0,
+      "by_tier": {
+        "national_law": 0,
+        "admin_regulation": 0,
+        "judicial_interpretation": 2
+      },
+      "edition_links_alignment": {
+        "total": 9,
+        "same_number": 0,
+        "renumbered": 2,
+        "text_changed": 7,
+        "no_window": 0
+      }
+    },
+    {
+      "target_short_title": "专利法",
+      "department": "民法商法",
+      "total_hits": 1,
+      "excluded_repealed_source_hits": 0,
+      "by_tier": {
+        "national_law": 0,
+        "admin_regulation": 0,
+        "judicial_interpretation": 1
+      },
+      "edition_links_alignment": {
+        "total": 15,
+        "same_number": 10,
+        "renumbered": 3,
+        "text_changed": 2,
+        "no_window": 0
+      }
+    },
+    {
+      "target_short_title": "刑法",
+      "department": "刑法",
+      "total_hits": 1,
+      "excluded_repealed_source_hits": 0,
+      "by_tier": {
+        "national_law": 0,
+        "admin_regulation": 0,
+        "judicial_interpretation": 1
+      },
+      "edition_links_alignment": {
+        "total": 399,
+        "same_number": 286,
+        "renumbered": 0,
+        "text_changed": 104,
+        "no_window": 9
+      }
+    },
+    {
+      "target_short_title": "著作权法",
+      "department": "民法商法",
+      "total_hits": 1,
+      "excluded_repealed_source_hits": 0,
+      "by_tier": {
+        "national_law": 0,
+        "admin_regulation": 1,
+        "judicial_interpretation": 0
+      },
+      "edition_links_alignment": {
+        "total": 0,
+        "same_number": 0,
+        "renumbered": 0,
+        "text_changed": 0,
+        "no_window": 0
+      }
+    },
+    {
+      "target_short_title": "行政处罚法",
+      "department": "行政法",
+      "total_hits": 1,
+      "excluded_repealed_source_hits": 0,
+      "by_tier": {
+        "national_law": 0,
+        "admin_regulation": 0,
+        "judicial_interpretation": 1
+      },
+      "edition_links_alignment": {
+        "total": 1,
+        "same_number": 0,
+        "renumbered": 0,
+        "text_changed": 0,
+        "no_window": 1
+      }
+    },
+    {
+      "target_short_title": "行政诉讼法",
+      "department": "诉讼与非诉讼程序法",
+      "total_hits": 1,
+      "excluded_repealed_source_hits": 0,
+      "by_tier": {
+        "national_law": 0,
+        "admin_regulation": 0,
+        "judicial_interpretation": 1
+      },
+      "edition_links_alignment": {
+        "total": 24,
+        "same_number": 0,
+        "renumbered": 0,
+        "text_changed": 0,
+        "no_window": 24
+      }
+    }
+  ],
+  "upper_law_limitation_anchors": [
+    {
+      "anchor_id": "admin_reconsideration_law_2023",
+      "z3_kind": "period-limitation-clash",
+      "effective_date": "2024-01-01",
+      "effective_int": 20240101,
+      "title_zh": "《中华人民共和国行政复议法》第20条第1款（法定一般申请期限为六十日；法律规定超过六十日的从其规定）",
+      "statutory_period_text": "六十日",
+      "target_statute": "行政复议法",
+      "department": "行政法",
+      "upper_floor_days": 60,
+      "proof_scope": "arithmetic_bound_given_inputs",
+      "legal_applicability_status": "pending_legal_review",
+      "total_hits": 21,
+      "distinct_regulations": 20
+    },
+    {
+      "anchor_id": "admin_litigation_law_2015",
+      "z3_kind": "litigation-limitation-clash",
+      "effective_date": "2015-05-01",
+      "effective_int": 20150501,
+      "title_zh": "《中华人民共和国行政诉讼法》第46条第1款（法定一般直接起诉期限为六个月；Z3/Lean 模型以 180 日作保守算术下界，法律另有规定的除外）",
+      "statutory_period_text": "六个月（自然月计算；180 日仅为保守算术下界）",
+      "target_statute": "行政诉讼法",
+      "department": "诉讼与非诉讼程序法",
+      "upper_floor_days": 180,
+      "proof_scope": "arithmetic_bound_given_inputs",
+      "legal_applicability_status": "pending_legal_review",
+      "total_hits": 14,
+      "distinct_regulations": 14
+    }
+  ],
+  "frozen_baseline_ji_repeal_errata": [
+    {
+      "record_id": "eda1324300e6",
+      "anchor_id": "ip_criminal_ji_2025",
+      "document_number": "法释〔2020〕10号",
+      "repealed_on": "2025-04-26",
+      "repealed_int": 20250426,
+      "repealing_instrument": "《最高人民法院、最高人民检察院关于办理侵犯知识产权刑事案件适用法律若干问题的解释》（法释〔2025〕5号）第31条",
+      "repealing_official_url": "https://www.court.gov.cn/zixun/xiangqing/463291.html",
+      "department": "刑法",
+      "sibling_repealed_record_id": "6f102c6897de",
+      "successor_in_frozen_576_id": "",
+      "reclassified_downstream_static_hits": 0
+    },
+    {
+      "record_id": "a1f065e3ab64",
+      "anchor_id": "ip_criminal_ji_2025",
+      "document_number": "法释〔2007〕6号",
+      "repealed_on": "2025-04-26",
+      "repealed_int": 20250426,
+      "repealing_instrument": "《最高人民法院、最高人民检察院关于办理侵犯知识产权刑事案件适用法律若干问题的解释》（法释〔2025〕5号）第31条",
+      "repealing_official_url": "https://www.court.gov.cn/zixun/xiangqing/463291.html",
+      "department": "刑法",
+      "sibling_repealed_record_id": "",
+      "successor_in_frozen_576_id": "",
+      "reclassified_downstream_static_hits": 0
+    },
+    {
+      "record_id": "3322cdf6b3ef",
+      "anchor_id": "eco_tort_ji_2023",
+      "document_number": "法释〔2015〕12号",
+      "repealed_on": "2023-09-01",
+      "repealed_int": 20230901,
+      "repealing_instrument": "《最高人民法院关于审理生态环境侵权责任纠纷案件适用法律若干问题的解释》（法释〔2023〕5号）第29条",
+      "repealing_official_url": "https://www.court.gov.cn/zixun/xiangqing/408932.html",
+      "department": "生态环境法",
+      "sibling_repealed_record_id": "",
+      "successor_in_frozen_576_id": "953047c9b726",
+      "reclassified_downstream_static_hits": 6
+    },
+    {
+      "record_id": "f7b5b9df53ed",
+      "anchor_id": "mineral_resources_ji_2026",
+      "document_number": "法释〔2017〕12号（2020修正）",
+      "repealed_on": "2026-02-01",
+      "repealed_int": 20260201,
+      "repealing_instrument": "《最高人民法院关于审理矿产资源纠纷案件适用法律若干问题的解释》（法释〔2026〕2号）第23条",
+      "repealing_official_url": "https://www.court.gov.cn/fabu/xiangqing/487001.html",
+      "department": "生态环境法",
+      "sibling_repealed_record_id": "",
+      "successor_in_frozen_576_id": "a50ae5366978",
+      "reclassified_downstream_static_hits": 1
+    },
+    {
+      "record_id": "23381085d8bf",
+      "anchor_id": "ip_punitive_ji_2026",
+      "document_number": "法释〔2021〕4号",
+      "repealed_on": "2026-05-01",
+      "repealed_int": 20260501,
+      "repealing_instrument": "《最高人民法院关于审理侵害知识产权民事纠纷案件适用惩罚性赔偿的解释》（法释〔2026〕7号）第14条",
+      "repealing_official_url": "https://www.court.gov.cn/zixun/xiangqing/497911.html",
+      "department": "民法商法",
+      "sibling_repealed_record_id": "",
+      "successor_in_frozen_576_id": "426f6acfcdfe",
+      "reclassified_downstream_static_hits": 1
+    }
+  ],
+  "reconciliations": {
+    "source_status_adjustment": {
+      "raw_repeal_cascade_total": 97,
+      "adjusted_repeal_cascade_total": 90,
+      "reclassified_repealed_source_ref_to_inactive": 7,
+      "raw_ji_ref_to_inactive": 17,
+      "adjusted_ji_ref_to_inactive": 10,
+      "raw_enacting_basis_repealed_total": 17,
+      "adjusted_enacting_basis_repealed_total": 15,
+      "reclassified_repealed_source_enacting_basis": 2,
+      "raw_dangling_ref_total": 51,
+      "adjusted_dangling_ref_total": 50,
+      "reclassified_repealed_source_dangling_ref": 1,
+      "total_reclassified_repealed_source_hits": 8
+    },
+    "judicial_links_retired_title_vs_ji_static_ref_to_inactive": {
+      "judicial_links_mirror_active_retired_title_total": 97,
+      "in_1769_override_repealed_or_superseded": 58,
+      "in_1769_override_distinct_jis": 6,
+      "in_frozen_576_live_active": 39,
+      "in_frozen_576_distinct_jis": 15,
+      "in_frozen_576_by_target": {
+        "合同法": 7,
+        "经济合同法": 7,
+        "民法通则": 5,
+        "担保法": 4,
+        "环境保护法": 4,
+        "物权法": 3,
+        "继承法": 3,
+        "治安管理处罚条例": 2,
+        "涉外经济合同法": 2,
+        "技术合同法": 1,
+        "民法总则": 1
+      },
+      "ji_static_raw_ref_to_inactive_total": 17,
+      "ji_static_adjusted_ref_to_inactive_total": 10,
+      "ji_static_reclassified_repealed_source_ref_to_inactive": 7,
+      "explanation_zh": "#1729 `judicial_links` 在 `mirror_active`（583 目录）检出的 97 处 `retired_title` 引用中，58 处（6 件司法解释）属于已被 `#1769` 7 项废止/替代覆盖表排除的旧解释；其余 39 处（15 件）留在冻结 576 件镜像筛选集合内（含过渡适用条款与废止声明，如《民法典时间效力规定》）。#1769 原始正文/制定依据 `refToInactive` 共 17 处，其中 7 处（`3322cdf6b3ef` 6 处 + `f7b5b9df53ed` 1 处）经阶段四官本核查来源司法解释本身已于 2026-08-15 前废止，剔除后保留 10 处。"
+    },
+    "edition_links_alignment_totals": {
+      "total": 762,
+      "same_number": 376,
+      "renumbered": 103,
+      "text_changed": 169,
+      "no_window": 114
+    },
+    "admin_regs_version_regression_totals": {
+      "directories": 716,
+      "versions": 1301,
+      "adjacent_pairs": 585,
+      "threshold_changes": 27,
+      "reversed_bounds": 1
+    },
+    "authority_crosswalk_455_totals": {
+      "curated_total": 36,
+      "mirror_matched_total": 36,
+      "docno_stripped_in_mirror": 35
+    }
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "law_id": "cn_05_064",
+    "article": "52",
+    "module": "CnLaw.Semantics.Economic.PersonalInformation.PeriodicAudit",
+    "theorem": "CnLaw.Semantics.PersonalInformation.PeriodicAudit.officer_iff"
+  },
+  {
+    "law_id": "cn_05_064",
+    "article": "52",
+    "module": "CnLaw.Semantics.Economic.PersonalInformation.PeriodicAudit",
+    "theorem": "CnLaw.Semantics.PersonalInformation.PeriodicAudit.two_years_implies_officer"
+  },
+  {
+    "law_id": "cn_05_064",
+    "article": "54",
+    "module": "CnLaw.Semantics.Economic.PersonalInformation.PeriodicAudit",
+    "theorem": "CnLaw.Semantics.PersonalInformation.PeriodicAudit.periodic_below_threshold"
+  },
+  {
+    "law_id": "cn_05_064",
+    "article": "54",
+    "module": "CnLaw.Semantics.Economic.PersonalInformation.PeriodicAudit",
+    "theorem": "CnLaw.Semantics.PersonalInformation.PeriodicAudit.excluded_keeps_other_bases"
+  },
+  {
+    "law_id": "cn_05_064",
+    "article": "54",
+    "module": "CnLaw.Semantics.Economic.PersonalInformation.PeriodicAudit",
+    "theorem": "CnLaw.Semantics.PersonalInformation.PeriodicAudit.count_unknown"
+  }
+]

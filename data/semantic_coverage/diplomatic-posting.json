@@ -1,0 +1,122 @@
+[
+  {
+    "law_id": "cn_04_054",
+    "article": "6",
+    "module": "CnLaw.Semantics.Administrative.OverseasDiplomaticPersonnel.Posting",
+    "theorem": "CnLaw.Semantics.DiplomaticPersonnel.Posting.qualified_iff"
+  },
+  {
+    "law_id": "cn_04_054",
+    "article": "6",
+    "module": "CnLaw.Semantics.Administrative.OverseasDiplomaticPersonnel.Posting",
+    "theorem": "CnLaw.Semantics.DiplomaticPersonnel.Posting.age_iff"
+  },
+  {
+    "law_id": "cn_04_054",
+    "article": "6",
+    "module": "CnLaw.Semantics.Administrative.OverseasDiplomaticPersonnel.Posting",
+    "theorem": "CnLaw.Semantics.DiplomaticPersonnel.Posting.missing_age"
+  },
+  {
+    "law_id": "cn_04_054",
+    "article": "7",
+    "module": "CnLaw.Semantics.Administrative.OverseasDiplomaticPersonnel.Posting",
+    "theorem": "CnLaw.Semantics.DiplomaticPersonnel.Posting.barred_iff"
+  },
+  {
+    "law_id": "cn_04_054",
+    "article": "7",
+    "module": "CnLaw.Semantics.Administrative.OverseasDiplomaticPersonnel.Posting",
+    "theorem": "CnLaw.Semantics.DiplomaticPersonnel.Posting.independent_bar"
+  },
+  {
+    "law_id": "cn_04_054",
+    "article": "16",
+    "module": "CnLaw.Semantics.Administrative.OverseasDiplomaticPersonnel.Posting",
+    "theorem": "CnLaw.Semantics.DiplomaticPersonnel.Posting.mission_iff"
+  },
+  {
+    "law_id": "cn_04_054",
+    "article": "16",
+    "module": "CnLaw.Semantics.Administrative.OverseasDiplomaticPersonnel.Posting",
+    "theorem": "CnLaw.Semantics.DiplomaticPersonnel.Posting.unknown_route"
+  },
+  {
+    "law_id": "cn_04_054",
+    "article": "16",
+    "module": "CnLaw.Semantics.Administrative.OverseasDiplomaticPersonnel.Posting",
+    "theorem": "CnLaw.Semantics.DiplomaticPersonnel.Posting.consular_routes"
+  },
+  {
+    "law_id": "cn_04_054",
+    "article": "20",
+    "module": "CnLaw.Semantics.Administrative.OverseasDiplomaticPersonnel.Posting",
+    "theorem": "CnLaw.Semantics.DiplomaticPersonnel.Posting.lower_iff"
+  },
+  {
+    "law_id": "cn_04_054",
+    "article": "20",
+    "module": "CnLaw.Semantics.Administrative.OverseasDiplomaticPersonnel.Posting",
+    "theorem": "CnLaw.Semantics.DiplomaticPersonnel.Posting.rank_limits"
+  },
+  {
+    "law_id": "cn_04_054",
+    "article": "20",
+    "module": "CnLaw.Semantics.Administrative.OverseasDiplomaticPersonnel.Posting",
+    "theorem": "CnLaw.Semantics.DiplomaticPersonnel.Posting.departure_iff"
+  },
+  {
+    "law_id": "cn_04_054",
+    "article": "20",
+    "module": "CnLaw.Semantics.Administrative.OverseasDiplomaticPersonnel.Posting",
+    "theorem": "CnLaw.Semantics.DiplomaticPersonnel.Posting.retention_open"
+  },
+  {
+    "law_id": "cn_04_054",
+    "article": "22",
+    "module": "CnLaw.Semantics.Administrative.OverseasDiplomaticPersonnel.Posting",
+    "theorem": "CnLaw.Semantics.DiplomaticPersonnel.Posting.actingBasis_iff"
+  },
+  {
+    "law_id": "cn_04_054",
+    "article": "22",
+    "module": "CnLaw.Semantics.Administrative.OverseasDiplomaticPersonnel.Posting",
+    "theorem": "CnLaw.Semantics.DiplomaticPersonnel.Posting.acting_conflict"
+  },
+  {
+    "law_id": "cn_04_054",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.OverseasDiplomaticPersonnel.Posting",
+    "theorem": "CnLaw.Semantics.DiplomaticPersonnel.Posting.presidential_iff"
+  },
+  {
+    "law_id": "cn_04_054",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.OverseasDiplomaticPersonnel.Posting",
+    "theorem": "CnLaw.Semantics.DiplomaticPersonnel.Posting.representative_routes"
+  },
+  {
+    "law_id": "cn_04_054",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.OverseasDiplomaticPersonnel.Posting",
+    "theorem": "CnLaw.Semantics.DiplomaticPersonnel.Posting.adjustment_iff"
+  },
+  {
+    "law_id": "cn_04_054",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.OverseasDiplomaticPersonnel.Posting",
+    "theorem": "CnLaw.Semantics.DiplomaticPersonnel.Posting.early_iff"
+  },
+  {
+    "law_id": "cn_04_054",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.OverseasDiplomaticPersonnel.Posting",
+    "theorem": "CnLaw.Semantics.DiplomaticPersonnel.Posting.acquisition_pending"
+  },
+  {
+    "law_id": "cn_04_054",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.OverseasDiplomaticPersonnel.Posting",
+    "theorem": "CnLaw.Semantics.DiplomaticPersonnel.Posting.recall_independent"
+  }
+]

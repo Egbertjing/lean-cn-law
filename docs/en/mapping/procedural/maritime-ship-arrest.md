@@ -1,0 +1,20 @@
+---
+
+## Which ships may be arrested for a bareboat charterer’s debt, and when must preservation end?
+
+[Special Maritime Procedure Law of the People’s Republic of China](https://www.sh.msa.gov.cn/flfg/88248.jhtml) (`cn_09_005`), [adopted 1999-12-25 and effective 2000-07-01](https://fgw.sh.gov.cn/ys-syjf-zc-2.4.1/20240408/c70802a44ad6470dbf8c0e5658641a23.html). On 2026-12-17 the cited provisions matched the pinned mirror (`lexifina/china-law@8cfb75cf/法律/海事诉讼特别程序法`). The [2026-11-06 decision amending fifteen laws](https://www.sh.msa.gov.cn/hsfg/content.jspx?cid=5FF7C5BF513041BEE0630B4F0AC65B5F) does not affect this law.
+
+Module `CnLaw.Semantics.Procedural.Maritime.ShipArrest`, namespace `CnLaw.Semantics.Maritime.ShipArrest`. Hold the maritime claimant and claim fixed and examine one vessel at a time. Verify standing, claim category, conflicting evidence and jurisdiction externally. Record unresolved facts as undetermined. A failed condition rules out only the route examined.
+
+| Provision | Facts that change the outcome | Proofs |
+| --- | --- | --- |
+| Art. 23(1)(2), (2), (3) | At arrest the liable bareboat charterer may still charter the ship concerned or have acquired it. Another vessel must belong to that person and the claim must not concern ship ownership or possession. Military or government service bars arrest in either case. | `original_iff`, `other_iff`, `public_use_blocks` |
+| Art. 24(1), items 1–3 | Prior arrest normally bars a repeat application on the same claim. Any of insufficient security, risk of partial or total default by the guarantor, consent on reasonable grounds to release or return of security, or inability to prevent either by reasonable measures lifts that bar. Government service still bars arrest. | `barred_iff`, `risk_not_permission` |
+| Art. 28, both paragraphs | Filing on day 30 qualifies, filing on day 31 alone does not. Applying for arrest during litigation or arbitration independently removes the general limit. | `limit_iff`, `independent_routes`, `arbitration_day` |
+| Art. 18, both paragraphs | Respondent security or a party’s justified request requires prompt release. Separately, days 29 and 30 are within time. From day 31 the ordinary ground for prompt release or return requires ruling out timely suit, timely arbitration under the agreement and arrest applications during either proceeding. | `release_iff`, `lapse_iff`, `last_day`, `late_unknown` |
+| Art. 29 | The arrest period must have expired, security must be absent and continued detention unsuitable. The claimant must have sued or requested arbitration before applying to the arresting maritime court for sale. Respondent security triggers release and defeats this route. | `sale_iff`, `secured` |
+| Art. 30(2) | A dissatisfied party has 5 days from receipt of the ruling and 1 application for reconsideration. The court has a separate 5 days from receipt of the application. Tests cover days 4, 5 and 6. Reconsideration suspends enforcement of the ruling. | `review_limits`, `separate_deadlines` |
+
+Day indices reflect externally determined starting and extension rules. Day 0 marks the triggering event. Application timing and count, decision timing and actual pendency are independent checks. Article 18 follows the applicable procedure. Timely arbitration under the agreement suffices without a parallel suit. Unresolved arbitration validity remains undetermined. When Article 28 removes the general limit, Article 29 still needs independent evidence of expiry. Passage of 30 days alone cannot establish eligibility for sale.
+
+Articles 25, 27 and 30 of the [Supreme People’s Court interpretation](https://www.njhsfy.gov.cn/zh/culture/detail/id/330.html) address recognition of settlement or security-period agreements, security delivered directly to the claimant and sale at the respondent’s request. Articles 2 and 3 of the [ship arrest and sale rules](https://www.court.gov.cn/fabu/xiangqing/13551.html) address different claimants and approval of sale for bareboat operation debts. These effects are outside the computation. No case outcome or legislative defect is established.

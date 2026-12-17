@@ -1,0 +1,19 @@
+---
+
+## Police rank promotion, recalculation after demotion and retention on retirement
+
+The [PRC Regulations on Police Ranks](https://www.hengqin.gov.cn/lab/flfg/fl/content/post_3509578.html) took effect on publication on 1992-07-01. The [amendment](https://www.caac.gov.cn/XXGK/XXGK/FLFG/201601/t20160112_26500.html) took effect on 2009-08-27. The [2026-08-28 register of laws in force](https://www.samr.gov.cn/fgs/sjdt/art/2026/art_93a4fbac2ce14ab6baab60b0cd452ef4.html) lists this edition. The [2026-11-06 decision amending fifteen laws](https://www.sh.msa.gov.cn/hsfg/content.jspx?cid=5FF7C5BF513041BEE0630B4F0AC65B5F) did not affect it. No later amendment or repeal was found as of 2026-12-17.
+
+National ID `cn_04_017`. Module and namespace `CnLaw.Semantics.Administrative.PoliceRank.Progression`. The Hengqin Legal Affairs Bureau text uses half-width colons after the introductory phrases in Article 14 paragraphs 2 and 3. The pinned mirror `lexifina/china-law@8cfb75cf/法律/人民警察警衔条例` uses full-width colons. The excerpts start after these marks and match both texts.
+
+| Provision | Conditions and boundaries | Theorems |
+| --- | --- | --- |
+| 14.1–2 | Starting ranks from 二级警员 through 二级警司 require 3 years per step. 一级警司 through 二级警督 require 4. Externally verified completed years include academy training while in service. At 0 or 1 year short the period has not elapsed. At the anniversary or 1 year later it has. Unknown years or no fixed period leave maturity undetermined. | `years_by_rank`, `maturity_iff`, `anniversaries` |
+| 14.1, 14.3–4 | The current rank must be in the post’s range and on the fixed schedule, otherwise the result is undetermined. The target must be in range and 1 step higher. At maturity, all 3 assessed criteria covering compliance, competence and conduct require a pass for mandatory promotion. Any confirmed failure requires deferral. Outstanding merit permits early promotion before maturity. | `regular_scope`, `due_routes`, `early_route` |
+| 15 | Selection starts at 一级警督. Both the current rank and higher target must be in range. Character and ability as well as work performance must inform selection. Time alone cannot establish selection. | `selection_iff` |
+| 17 | Both 警司 to 警督 and 警督 to 警监 require prior successful training at the corresponding police academy. A non-increase leaves the question open. A 科员 at 一级警司 who passes assessment after 4 years is due for promotion but cannot advance to 三级警督 without passing training. | `training_scope`, `nonrise_pending`, `due_but_training` |
+| 21.1–2 | Breach of discipline permits demotion except at 二级警员. Actual demotion restarts the period at the new rank. From 一级警司 to 二级警司 the new period is 3 years. Unconfirmed breach, no decrease, no fixed period or unknown new service time leaves maturity open. | `reduction_iff`, `restart_pending`, `shorter_after_reduction` |
+| 22.1–2 | Expulsion from public office independently cancels rank. Either criminal sentence also suffices, deprivation of political rights or imprisonment for a fixed term or higher, including the threshold itself. | `cancellation_iff` |
+| 19.1, 22.3 | Both 离休 and 退休 retain rank on retirement but may not wear insignia. The same sentencing test applies to subsequent crimes. If one ground is ruled out and the other is unknown, retention remains open and the ban stands. | `retirement_effect`, `pending_sentence` |
+
+Identity, post and rank are verified inputs. The model reuses rank order and post ranges from the adjustment module. Missing assessments remain unknown. Training credit and successful completion are separate. Approval, initial awards, the size of demotion, other sanctions, Article 19 paragraph 2 and the existing dismissal wording check are outside scope. No legislative defect is claimed. Independent comparison against extracted rules and legal review remain pending.

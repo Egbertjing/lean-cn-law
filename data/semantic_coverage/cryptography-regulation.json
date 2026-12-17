@@ -1,0 +1,116 @@
+[
+  {
+    "law_id": "cn_04_070",
+    "article": "6",
+    "module": "CnLaw.Semantics.Administrative.Cryptography.Regulation",
+    "theorem": "CnLaw.Semantics.Cryptography.Regulation.category_partition"
+  },
+  {
+    "law_id": "cn_04_070",
+    "article": "7",
+    "module": "CnLaw.Semantics.Administrative.Cryptography.Regulation",
+    "theorem": "CnLaw.Semantics.Cryptography.Regulation.secret_levels"
+  },
+  {
+    "law_id": "cn_04_070",
+    "article": "8",
+    "module": "CnLaw.Semantics.Administrative.Cryptography.Regulation",
+    "theorem": "CnLaw.Semantics.Cryptography.Regulation.uncertain_classification"
+  },
+  {
+    "law_id": "cn_04_070",
+    "article": "14",
+    "module": "CnLaw.Semantics.Administrative.Cryptography.Regulation",
+    "theorem": "CnLaw.Semantics.Cryptography.Regulation.protection_iff"
+  },
+  {
+    "law_id": "cn_04_070",
+    "article": "14",
+    "module": "CnLaw.Semantics.Administrative.Cryptography.Regulation",
+    "theorem": "CnLaw.Semantics.Cryptography.Regulation.missing_grade"
+  },
+  {
+    "law_id": "cn_04_070",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.Cryptography.Regulation",
+    "theorem": "CnLaw.Semantics.Cryptography.Regulation.voluntary_iff"
+  },
+  {
+    "law_id": "cn_04_070",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.Cryptography.Regulation",
+    "theorem": "CnLaw.Semantics.Cryptography.Regulation.agency_iff"
+  },
+  {
+    "law_id": "cn_04_070",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.Cryptography.Regulation",
+    "theorem": "CnLaw.Semantics.Cryptography.Regulation.product_iff"
+  },
+  {
+    "law_id": "cn_04_070",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.Cryptography.Regulation",
+    "theorem": "CnLaw.Semantics.Cryptography.Regulation.late_pass"
+  },
+  {
+    "law_id": "cn_04_070",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.Cryptography.Regulation",
+    "theorem": "CnLaw.Semantics.Cryptography.Regulation.service_certification"
+  },
+  {
+    "law_id": "cn_04_070",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.Cryptography.Regulation",
+    "theorem": "CnLaw.Semantics.Cryptography.Regulation.single_category"
+  },
+  {
+    "law_id": "cn_04_070",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.Cryptography.Regulation",
+    "theorem": "CnLaw.Semantics.Cryptography.Regulation.scope_disagreement"
+  },
+  {
+    "law_id": "cn_04_070",
+    "article": "27",
+    "module": "CnLaw.Semantics.Administrative.Cryptography.Regulation",
+    "theorem": "CnLaw.Semantics.Cryptography.Regulation.assessment_iff"
+  },
+  {
+    "law_id": "cn_04_070",
+    "article": "27",
+    "module": "CnLaw.Semantics.Administrative.Cryptography.Regulation",
+    "theorem": "CnLaw.Semantics.Cryptography.Regulation.assessment_scope"
+  },
+  {
+    "law_id": "cn_04_070",
+    "article": "28",
+    "module": "CnLaw.Semantics.Administrative.Cryptography.Regulation",
+    "theorem": "CnLaw.Semantics.Cryptography.Regulation.trade_iff"
+  },
+  {
+    "law_id": "cn_04_070",
+    "article": "28",
+    "module": "CnLaw.Semantics.Administrative.Cryptography.Regulation",
+    "theorem": "CnLaw.Semantics.Cryptography.Regulation.export_only"
+  },
+  {
+    "law_id": "cn_04_070",
+    "article": "28",
+    "module": "CnLaw.Semantics.Administrative.Cryptography.Regulation",
+    "theorem": "CnLaw.Semantics.Cryptography.Regulation.consumer_override"
+  },
+  {
+    "law_id": "cn_04_070",
+    "article": "29",
+    "module": "CnLaw.Semantics.Administrative.Cryptography.Regulation",
+    "theorem": "CnLaw.Semantics.Cryptography.Regulation.recognition_iff"
+  },
+  {
+    "law_id": "cn_04_070",
+    "article": "29",
+    "module": "CnLaw.Semantics.Administrative.Cryptography.Regulation",
+    "theorem": "CnLaw.Semantics.Cryptography.Regulation.recognition_limits"
+  }
+]

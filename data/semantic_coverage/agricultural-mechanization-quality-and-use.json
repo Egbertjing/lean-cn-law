@@ -1,0 +1,116 @@
+[
+  {
+    "law_id": "cn_05_036",
+    "article": "4",
+    "module": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse",
+    "theorem": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse.coercion_iff"
+  },
+  {
+    "law_id": "cn_05_036",
+    "article": "4",
+    "module": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse",
+    "theorem": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse.outside_buyer"
+  },
+  {
+    "law_id": "cn_05_036",
+    "article": "15",
+    "module": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse",
+    "theorem": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse.certification_iff"
+  },
+  {
+    "law_id": "cn_05_036",
+    "article": "15",
+    "module": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse",
+    "theorem": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse.missing_mark"
+  },
+  {
+    "law_id": "cn_05_036",
+    "article": "15",
+    "module": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse",
+    "theorem": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse.sale_iff"
+  },
+  {
+    "law_id": "cn_05_036",
+    "article": "15",
+    "module": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse",
+    "theorem": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse.unlisted_sale"
+  },
+  {
+    "law_id": "cn_05_036",
+    "article": "16",
+    "module": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse",
+    "theorem": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse.publication_iff"
+  },
+  {
+    "law_id": "cn_05_036",
+    "article": "18",
+    "module": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse",
+    "theorem": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse.catalogue_iff"
+  },
+  {
+    "law_id": "cn_05_036",
+    "article": "18",
+    "module": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse",
+    "theorem": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse.advanced_matters"
+  },
+  {
+    "law_id": "cn_05_036",
+    "article": "18",
+    "module": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse",
+    "theorem": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse.involuntary_application"
+  },
+  {
+    "law_id": "cn_05_036",
+    "article": "20",
+    "module": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse",
+    "theorem": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse.operation_iff"
+  },
+  {
+    "law_id": "cn_05_036",
+    "article": "20",
+    "module": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse",
+    "theorem": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse.site_sign_decisive"
+  },
+  {
+    "law_id": "cn_05_036",
+    "article": "21",
+    "module": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse",
+    "theorem": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse.service_iff"
+  },
+  {
+    "law_id": "cn_05_036",
+    "article": "21",
+    "module": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse",
+    "theorem": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse.unmatched_service"
+  },
+  {
+    "law_id": "cn_05_036",
+    "article": "14",
+    "module": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse",
+    "theorem": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse.recourse_iff"
+  },
+  {
+    "law_id": "cn_05_036",
+    "article": "14",
+    "module": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse",
+    "theorem": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse.before_payment"
+  },
+  {
+    "law_id": "cn_05_036",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse",
+    "theorem": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse.appraisal_iff"
+  },
+  {
+    "law_id": "cn_05_036",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse",
+    "theorem": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse.inconsistent_cause"
+  },
+  {
+    "law_id": "cn_05_036",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse",
+    "theorem": "CnLaw.Semantics.Economic.AgriculturalMechanization.QualityAndUse.false_proof_alone"
+  }
+]

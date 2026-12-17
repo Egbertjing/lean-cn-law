@@ -1,0 +1,92 @@
+[
+  {
+    "law_id": "cn_07_021",
+    "article": "2",
+    "module": "CnLaw.Semantics.Ecology.BlackSoil.Protection",
+    "theorem": "CnLaw.Semantics.BlackSoil.Protection.current_iff"
+  },
+  {
+    "law_id": "cn_07_021",
+    "article": "2",
+    "module": "CnLaw.Semantics.Ecology.BlackSoil.Protection",
+    "theorem": "CnLaw.Semantics.BlackSoil.Protection.unknown_province"
+  },
+  {
+    "law_id": "cn_07_021",
+    "article": "4",
+    "module": "CnLaw.Semantics.Ecology.BlackSoil.Protection",
+    "theorem": "CnLaw.Semantics.BlackSoil.Protection.restoration_iff"
+  },
+  {
+    "law_id": "cn_07_021",
+    "article": "4",
+    "module": "CnLaw.Semantics.Ecology.BlackSoil.Protection",
+    "theorem": "CnLaw.Semantics.BlackSoil.Protection.lost_cropland"
+  },
+  {
+    "law_id": "cn_07_021",
+    "article": "5",
+    "module": "CnLaw.Semantics.Ecology.BlackSoil.Protection",
+    "theorem": "CnLaw.Semantics.BlackSoil.Protection.designation_iff"
+  },
+  {
+    "law_id": "cn_07_021",
+    "article": "17",
+    "module": "CnLaw.Semantics.Ecology.BlackSoil.Protection",
+    "theorem": "CnLaw.Semantics.BlackSoil.Protection.supervision_iff"
+  },
+  {
+    "law_id": "cn_07_021",
+    "article": "17",
+    "module": "CnLaw.Semantics.Ecology.BlackSoil.Protection",
+    "theorem": "CnLaw.Semantics.BlackSoil.Protection.care_iff"
+  },
+  {
+    "law_id": "cn_07_021",
+    "article": "21",
+    "module": "CnLaw.Semantics.Ecology.BlackSoil.Protection",
+    "theorem": "CnLaw.Semantics.BlackSoil.Protection.exception_iff"
+  },
+  {
+    "law_id": "cn_07_021",
+    "article": "21",
+    "module": "CnLaw.Semantics.Ecology.BlackSoil.Protection",
+    "theorem": "CnLaw.Semantics.BlackSoil.Protection.performance_iff"
+  },
+  {
+    "law_id": "cn_07_021",
+    "article": "21",
+    "module": "CnLaw.Semantics.Ecology.BlackSoil.Protection",
+    "theorem": "CnLaw.Semantics.BlackSoil.Protection.approval_not_prerequisite"
+  },
+  {
+    "law_id": "cn_07_021",
+    "article": "21",
+    "module": "CnLaw.Semantics.Ecology.BlackSoil.Protection",
+    "theorem": "CnLaw.Semantics.BlackSoil.Protection.conflicting_records"
+  },
+  {
+    "law_id": "cn_07_021",
+    "article": "21",
+    "module": "CnLaw.Semantics.Ecology.BlackSoil.Protection",
+    "theorem": "CnLaw.Semantics.BlackSoil.Protection.wrong_party"
+  },
+  {
+    "law_id": "cn_07_021",
+    "article": "31",
+    "module": "CnLaw.Semantics.Ecology.BlackSoil.Protection",
+    "theorem": "CnLaw.Semantics.BlackSoil.Protection.discretion_iff"
+  },
+  {
+    "law_id": "cn_07_021",
+    "article": "31",
+    "module": "CnLaw.Semantics.Ecology.BlackSoil.Protection",
+    "theorem": "CnLaw.Semantics.BlackSoil.Protection.education_boundary"
+  },
+  {
+    "law_id": "cn_07_021",
+    "article": "31",
+    "module": "CnLaw.Semantics.Ecology.BlackSoil.Protection",
+    "theorem": "CnLaw.Semantics.BlackSoil.Protection.disputed_failure"
+  }
+]

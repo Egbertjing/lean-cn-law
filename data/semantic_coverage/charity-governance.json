@@ -1,0 +1,122 @@
+[
+  {
+    "law_id": "cn_06_024",
+    "article": "9",
+    "module": "CnLaw.Semantics.Social.Charity.Governance",
+    "theorem": "CnLaw.Semantics.Charity.Governance.grant_iff"
+  },
+  {
+    "law_id": "cn_06_024",
+    "article": "9",
+    "module": "CnLaw.Semantics.Social.Charity.Governance",
+    "theorem": "CnLaw.Semantics.Charity.Governance.residual_condition"
+  },
+  {
+    "law_id": "cn_06_024",
+    "article": "10",
+    "module": "CnLaw.Semantics.Social.Charity.Governance",
+    "theorem": "CnLaw.Semantics.Charity.Governance.ordinary_days"
+  },
+  {
+    "law_id": "cn_06_024",
+    "article": "10",
+    "module": "CnLaw.Semantics.Social.Charity.Governance",
+    "theorem": "CnLaw.Semantics.Charity.Governance.extension_iff"
+  },
+  {
+    "law_id": "cn_06_024",
+    "article": "10",
+    "module": "CnLaw.Semantics.Social.Charity.Governance",
+    "theorem": "CnLaw.Semantics.Charity.Governance.missing_extension"
+  },
+  {
+    "law_id": "cn_06_024",
+    "article": "10",
+    "module": "CnLaw.Semantics.Social.Charity.Governance",
+    "theorem": "CnLaw.Semantics.Charity.Governance.outer_limit"
+  },
+  {
+    "law_id": "cn_06_024",
+    "article": "14",
+    "module": "CnLaw.Semantics.Social.Charity.Governance",
+    "theorem": "CnLaw.Semantics.Charity.Governance.independent_duties"
+  },
+  {
+    "law_id": "cn_06_024",
+    "article": "14",
+    "module": "CnLaw.Semantics.Social.Charity.Governance",
+    "theorem": "CnLaw.Semantics.Charity.Governance.outside_roles"
+  },
+  {
+    "law_id": "cn_06_024",
+    "article": "16",
+    "module": "CnLaw.Semantics.Social.Charity.Governance",
+    "theorem": "CnLaw.Semantics.Charity.Governance.separate_clocks"
+  },
+  {
+    "law_id": "cn_06_024",
+    "article": "16",
+    "module": "CnLaw.Semantics.Social.Charity.Governance",
+    "theorem": "CnLaw.Semantics.Charity.Governance.unknown_start"
+  },
+  {
+    "law_id": "cn_06_024",
+    "article": "16",
+    "module": "CnLaw.Semantics.Social.Charity.Governance",
+    "theorem": "CnLaw.Semantics.Charity.Governance.both_starts_missing"
+  },
+  {
+    "law_id": "cn_06_024",
+    "article": "18",
+    "module": "CnLaw.Semantics.Social.Charity.Governance",
+    "theorem": "CnLaw.Semantics.Charity.Governance.transfer_iff"
+  },
+  {
+    "law_id": "cn_06_024",
+    "article": "18",
+    "module": "CnLaw.Semantics.Social.Charity.Governance",
+    "theorem": "CnLaw.Semantics.Charity.Governance.uncertain_charter"
+  },
+  {
+    "law_id": "cn_06_024",
+    "article": "45",
+    "module": "CnLaw.Semantics.Social.Charity.Governance",
+    "theorem": "CnLaw.Semantics.Charity.Governance.initial_iff"
+  },
+  {
+    "law_id": "cn_06_024",
+    "article": "48",
+    "module": "CnLaw.Semantics.Social.Charity.Governance",
+    "theorem": "CnLaw.Semantics.Charity.Governance.change_grounds"
+  },
+  {
+    "law_id": "cn_06_024",
+    "article": "48",
+    "module": "CnLaw.Semantics.Social.Charity.Governance",
+    "theorem": "CnLaw.Semantics.Charity.Governance.refiling_iff"
+  },
+  {
+    "law_id": "cn_06_024",
+    "article": "48",
+    "module": "CnLaw.Semantics.Social.Charity.Governance",
+    "theorem": "CnLaw.Semantics.Charity.Governance.power_without_change"
+  },
+  {
+    "law_id": "cn_06_024",
+    "article": "48",
+    "module": "CnLaw.Semantics.Social.Charity.Governance",
+    "theorem": "CnLaw.Semantics.Charity.Governance.missing_filing_days"
+  },
+  {
+    "law_id": "cn_06_024",
+    "article": "73",
+    "module": "CnLaw.Semantics.Social.Charity.Governance",
+    "theorem": "CnLaw.Semantics.Charity.Governance.emergency_iff"
+  },
+  {
+    "law_id": "cn_06_024",
+    "article": "73",
+    "module": "CnLaw.Semantics.Social.Charity.Governance",
+    "theorem": "CnLaw.Semantics.Charity.Governance.missing_supplement"
+  }
+]

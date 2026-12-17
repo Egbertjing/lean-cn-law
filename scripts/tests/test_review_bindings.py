@@ -494,6 +494,22 @@ class BindingTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "multiset mismatch"):
             rb.encode(self.impact, [row])
 
+    def test_module_private_binding_keeps_its_compiled_identity(self):
+        module = "Fixture.Modules.Z"
+        name = f"_private.{module}.0.Fixture.Models.binding"
+        raw = discovered(name, module)
+        with patch.object(rb, "_run", side_effect=["", protocol(raw)]) as run:
+            result = rb._readings(rb._bindings([raw], discovered=True))
+        code = run.call_args_list[1].kwargs["input"]
+        self.assertIn(f'emit "{name}" (bindingPrivate% "{module}" "Fixture.Models.binding")', code)
+        self.assertEqual(result[0]["declaration"], name)
+        for bad in (name.replace(module, "Other.Module"), name.replace(".0.", ".1."),
+                    name.replace(".0.", "."), name + '"', name + "\n#check True"):
+            with self.subTest(bad=bad), patch.object(rb, "_run") as run:
+                with self.assertRaises(ValueError):
+                    rb._readings(rb._bindings([discovered(bad, module)], discovered=True))
+                run.assert_not_called()
+
     def test_readings_uses_validated_names_and_pure_declaration_calls(self):
         raw = discovered()
         rows = rb._bindings([raw], discovered=True)

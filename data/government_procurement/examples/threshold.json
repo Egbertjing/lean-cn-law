@@ -1,0 +1,92 @@
+{
+  "goods": true,
+  "weight": 50,
+  "discount": 10,
+  "unit": 1,
+  "budget": 1000,
+  "limit": 0,
+  "meanPct": 50,
+  "secondPct": 50,
+  "capPct": 45,
+  "distinct": false,
+  "decisions": [],
+  "bids": [
+    {
+      "id": 1,
+      "brand": 1,
+      "price": 450,
+      "quality": 0,
+      "sme": false,
+      "qualified": true,
+      "conforming": true,
+      "expert": false,
+      "review": 0
+    },
+    {
+      "id": 2,
+      "brand": 2,
+      "price": 900,
+      "quality": 34,
+      "sme": false,
+      "qualified": true,
+      "conforming": true,
+      "expert": false,
+      "review": 0
+    },
+    {
+      "id": 3,
+      "brand": 2,
+      "price": 1000,
+      "quality": 37,
+      "sme": false,
+      "qualified": true,
+      "conforming": true,
+      "expert": false,
+      "review": 0
+    },
+    {
+      "id": 4,
+      "brand": 3,
+      "price": 990,
+      "quality": 10,
+      "sme": false,
+      "qualified": true,
+      "conforming": true,
+      "expert": false,
+      "review": 0
+    },
+    {
+      "id": 5,
+      "brand": 4,
+      "price": 980,
+      "quality": 10,
+      "sme": false,
+      "qualified": true,
+      "conforming": true,
+      "expert": false,
+      "review": 0
+    },
+    {
+      "id": 6,
+      "brand": 5,
+      "price": 985,
+      "quality": 10,
+      "sme": false,
+      "qualified": true,
+      "conforming": true,
+      "expert": false,
+      "review": 0
+    },
+    {
+      "id": 7,
+      "brand": 4,
+      "price": 996,
+      "quality": 0,
+      "sme": false,
+      "qualified": true,
+      "conforming": true,
+      "expert": false,
+      "review": 0
+    }
+  ]
+}

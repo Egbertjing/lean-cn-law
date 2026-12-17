@@ -1,0 +1,20 @@
+## When do agreed rewards still have a statutory minimum?
+
+[Law on Promoting the Transformation of Scientific and Technological Achievements](https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/fgzc/flfg/201512/t20151204_122621.html) (amended 2015-08-29, effective 2015-10-01, `cn_04_028`). The cited wording on the Ministry of Science and Technology site matches the pinned mirror `lexifina/china-law@8cfb75cf/法律/促进科技成果转化法`. The [NPC directory](https://www.npc.gov.cn/c2/c30834/202603/P020260316580245162685.pdf#page=12) lists the 2015 amendment. No subsequent amendment was found in the search after 2026-08-28.
+
+Module `CnLaw.Semantics.Administrative.TechnologyTransfer.Rewards`, namespace `CnLaw.Semantics.TechnologyTransfer.Rewards`.
+
+| Article | Test and limits | Proofs |
+| --- | --- | --- |
+| 18 | For results held by a state-established R&D institution or university, check its authority to transfer, license or invest them as equity. Negotiated pricing requires internal notice of both name and proposed price. Listing or auction alone does not trigger this clause. Other or unknown bases leave notice unresolved. | `notice_iff`, `pricing_routes` |
+| 21 | Check submission to the supervising authority and coverage of the number of lawfully acquired results, conversion and income distribution. Onward reporting is outside scope. | `report_iff` |
+| 46(2) | A separate finding of failure to submit as required triggers a correction order. Circulated criticism also requires seriousness. Uncertain severity leaves correction intact. A missing field alone does not establish failure. | `criticism_iff`, `correction_only` |
+| 43 | The institution retains all income. Where rewards are due and funds allocated, check payment before use and the main purpose of the balance. No percentage defines main use. | `use_after_payment` |
+| 44(1–2) | Reuse Article 2. After conversion, an important contribution to creation or conversion suffices for the service result. The completing unit must fully consult its scientific and technical staff and disclose its rules internally when making them. | `entitlement_iff`, `procedure_iff` |
+| 45(1–2) | Default terms require absence of both rules and agreements on method and amount. Timing alone does not displace them. State-established R&D institutions and universities remain bound even with an agreement. | `fallback_iff`, `mandatory_floor`, `agreed_floor`, `agreed_shortfall` |
+| 45(1)(1–2) | Transfer or licence net income and shares or capital interests attributable to the result each carry a 50% minimum. For 101 units, 50 falls short and 51 suffices. | `ratio_pending`, `half_edges`, `odd_net` |
+| 45(1)(3) | For own or joint implementation, check 3 to 5 consecutive years after successful production begins, each at least 5% of annual operating profit from the result. Terms of 2 or 6 years fall outside this range. With 20 fen profit each year, payments of 2, 0 and 1 fen fail the annual test. | `profit_edges`, `years_iff`, `length_edges`, `no_averaging` |
+
+Check entitlement before choosing a standard and testing the corresponding base. The standard concerns total extraction. Individual allocation remains separate. A negative answer on mandatory standards leaves the duty to pay intact. Partial terms or conflicting evidence are unresolved inputs. Priority and validity are outside scope. [Related work](research-collaboration-rights.md) covers participation under Article 19. Participation does not by itself establish important contribution.
+
+Use integer fen or units with a common denominator. Inclusive minima use exact cross multiplication. Missing data, nonpositive bases, negative withdrawals and withdrawals exceeding their stated source require review. Confirm the entire term and continuity externally. Keep missing years as empty records. Both endpoints count. Additional payments outside the term are not judged. The [State Council provisions](https://app.www.gov.cn/govdata/gov/201603/02/371762/article.html) address notice duration in point 3 and reporting dates in point 5. Neither is calculated here.

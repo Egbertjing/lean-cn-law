@@ -60,6 +60,8 @@
 
 本文件仅规定最高准则。为管理上下文长度并消除重复，**执行步骤只放在 `.agents/skills/`，架构参考与人类概览放在 `docs/`，具体约束以代码与测试为准**——请按当前任务直接打开对应入口，**不要一次性通读无关长文档**：
 
+维护者和负责人的 Agent 每次处理仓库任务时，都应在已有授权内[主动跟进本职事项](.agents/skills/lean-cn-law-governance-rsi/on-task.md)，无需另等治理指令。受托送审的作者 Agent 应[核实实际送审状态](.agents/skills/lean-cn-law-pr-repair/ready.md)。
+
 | 当前任务 | 直接打开（按需加载） |
 |---|---|
 | 首次参与、查重选题、不确定切入口 | [`.agents/skills/lean-cn-law-start/SKILL.md`](.agents/skills/lean-cn-law-start/SKILL.md) |

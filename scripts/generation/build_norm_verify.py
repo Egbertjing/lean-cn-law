@@ -638,11 +638,14 @@ def text_mapping_inventory(bindings: list[dict], include_terms: bool = False) ->
     # supply coverage to a parent. Keep both rows for regression diagnostics.
     by_anchor = {}
     raw = {}
-    for key, group in groups.items():
+    ordered_keys = sorted(groups)
+    for key in ordered_keys:
+        group = groups[key]
         raw[key] = mapped_text_coverage(key[-1], group["terms"])
         by_anchor.setdefault(key[:-1], []).append(key)
     result = []
-    for key, group in groups.items():
+    for key in ordered_keys:
+        group = groups[key]
         quotation = key[-1]
         coverage = dict(raw[key])
         positions = {i for a,b in coverage["spans"] for i in range(a,b)}
@@ -951,7 +954,7 @@ def render(registrations: dict, bindings: list[dict] | None = None) -> dict[Path
         lines.extend(["", "/-! 按法律归属生成的独立核验入口。 -/"])
         for source in owned:
             lines.extend(render_snapshot(source))
-        for row in mapped_by_owner.get(module, []):
+        for row in sorted(mapped_by_owner.get(module, []), key=lambda item: tuple(item["key"])):
             lines.extend(["", TEXT_MAPPING_INVENTORY_PREFIX +
                           json.dumps(row,ensure_ascii=False,separators=(",",":"))])
         parent_evidence = set(group.get("parent_evidence_witnesses", []))

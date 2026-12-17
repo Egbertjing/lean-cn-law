@@ -1,0 +1,80 @@
+[
+  {
+    "law_id": "cn_04_003",
+    "article": "body",
+    "module": "CnLaw.Semantics.Administrative.RetiredCadres.ProvisionalRules",
+    "theorem": "CnLaw.Semantics.Administrative.RetiredCadres.ProvisionalRules.resolutionAuthority_iff"
+  },
+  {
+    "law_id": "cn_04_003",
+    "article": "body",
+    "module": "CnLaw.Semantics.Administrative.RetiredCadres.ProvisionalRules",
+    "theorem": "CnLaw.Semantics.Administrative.RetiredCadres.ProvisionalRules.unitCovered_collective_iff"
+  },
+  {
+    "law_id": "cn_04_003",
+    "article": "body",
+    "module": "CnLaw.Semantics.Administrative.RetiredCadres.ProvisionalRules",
+    "theorem": "CnLaw.Semantics.Administrative.RetiredCadres.ProvisionalRules.meetsPeriodAndRank_grade_boundaries"
+  },
+  {
+    "law_id": "cn_04_003",
+    "article": "body",
+    "module": "CnLaw.Semantics.Administrative.RetiredCadres.ProvisionalRules",
+    "theorem": "CnLaw.Semantics.Administrative.RetiredCadres.ProvisionalRules.meetsAdminGradeAtLeast_none"
+  },
+  {
+    "law_id": "cn_04_003",
+    "article": "body",
+    "module": "CnLaw.Semantics.Administrative.RetiredCadres.ProvisionalRules",
+    "theorem": "CnLaw.Semantics.Administrative.RetiredCadres.ProvisionalRules.meetsPeriodAndRank_missing_grade"
+  },
+  {
+    "law_id": "cn_04_003",
+    "article": "body",
+    "module": "CnLaw.Semantics.Administrative.RetiredCadres.ProvisionalRules",
+    "theorem": "CnLaw.Semantics.Administrative.RetiredCadres.ProvisionalRules.shouldLixiu_established_iff"
+  },
+  {
+    "law_id": "cn_04_003",
+    "article": "body",
+    "module": "CnLaw.Semantics.Administrative.RetiredCadres.ProvisionalRules",
+    "theorem": "CnLaw.Semantics.Administrative.RetiredCadres.ProvisionalRules.shouldConvertRetiredToLixiu_established_iff"
+  },
+  {
+    "law_id": "cn_04_003",
+    "article": "body",
+    "module": "CnLaw.Semantics.Administrative.RetiredCadres.ProvisionalRules",
+    "theorem": "CnLaw.Semantics.Administrative.RetiredCadres.ProvisionalRules.lixiuApprovalSatisfied_iff"
+  },
+  {
+    "law_id": "cn_04_003",
+    "article": "body",
+    "module": "CnLaw.Semantics.Administrative.RetiredCadres.ProvisionalRules",
+    "theorem": "CnLaw.Semantics.Administrative.RetiredCadres.ProvisionalRules.managementBody_iff"
+  },
+  {
+    "law_id": "cn_04_003",
+    "article": "body",
+    "module": "CnLaw.Semantics.Administrative.RetiredCadres.ProvisionalRules",
+    "theorem": "CnLaw.Semantics.Administrative.RetiredCadres.ProvisionalRules.plateau_return_to_municipality_tension"
+  },
+  {
+    "law_id": "cn_04_003",
+    "article": "body",
+    "module": "CnLaw.Semantics.Administrative.RetiredCadres.ProvisionalRules",
+    "theorem": "CnLaw.Semantics.Administrative.RetiredCadres.ProvisionalRules.workInjuryNursingFeeWithinCap_iff"
+  },
+  {
+    "law_id": "cn_04_003",
+    "article": "body",
+    "module": "CnLaw.Semantics.Administrative.RetiredCadres.ProvisionalRules",
+    "theorem": "CnLaw.Semantics.Administrative.RetiredCadres.ProvisionalRules.funding_and_medical_channel_spec"
+  },
+  {
+    "law_id": "cn_04_003",
+    "article": "body",
+    "module": "CnLaw.Semantics.Administrative.RetiredCadres.ProvisionalRules",
+    "theorem": "CnLaw.Semantics.Administrative.RetiredCadres.ProvisionalRules.resettlementAllowanceFen_spec"
+  }
+]

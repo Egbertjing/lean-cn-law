@@ -1,0 +1,110 @@
+[
+  {
+    "law_id": "cn_06_016",
+    "article": "46",
+    "module": "CnLaw.Semantics.Social.WorkplaceSafety.HazardResponse",
+    "theorem": "CnLaw.Semantics.WorkplaceSafety.HazardResponse.escalation_iff"
+  },
+  {
+    "law_id": "cn_06_016",
+    "article": "46",
+    "module": "CnLaw.Semantics.Social.WorkplaceSafety.HazardResponse",
+    "theorem": "CnLaw.Semantics.WorkplaceSafety.HazardResponse.internal_trigger"
+  },
+  {
+    "law_id": "cn_06_016",
+    "article": "46",
+    "module": "CnLaw.Semantics.Social.WorkplaceSafety.HazardResponse",
+    "theorem": "CnLaw.Semantics.WorkplaceSafety.HazardResponse.duty_without_report"
+  },
+  {
+    "law_id": "cn_06_016",
+    "article": "55",
+    "module": "CnLaw.Semantics.Social.WorkplaceSafety.HazardResponse",
+    "theorem": "CnLaw.Semantics.WorkplaceSafety.HazardResponse.stop_and_leave"
+  },
+  {
+    "law_id": "cn_06_016",
+    "article": "55",
+    "module": "CnLaw.Semantics.Social.WorkplaceSafety.HazardResponse",
+    "theorem": "CnLaw.Semantics.WorkplaceSafety.HazardResponse.evacuation_protection"
+  },
+  {
+    "law_id": "cn_06_016",
+    "article": "55",
+    "module": "CnLaw.Semantics.Social.WorkplaceSafety.HazardResponse",
+    "theorem": "CnLaw.Semantics.WorkplaceSafety.HazardResponse.stop_protection"
+  },
+  {
+    "law_id": "cn_06_016",
+    "article": "55",
+    "module": "CnLaw.Semantics.Social.WorkplaceSafety.HazardResponse",
+    "theorem": "CnLaw.Semantics.WorkplaceSafety.HazardResponse.inconsistent_cause"
+  },
+  {
+    "law_id": "cn_06_016",
+    "article": "59",
+    "module": "CnLaw.Semantics.Social.WorkplaceSafety.HazardResponse",
+    "theorem": "CnLaw.Semantics.WorkplaceSafety.HazardResponse.immediate_routes"
+  },
+  {
+    "law_id": "cn_06_016",
+    "article": "61",
+    "module": "CnLaw.Semantics.Social.WorkplaceSafety.HazardResponse",
+    "theorem": "CnLaw.Semantics.WorkplaceSafety.HazardResponse.dispatched_duties"
+  },
+  {
+    "law_id": "cn_06_016",
+    "article": "65",
+    "module": "CnLaw.Semantics.Social.WorkplaceSafety.HazardResponse",
+    "theorem": "CnLaw.Semantics.WorkplaceSafety.HazardResponse.unsafe_major"
+  },
+  {
+    "law_id": "cn_06_016",
+    "article": "65",
+    "module": "CnLaw.Semantics.Social.WorkplaceSafety.HazardResponse",
+    "theorem": "CnLaw.Semantics.WorkplaceSafety.HazardResponse.recovery_review"
+  },
+  {
+    "law_id": "cn_06_016",
+    "article": "70",
+    "module": "CnLaw.Semantics.Social.WorkplaceSafety.HazardResponse",
+    "theorem": "CnLaw.Semantics.WorkplaceSafety.HazardResponse.power_iff"
+  },
+  {
+    "law_id": "cn_06_016",
+    "article": "70",
+    "module": "CnLaw.Semantics.Social.WorkplaceSafety.HazardResponse",
+    "theorem": "CnLaw.Semantics.WorkplaceSafety.HazardResponse.advance_iff"
+  },
+  {
+    "law_id": "cn_06_016",
+    "article": "70",
+    "module": "CnLaw.Semantics.Social.WorkplaceSafety.HazardResponse",
+    "theorem": "CnLaw.Semantics.WorkplaceSafety.HazardResponse.notice_boundary"
+  },
+  {
+    "law_id": "cn_06_016",
+    "article": "70",
+    "module": "CnLaw.Semantics.Social.WorkplaceSafety.HazardResponse",
+    "theorem": "CnLaw.Semantics.WorkplaceSafety.HazardResponse.cutoff_iff"
+  },
+  {
+    "law_id": "cn_06_016",
+    "article": "70",
+    "module": "CnLaw.Semantics.Social.WorkplaceSafety.HazardResponse",
+    "theorem": "CnLaw.Semantics.WorkplaceSafety.HazardResponse.urgent_limit"
+  },
+  {
+    "law_id": "cn_06_016",
+    "article": "70",
+    "module": "CnLaw.Semantics.Social.WorkplaceSafety.HazardResponse",
+    "theorem": "CnLaw.Semantics.WorkplaceSafety.HazardResponse.missing_lead"
+  },
+  {
+    "law_id": "cn_06_016",
+    "article": "70",
+    "module": "CnLaw.Semantics.Social.WorkplaceSafety.HazardResponse",
+    "theorem": "CnLaw.Semantics.WorkplaceSafety.HazardResponse.outside_order"
+  }
+]

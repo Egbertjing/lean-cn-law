@@ -1,0 +1,122 @@
+[
+  {
+    "law_id": "cn_05_020",
+    "article": "17",
+    "module": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies",
+    "theorem": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies.automatic_iff"
+  },
+  {
+    "law_id": "cn_05_020",
+    "article": "17",
+    "module": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies",
+    "theorem": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies.proof_separate"
+  },
+  {
+    "law_id": "cn_05_020",
+    "article": "17",
+    "module": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies",
+    "theorem": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies.filing_route"
+  },
+  {
+    "law_id": "cn_05_020",
+    "article": "18",
+    "module": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies",
+    "theorem": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies.goods_ground_iff"
+  },
+  {
+    "law_id": "cn_05_020",
+    "article": "18",
+    "module": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies",
+    "theorem": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies.ground_without_control"
+  },
+  {
+    "law_id": "cn_05_020",
+    "article": "21",
+    "module": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies",
+    "theorem": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies.technology_conflict"
+  },
+  {
+    "law_id": "cn_05_020",
+    "article": "21",
+    "module": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies",
+    "theorem": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies.goods_permission_iff"
+  },
+  {
+    "law_id": "cn_05_020",
+    "article": "21",
+    "module": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies",
+    "theorem": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies.quota_without_permission"
+  },
+  {
+    "law_id": "cn_05_020",
+    "article": "21",
+    "module": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies",
+    "theorem": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies.restricted_technology"
+  },
+  {
+    "law_id": "cn_05_020",
+    "article": "29",
+    "module": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies",
+    "theorem": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies.service_ground_iff"
+  },
+  {
+    "law_id": "cn_05_020",
+    "article": "41",
+    "module": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies",
+    "theorem": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies.inquiry_iff"
+  },
+  {
+    "law_id": "cn_05_020",
+    "article": "42",
+    "module": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies",
+    "theorem": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies.methods_iff"
+  },
+  {
+    "law_id": "cn_05_020",
+    "article": "42",
+    "module": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies",
+    "theorem": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies.notices_iff"
+  },
+  {
+    "law_id": "cn_05_020",
+    "article": "45",
+    "module": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies",
+    "theorem": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies.dumping_iff"
+  },
+  {
+    "law_id": "cn_05_020",
+    "article": "45",
+    "module": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies",
+    "theorem": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies.normal_edges"
+  },
+  {
+    "law_id": "cn_05_020",
+    "article": "45",
+    "module": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies",
+    "theorem": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies.price_missing"
+  },
+  {
+    "law_id": "cn_05_020",
+    "article": "47",
+    "module": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies",
+    "theorem": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies.subsidy_iff"
+  },
+  {
+    "law_id": "cn_05_020",
+    "article": "47",
+    "module": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies",
+    "theorem": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies.indirect_obstruction"
+  },
+  {
+    "law_id": "cn_05_020",
+    "article": "48",
+    "module": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies",
+    "theorem": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies.safeguard_iff"
+  },
+  {
+    "law_id": "cn_05_020",
+    "article": "48",
+    "module": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies",
+    "theorem": "CnLaw.Semantics.Economic.ForeignTrade.ControlsAndRemedies.obstruction_not_serious_injury"
+  }
+]

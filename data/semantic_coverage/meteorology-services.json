@@ -1,0 +1,110 @@
+[
+  {
+    "law_id": "cn_04_037",
+    "article": "12",
+    "module": "CnLaw.Semantics.Administrative.Meteorology.Services",
+    "theorem": "CnLaw.Semantics.Meteorology.Services.central_iff"
+  },
+  {
+    "law_id": "cn_04_037",
+    "article": "12",
+    "module": "CnLaw.Semantics.Administrative.Meteorology.Services",
+    "theorem": "CnLaw.Semantics.Meteorology.Services.provincial_iff"
+  },
+  {
+    "law_id": "cn_04_037",
+    "article": "12",
+    "module": "CnLaw.Semantics.Administrative.Meteorology.Services",
+    "theorem": "CnLaw.Semantics.Meteorology.Services.background_difference_iff"
+  },
+  {
+    "law_id": "cn_04_037",
+    "article": "12",
+    "module": "CnLaw.Semantics.Administrative.Meteorology.Services",
+    "theorem": "CnLaw.Semantics.Meteorology.Services.uncertain_background"
+  },
+  {
+    "law_id": "cn_04_037",
+    "article": "20",
+    "module": "CnLaw.Semantics.Administrative.Meteorology.Services",
+    "theorem": "CnLaw.Semantics.Meteorology.Services.radiation_iff"
+  },
+  {
+    "law_id": "cn_04_037",
+    "article": "21",
+    "module": "CnLaw.Semantics.Administrative.Meteorology.Services",
+    "theorem": "CnLaw.Semantics.Meteorology.Services.construction_iff"
+  },
+  {
+    "law_id": "cn_04_037",
+    "article": "21",
+    "module": "CnLaw.Semantics.Administrative.Meteorology.Services",
+    "theorem": "CnLaw.Semantics.Meteorology.Services.consent_alone_insufficient"
+  },
+  {
+    "law_id": "cn_04_037",
+    "article": "22",
+    "module": "CnLaw.Semantics.Administrative.Meteorology.Services",
+    "theorem": "CnLaw.Semantics.Meteorology.Services.duty_iff"
+  },
+  {
+    "law_id": "cn_04_037",
+    "article": "22",
+    "module": "CnLaw.Semantics.Administrative.Meteorology.Services",
+    "theorem": "CnLaw.Semantics.Meteorology.Services.ban_iff"
+  },
+  {
+    "law_id": "cn_04_037",
+    "article": "22",
+    "module": "CnLaw.Semantics.Administrative.Meteorology.Services",
+    "theorem": "CnLaw.Semantics.Meteorology.Services.conflicting_duty"
+  },
+  {
+    "law_id": "cn_04_037",
+    "article": "22",
+    "module": "CnLaw.Semantics.Administrative.Meteorology.Services",
+    "theorem": "CnLaw.Semantics.Meteorology.Services.specialist_iff"
+  },
+  {
+    "law_id": "cn_04_037",
+    "article": "22",
+    "module": "CnLaw.Semantics.Administrative.Meteorology.Services",
+    "theorem": "CnLaw.Semantics.Meteorology.Services.separate_audiences"
+  },
+  {
+    "law_id": "cn_04_037",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.Meteorology.Services",
+    "theorem": "CnLaw.Semantics.Meteorology.Services.operation_iff"
+  },
+  {
+    "law_id": "cn_04_037",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.Meteorology.Services",
+    "theorem": "CnLaw.Semantics.Meteorology.Services.outside_operation"
+  },
+  {
+    "law_id": "cn_04_037",
+    "article": "31",
+    "module": "CnLaw.Semantics.Administrative.Meteorology.Services",
+    "theorem": "CnLaw.Semantics.Meteorology.Services.installation_iff"
+  },
+  {
+    "law_id": "cn_04_037",
+    "article": "37",
+    "module": "CnLaw.Semantics.Administrative.Meteorology.Services",
+    "theorem": "CnLaw.Semantics.Meteorology.Services.lightning_iff"
+  },
+  {
+    "law_id": "cn_04_037",
+    "article": "37",
+    "module": "CnLaw.Semantics.Administrative.Meteorology.Services",
+    "theorem": "CnLaw.Semantics.Meteorology.Services.no_loss"
+  },
+  {
+    "law_id": "cn_04_037",
+    "article": "37",
+    "module": "CnLaw.Semantics.Administrative.Meteorology.Services",
+    "theorem": "CnLaw.Semantics.Meteorology.Services.contradictory_loss"
+  }
+]

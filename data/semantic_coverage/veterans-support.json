@@ -1,0 +1,122 @@
+[
+  {
+    "law_id": "cn_06_026",
+    "article": "14",
+    "module": "CnLaw.Semantics.Social.VeteransProtection.Support",
+    "theorem": "CnLaw.Semantics.VeteransProtection.Support.report_iff"
+  },
+  {
+    "law_id": "cn_06_026",
+    "article": "14",
+    "module": "CnLaw.Semantics.Social.VeteransProtection.Support",
+    "theorem": "CnLaw.Semantics.VeteransProtection.Support.report_edges"
+  },
+  {
+    "law_id": "cn_06_026",
+    "article": "14",
+    "module": "CnLaw.Semantics.Social.VeteransProtection.Support",
+    "theorem": "CnLaw.Semantics.VeteransProtection.Support.report_last"
+  },
+  {
+    "law_id": "cn_06_026",
+    "article": "14",
+    "module": "CnLaw.Semantics.Social.VeteransProtection.Support",
+    "theorem": "CnLaw.Semantics.VeteransProtection.Support.report_unresolved"
+  },
+  {
+    "law_id": "cn_06_026",
+    "article": "15",
+    "module": "CnLaw.Semantics.Social.VeteransProtection.Support",
+    "theorem": "CnLaw.Semantics.VeteransProtection.Support.pending_iff"
+  },
+  {
+    "law_id": "cn_06_026",
+    "article": "16",
+    "module": "CnLaw.Semantics.Social.VeteransProtection.Support",
+    "theorem": "CnLaw.Semantics.VeteransProtection.Support.files_iff"
+  },
+  {
+    "law_id": "cn_06_026",
+    "article": "16",
+    "module": "CnLaw.Semantics.Social.VeteransProtection.Support",
+    "theorem": "CnLaw.Semantics.VeteransProtection.Support.separate_records"
+  },
+  {
+    "law_id": "cn_06_026",
+    "article": "26",
+    "module": "CnLaw.Semantics.Social.VeteransProtection.Support",
+    "theorem": "CnLaw.Semantics.VeteransProtection.Support.placement_split"
+  },
+  {
+    "law_id": "cn_06_026",
+    "article": "26",
+    "module": "CnLaw.Semantics.Social.VeteransProtection.Support",
+    "theorem": "CnLaw.Semantics.VeteransProtection.Support.placement_unknown"
+  },
+  {
+    "law_id": "cn_06_026",
+    "article": "26",
+    "module": "CnLaw.Semantics.Social.VeteransProtection.Support",
+    "theorem": "CnLaw.Semantics.VeteransProtection.Support.retention_iff"
+  },
+  {
+    "law_id": "cn_06_026",
+    "article": "42",
+    "module": "CnLaw.Semantics.Social.VeteransProtection.Support",
+    "theorem": "CnLaw.Semantics.VeteransProtection.Support.hiring_split"
+  },
+  {
+    "law_id": "cn_06_026",
+    "article": "42",
+    "module": "CnLaw.Semantics.Social.VeteransProtection.Support",
+    "theorem": "CnLaw.Semantics.VeteransProtection.Support.hiring_unknown"
+  },
+  {
+    "law_id": "cn_06_026",
+    "article": "44",
+    "module": "CnLaw.Semantics.Social.VeteransProtection.Support",
+    "theorem": "CnLaw.Semantics.VeteransProtection.Support.credit_iff"
+  },
+  {
+    "law_id": "cn_06_026",
+    "article": "44",
+    "module": "CnLaw.Semantics.Social.VeteransProtection.Support",
+    "theorem": "CnLaw.Semantics.VeteransProtection.Support.credit_missing"
+  },
+  {
+    "law_id": "cn_06_026",
+    "article": "44",
+    "module": "CnLaw.Semantics.Social.VeteransProtection.Support",
+    "theorem": "CnLaw.Semantics.VeteransProtection.Support.credit_zero"
+  },
+  {
+    "law_id": "cn_06_026",
+    "article": "78",
+    "module": "CnLaw.Semantics.Social.VeteransProtection.Support",
+    "theorem": "CnLaw.Semantics.VeteransProtection.Support.fraud_iff"
+  },
+  {
+    "law_id": "cn_06_026",
+    "article": "78",
+    "module": "CnLaw.Semantics.Social.VeteransProtection.Support",
+    "theorem": "CnLaw.Semantics.VeteransProtection.Support.fraud_evidence"
+  },
+  {
+    "law_id": "cn_06_026",
+    "article": "79",
+    "module": "CnLaw.Semantics.Social.VeteransProtection.Support",
+    "theorem": "CnLaw.Semantics.VeteransProtection.Support.treatment_iff"
+  },
+  {
+    "law_id": "cn_06_026",
+    "article": "79",
+    "module": "CnLaw.Semantics.Social.VeteransProtection.Support",
+    "theorem": "CnLaw.Semantics.VeteransProtection.Support.challenge_iff"
+  },
+  {
+    "law_id": "cn_06_026",
+    "article": "79",
+    "module": "CnLaw.Semantics.Social.VeteransProtection.Support",
+    "theorem": "CnLaw.Semantics.VeteransProtection.Support.review_without_basis"
+  }
+]

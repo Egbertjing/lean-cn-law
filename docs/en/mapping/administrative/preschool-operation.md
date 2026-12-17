@@ -1,0 +1,21 @@
+## Kindergarten sponsorship, employment and operational liability
+
+The [Preschool Education Law of the People's Republic of China](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2025/art_f87d2d6e02044a51a8298ef377cbe81b.html) (`cn_04_080`) was adopted on 2024-11-08 and took effect on 2025-06-01. The [list of laws in force as of 2026-08-28](https://www.samr.gov.cn/fgs/sjdt/art/2026/art_93a4fbac2ce14ab6baab60b0cd452ef4.html) records the 2024 enactment. The 7 articles below matched the fixed mirror paragraph by paragraph on the market regulator's website.
+
+Module and namespace `CnLaw.Semantics.Administrative.Preschool.Operation`. [Source](../../../../CnLaw/Semantics/Administrative/Preschool/Operation.lean). Only the selected conditions are covered.
+
+| Provision | Facts that change the result | Proofs |
+| --- | --- | --- |
+| 34(1) | Any entity or individual founding or co-founding a for-profit private kindergarten triggers the ban by using fiscal funds, state assets, collective assets or donated assets. | `sponsorship_iff` |
+| 35(1) | Control by private capital through acquisitions or other means requires a public or nonprofit private target for this paragraph to apply. Conflicting positive classifications leave the result open. | `control_iff`, `conflicting_kind` |
+| 35(2) | The direct or indirect listing ban covers all kindergartens as corporate assets at home or abroad. A listed company investing stock-market proceeds in a for-profit private kindergarten or buying its assets triggers separate restrictions. A cash purchase needs no stock-market funding. | `listing_iff`, `purchase_independent` |
+| 41(1) | The kindergarten and its sponsor must meet applicable standards for both teachers and other staff. A shortfall in either category suffices. | `staffing_gap` |
+| 44(1–2) | At hiring, check with education, public security and other relevant authorities. A missed check and a hiring bar are separate. Listed or comparable records or another danger such as alcohol abuse can bar hiring even after a check. For current staff, immediate suspension and lawful termination still require a report to the county education authority. The model only identifies grounds for discretionary listing. | `bar_iff`, `query_separate`, `report_still_required` |
+| 59(2) | Either primary-style instruction or teaching primary courses suffices for a kindergarten. | `teaching_iff` |
+| 69(2–3) | Parents must be shown fee items, rates, services, refund rules and any other required information. Missing refund rules make disclosure incomplete. An improper charge requires collection and a breach of charging rules. | `disclosure_iff`, `disclosure_and_collection` |
+| 79(1.5, 1.7, 1.8) | Any selected teaching, staffing or fee violation grounds an order to correct within a time limit and a warning. An incorrect or uncertain subject leaves effects open. Unlawful gains trigger refund then confiscation. Serious circumstances trigger suspension of admissions and licence revocation. | `grounds_iff`, `subject_pending`, `consequences`, `shortfall_alone` |
+| 79(1–2) | A completed refund must strictly precede confiscation. Ties and reverse order fail. Missing evidence leaves order open. Only actual revocation under the preceding paragraph triggers this check for failure to arrange appropriate placements for enrolled children. | `sequence_iff`, `evidence_iff`, `order_boundary`, `revocation_distinct` |
+
+Missing or conflicting evidence leaves the individual fact open. Independent sufficient grounds can still decide a result. Article 79 covers only three grounds attributable to the kindergarten. Their absence establishes no exemption. Agency responsibilities, staffing standards, risks, course classification, fee rules, unlawful gains and severity require external assessment. Event ranks distinguish events on the same day. No refund amount is calculated.
+
+Existing proofs cover admission tests under Article 15 and class size under Article 29. The selected sentence of Article 41 sets no per-class headcount. Annual checks under [Article 62(2) of the Law on the Protection of Minors](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_54358c05e57642ab895176413f7cd4d7.html) fall outside the hiring check in Article 44. Article 44(3) on individual sponsors and the rules for other institutions under Article 59 are outside scope.

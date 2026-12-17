@@ -1,0 +1,122 @@
+[
+  {
+    "law_id": "cn_04_079",
+    "article": "19",
+    "module": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure",
+    "theorem": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure.bachelor_iff"
+  },
+  {
+    "law_id": "cn_04_079",
+    "article": "20",
+    "module": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure",
+    "theorem": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure.master_iff"
+  },
+  {
+    "law_id": "cn_04_079",
+    "article": "20",
+    "module": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure",
+    "theorem": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure.professional_work"
+  },
+  {
+    "law_id": "cn_04_079",
+    "article": "21",
+    "module": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure",
+    "theorem": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure.doctorate_iff"
+  },
+  {
+    "law_id": "cn_04_079",
+    "article": "21",
+    "module": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure",
+    "theorem": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure.professional_innovation"
+  },
+  {
+    "law_id": "cn_04_079",
+    "article": "21",
+    "module": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure",
+    "theorem": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure.unknown_track"
+  },
+  {
+    "law_id": "cn_04_079",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure",
+    "theorem": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure.review_steps"
+  },
+  {
+    "law_id": "cn_04_079",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure",
+    "theorem": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure.defense_vote_iff"
+  },
+  {
+    "law_id": "cn_04_079",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure",
+    "theorem": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure.panel_iff"
+  },
+  {
+    "law_id": "cn_04_079",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure",
+    "theorem": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure.invalid_defense"
+  },
+  {
+    "law_id": "cn_04_079",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure",
+    "theorem": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure.defense_cutoff"
+  },
+  {
+    "law_id": "cn_04_079",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure",
+    "theorem": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure.unanimous_panels"
+  },
+  {
+    "law_id": "cn_04_079",
+    "article": "27",
+    "module": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure",
+    "theorem": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure.recommendation_iff"
+  },
+  {
+    "law_id": "cn_04_079",
+    "article": "10",
+    "module": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure",
+    "theorem": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure.council_iff"
+  },
+  {
+    "law_id": "cn_04_079",
+    "article": "10",
+    "module": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure",
+    "theorem": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure.unknown_council"
+  },
+  {
+    "law_id": "cn_04_079",
+    "article": "10",
+    "module": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure",
+    "theorem": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure.council_cutoffs"
+  },
+  {
+    "law_id": "cn_04_079",
+    "article": "10",
+    "module": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure",
+    "theorem": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure.present_majority_insufficient"
+  },
+  {
+    "law_id": "cn_04_079",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure",
+    "theorem": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure.bachelor_decision_iff"
+  },
+  {
+    "law_id": "cn_04_079",
+    "article": "28",
+    "module": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure",
+    "theorem": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure.graduate_decision_iff"
+  },
+  {
+    "law_id": "cn_04_079",
+    "article": "28",
+    "module": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure",
+    "theorem": "CnLaw.Semantics.Administrative.Degree.GrantingProcedure.missing_minutes"
+  }
+]

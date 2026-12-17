@@ -1,0 +1,21 @@
+## Accessibility duties from construction to complaint handling
+
+[PRC Law on Building an Accessible Environment](https://wb.flk.npc.gov.cn/flfg/PDF/c845735d7d86448e9849051acbcb4aba.pdf) · `cn_06_029` · adopted 2023-06-28 · effective 2023-09-01. The [list of laws in force](https://www.samr.gov.cn/fgs/sjdt/art/2026/art_90e35faa8fc8479eb86162a3bcfaca14.html) dated 2026-03-12 lists the 2023 text. On 2026-12-17 the quoted passages matched the fixed mirror against the NPC Standing Committee Gazette.
+
+Module and namespace `CnLaw.Semantics.Social.AccessibilityConstruction.FacilitiesAndInformation`
+
+| Article and paragraph | Conditions and limits | Proofs |
+| --- | --- | --- |
+| 12.1–2 | Standards apply to new construction, alteration or extension of a listed or otherwise covered site. Planning, design, construction, acceptance and handover for use must each keep pace with the main project. Effective links and continuity with surrounding facilities are also required. Late handover alone defeats paragraph 2. | `standard_iff`, `coordination_iff` |
+| 18.1 | An existing covered site must fall short of standards to enter the planning scope. For governments at or above county level, check both a targeted plan and arrangements for implementation. | `plan_scope` |
+| 18.2–3 | Owners or managers form the default group. An applicable agreement can designate a user. If retrofitting is infeasible, the responsible party must take necessary alternative measures. This trigger can be assessed even when individual responsibility is unresolved. | `default_scope`, `no_agreement`, `substitute_trigger`, `designated_user` |
+| 22.1, 22.3 | State support covers lifts or other accessibility additions to existing multi-storey homes in older urban neighbourhoods. Paragraph 3 does not repeat the neighbourhood restriction. Check consultation and lawful cooperation by homeowners in existing multi-storey housing without deciding a vote. | `support_iff`, `lift_cooperation` |
+| 24.2 | A driver or passenger with a physical disability qualifies the vehicle for priority. Actual priority use calls for a conspicuously displayed special vehicle sign or a disability certificate. A certificate alone cannot establish who travelled in the vehicle. | `priority_iff`, `missing_proof_iff`, `passenger_with_card` |
+| 24.3 | If spaces are sufficient, vehicles driven by or carrying other people with limited mobility may also use them. Check each named group and other qualifying people. Failure to establish this permission implies no general ban. | `additional_iff`, `other_occupant` |
+| 29 | For governments at all levels and their relevant departments, assess general public information access for disabled and older people separately. Emergency information releases trigger simultaneous accessible communication when conditions permit. Unknown readiness leaves that duty unresolved even for a natural disaster release. | `emergency_iff`, `readiness_unknown` |
+| 37.1 | The relevant State Council departments must improve rules for medicine labels and package inserts and require producers and distributors to provide accessible versions of both. A requirement covering labels alone falls short even if both sets of rules are in place. | `medicine_iff`, `leaflet_required` |
+| 62.1 | When a competent department of a government at or above county level receives an accessibility complaint or report, it must handle the matter promptly and reply. A report alone suffices without prior proof of a violation. | `response_iff`, `report_only` |
+
+Article 18 does not rank owners and managers. Without an agreement, the model identifies an individual only if that person is the sole default candidate. Multiple candidates without an agreement or conflicting evidence of designation leave attribution unresolved. This is an evidentiary limit. Planning and responsibility are assessed separately.
+
+Facts can be established, negated or unresolved. Actor-specific performance remains unresolved outside the specified role. Assess space sufficiency, feasibility, lawful cooperation, emergency readiness and timeliness externally. Articles 29 and 37 list formats without deciding which combination suffices. The model neither adjudicates individual products nor imposes penalties.

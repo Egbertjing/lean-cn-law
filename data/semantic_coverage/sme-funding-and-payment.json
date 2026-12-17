@@ -1,0 +1,110 @@
+[
+  {
+    "law_id": "cn_05_033",
+    "article": "8",
+    "module": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment",
+    "theorem": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment.central_both"
+  },
+  {
+    "law_id": "cn_05_033",
+    "article": "8",
+    "module": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment",
+    "theorem": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment.local_performance"
+  },
+  {
+    "law_id": "cn_05_033",
+    "article": "10",
+    "module": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment",
+    "theorem": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment.permission_despite_omission"
+  },
+  {
+    "law_id": "cn_05_033",
+    "article": "10",
+    "module": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment",
+    "theorem": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment.local_scope"
+  },
+  {
+    "law_id": "cn_05_033",
+    "article": "16",
+    "module": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment",
+    "theorem": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment.service_requirements"
+  },
+  {
+    "law_id": "cn_05_033",
+    "article": "16",
+    "module": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment",
+    "theorem": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment.service_actor"
+  },
+  {
+    "law_id": "cn_05_033",
+    "article": "20",
+    "module": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment",
+    "theorem": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment.confirmation_missed"
+  },
+  {
+    "law_id": "cn_05_033",
+    "article": "20",
+    "module": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment",
+    "theorem": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment.timing_unknown"
+  },
+  {
+    "law_id": "cn_05_033",
+    "article": "40",
+    "module": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment",
+    "theorem": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment.both_shares"
+  },
+  {
+    "law_id": "cn_05_033",
+    "article": "40",
+    "module": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment",
+    "theorem": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment.unusable_report"
+  },
+  {
+    "law_id": "cn_05_033",
+    "article": "40",
+    "module": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment",
+    "theorem": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment.zero_reserved"
+  },
+  {
+    "law_id": "cn_05_033",
+    "article": "40",
+    "module": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment",
+    "theorem": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment.annual_edges"
+  },
+  {
+    "law_id": "cn_05_033",
+    "article": "40",
+    "module": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment",
+    "theorem": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment.inner_edges"
+  },
+  {
+    "law_id": "cn_05_033",
+    "article": "40",
+    "module": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment",
+    "theorem": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment.fixed_eighteen"
+  },
+  {
+    "law_id": "cn_05_033",
+    "article": "53",
+    "module": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment",
+    "theorem": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment.default_elements"
+  },
+  {
+    "law_id": "cn_05_033",
+    "article": "53",
+    "module": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment",
+    "theorem": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment.outside_or_unknown"
+  },
+  {
+    "law_id": "cn_05_033",
+    "article": "53",
+    "module": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment",
+    "theorem": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment.independent_loss"
+  },
+  {
+    "law_id": "cn_05_033",
+    "article": "53",
+    "module": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment",
+    "theorem": "CnLaw.Semantics.Economic.SMESupport.FundingAndPayment.confirmation_and_default"
+  }
+]

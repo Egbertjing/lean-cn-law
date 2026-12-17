@@ -1,0 +1,110 @@
+[
+  {
+    "law_id": "cn_09_008",
+    "article": "2",
+    "module": "CnLaw.Semantics.Procedural.RuralLandArbitration.ScopeAward",
+    "theorem": "CnLaw.Semantics.RuralLandArbitration.ScopeAward.scope_iff"
+  },
+  {
+    "law_id": "cn_09_008",
+    "article": "2",
+    "module": "CnLaw.Semantics.Procedural.RuralLandArbitration.ScopeAward",
+    "theorem": "CnLaw.Semantics.RuralLandArbitration.ScopeAward.taking_overrides"
+  },
+  {
+    "law_id": "cn_09_008",
+    "article": "10",
+    "module": "CnLaw.Semantics.Procedural.RuralLandArbitration.ScopeAward",
+    "theorem": "CnLaw.Semantics.RuralLandArbitration.ScopeAward.agreement_iff"
+  },
+  {
+    "law_id": "cn_09_008",
+    "article": "11",
+    "module": "CnLaw.Semantics.Procedural.RuralLandArbitration.ScopeAward",
+    "theorem": "CnLaw.Semantics.RuralLandArbitration.ScopeAward.receipt_effect"
+  },
+  {
+    "law_id": "cn_09_008",
+    "article": "11",
+    "module": "CnLaw.Semantics.Procedural.RuralLandArbitration.ScopeAward",
+    "theorem": "CnLaw.Semantics.RuralLandArbitration.ScopeAward.reversal_divergence"
+  },
+  {
+    "law_id": "cn_09_008",
+    "article": "11",
+    "module": "CnLaw.Semantics.Procedural.RuralLandArbitration.ScopeAward",
+    "theorem": "CnLaw.Semantics.RuralLandArbitration.ScopeAward.before_own_receipt"
+  },
+  {
+    "law_id": "cn_09_008",
+    "article": "13",
+    "module": "CnLaw.Semantics.Procedural.RuralLandArbitration.ScopeAward",
+    "theorem": "CnLaw.Semantics.RuralLandArbitration.ScopeAward.share_iff"
+  },
+  {
+    "law_id": "cn_09_008",
+    "article": "13",
+    "module": "CnLaw.Semantics.Procedural.RuralLandArbitration.ScopeAward",
+    "theorem": "CnLaw.Semantics.RuralLandArbitration.ScopeAward.share_unknown"
+  },
+  {
+    "law_id": "cn_09_008",
+    "article": "13",
+    "module": "CnLaw.Semantics.Procedural.RuralLandArbitration.ScopeAward",
+    "theorem": "CnLaw.Semantics.RuralLandArbitration.ScopeAward.half_boundary"
+  },
+  {
+    "law_id": "cn_09_008",
+    "article": "44",
+    "module": "CnLaw.Semantics.Procedural.RuralLandArbitration.ScopeAward",
+    "theorem": "CnLaw.Semantics.RuralLandArbitration.ScopeAward.majority_or_chief"
+  },
+  {
+    "law_id": "cn_09_008",
+    "article": "44",
+    "module": "CnLaw.Semantics.Procedural.RuralLandArbitration.ScopeAward",
+    "theorem": "CnLaw.Semantics.RuralLandArbitration.ScopeAward.award_unknown"
+  },
+  {
+    "law_id": "cn_09_008",
+    "article": "47",
+    "module": "CnLaw.Semantics.Procedural.RuralLandArbitration.ScopeAward",
+    "theorem": "CnLaw.Semantics.RuralLandArbitration.ScopeAward.duration_iff"
+  },
+  {
+    "law_id": "cn_09_008",
+    "article": "47",
+    "module": "CnLaw.Semantics.Procedural.RuralLandArbitration.ScopeAward",
+    "theorem": "CnLaw.Semantics.RuralLandArbitration.ScopeAward.extension_checks"
+  },
+  {
+    "law_id": "cn_09_008",
+    "article": "47",
+    "module": "CnLaw.Semantics.Procedural.RuralLandArbitration.ScopeAward",
+    "theorem": "CnLaw.Semantics.RuralLandArbitration.ScopeAward.duration_unknown"
+  },
+  {
+    "law_id": "cn_09_008",
+    "article": "47",
+    "module": "CnLaw.Semantics.Procedural.RuralLandArbitration.ScopeAward",
+    "theorem": "CnLaw.Semantics.RuralLandArbitration.ScopeAward.duration_edges"
+  },
+  {
+    "law_id": "cn_09_008",
+    "article": "48",
+    "module": "CnLaw.Semantics.Procedural.RuralLandArbitration.ScopeAward",
+    "theorem": "CnLaw.Semantics.RuralLandArbitration.ScopeAward.challenge_iff"
+  },
+  {
+    "law_id": "cn_09_008",
+    "article": "48",
+    "module": "CnLaw.Semantics.Procedural.RuralLandArbitration.ScopeAward",
+    "theorem": "CnLaw.Semantics.RuralLandArbitration.ScopeAward.challenge_edges"
+  },
+  {
+    "law_id": "cn_09_008",
+    "article": "48",
+    "module": "CnLaw.Semantics.Procedural.RuralLandArbitration.ScopeAward",
+    "theorem": "CnLaw.Semantics.RuralLandArbitration.ScopeAward.effective_iff"
+  }
+]

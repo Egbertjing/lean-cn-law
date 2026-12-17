@@ -1,0 +1,116 @@
+[
+  {
+    "law_id": "cn_05_065",
+    "article": "13",
+    "module": "CnLaw.Semantics.Economic.FoodSecurity.Supply",
+    "theorem": "CnLaw.Semantics.FoodSecurity.Supply.priority_needed"
+  },
+  {
+    "law_id": "cn_05_065",
+    "article": "13",
+    "module": "CnLaw.Semantics.Economic.FoodSecurity.Supply",
+    "theorem": "CnLaw.Semantics.FoodSecurity.Supply.report_omission"
+  },
+  {
+    "law_id": "cn_05_065",
+    "article": "30",
+    "module": "CnLaw.Semantics.Economic.FoodSecurity.Supply",
+    "theorem": "CnLaw.Semantics.FoodSecurity.Supply.separation_iff"
+  },
+  {
+    "law_id": "cn_05_065",
+    "article": "30",
+    "module": "CnLaw.Semantics.Economic.FoodSecurity.Supply",
+    "theorem": "CnLaw.Semantics.FoodSecurity.Supply.divest_iff"
+  },
+  {
+    "law_id": "cn_05_065",
+    "article": "30",
+    "module": "CnLaw.Semantics.Economic.FoodSecurity.Supply",
+    "theorem": "CnLaw.Semantics.FoodSecurity.Supply.provincial_split"
+  },
+  {
+    "law_id": "cn_05_065",
+    "article": "30",
+    "module": "CnLaw.Semantics.Economic.FoodSecurity.Supply",
+    "theorem": "CnLaw.Semantics.FoodSecurity.Supply.other_organization"
+  },
+  {
+    "law_id": "cn_05_065",
+    "article": "31",
+    "module": "CnLaw.Semantics.Economic.FoodSecurity.Supply",
+    "theorem": "CnLaw.Semantics.FoodSecurity.Supply.clean_report_iff"
+  },
+  {
+    "law_id": "cn_05_065",
+    "article": "31",
+    "module": "CnLaw.Semantics.Economic.FoodSecurity.Supply",
+    "theorem": "CnLaw.Semantics.FoodSecurity.Supply.one_false_report"
+  },
+  {
+    "law_id": "cn_05_065",
+    "article": "29",
+    "module": "CnLaw.Semantics.Economic.FoodSecurity.Supply",
+    "theorem": "CnLaw.Semantics.FoodSecurity.Supply.unauthorized_iff"
+  },
+  {
+    "law_id": "cn_05_065",
+    "article": "67",
+    "module": "CnLaw.Semantics.Economic.FoodSecurity.Supply",
+    "theorem": "CnLaw.Semantics.FoodSecurity.Supply.referral_iff"
+  },
+  {
+    "law_id": "cn_05_065",
+    "article": "67",
+    "module": "CnLaw.Semantics.Economic.FoodSecurity.Supply",
+    "theorem": "CnLaw.Semantics.FoodSecurity.Supply.outsider_pending"
+  },
+  {
+    "law_id": "cn_05_065",
+    "article": "39",
+    "module": "CnLaw.Semantics.Economic.FoodSecurity.Supply",
+    "theorem": "CnLaw.Semantics.FoodSecurity.Supply.stock_scope"
+  },
+  {
+    "law_id": "cn_05_065",
+    "article": "39",
+    "module": "CnLaw.Semantics.Economic.FoodSecurity.Supply",
+    "theorem": "CnLaw.Semantics.FoodSecurity.Supply.stock_trigger"
+  },
+  {
+    "law_id": "cn_05_065",
+    "article": "42",
+    "module": "CnLaw.Semantics.Economic.FoodSecurity.Supply",
+    "theorem": "CnLaw.Semantics.FoodSecurity.Supply.processing_iff"
+  },
+  {
+    "law_id": "cn_05_065",
+    "article": "42",
+    "module": "CnLaw.Semantics.Economic.FoodSecurity.Supply",
+    "theorem": "CnLaw.Semantics.FoodSecurity.Supply.small_processor"
+  },
+  {
+    "law_id": "cn_05_065",
+    "article": "50",
+    "module": "CnLaw.Semantics.Economic.FoodSecurity.Supply",
+    "theorem": "CnLaw.Semantics.FoodSecurity.Supply.response_iff"
+  },
+  {
+    "law_id": "cn_05_065",
+    "article": "50",
+    "module": "CnLaw.Semantics.Economic.FoodSecurity.Supply",
+    "theorem": "CnLaw.Semantics.FoodSecurity.Supply.late_response"
+  },
+  {
+    "law_id": "cn_05_065",
+    "article": "51",
+    "module": "CnLaw.Semantics.Economic.FoodSecurity.Supply",
+    "theorem": "CnLaw.Semantics.FoodSecurity.Supply.recovery_iff"
+  },
+  {
+    "law_id": "cn_05_065",
+    "article": "51",
+    "module": "CnLaw.Semantics.Economic.FoodSecurity.Supply",
+    "theorem": "CnLaw.Semantics.FoodSecurity.Supply.separate_stages"
+  }
+]

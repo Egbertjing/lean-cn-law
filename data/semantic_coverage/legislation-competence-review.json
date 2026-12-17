@@ -1,0 +1,98 @@
+[
+  {
+    "law_id": "cn_02_035",
+    "article": "11",
+    "module": "CnLaw.Semantics.Constitutional.Legislation.CompetenceReview",
+    "theorem": "CnLaw.Semantics.Legislation.CompetenceReview.liberty_iff"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "12",
+    "module": "CnLaw.Semantics.Constitutional.Legislation.CompetenceReview",
+    "theorem": "CnLaw.Semantics.Legislation.CompetenceReview.liberty_blocks_delegation"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "12",
+    "module": "CnLaw.Semantics.Constitutional.Legislation.CompetenceReview",
+    "theorem": "CnLaw.Semantics.Legislation.CompetenceReview.remaining_subject"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "13",
+    "module": "CnLaw.Semantics.Constitutional.Legislation.CompetenceReview",
+    "theorem": "CnLaw.Semantics.Legislation.CompetenceReview.five_year_edges"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "13",
+    "module": "CnLaw.Semantics.Constitutional.Legislation.CompetenceReview",
+    "theorem": "CnLaw.Semantics.Legislation.CompetenceReview.invalid_term"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "13",
+    "module": "CnLaw.Semantics.Constitutional.Legislation.CompetenceReview",
+    "theorem": "CnLaw.Semantics.Legislation.CompetenceReview.report_difference"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "13",
+    "module": "CnLaw.Semantics.Constitutional.Legislation.CompetenceReview",
+    "theorem": "CnLaw.Semantics.Legislation.CompetenceReview.missing_report_date"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "13",
+    "module": "CnLaw.Semantics.Constitutional.Legislation.CompetenceReview",
+    "theorem": "CnLaw.Semantics.Legislation.CompetenceReview.no_window"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "81",
+    "module": "CnLaw.Semantics.Constitutional.Legislation.CompetenceReview",
+    "theorem": "CnLaw.Semantics.Legislation.CompetenceReview.listed_and_override"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "81",
+    "module": "CnLaw.Semantics.Constitutional.Legislation.CompetenceReview",
+    "theorem": "CnLaw.Semantics.Legislation.CompetenceReview.scope_evidence"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "82",
+    "module": "CnLaw.Semantics.Constitutional.Legislation.CompetenceReview",
+    "theorem": "CnLaw.Semantics.Legislation.CompetenceReview.city_first_iff"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "82",
+    "module": "CnLaw.Semantics.Constitutional.Legislation.CompetenceReview",
+    "theorem": "CnLaw.Semantics.Legislation.CompetenceReview.no_city_shortcut"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "104",
+    "module": "CnLaw.Semantics.Constitutional.Legislation.CompetenceReview",
+    "theorem": "CnLaw.Semantics.Legislation.CompetenceReview.past_bar_iff"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "104",
+    "module": "CnLaw.Semantics.Constitutional.Legislation.CompetenceReview",
+    "theorem": "CnLaw.Semantics.Legislation.CompetenceReview.incomplete_exception"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "105",
+    "module": "CnLaw.Semantics.Constitutional.Legislation.CompetenceReview",
+    "theorem": "CnLaw.Semantics.Legislation.CompetenceReview.referral_iff"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "105",
+    "module": "CnLaw.Semantics.Constitutional.Legislation.CompetenceReview",
+    "theorem": "CnLaw.Semantics.Legislation.CompetenceReview.missing_priority"
+  }
+]

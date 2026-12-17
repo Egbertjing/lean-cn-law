@@ -1,0 +1,65 @@
+{
+  "scenarios": {
+    "cases": 99,
+    "rows": 393,
+    "sha256": "90b5de42f714e8ca5296d64db724a32430553f7b7154462abf5a1931ac2a17df",
+    "stages": {
+      "noOpen": 2,
+      "noEvaluate": 2,
+      "shortPool": 5,
+      "ranked": 59,
+      "review": 16,
+      "shortValid": 4,
+      "brandPending": 3,
+      "invalidDecision": 8
+    },
+    "flags": {
+      "0": 311,
+      "1": 3,
+      "2": 8,
+      "3": 1,
+      "4": 14,
+      "5": 3,
+      "6": 1,
+      "7": 10,
+      "8": 7,
+      "9": 1,
+      "10": 1,
+      "11": 1,
+      "12": 1,
+      "13": 1,
+      "14": 1,
+      "15": 1
+    }
+  },
+  "controls": {
+    "anchors": 3,
+    "validationFailuresCaught": 19
+  },
+  "switches": {
+    "triples": 1066,
+    "triggered": 728,
+    "strictBrandSwitches": 572,
+    "nonleaderSwitches": 30,
+    "expertOnlySwitches": 182,
+    "strictOriginalWinnerSwitches": 516,
+    "untriggered": 338,
+    "tiedWhenApproved": 3
+  },
+  "lattice": {
+    "discountPairs": 55296,
+    "secondDefinitionPairs": 27648,
+    "secondDefinitionChanged": 2619,
+    "raisedThresholdPairs": 27648,
+    "raisedThresholdChanged": 20952,
+    "counterfactualResamples": 8652,
+    "newReviewIfResampled": 324,
+    "discountSelectionOrRankChanged": 4236,
+    "stages": {
+      "review": 22308,
+      "ranked": 83384,
+      "shortValid": 1668,
+      "brandPending": 3232
+    }
+  }
+}

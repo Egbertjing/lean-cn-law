@@ -1,0 +1,14 @@
+# Physicians Law on disclosure, emergency treatment and consent to medication
+
+[Statutory text in Chinese](https://qsy.jinan.gov.cn/colqsy10166/art/2025/art_qsy10166_qsy69124.html), adopted 2021-08-20, effective 2022-03-01. `cn_04_076`
+
+Module and namespace `CnLaw.Semantics.Administrative.Physicians.ClinicalConsent`
+
+Each check concerns a specific act by one physician. Disclosure, written consent, emergency approval and prior consent are distinct. Failure of a listed route alone does not establish illegality. Clinical assessments and applicability are external. Missing evidence can leave a condition unresolved.
+
+| Provision and model | Test and limits | Theorems |
+|---|---|---|
+| [Art. 25](../../../../CnLaw/Semantics/Administrative/Physicians/ClinicalConsent.lean#L46) | For procedures such as surgery, the recipient depends on whether disclosure to the patient is possible and appropriate. Where both hold, a relative’s consent cannot cure the lack of patient consent. | `CnLaw.Semantics.Administrative.Physicians.ClinicalConsent.specific_consent_iff`<br>`CnLaw.Semantics.Administrative.Physicians.ClinicalConsent.inappropriate_uses_relative`<br>`CnLaw.Semantics.Administrative.Physicians.ClinicalConsent.relative_cannot_replace_patient` |
+| [Art. 26](../../../../CnLaw/Semantics/Administrative/Physicians/ClinicalConsent.lean#L75) | Clinical research requires compliance, ethical conduct, ethics review and written informed consent. Review alone cannot replace writing. | `CnLaw.Semantics.Administrative.Physicians.ClinicalConsent.research_iff`<br>`CnLaw.Semantics.Administrative.Physicians.ClinicalConsent.review_cannot_replace_writing` |
+| [Art. 27](../../../../CnLaw/Semantics/Administrative/Physicians/ClinicalConsent.lean#L106) | Refusal of emergency care is separate from the immediate treatment route. Approval by an authorized person cannot establish that opinions were unobtainable. Absence of approval does not excuse refusal. | `CnLaw.Semantics.Administrative.Physicians.ClinicalConsent.immediate_route_iff`<br>`CnLaw.Semantics.Administrative.Physicians.ClinicalConsent.refusal_independent_of_approval`<br>`CnLaw.Semantics.Administrative.Physicians.ClinicalConsent.delegate_preserves_unknown_opinion`<br>`CnLaw.Semantics.Administrative.Physicians.ClinicalConsent.refusal_without_immediate_route` |
+| [Art. 29](../../../../CnLaw/Semantics/Administrative/Physicians/ClinicalConsent.lean#L137) | Use not specified in the drug instructions requires special circumstances, the patient’s prior express informed consent and evidence for that use. The relative route under Article 25 does not establish this consent. | `CnLaw.Semantics.Administrative.Physicians.ClinicalConsent.unlisted_use_iff`<br>`CnLaw.Semantics.Administrative.Physicians.ClinicalConsent.evidence_still_required`<br>`CnLaw.Semantics.Administrative.Physicians.ClinicalConsent.relative_path_does_not_supply_patient_consent` |

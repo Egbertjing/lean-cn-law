@@ -1,0 +1,98 @@
+[
+  {
+    "law_id": "cn_04_067",
+    "article": "15",
+    "module": "CnLaw.Semantics.Administrative.PublicLibrary.EstablishmentAndOperations",
+    "theorem": "CnLaw.Semantics.PublicLibrary.EstablishmentAndOperations.ready_iff"
+  },
+  {
+    "law_id": "cn_04_067",
+    "article": "15",
+    "module": "CnLaw.Semantics.Administrative.PublicLibrary.EstablishmentAndOperations",
+    "theorem": "CnLaw.Semantics.PublicLibrary.EstablishmentAndOperations.funding_boundary"
+  },
+  {
+    "law_id": "cn_04_067",
+    "article": "16",
+    "module": "CnLaw.Semantics.Administrative.PublicLibrary.EstablishmentAndOperations",
+    "theorem": "CnLaw.Semantics.PublicLibrary.EstablishmentAndOperations.charter_iff"
+  },
+  {
+    "law_id": "cn_04_067",
+    "article": "16",
+    "module": "CnLaw.Semantics.Administrative.PublicLibrary.EstablishmentAndOperations",
+    "theorem": "CnLaw.Semantics.PublicLibrary.EstablishmentAndOperations.missing_plan"
+  },
+  {
+    "law_id": "cn_04_067",
+    "article": "17",
+    "module": "CnLaw.Semantics.Administrative.PublicLibrary.EstablishmentAndOperations",
+    "theorem": "CnLaw.Semantics.PublicLibrary.EstablishmentAndOperations.pending_iff"
+  },
+  {
+    "law_id": "cn_04_067",
+    "article": "17",
+    "module": "CnLaw.Semantics.Administrative.PublicLibrary.EstablishmentAndOperations",
+    "theorem": "CnLaw.Semantics.PublicLibrary.EstablishmentAndOperations.change_after_formation"
+  },
+  {
+    "law_id": "cn_04_067",
+    "article": "20",
+    "module": "CnLaw.Semantics.Administrative.PublicLibrary.EstablishmentAndOperations",
+    "theorem": "CnLaw.Semantics.PublicLibrary.EstablishmentAndOperations.naming_iff"
+  },
+  {
+    "law_id": "cn_04_067",
+    "article": "20",
+    "module": "CnLaw.Semantics.Administrative.PublicLibrary.EstablishmentAndOperations",
+    "theorem": "CnLaw.Semantics.PublicLibrary.EstablishmentAndOperations.founder_boundary"
+  },
+  {
+    "law_id": "cn_04_067",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.PublicLibrary.EstablishmentAndOperations",
+    "theorem": "CnLaw.Semantics.PublicLibrary.EstablishmentAndOperations.collection_checks"
+  },
+  {
+    "law_id": "cn_04_067",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.PublicLibrary.EstablishmentAndOperations",
+    "theorem": "CnLaw.Semantics.PublicLibrary.EstablishmentAndOperations.missing_local"
+  },
+  {
+    "law_id": "cn_04_067",
+    "article": "28",
+    "module": "CnLaw.Semantics.Administrative.PublicLibrary.EstablishmentAndOperations",
+    "theorem": "CnLaw.Semantics.PublicLibrary.EstablishmentAndOperations.breach_iff"
+  },
+  {
+    "law_id": "cn_04_067",
+    "article": "28",
+    "module": "CnLaw.Semantics.Administrative.PublicLibrary.EstablishmentAndOperations",
+    "theorem": "CnLaw.Semantics.PublicLibrary.EstablishmentAndOperations.disposal_independence"
+  },
+  {
+    "law_id": "cn_04_067",
+    "article": "28",
+    "module": "CnLaw.Semantics.Administrative.PublicLibrary.EstablishmentAndOperations",
+    "theorem": "CnLaw.Semantics.PublicLibrary.EstablishmentAndOperations.special_gap"
+  },
+  {
+    "law_id": "cn_04_067",
+    "article": "28",
+    "module": "CnLaw.Semantics.Administrative.PublicLibrary.EstablishmentAndOperations",
+    "theorem": "CnLaw.Semantics.PublicLibrary.EstablishmentAndOperations.fragile_item"
+  },
+  {
+    "law_id": "cn_04_067",
+    "article": "29",
+    "module": "CnLaw.Semantics.Administrative.PublicLibrary.EstablishmentAndOperations",
+    "theorem": "CnLaw.Semantics.PublicLibrary.EstablishmentAndOperations.business_iff"
+  },
+  {
+    "law_id": "cn_04_067",
+    "article": "29",
+    "module": "CnLaw.Semantics.Administrative.PublicLibrary.EstablishmentAndOperations",
+    "theorem": "CnLaw.Semantics.PublicLibrary.EstablishmentAndOperations.relation_unverified"
+  }
+]

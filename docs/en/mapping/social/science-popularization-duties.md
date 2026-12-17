@@ -1,0 +1,22 @@
+## Who must provide science outreach and public access?
+
+The [Law of the People’s Republic of China on Popularization of Science and Technology](https://most.gov.cn/xxgk/xinxifenlei/fdzdgknr/fgzc/flfg/202412/t20241226_192778.html) was revised, promulgated and took effect on 2024-12-25. See the [NPC list of laws in force, page 24](https://www.npc.gov.cn/c2/c30834/202603/P020260316580245162685.pdf#page=24). All 16 excerpts match the Ministry of Science and Technology text and the pinned mirror.
+
+`cn_06_017` · Module `CnLaw.Semantics.Social.SciencePopularization.Duties` · Namespace `CnLaw.Semantics.SciencePopularization`
+
+| Article (paragraph) | Facts and legal consequences | Proofs |
+| --- | --- | --- |
+| 20(2) | University compliance on these points requires general science and technology courses, research integrity and technology ethics education, inclusion in public service functions and necessary support. | `university_iff` |
+| 22(1) | Research and development institutions and universities must support and organize activities by scientific and technical personnel and teachers. Capacity qualifies the option to establish dedicated posts and premises. | `organization_iff`, `capacity_only_for_setting` |
+| 40(1,3) | Scientific and technical personnel and teachers must participate actively and provide support. Encouragement for older scientific and technical personnel coexists with that duty. | `participation_iff`, `senior_still_obliged` |
+| 35(1) | For products and services supplied and information published by organizations or individuals, check lawfulness, scientific soundness and absence of false or erroneous content together. | `quality_iff` |
+| 36(1,2) | The responsible department must promptly clarify and correct widely disseminated, seriously harmful false or erroneous information. Even with limited spread, a network service provider discovering such dissemination by users must act immediately to contain it. | `clarification_iff`, `discovery_without_wide_spread`, `distinct_evidence` |
+| 44(1,2) | Governments must budget at their own level. Separately check whether a relevant department failed to arrange needed funding. Conflicting central and local identities leave budget compliance unresolved. | `funding_separate`, `conflicting_levels` |
+| 46(1,2) | Construction support depends on planning conformity. Operating performance assessment concerns fiscally supported venues. If government investment in construction remains unknown, access and conversion remain unresolved. | `funding_is_not_construction` |
+| 46(2) | Venues built with government investment require necessary full-time staff, year-round public access and free or discounted admission for young people. Unauthorized conversion is prohibited. Discretionary subsidies for financial difficulty and need do not waive access. | `access_iff`, `authorization_pending`, `subsidy_iff`, `aid_does_not_waive` |
+| 47(2) | Fiscally established research and development institutions, universities and vocational schools must open science and technology infrastructure and resources to the public when conditions permit. Vocational status alone cannot establish Article 22 coverage. | `resources_iff`, `vocational_only` |
+| 51(1) | Science and technology program projects established with fiscal funds require reasonable outreach tasks tailored to project needs unless classified. Unknown classification leaves applicability unresolved. The exception implies no prohibition. | `project_iff`, `secrecy_boundary` |
+
+Each row covers selected clauses. A finding may be established, negated or unresolved. Conflicting evidence leaves the disputed fact unresolved. A negative condition gives no general exemption. Verify status, competence, capacity, youth eligibility, concessions, reach, harm, authorization and classification externally. No numerical deadline is inferred from prompt or immediate action.
+
+Article 46 distinguishes funding from government investment in construction. It does not establish free admission for everyone. Unclear authorization for a conversion and conflicting reports denying conversion yet asserting unauthorized conversion both leave unauthorized use unresolved. Article 56 remedies stay in `Science.Support`. For donations, preferences, use of funds and recovery see `Science.BenefitRecovery` and `Science.Support` (49, 50, 53, 55–57). The examples test assumptions and establish no legislative defect.

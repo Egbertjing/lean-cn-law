@@ -1,0 +1,104 @@
+[
+  {
+    "law_id": "cn_04_021",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.UrbanRealEstate.DevelopmentTransfer",
+    "theorem": "CnLaw.Semantics.Administrative.UrbanRealEstate.DevelopmentTransfer.idle_thresholds"
+  },
+  {
+    "law_id": "cn_04_021",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.UrbanRealEstate.DevelopmentTransfer",
+    "theorem": "CnLaw.Semantics.Administrative.UrbanRealEstate.DevelopmentTransfer.delay_exception"
+  },
+  {
+    "law_id": "cn_04_021",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.UrbanRealEstate.DevelopmentTransfer",
+    "theorem": "CnLaw.Semantics.Administrative.UrbanRealEstate.DevelopmentTransfer.idle_missing"
+  },
+  {
+    "law_id": "cn_04_021",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.UrbanRealEstate.DevelopmentTransfer",
+    "theorem": "CnLaw.Semantics.Administrative.UrbanRealEstate.DevelopmentTransfer.cap_edges"
+  },
+  {
+    "law_id": "cn_04_021",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.UrbanRealEstate.DevelopmentTransfer",
+    "theorem": "CnLaw.Semantics.Administrative.UrbanRealEstate.DevelopmentTransfer.idle_uncertain"
+  },
+  {
+    "law_id": "cn_04_021",
+    "article": "39",
+    "module": "CnLaw.Semantics.Administrative.UrbanRealEstate.DevelopmentTransfer",
+    "theorem": "CnLaw.Semantics.Administrative.UrbanRealEstate.DevelopmentTransfer.investment_edges"
+  },
+  {
+    "law_id": "cn_04_021",
+    "article": "39",
+    "module": "CnLaw.Semantics.Administrative.UrbanRealEstate.DevelopmentTransfer",
+    "theorem": "CnLaw.Semantics.Administrative.UrbanRealEstate.DevelopmentTransfer.investment_exact"
+  },
+  {
+    "law_id": "cn_04_021",
+    "article": "39",
+    "module": "CnLaw.Semantics.Administrative.UrbanRealEstate.DevelopmentTransfer",
+    "theorem": "CnLaw.Semantics.Administrative.UrbanRealEstate.DevelopmentTransfer.transfer_iff"
+  },
+  {
+    "law_id": "cn_04_021",
+    "article": "38",
+    "module": "CnLaw.Semantics.Administrative.UrbanRealEstate.DevelopmentTransfer",
+    "theorem": "CnLaw.Semantics.Administrative.UrbanRealEstate.DevelopmentTransfer.tract_bar"
+  },
+  {
+    "law_id": "cn_04_021",
+    "article": "38",
+    "module": "CnLaw.Semantics.Administrative.UrbanRealEstate.DevelopmentTransfer",
+    "theorem": "CnLaw.Semantics.Administrative.UrbanRealEstate.DevelopmentTransfer.recovery_distinct"
+  },
+  {
+    "law_id": "cn_04_021",
+    "article": "40",
+    "module": "CnLaw.Semantics.Administrative.UrbanRealEstate.DevelopmentTransfer",
+    "theorem": "CnLaw.Semantics.Administrative.UrbanRealEstate.DevelopmentTransfer.ordinary_allocation"
+  },
+  {
+    "law_id": "cn_04_021",
+    "article": "40",
+    "module": "CnLaw.Semantics.Administrative.UrbanRealEstate.DevelopmentTransfer",
+    "theorem": "CnLaw.Semantics.Administrative.UrbanRealEstate.DevelopmentTransfer.waiver_switch"
+  },
+  {
+    "law_id": "cn_04_021",
+    "article": "41",
+    "module": "CnLaw.Semantics.Administrative.UrbanRealEstate.DevelopmentTransfer",
+    "theorem": "CnLaw.Semantics.Administrative.UrbanRealEstate.DevelopmentTransfer.contract_iff"
+  },
+  {
+    "law_id": "cn_04_021",
+    "article": "51",
+    "module": "CnLaw.Semantics.Administrative.UrbanRealEstate.DevelopmentTransfer",
+    "theorem": "CnLaw.Semantics.Administrative.UrbanRealEstate.DevelopmentTransfer.priority_iff"
+  },
+  {
+    "law_id": "cn_04_021",
+    "article": "52",
+    "module": "CnLaw.Semantics.Administrative.UrbanRealEstate.DevelopmentTransfer",
+    "theorem": "CnLaw.Semantics.Administrative.UrbanRealEstate.DevelopmentTransfer.separate_proceeds"
+  },
+  {
+    "law_id": "cn_04_021",
+    "article": "62",
+    "module": "CnLaw.Semantics.Administrative.UrbanRealEstate.DevelopmentTransfer",
+    "theorem": "CnLaw.Semantics.Administrative.UrbanRealEstate.DevelopmentTransfer.conveyance_iff"
+  },
+  {
+    "law_id": "cn_04_021",
+    "article": "62",
+    "module": "CnLaw.Semantics.Administrative.UrbanRealEstate.DevelopmentTransfer",
+    "theorem": "CnLaw.Semantics.Administrative.UrbanRealEstate.DevelopmentTransfer.inconsistent_disposal"
+  }
+]

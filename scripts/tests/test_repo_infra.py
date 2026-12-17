@@ -116,6 +116,8 @@ class RepoInfraTests(unittest.TestCase):
         self.assertEqual(
             (ROOT / "site/assets/defects_ledger.json").read_bytes(),
             (ROOT / "results/unified_defects_ledger.json").read_bytes(),
+            "site/assets/defects_ledger.json and results/unified_defects_ledger.json must match; "
+            "topic PRs should leave both untouched at base and let post-merge sync-status.yml refresh them.",
         )
 
     def test_agents_md_remains_timeless_constitution(self) -> None:
@@ -270,26 +272,28 @@ class RepoInfraTests(unittest.TestCase):
         self.assertEqual(build_defect_ledger.check_topic_ledger(ROOT), 0)
         with TemporaryDirectory() as tmp:
             sandbox = Path(tmp)
-            rel = "site/docs/dashboard.html"
-            target = sandbox / rel
-            target.parent.mkdir(parents=True, exist_ok=True)
-            base_text = "<html>base</html>\n"
-            rendered = "<html>fresh</html>\n"
-            target.write_text(base_text, encoding="utf-8", newline="\n")
-            with patch.object(build_site, "read_base_file", return_value=base_text):
-                self.assertEqual(
-                    build_site.check_isolated_pages(sandbox, [(target, rel, rendered)], "a" * 40),
-                    [],
-                )
-                target.write_text(rendered, encoding="utf-8", newline="\n")
-                self.assertEqual(
-                    build_site.check_isolated_pages(sandbox, [(target, rel, rendered)], "a" * 40),
-                    [],
-                )
-                target.write_text("<html>hand-edited</html>\n", encoding="utf-8", newline="\n")
-                errors = build_site.check_isolated_pages(sandbox, [(target, rel, rendered)], "a" * 40)
-                self.assertEqual(len(errors), 1)
-                self.assertIn(rel, errors[0])
+            for rel, base_text, rendered, edited in (
+                ("site/docs/dashboard.html", "<html>base</html>\n", "<html>fresh</html>\n", "<html>hand-edited</html>\n"),
+                ("site/assets/defects_ledger.json", '{"summary":{"total":732}}\n', '{"summary":{"total":733}}\n', '{"summary":{"total":999}}\n'),
+            ):
+                with self.subTest(rel=rel):
+                    target = sandbox / rel
+                    target.parent.mkdir(parents=True, exist_ok=True)
+                    target.write_text(base_text, encoding="utf-8", newline="\n")
+                    with patch.object(build_site, "read_base_file", return_value=base_text):
+                        self.assertEqual(
+                            build_site.check_isolated_pages(sandbox, [(target, rel, rendered)], "a" * 40),
+                            [],
+                        )
+                        target.write_text(rendered, encoding="utf-8", newline="\n")
+                        self.assertEqual(
+                            build_site.check_isolated_pages(sandbox, [(target, rel, rendered)], "a" * 40),
+                            [],
+                        )
+                        target.write_text(edited, encoding="utf-8", newline="\n")
+                        errors = build_site.check_isolated_pages(sandbox, [(target, rel, rendered)], "a" * 40)
+                        self.assertEqual(len(errors), 1)
+                        self.assertIn(rel, errors[0])
 
 
 if __name__ == "__main__":

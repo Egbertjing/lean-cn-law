@@ -27,7 +27,7 @@ from __future__ import annotations
 import argparse
 from collections import Counter
 from dataclasses import dataclass, field
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from functools import cache
 import json
 import os
@@ -67,6 +67,15 @@ TRACK_LABELS: tuple[str, ...] = (TRACK_LEAN, TRACK_LEGAL, TRACK_CROSS)
 LABEL_OWNER_DECISION = "needs-owner-decision"
 LABEL_LEGAL_REVIEW = "needs-legal-review"
 LABEL_GOOD_FIRST_REVIEW = "good-first-review"
+
+# Actionable PR backlog triage thresholds and transition-window manifests
+REREVIEW_WAIT_HOURS = 12
+STALE_CONFLICT_HOURS = 24
+TRANSITION_EXPIRY_WARNING_DAYS = 7
+TRANSITION_WINDOW_FILES: tuple[tuple[str, str], ...] = (
+    ("semantics_conformance_transition", "scripts/verification/semantics_conformance_transition.json"),
+    ("normverify_transition", "scripts/verification/normverify_transition.json"),
+)
 
 # Constitutional / governance paths that require owner attention
 CONSTITUTIONAL_PATHS: frozenset[str] = frozenset(
@@ -603,6 +612,10 @@ class SnapshotTimestampError(ValueError):
     """A snapshot timestamp cannot be used to compute the merge window."""
 
 
+class TransitionWindowError(ValueError):
+    """A transition-window manifest is missing, unreadable, or invalid."""
+
+
 _SNAPSHOT_TIMESTAMP_FORMAT = (
     "YYYY-MM-DDTHH:MM:SS[.fraction] (T or space, 1 to 6 fractional digits if present) "
     "with a whole-minute UTC offset (Z, ±HH, ±HHMM, or ±HH:MM)"
@@ -657,6 +670,10 @@ class RSIMetrics:
     legal_review_items: list[dict[str, Any]] = field(default_factory=list)
     review_queue: dict[str, list[int]] = field(default_factory=dict)
     open_prs_mergeability_unknown: int = 0
+    backlog_triage: dict[str, list[int]] = field(default_factory=dict)
+    stale_conflicting_prs: list[int] = field(default_factory=list)
+    expiring_transition_prs: list[dict[str, Any]] = field(default_factory=list)
+    ready_prs_by_author: list[tuple[str, int]] = field(default_factory=list)
     recommendations: list[str] = field(default_factory=list)
     queue_changes: dict[str, Any] = field(default_factory=dict)
 
@@ -763,6 +780,227 @@ def review_stage(pr: dict[str, Any]) -> str:
     return "Independent review"
 
 
+def _parse_iso_date(value: Any) -> date | None:
+    if not isinstance(value, str) or not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", value):
+        return None
+    try:
+        return date.fromisoformat(value)
+    except ValueError:
+        return None
+
+
+def _normalize_transition_windows(
+    raw_windows: list[Any],
+    *,
+    source: str = "transition_windows",
+) -> list[dict[str, Any]]:
+    normalized: list[dict[str, Any]] = []
+    for index, entry in enumerate(raw_windows):
+        if not isinstance(entry, dict):
+            raise TransitionWindowError(f"{source}[{index}]: expected a JSON object")
+        entry_source = str(entry.get("_source") or f"{source}[{index}]")
+        name_raw = entry.get("name")
+        if name_raw is not None and (not isinstance(name_raw, str) or not name_raw.strip()):
+            raise TransitionWindowError(f"{entry_source}: invalid window name {name_raw!r}")
+        expires_raw = entry.get("expires_on")
+        expires_dt = _parse_iso_date(expires_raw)
+        if expires_dt is None:
+            raise TransitionWindowError(
+                f"{entry_source}: expected expires_on in YYYY-MM-DD format, got {expires_raw!r}"
+            )
+        if "grandfathered_prs" not in entry:
+            raise TransitionWindowError(f"{entry_source}: missing required grandfathered_prs list")
+        raw_grandfathered = entry.get("grandfathered_prs")
+        if not isinstance(raw_grandfathered, list) or any(
+            type(n) is not int or n <= 0 for n in raw_grandfathered
+        ):
+            raise TransitionWindowError(
+                f"{entry_source}: grandfathered_prs must be a list of positive integers"
+            )
+        raw_excluded = entry.get("excluded_negative_controls", [])
+        if not isinstance(raw_excluded, list) or any(
+            type(n) is not int or n <= 0 for n in raw_excluded
+        ):
+            raise TransitionWindowError(
+                f"{entry_source}: excluded_negative_controls must be a list of positive integers"
+            )
+        active_prs = set(raw_grandfathered) - set(raw_excluded)
+        if not active_prs:
+            continue
+        normalized.append(
+            {
+                "name": name_raw.strip() if isinstance(name_raw, str) else "transition",
+                "expires_on": expires_raw,
+                "expires_date": expires_dt,
+                "prs": active_prs,
+            }
+        )
+    return normalized
+
+
+def _load_transition_windows(snapshot: dict[str, Any], repo: str) -> list[dict[str, Any]]:
+    """Load bounded transition-window manifests (explicit snapshot override or repo defaults)."""
+    if "transition_windows" in snapshot:
+        raw = snapshot.get("transition_windows")
+        if not isinstance(raw, list):
+            raise TransitionWindowError("transition_windows: expected a list")
+        return _normalize_transition_windows(raw, source="transition_windows")
+    if repo != DEFAULT_REPO:
+        return []
+    root = Path(__file__).resolve().parents[1]
+    loaded: list[dict[str, Any]] = []
+    for name, rel_path in TRANSITION_WINDOW_FILES:
+        path = root / rel_path
+        if not path.is_file():
+            raise TransitionWindowError(f"transition manifest missing: {rel_path}")
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, ValueError) as exc:
+            raise TransitionWindowError(
+                f"transition manifest unreadable or invalid JSON ({rel_path}): {exc}"
+            ) from exc
+        if not isinstance(data, dict):
+            raise TransitionWindowError(f"transition manifest must be a JSON object: {rel_path}")
+        loaded.append({**data, "name": name, "_source": str(rel_path)})
+    return _normalize_transition_windows(loaded)
+
+
+def classify_backlog_triage(
+    open_prs: list[dict[str, Any]],
+    *,
+    ref_now: datetime,
+    transition_windows: list[dict[str, Any]] | None = None,
+) -> tuple[dict[str, list[int]], list[int], list[dict[str, Any]]]:
+    """Fail-closed classification of actionable PR backlog bottlenecks."""
+    windows = transition_windows or []
+    today = ref_now.date()
+
+    converged_blocked_by_stale_cr: list[int] = []
+    author_revised_waiting_rereview: list[int] = []
+    external_fork_awaiting_ci: list[int] = []
+    stale_conflicting_prs: list[int] = []
+    expiring_transition_prs: list[dict[str, Any]] = []
+
+    for index, pr in enumerate(open_prs):
+        head_revised_dt = _parse_snapshot_timestamp(
+            pr.get("head_revised_at"), f"open_prs[{index}].head_revised_at"
+        )
+        latest_cr_dt = _parse_snapshot_timestamp(
+            pr.get("latest_changes_requested_at"),
+            f"open_prs[{index}].latest_changes_requested_at",
+        )
+        updated_dt = _parse_snapshot_timestamp(
+            pr.get("updated_at"), f"open_prs[{index}].updated_at"
+        )
+        created_dt = _parse_snapshot_timestamp(
+            pr.get("created_at"), f"open_prs[{index}].created_at"
+        )
+
+        num = pr.get("number")
+        if type(num) is not int or num <= 0:
+            continue
+
+        for window in windows:
+            if num not in window["prs"]:
+                continue
+            days_remaining = (window["expires_date"] - today).days
+            if days_remaining <= TRANSITION_EXPIRY_WARNING_DAYS:
+                expiring_transition_prs.append(
+                    {
+                        "number": num,
+                        "window": window["name"],
+                        "expires_on": window["expires_on"],
+                        "days_remaining": days_remaining,
+                    }
+                )
+
+        if bool(pr.get("draft", False)):
+            continue
+
+        mergeable = str(pr.get("mergeable", "")).upper()
+        mergeable_ok = mergeable in {"MERGEABLE", "TRUE"}
+        checks_ok = pr.get("checks") == "SUCCESS"
+        labels = set(_extract_label_names(pr))
+        no_escalation_label = not (
+            LABEL_OWNER_DECISION in labels
+            or LABEL_LEGAL_REVIEW in labels
+            or "legal-review" in labels
+        )
+        # Unknown or partial evidence cannot establish that only an old review blocks this PR.
+        threads_ok = (
+            pr.get("review_threads_complete") is True
+            and type(pr.get("unresolved_review_threads")) is int
+            and pr["unresolved_review_threads"] == 0
+        )
+        # Formal APPROVED follows existing review_stage semantics; V2 audit convergence
+        # enforces High-Impact checks on the audit-verdict path.
+        has_head_positive = (
+            pr.get("approved_head") is True
+            or pr.get("current_head_audit_converged") is True
+            or pr.get("independent_converged_head") is True
+        )
+        stale_cr_only = (
+            pr.get("changes_requested") is True
+            and pr.get("stale_changes_requested_only") is True
+            and pr.get("has_current_head_objection") is False
+        )
+
+        if (
+            mergeable_ok
+            and checks_ok
+            and threads_ok
+            and no_escalation_label
+            and stale_cr_only
+            and has_head_positive
+        ):
+            converged_blocked_by_stale_cr.append(num)
+
+        if (
+            stale_cr_only
+            and not has_head_positive
+            and head_revised_dt is not None
+            and latest_cr_dt is not None
+            and head_revised_dt > latest_cr_dt
+            and (ref_now - head_revised_dt) > timedelta(hours=REREVIEW_WAIT_HOURS)
+        ):
+            author_revised_waiting_rereview.append(num)
+
+        checks_detail = str(pr.get("checks_detail") or "").upper()
+        checks_upper = str(pr.get("checks") or "").upper()
+        is_action_required = (
+            checks_detail == "ACTION_REQUIRED" or checks_upper == "ACTION_REQUIRED"
+        )
+        is_missing_checks = checks_detail == "MISSING" or checks_upper in {
+            "MISSING",
+            "NO_CHECKS",
+        }
+        if pr.get("is_cross_repository") is True and (
+            is_action_required or (is_missing_checks and mergeable_ok)
+        ):
+            external_fork_awaiting_ci.append(num)
+
+        stale_ref_dt = head_revised_dt or updated_dt or created_dt
+        if (
+            mergeable in {"CONFLICTING", "FALSE"}
+            and stale_ref_dt is not None
+            and (ref_now - stale_ref_dt) > timedelta(hours=STALE_CONFLICT_HOURS)
+        ):
+            stale_conflicting_prs.append(num)
+
+    expiring_transition_prs.sort(
+        key=lambda row: (row["days_remaining"], row["number"], row["window"])
+    )
+    stale_conflicting_sorted = sorted(set(stale_conflicting_prs))
+    expiring_nums = {row["number"] for row in expiring_transition_prs}
+    triage = {
+        "converged_blocked_by_stale_cr": sorted(set(converged_blocked_by_stale_cr)),
+        "author_revised_waiting_rereview": sorted(set(author_revised_waiting_rereview)),
+        "external_fork_awaiting_ci": sorted(set(external_fork_awaiting_ci)),
+        "stale_conflicting_or_expiring": sorted(set(stale_conflicting_sorted) | expiring_nums),
+    }
+    return triage, stale_conflicting_sorted, expiring_transition_prs
+
+
 def compute_rsi_metrics(
     snapshot: dict[str, Any],
     *,
@@ -820,6 +1058,7 @@ def compute_rsi_metrics(
     queue: dict[str, list[int]] = {}
     unknown = 0
     single_pr_count = 0
+    ready_author_counter: Counter[str] = Counter()
 
     for pr in open_prs:
         is_draft = bool(pr.get("draft", False))
@@ -827,6 +1066,9 @@ def compute_rsi_metrics(
             draft_count += 1
         else:
             ready_count += 1
+            raw_author = pr.get("author") or (pr.get("user") or {}).get("login")
+            pr_author = raw_author.strip() if isinstance(raw_author, str) and raw_author.strip() else "unknown"
+            ready_author_counter[pr_author] += 1
         labels = _extract_label_names(pr)
         if not labels:
             unlabeled_prs += 1
@@ -865,6 +1107,18 @@ def compute_rsi_metrics(
         }
     )
 
+    repo_name = str(snapshot.get("repo", DEFAULT_REPO))
+    transition_windows = _load_transition_windows(snapshot, repo_name)
+    backlog_triage, stale_conflicting_prs, expiring_transition_prs = classify_backlog_triage(
+        open_prs,
+        ref_now=ref_now,
+        transition_windows=transition_windows,
+    )
+    ready_prs_by_author = sorted(
+        ready_author_counter.items(),
+        key=lambda item: (-item[1], item[0].casefold(), item[0]),
+    )
+
     issue_ratio = (single_issue_count / len(open_issues)) if open_issues else 0.0
     pr_ratio = (single_pr_count / len(open_prs)) if open_prs else 0.0
 
@@ -872,6 +1126,40 @@ def compute_rsi_metrics(
     if owner_items:
         recs.append(
             f"{len(owner_items)} item(s) carry `{LABEL_OWNER_DECISION}`: review constitutional/governance decisions first."
+        )
+    if backlog_triage["converged_blocked_by_stale_cr"]:
+        recs.append(
+            f"{len(backlog_triage['converged_blocked_by_stale_cr'])} Ready GREEN PR(s) already have a current-HEAD non-author formal `APPROVED` (following `review_stage` semantics) or valid `VERDICT: CONVERGED` (with V2 High-Impact verification) but remain blocked solely by stale old-SHA `CHANGES_REQUESTED` reviews: re-verify latest HEAD, clear stale blocks, and merge."
+        )
+    if backlog_triage["author_revised_waiting_rereview"]:
+        recs.append(
+            f"{len(backlog_triage['author_revised_waiting_rereview'])} `CHANGES_REQUESTED` PR(s) have a newer author commit waiting >{REREVIEW_WAIT_HOURS}h for re-review: prioritize cross-author re-review."
+        )
+    if backlog_triage["external_fork_awaiting_ci"]:
+        recs.append(
+            f"{len(backlog_triage['external_fork_awaiting_ci'])} Ready cross-repo PR(s) await security diff review and CI approval (`action_required` or missing check runs)."
+        )
+    if expiring_transition_prs:
+        expiring_unique = len({row["number"] for row in expiring_transition_prs})
+        recs.append(
+            f"{expiring_unique} open PR(s) in transition exemption window(s) are approaching expiry (<={TRANSITION_EXPIRY_WARNING_DAYS}d): prioritize review or rebase before strict gates resume."
+        )
+    if stale_conflicting_prs:
+        recs.append(
+            f"{len(stale_conflicting_prs)} Ready conflicting PR(s) have been stale >{STALE_CONFLICT_HOURS}h: notify authors to rebase onto latest `main`."
+        )
+    known_ready_authors = [
+        (author, count) for author, count in ready_prs_by_author if author != "unknown"
+    ]
+    if (
+        ready_count >= 10
+        and known_ready_authors
+        and known_ready_authors[0][1] >= 10
+        and (known_ready_authors[0][1] / ready_count) >= 0.30
+    ):
+        top_author, top_count = known_ready_authors[0]
+        recs.append(
+            f"Ready PR concentration: `@{top_author}` holds {top_count}/{ready_count} ({top_count / ready_count:.0%}) Ready PRs; encourage per-department batching and cross-author review before submitting new batches."
         )
     if known_hits >= 3:
         recs.append(
@@ -902,7 +1190,7 @@ def compute_rsi_metrics(
     legal_items.sort(key=lambda x: int(x.get("number", 0)))
 
     return RSIMetrics(
-        repo=str(snapshot.get("repo", DEFAULT_REPO)),
+        repo=repo_name,
         generated_at=ref_now.isoformat(timespec="seconds").replace("+00:00", "Z"),
         window_hours=window_hours,
         open_prs_total=len(open_prs),
@@ -912,6 +1200,10 @@ def compute_rsi_metrics(
         open_prs_conflicting=conflicting_prs,
         review_queue=queue,
         open_prs_mergeability_unknown=unknown,
+        backlog_triage=backlog_triage,
+        stale_conflicting_prs=stale_conflicting_prs,
+        expiring_transition_prs=expiring_transition_prs,
+        ready_prs_by_author=ready_prs_by_author,
         open_issues_total=len(open_issues),
         merged_prs_window=len(merged_recent),
         merged_pr_authors=merged_authors,
@@ -994,6 +1286,65 @@ def render_rsi_markdown(metrics: RSIMetrics) -> str:
     lines.extend(["", "## 5. Structural RSI Recommendations", ""])
     for rec in metrics.recommendations:
         lines.append(f"- {rec}")
+
+    def _pr_links(numbers: list[int], limit: int = 25) -> str:
+        if not numbers:
+            return "None."
+        links = [f"[#{n}](https://github.com/{metrics.repo}/pull/{n})" for n in numbers[:limit]]
+        if len(numbers) > limit:
+            links.append(f"… (+{len(numbers) - limit} more)")
+        return ", ".join(links)
+
+    triage = metrics.backlog_triage or {
+        "converged_blocked_by_stale_cr": [],
+        "author_revised_waiting_rereview": [],
+        "external_fork_awaiting_ci": [],
+        "stale_conflicting_or_expiring": [],
+    }
+    b1 = triage.get("converged_blocked_by_stale_cr", [])
+    b2 = triage.get("author_revised_waiting_rereview", [])
+    b3 = triage.get("external_fork_awaiting_ci", [])
+    b4 = triage.get("stale_conflicting_or_expiring", [])
+    expiring_unique_count = len({row["number"] for row in metrics.expiring_transition_prs})
+    lines.extend(
+        [
+            "",
+            "## 6. Actionable PR Backlog Triage",
+            "",
+            f"- **`converged_blocked_by_stale_cr` ({len(b1)})**: Ready + GREEN + MERGEABLE + 0 unresolved threads with current-HEAD formal `APPROVED` (following `review_stage` semantics) or valid non-author `VERDICT: CONVERGED` (with V2 High-Impact verification), blocked solely by stale old-SHA `CHANGES_REQUESTED` — {_pr_links(b1)}",
+            f"- **`author_revised_waiting_rereview` ({len(b2)})**: Ready `CHANGES_REQUESTED` PRs with a newer HEAD commit (`committedDate`) waiting >{REREVIEW_WAIT_HOURS}h for re-review — {_pr_links(b2)}",
+            f"- **`external_fork_awaiting_ci` ({len(b3)})**: Ready cross-repo PRs with `action_required` or missing check runs awaiting security diff review and CI approval — {_pr_links(b3)}",
+            f"- **`stale_conflicting_or_expiring` ({len(b4)})**: Ready conflicting PRs stale >{STALE_CONFLICT_HOURS}h since latest commit/update ({len(metrics.stale_conflicting_prs)}) and transition-window PRs expiring within {TRANSITION_EXPIRY_WARNING_DAYS}d ({expiring_unique_count}) — {_pr_links(b4)}",
+        ]
+    )
+    if metrics.expiring_transition_prs:
+        alerts = []
+        for row in metrics.expiring_transition_prs[:15]:
+            days_left = row["days_remaining"]
+            timing = f"{days_left}d left" if days_left >= 0 else f"expired {-days_left}d ago"
+            alerts.append(
+                f"[#{row['number']}](https://github.com/{metrics.repo}/pull/{row['number']}) (`{row['window']}`, expires `{row['expires_on']}`, {timing})"
+            )
+        if len(metrics.expiring_transition_prs) > 15:
+            alerts.append(f"… (+{len(metrics.expiring_transition_prs) - 15} more)")
+        lines.append("  - Transition-window expiry alerts: " + ", ".join(alerts))
+
+    lines.extend(["", "### Ready PR Concentration by Author", ""])
+    if metrics.ready_prs_by_author and metrics.open_prs_ready > 0:
+        lines.append("| Author | Ready PRs | Share of Ready Queue |")
+        lines.append("| --- | ---: | ---: |")
+        for author, count in metrics.ready_prs_by_author[:10]:
+            share = count / metrics.open_prs_ready
+            author_cell = "未知作者" if author == "unknown" else f"`@{author}`"
+            lines.append(f"| {author_cell} | {count} | {share:.1%} |")
+        if len(metrics.ready_prs_by_author) > 10:
+            others_authors = len(metrics.ready_prs_by_author) - 10
+            others_prs = sum(count for _, count in metrics.ready_prs_by_author[10:])
+            lines.append(
+                f"| _{others_authors} other author(s)_ | {others_prs} | {others_prs / metrics.open_prs_ready:.1%} |"
+            )
+    else:
+        lines.append("- No Ready open PRs right now.")
 
     lines.append("")
     lines.extend(["## Review queue", "", "Refresh CI, threads and head SHA before merging.", ""])
@@ -1165,7 +1516,27 @@ def run_triage_event(
         scheduled = event_name == "schedule"
         if not scheduled and (run.get("event") != "pull_request" or not run.get("head_sha")):
             return []
-        prs = _gh_paginate(f"{API_BASE}/repos/{repo}/pulls?state=open&per_page=100", token)
+        # A unique association avoids listing all open PRs on every push.
+        # Always check live metadata before classification. Fork events can
+        # omit associations, and several PRs can point at exactly the same SHA.
+        source = run.get("head_repository") or {}
+        owner = (source.get("owner") or {}).get("login")
+        branch = run.get("head_branch")
+        links = [] if scheduled else (run.get("pull_requests") or [])
+        number = links[0].get("number") if len(links) == 1 else None
+        if type(number) is int and number > 0:
+            pr, _ = _gh_request("GET", f"{API_BASE}/repos/{repo}/pulls/{number}", token)
+            if pr.get("state") != "open" or pr.get("number") != number:
+                return []
+            prs = [pr]
+        else:
+            # Fork runs often have no PR number. Filter at the API boundary
+            # without trusting the branch name (or the result) as identity.
+            params = {"state": "open", "per_page": 100}
+            if not scheduled and owner and branch and source.get("id"):
+                params["head"] = f"{owner}:{branch}"
+            prs = _gh_paginate(f"{API_BASE}/repos/{repo}/pulls?{urlencode(params)}", token)
+        source_id = source.get("id")
         added: list[str] = []
         for pr in prs:
             if pr["draft"]:
@@ -1173,8 +1544,14 @@ def run_triage_event(
             if scheduled:
                 if set(_extract_label_names(pr)) & set(TRACK_LABELS):
                     continue
-            elif pr["head"]["sha"] != run["head_sha"]:
-                continue
+            else:
+                head = pr["head"]
+                if head["sha"] != run["head_sha"]:
+                    continue
+                if source_id and (head.get("repo") or {}).get("id") != source_id:
+                    continue
+                if branch and head.get("ref") != branch:
+                    continue
             added.extend(run_triage_item(repo, int(pr["number"]), token, dry_run=dry_run))
         return added
 
@@ -1221,16 +1598,20 @@ query($owner:String!, $name:String!, $cursor:String) {
     pullRequests(states:OPEN, first:40, after:$cursor) {
       pageInfo { hasNextPage endCursor }
       nodes {
-        number headRefOid mergeable reviewDecision author { login }
+        number headRefOid mergeable reviewDecision isCrossRepository createdAt updatedAt author { login }
         latestOpinionatedReviews(first:50) {
           pageInfo { hasNextPage }
-          nodes { state author { login __typename } commit { oid } }
+          nodes { state submittedAt author { login __typename } commit { oid } }
         }
         reviews(last:50) {
           pageInfo { hasPreviousPage }
-          nodes { state body author { login __typename } commit { oid } }
+          nodes { state body submittedAt author { login __typename } commit { oid } }
         }
-        commits(last:1) { nodes { commit { statusCheckRollup {
+        reviewThreads(first:50) {
+          pageInfo { hasNextPage }
+          nodes { isResolved }
+        }
+        commits(last:1) { nodes { commit { oid committedDate statusCheckRollup {
           state contexts(first:50) {
             pageInfo { hasNextPage }
             nodes { ... on CheckRun { name conclusion status } }
@@ -1637,25 +2018,27 @@ def evaluate_high_impact_audit(pr: dict[str, Any]) -> str:
     return "UNKNOWN"
 
 
-def _independent_audit_state(
+def _evaluate_head_reviews(
     node: dict[str, Any],
     author: str | None,
     *,
     high_impact_needed: bool | None = None,
-) -> tuple[bool, bool, str | None, bool, str]:
-    """Evaluate per-reviewer head audits with High-Impact applicability.
+) -> tuple[bool, bool, str | None, bool, str, bool]:
+    """Evaluate per-reviewer head audits with High-Impact applicability and objection tracking.
 
-    Returns ``(converged, text_converged, protocol, high_impact_verified, high_impact_audit)``.
-    A reviewer's prior objection or UNVERIFIED finding is cleared only by a subsequent
-    review from the SAME reviewer that satisfies the PR's applicable High-Impact requirement.
+    Returns ``(converged, text_converged, protocol, high_impact_verified, high_impact_audit, has_objection)``.
+    ``has_objection`` is fail-closed (True) whenever review history is incomplete or any
+    non-author reviewer has an uncleared objection / CHANGES_REQUESTED on the current HEAD.
     """
     reviews = node.get("reviews") or {}
-    head = node["headRefOid"]
+    head = node.get("headRefOid")
     if (
-        not author or not _AUDIT_HEAD_SHA.fullmatch(head)
-        or reviews.get("pageInfo", {}).get("hasPreviousPage") is not False
+        not author or not isinstance(head, str) or not _AUDIT_HEAD_SHA.fullmatch(head)
+        or (reviews.get("pageInfo") or {}).get("hasPreviousPage") is not False
+        or not isinstance(reviews.get("nodes"), list)
+        or not all(isinstance(r, dict) and r.get("state") for r in reviews["nodes"])
     ):
-        return (False, False, None, False, "NOT_APPLICABLE")
+        return (False, False, None, False, "NOT_APPLICABLE", True)
 
     # Ordinary follow-ups supersede old positive evidence but leave explicit objections active.
     latest: dict[str, tuple[str, str | None, str | None, bool]] = {}
@@ -1690,23 +2073,33 @@ def _independent_audit_state(
                 unresolved.pop(key, None)
 
     if unresolved or any(state == "CHANGES_REQUESTED" for state, _, _, _ in latest.values()):
-        return (False, False, None, False, "NOT_APPLICABLE")
+        return (False, False, None, False, "NOT_APPLICABLE", True)
 
     converged_entries = [(proto, hi_ok) for _, verdict, proto, hi_ok in latest.values() if verdict == "CONVERGED"]
     if not converged_entries:
-        return (False, False, None, False, "NOT_APPLICABLE")
+        return (False, False, None, False, "NOT_APPLICABLE", False)
 
     if any(proto == "v1" for proto, _ in converged_entries):
-        return (True, True, "v1", False, "NOT_APPLICABLE")
+        return (True, True, "v1", False, "NOT_APPLICABLE", False)
 
     hi_verified = any(hi_ok for _, hi_ok in converged_entries)
     if hi_verified:
-        return (True, True, "v2", True, "VERIFIED")
+        return (True, True, "v2", True, "VERIFIED", False)
     if high_impact_needed is False:
-        return (True, True, "v2", False, "NOT_REQUIRED")
+        return (True, True, "v2", False, "NOT_REQUIRED", False)
     if high_impact_needed is True:
-        return (False, True, "v2", False, "MISSING")
-    return (False, True, "v2", False, "UNKNOWN")
+        return (False, True, "v2", False, "MISSING", False)
+    return (False, True, "v2", False, "UNKNOWN", False)
+
+
+def _independent_audit_state(
+    node: dict[str, Any],
+    author: str | None,
+    *,
+    high_impact_needed: bool | None = None,
+) -> tuple[bool, bool, str | None, bool, str]:
+    """Evaluate per-reviewer head audits with High-Impact applicability."""
+    return _evaluate_head_reviews(node, author, high_impact_needed=high_impact_needed)[:5]
 
 
 def _independent_converged_head(
@@ -1725,43 +2118,162 @@ def _review_metadata(
     files_complete: bool | None = None,
 ) -> dict[str, Any]:
     if not node.get("latestOpinionatedReviews") or not node.get("commits"):
-        return {"mergeable": node["mergeable"]}
+        minimal: dict[str, Any] = {"mergeable": node["mergeable"]}
+        if isinstance(node.get("isCrossRepository"), bool):
+            minimal["is_cross_repository"] = node["isCrossRepository"]
+        if isinstance(node.get("createdAt"), str):
+            minimal["created_at"] = node["createdAt"]
+        if isinstance(node.get("updatedAt"), str):
+            minimal["updated_at"] = node["updatedAt"]
+        return minimal
     reviews = node["latestOpinionatedReviews"]
     author = (node.get("author") or {}).get("login")
-    opinions = [r for r in reviews["nodes"] if r.get("author")
-                and r["author"]["__typename"] == "User" and r["author"]["login"] != author]
+    opinions = [
+        r for r in reviews["nodes"]
+        if r.get("author")
+        and r["author"]["__typename"] == "User"
+        and (not author or r["author"]["login"].casefold() != author.casefold())
+    ]
     approvals = [r for r in opinions if r["state"] == "APPROVED"]
     commits = node["commits"]["nodes"]
-    rollup = (commits[-1]["commit"]["statusCheckRollup"] if commits else None) or {}
-    contexts = rollup.get("contexts", {})
-    checks = {c["name"] for c in contexts.get("nodes", [])
-              if c.get("status") == "COMPLETED" and c.get("conclusion") == "SUCCESS"}
-    complete = not contexts.get("pageInfo", {}).get("hasNextPage")
+    commit_obj = (commits[-1].get("commit") if commits and isinstance(commits[-1], dict) else None) or {}
+    rollup_present = "statusCheckRollup" in commit_obj
+    rollup = commit_obj.get("statusCheckRollup") if rollup_present else None
+    contexts = (rollup or {}).get("contexts", {}) if isinstance(rollup, dict) else {}
+    context_nodes = [c for c in contexts.get("nodes", []) if isinstance(c, dict)]
+    checks = {
+        c["name"] for c in context_nodes
+        if c.get("status") == "COMPLETED" and c.get("conclusion") == "SUCCESS" and "name" in c
+    }
+    complete = isinstance(rollup, dict) and (contexts.get("pageInfo") or {}).get("hasNextPage") is False
     passed = complete and {"verify", "verify-national"} <= checks and rollup.get("state") == "SUCCESS"
+
+    has_action_required = isinstance(rollup, dict) and (
+        rollup.get("state") == "ACTION_REQUIRED"
+        or any(
+            c.get("conclusion") == "ACTION_REQUIRED" or c.get("status") == "ACTION_REQUIRED"
+            for c in context_nodes
+        )
+    )
+    if has_action_required:
+        checks_detail = "ACTION_REQUIRED"
+    elif passed:
+        checks_detail = "SUCCESS"
+    elif rollup_present and (
+        rollup is None
+        or (
+            isinstance(rollup, dict)
+            and not context_nodes
+            and contexts.get("pageInfo", {}).get("hasNextPage") is False
+        )
+    ):
+        checks_detail = "MISSING"
+    elif rollup_present and isinstance(rollup, dict):
+        checks_detail = "OTHER"
+    else:
+        checks_detail = "UNKNOWN"
+
     changes_requested = node["reviewDecision"] == "CHANGES_REQUESTED" or any(
         r["state"] == "CHANGES_REQUESTED" for r in opinions
     )
     resolved_files_complete = (True if files_complete is None else bool(files_complete)) if files is not None else files_complete
     hi_needed = _high_impact_needed(files, resolved_files_complete)
-    if not changes_requested and not reviews["pageInfo"]["hasNextPage"]:
-        converged, text_converged, proto, hi_verified, hi_state = _independent_audit_state(
-            node, author, high_impact_needed=hi_needed
+    opinions_complete = reviews.get("pageInfo", {}).get("hasNextPage") is False
+
+    head_converged, head_text_converged, head_proto, head_hi_verified, head_hi_state, head_has_objection = (
+        _evaluate_head_reviews(node, author, high_impact_needed=hi_needed)
+    )
+    if not changes_requested and opinions_complete:
+        converged, text_converged, proto, hi_verified, hi_state = (
+            head_converged, head_text_converged, head_proto, head_hi_verified, head_hi_state
         )
     else:
         converged, text_converged, proto, hi_verified, hi_state = (False, False, None, False, "NOT_APPLICABLE")
+
+    head_oid = node.get("headRefOid")
+    valid_head_oid = isinstance(head_oid, str) and bool(head_oid)
+    all_cr_reviews = [r for r in reviews["nodes"] if r.get("state") == "CHANGES_REQUESTED"]
+    cr_all_stale_sha = (
+        opinions_complete
+        and valid_head_oid
+        and bool(all_cr_reviews)
+        and all(
+            isinstance((r.get("commit") or {}).get("oid"), str)
+            and _AUDIT_HEAD_SHA.fullmatch(r["commit"]["oid"])
+            and (r.get("commit") or {}).get("oid") != head_oid
+            for r in all_cr_reviews
+        )
+    )
+    # Bind the new triage buckets to the commit supplying both the CI rollup and
+    # revision time, without changing the existing review_stage contract.
+    commit_matches_head = valid_head_oid and commit_obj.get("oid") == head_oid
+    stale_changes_requested_only = bool(
+        changes_requested and cr_all_stale_sha and not head_has_objection and commit_matches_head
+    )
+
+    cr_times: list[datetime] = []
+    cr_times_complete = bool(all_cr_reviews)
+    for r in all_cr_reviews:
+        dt = _parse_iso_dt(r.get("submittedAt"))
+        if dt is None or dt.tzinfo is None:
+            cr_times_complete = False
+            break
+        cr_times.append(dt.astimezone(timezone.utc))
+    latest_cr_at = (
+        max(cr_times).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+        if cr_times_complete and cr_times
+        else None
+    )
+
+    head_commit_dt = _parse_iso_dt(commit_obj.get("committedDate")) if commit_matches_head else None
+    head_revised_at = (
+        head_commit_dt.astimezone(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+        if head_commit_dt is not None and head_commit_dt.tzinfo is not None
+        else None
+    )
+
     meta: dict[str, Any] = {
         "mergeable": node["mergeable"],
         "approval_seen": bool(approvals),
-        "approved_head": not reviews["pageInfo"]["hasNextPage"] and any(
-            (r.get("commit") or {}).get("oid") == node["headRefOid"] for r in approvals
+        "approved_head": opinions_complete and any(
+            (r.get("commit") or {}).get("oid") == head_oid for r in approvals
         ),
         "changes_requested": changes_requested,
+        "stale_changes_requested_only": stale_changes_requested_only,
+        "has_current_head_objection": head_has_objection,
+        "current_head_audit_converged": head_converged,
         "independent_converged_head": converged,
         "independent_audit_text_converged": text_converged,
         "independent_audit_protocol": proto,
         "independent_audit_high_impact_verified": hi_verified,
         "checks": "SUCCESS" if passed else "RECHECK",
+        "checks_detail": checks_detail,
     }
+    if latest_cr_at is not None:
+        meta["latest_changes_requested_at"] = latest_cr_at
+    if head_revised_at is not None:
+        meta["head_revised_at"] = head_revised_at
+    if isinstance(node.get("isCrossRepository"), bool):
+        meta["is_cross_repository"] = node["isCrossRepository"]
+    if isinstance(node.get("createdAt"), str):
+        meta["created_at"] = node["createdAt"]
+    if isinstance(node.get("updatedAt"), str):
+        meta["updated_at"] = node["updatedAt"]
+    if "reviewThreads" in node:
+        rt = node.get("reviewThreads")
+        if (
+            isinstance(rt, dict)
+            and (rt.get("pageInfo") or {}).get("hasNextPage") is False
+            and isinstance(rt.get("nodes"), list)
+            and all(isinstance(t, dict) and type(t.get("isResolved")) is bool for t in rt["nodes"])
+        ):
+            meta["unresolved_review_threads"] = sum(
+                1 for t in rt["nodes"] if not t["isResolved"]
+            )
+            meta["review_threads_complete"] = True
+        else:
+            meta["unresolved_review_threads"] = None
+            meta["review_threads_complete"] = False
     if hi_state != "NOT_APPLICABLE":
         meta["high_impact_audit"] = hi_state
     if files is not None:
@@ -1813,6 +2325,18 @@ def _fetch_open_pr_nodes(repo: str, token: str) -> dict[tuple[int, str], dict[st
 def _fetch_open_pr_mergeability(repo: str, token: str) -> dict[tuple[int, str], dict[str, Any]]:
     """Read known mergeability in batches, keyed by PR number and head SHA."""
     return {key: _review_metadata(node) for key, node in _fetch_open_pr_nodes(repo, token).items()}
+
+
+def _infer_rest_cross_repository(pr: dict[str, Any], repo: str) -> bool | None:
+    head = pr.get("head")
+    if not isinstance(head, dict) or "repo" not in head:
+        return None
+    head_repo = head.get("repo")
+    if head_repo is None:
+        return True
+    if isinstance(head_repo, dict) and isinstance(head_repo.get("full_name"), str) and head_repo["full_name"]:
+        return head_repo["full_name"].casefold() != repo.casefold()
+    return None
 
 
 def fetch_live_snapshot(
@@ -1867,13 +2391,23 @@ def fetch_live_snapshot(
             if node is not None
             else {"mergeable": "UNKNOWN", "files": files, "files_complete": files_complete}
         )
+        rest_extras: dict[str, Any] = {}
+        if "created_at" not in meta and isinstance(pr.get("created_at"), str):
+            rest_extras["created_at"] = pr["created_at"]
+        if "updated_at" not in meta and isinstance(pr.get("updated_at"), str):
+            rest_extras["updated_at"] = pr["updated_at"]
+        if "is_cross_repository" not in meta:
+            cross_repo = _infer_rest_cross_repository(pr, repo)
+            if cross_repo is not None:
+                rest_extras["is_cross_repository"] = cross_repo
         open_prs_out.append(
             {
                 "number": pr["number"],
                 "title": pr.get("title", ""),
                 "draft": bool(pr.get("draft", False)),
+                **rest_extras,
                 **meta,
-                "author": (pr.get("user") or {}).get("login", "unknown"),
+                "author": (pr.get("user") or {}).get("login") or "unknown",
                 "url": pr.get("html_url", ""),
                 "labels": _extract_label_names(pr),
                 "files": files,
@@ -1892,7 +2426,7 @@ def fetch_live_snapshot(
                 "number": pr["number"],
                 "title": pr.get("title", ""),
                 "merged_at": pr.get("merged_at"),
-                "author": (pr.get("user") or {}).get("login", "unknown"),
+                "author": (pr.get("user") or {}).get("login") or "unknown",
                 "url": pr.get("html_url", ""),
                 "labels": _extract_label_names(pr),
                 "files": files,
@@ -1903,7 +2437,7 @@ def fetch_live_snapshot(
         {
             "number": issue["number"],
             "title": issue.get("title", ""),
-            "author": (issue.get("user") or {}).get("login", "unknown"),
+            "author": (issue.get("user") or {}).get("login") or "unknown",
             "url": issue.get("html_url", ""),
             "labels": _extract_label_names(issue),
         }
@@ -1994,7 +2528,7 @@ def main(argv: list[str] | None = None) -> int:
 
     try:
         metrics = compute_rsi_metrics(snapshot, window_hours=args.hours)
-    except SnapshotTimestampError as exc:
+    except (SnapshotTimestampError, TransitionWindowError) as exc:
         parser.error(f"{args.input_json}: {exc}" if args.input_json else str(exc))
     if args.baseline:
         try:

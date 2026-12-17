@@ -1,0 +1,86 @@
+[
+  {
+    "law_id": "cn_05_032",
+    "article": "29",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodGrounds",
+    "theorem": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodGrounds.invitation_iff"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "29",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodGrounds",
+    "theorem": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodGrounds.limited_alone"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "30",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodGrounds",
+    "theorem": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodGrounds.negotiation_iff"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "30",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodGrounds",
+    "theorem": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodGrounds.urgency_independent"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "30",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodGrounds",
+    "theorem": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodGrounds.complexity_alone"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "31",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodGrounds",
+    "theorem": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodGrounds.addition_iff"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "31",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodGrounds",
+    "theorem": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodGrounds.last_fen"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "31",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodGrounds",
+    "theorem": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodGrounds.prior_matters"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "31",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodGrounds",
+    "theorem": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodGrounds.sole_source_iff"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "31",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodGrounds",
+    "theorem": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodGrounds.over_cap"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "31",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodGrounds",
+    "theorem": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodGrounds.urgent_but_alternatives_unknown"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodGrounds",
+    "theorem": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodGrounds.inquiry_iff"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodGrounds",
+    "theorem": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodGrounds.services_excluded"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodGrounds",
+    "theorem": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodGrounds.uncertain_stock"
+  }
+]

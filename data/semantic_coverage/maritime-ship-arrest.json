@@ -1,0 +1,98 @@
+[
+  {
+    "law_id": "cn_09_005",
+    "article": "23",
+    "module": "CnLaw.Semantics.Procedural.Maritime.ShipArrest",
+    "theorem": "CnLaw.Semantics.Maritime.ShipArrest.original_iff"
+  },
+  {
+    "law_id": "cn_09_005",
+    "article": "23",
+    "module": "CnLaw.Semantics.Procedural.Maritime.ShipArrest",
+    "theorem": "CnLaw.Semantics.Maritime.ShipArrest.other_iff"
+  },
+  {
+    "law_id": "cn_09_005",
+    "article": "23",
+    "module": "CnLaw.Semantics.Procedural.Maritime.ShipArrest",
+    "theorem": "CnLaw.Semantics.Maritime.ShipArrest.public_use_blocks"
+  },
+  {
+    "law_id": "cn_09_005",
+    "article": "24",
+    "module": "CnLaw.Semantics.Procedural.Maritime.ShipArrest",
+    "theorem": "CnLaw.Semantics.Maritime.ShipArrest.barred_iff"
+  },
+  {
+    "law_id": "cn_09_005",
+    "article": "24",
+    "module": "CnLaw.Semantics.Procedural.Maritime.ShipArrest",
+    "theorem": "CnLaw.Semantics.Maritime.ShipArrest.risk_not_permission"
+  },
+  {
+    "law_id": "cn_09_005",
+    "article": "28",
+    "module": "CnLaw.Semantics.Procedural.Maritime.ShipArrest",
+    "theorem": "CnLaw.Semantics.Maritime.ShipArrest.limit_iff"
+  },
+  {
+    "law_id": "cn_09_005",
+    "article": "28",
+    "module": "CnLaw.Semantics.Procedural.Maritime.ShipArrest",
+    "theorem": "CnLaw.Semantics.Maritime.ShipArrest.independent_routes"
+  },
+  {
+    "law_id": "cn_09_005",
+    "article": "28",
+    "module": "CnLaw.Semantics.Procedural.Maritime.ShipArrest",
+    "theorem": "CnLaw.Semantics.Maritime.ShipArrest.arbitration_day"
+  },
+  {
+    "law_id": "cn_09_005",
+    "article": "18",
+    "module": "CnLaw.Semantics.Procedural.Maritime.ShipArrest",
+    "theorem": "CnLaw.Semantics.Maritime.ShipArrest.release_iff"
+  },
+  {
+    "law_id": "cn_09_005",
+    "article": "18",
+    "module": "CnLaw.Semantics.Procedural.Maritime.ShipArrest",
+    "theorem": "CnLaw.Semantics.Maritime.ShipArrest.lapse_iff"
+  },
+  {
+    "law_id": "cn_09_005",
+    "article": "18",
+    "module": "CnLaw.Semantics.Procedural.Maritime.ShipArrest",
+    "theorem": "CnLaw.Semantics.Maritime.ShipArrest.last_day"
+  },
+  {
+    "law_id": "cn_09_005",
+    "article": "18",
+    "module": "CnLaw.Semantics.Procedural.Maritime.ShipArrest",
+    "theorem": "CnLaw.Semantics.Maritime.ShipArrest.late_unknown"
+  },
+  {
+    "law_id": "cn_09_005",
+    "article": "29",
+    "module": "CnLaw.Semantics.Procedural.Maritime.ShipArrest",
+    "theorem": "CnLaw.Semantics.Maritime.ShipArrest.sale_iff"
+  },
+  {
+    "law_id": "cn_09_005",
+    "article": "29",
+    "module": "CnLaw.Semantics.Procedural.Maritime.ShipArrest",
+    "theorem": "CnLaw.Semantics.Maritime.ShipArrest.secured"
+  },
+  {
+    "law_id": "cn_09_005",
+    "article": "30",
+    "module": "CnLaw.Semantics.Procedural.Maritime.ShipArrest",
+    "theorem": "CnLaw.Semantics.Maritime.ShipArrest.review_limits"
+  },
+  {
+    "law_id": "cn_09_005",
+    "article": "30",
+    "module": "CnLaw.Semantics.Procedural.Maritime.ShipArrest",
+    "theorem": "CnLaw.Semantics.Maritime.ShipArrest.separate_deadlines"
+  }
+]

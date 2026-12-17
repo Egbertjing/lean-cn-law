@@ -1,10 +1,15 @@
 #!/usr/bin/env python3
-"""Evaluate independently sourced paragraph elements against the actual compiled Layer-2 library."""
+"""Evaluate paragraph elements against the compiled Layer-2 library.
+
+Check core texts against the local corpus before export or scoring.
+With --mirror, verify every scored paragraph against the pinned mirror as well.
+"""
 
 from __future__ import annotations
 
 import argparse
 from collections import Counter, defaultdict
+from collections.abc import Iterable
 from dataclasses import dataclass
 from hashlib import sha256
 import json
@@ -13,15 +18,16 @@ import re
 import subprocess
 import sys
 
+import element_reference as source
 from build_national_skeleton import load_live_300_complete
 from china_law_mirror import PINNED_COMMIT, verify_pinned_mirror
 from numeric_rule_trace import read_sections
-from parsers import article_parts
+from parsers import Paragraph, article_parts
 from verify import lean_cmd
 
 ROOT = Path(__file__).resolve().parents[1]
-REF = ROOT / "results/element_reference/source.jsonl"
-INDEX = ROOT / "reports/national_300_skeleton_index.json"
+REF = source.SOURCE
+INDEX = source.INDEX
 COVERAGE = ROOT / "reports/national_300_norm_coverage.json"
 OUT = ROOT / "results/element_evaluation"
 REPORT = ROOT / "reports/element_evaluation.md"
@@ -74,7 +80,7 @@ def slot(law: str, base: int, suffix: int, para: int) -> Key:
 
 
 def location(r: dict) -> Key:
-    if not isinstance(r["article"], str) or not re.fullmatch(r"(?:0|[1-9]\d*)(?:-[1-9]\d*)?", r["article"]):
+    if not isinstance(r["article"], str) or not re.fullmatch(r"(?:0|[1-9][0-9]*)(?:-[1-9][0-9]*)?", r["article"]):
         raise ValueError("invalid reference article")
     base, _, suffix = r["article"].partition("-")
     return slot(r["law_id"], int(base), int(suffix or "0"), r["para"])
@@ -108,7 +114,21 @@ def read_export(dump: bytes, laws: dict, coverage: dict) -> dict[Key, list]:
     return result
 
 
-def source_check(mirror: Path, laws: dict, predictions: dict) -> int:
+def check_reference_paragraph(row: dict, paragraph: Paragraph, path: str, *, corpus_id: str | None = None) -> None:
+    """References contain a whole paragraph without list items, unlike prediction quotes."""
+    if corpus_id is None:
+        line = row.get("line")
+        same_file = row.get("mirror_path") == path
+    else:
+        line = row.get("corpus_line")
+        same_file = row.get("corpus_id") == corpus_id and row.get("corpus_path") == path
+    if (not same_file or type(line) is not int or line != paragraph.line_no
+            or paragraph.items or row.get("text") != paragraph.text):
+        law, article, para = location(row)
+        raise ValueError(f"source_drift paragraph/{law}/{article}/{para}: expected {path}:{paragraph.line_no}")
+
+
+def source_check(mirror: Path, laws: dict, predictions: dict, references: Iterable[dict] = ()) -> int:
     verify_pinned_mirror(mirror, scopes=("宪法", "法律", "决定"))
     by_path = {r["mirror_path"]: r["law_id"] for r in laws.values()}
     paragraphs = {}
@@ -118,11 +138,20 @@ def source_check(mirror: Path, laws: dict, predictions: dict) -> int:
                 k = slot(by_path[s.mirror_path], *article_parts(a.article_no), p.para_no)
                 if k in paragraphs:
                     raise ValueError(f"duplicate source paragraph {k}")
-                paragraphs[k] = compact(p.text + "".join(p.items))
+                paragraphs[k] = p, a.source_file
+    for row in references:
+        key = location(row)
+        if key not in paragraphs:
+            raise ValueError(f"missing mirror paragraph {key}")
+        check_reference_paragraph(row, *paragraphs[key])
     count = 0
     for k, rules in predictions.items():
+        if k not in paragraphs:
+            raise ValueError(f"missing mirror paragraph {k}")
+        paragraph, _ = paragraphs[k]
+        text = compact(paragraph.text + "".join(paragraph.items))
         for rule in rules:
-            if compact(rule[-1]) not in paragraphs[k]:
+            if compact(rule[-1]) not in text:
                 raise ValueError(f"compiled quote outside source at {k}")
             count += 1
     return count
@@ -233,8 +262,10 @@ def evaluate(rows: list[dict], predictions: dict, laws: dict) -> tuple[dict, lis
 def load_reference(src: bytes, laws: dict) -> list:
     rows = [json.loads(line) for line in src.decode().split("\n") if line]
     core = [r for r in rows if r["split"] == "core"]
-    if len(core) != 1800 or len({location(r)[:2] for r in core}) != 1800:
-        raise ValueError("expected 1800 distinct core articles")
+    if len(core) != source.CORE_SIZE or len({location(r)[:2] for r in core}) != source.CORE_SIZE:
+        raise ValueError(f"expected {source.CORE_SIZE} distinct core articles")
+    deep = {(law, str(number).replace("_", "-"), para): value
+            for (law, number, para), value in source.deep_paragraphs(list(laws.values())).items()}
     sections_by_law = {}
     for row in rows:
         key = location(row)
@@ -251,6 +282,11 @@ def load_reference(src: bytes, laws: dict) -> list:
             raise ValueError(f"unknown reference article or paragraph at {key}")
         if row["mirror_path"] != section[1]:
             raise ValueError(f"reference source path mismatch at {key}")
+        if row["split"] == "core":
+            if key not in deep:
+                raise ValueError(f"missing_source paragraph/{law_id}/{article}/{para}")
+            paragraph, corpus_id, path = deep[key]
+            check_reference_paragraph(row, paragraph, path, corpus_id=corpus_id)
     return rows
 
 
@@ -347,8 +383,8 @@ def main():
     dump = export(index["statutes"])
     predictions = read_export(dump, laws, coverage)
     if args.mirror:
-        checked = source_check(args.mirror, laws, predictions)
-        print(f"Verified {checked} quotes against {PINNED_COMMIT}", file=sys.stderr)
+        checked = source_check(args.mirror, laws, predictions, rows)
+        print(f"Verified {checked} quotes and {len(rows)} reference paragraphs against {PINNED_COMMIT}", file=sys.stderr)
     groups, differences = evaluate(rows, predictions, laws)
     summary = {
         "reference": "external_review" if args.reviewed else "blind_source_rules",

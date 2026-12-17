@@ -1,0 +1,110 @@
+[
+  {
+    "law_id": "cn_02_040",
+    "article": "35",
+    "module": "CnLaw.Semantics.Constitutional.NationalSecurity.Duties",
+    "theorem": "CnLaw.Semantics.NationalSecurity.Duties.war_roles"
+  },
+  {
+    "law_id": "cn_02_040",
+    "article": "37",
+    "module": "CnLaw.Semantics.Constitutional.NationalSecurity.Duties",
+    "theorem": "CnLaw.Semantics.NationalSecurity.Duties.territorial_split"
+  },
+  {
+    "law_id": "cn_02_040",
+    "article": "37",
+    "module": "CnLaw.Semantics.Constitutional.NationalSecurity.Duties",
+    "theorem": "CnLaw.Semantics.NationalSecurity.Duties.unknown_area"
+  },
+  {
+    "law_id": "cn_02_040",
+    "article": "64",
+    "module": "CnLaw.Semantics.Constitutional.NationalSecurity.Duties",
+    "theorem": "CnLaw.Semantics.NationalSecurity.Duties.regional_area_decision"
+  },
+  {
+    "law_id": "cn_02_040",
+    "article": "64",
+    "module": "CnLaw.Semantics.Constitutional.NationalSecurity.Duties",
+    "theorem": "CnLaw.Semantics.NationalSecurity.Duties.no_area_no_routing"
+  },
+  {
+    "law_id": "cn_02_040",
+    "article": "64",
+    "module": "CnLaw.Semantics.Constitutional.NationalSecurity.Duties",
+    "theorem": "CnLaw.Semantics.NationalSecurity.Duties.mobilization_needs"
+  },
+  {
+    "law_id": "cn_02_040",
+    "article": "64",
+    "module": "CnLaw.Semantics.Constitutional.NationalSecurity.Duties",
+    "theorem": "CnLaw.Semantics.NationalSecurity.Duties.outside_deciders"
+  },
+  {
+    "law_id": "cn_02_040",
+    "article": "36",
+    "module": "CnLaw.Semantics.Constitutional.NationalSecurity.Duties",
+    "theorem": "CnLaw.Semantics.NationalSecurity.Duties.matching_basis"
+  },
+  {
+    "law_id": "cn_02_040",
+    "article": "36",
+    "module": "CnLaw.Semantics.Constitutional.NationalSecurity.Duties",
+    "theorem": "CnLaw.Semantics.NationalSecurity.Duties.council_alone"
+  },
+  {
+    "law_id": "cn_02_040",
+    "article": "38",
+    "module": "CnLaw.Semantics.Constitutional.NationalSecurity.Duties",
+    "theorem": "CnLaw.Semantics.NationalSecurity.Duties.command_not_decision"
+  },
+  {
+    "law_id": "cn_02_040",
+    "article": "40",
+    "module": "CnLaw.Semantics.Constitutional.NationalSecurity.Duties",
+    "theorem": "CnLaw.Semantics.NationalSecurity.Duties.county_qualifier"
+  },
+  {
+    "law_id": "cn_02_040",
+    "article": "40",
+    "module": "CnLaw.Semantics.Constitutional.NationalSecurity.Duties",
+    "theorem": "CnLaw.Semantics.NationalSecurity.Duties.separate_management"
+  },
+  {
+    "law_id": "cn_02_040",
+    "article": "59",
+    "module": "CnLaw.Semantics.Constitutional.NationalSecurity.Duties",
+    "theorem": "CnLaw.Semantics.NationalSecurity.Duties.review_iff"
+  },
+  {
+    "law_id": "cn_02_040",
+    "article": "59",
+    "module": "CnLaw.Semantics.Constitutional.NationalSecurity.Duties",
+    "theorem": "CnLaw.Semantics.NationalSecurity.Duties.residual_risk"
+  },
+  {
+    "law_id": "cn_02_040",
+    "article": "60",
+    "module": "CnLaw.Semantics.Constitutional.NationalSecurity.Duties",
+    "theorem": "CnLaw.Semantics.NationalSecurity.Duties.decision_iff"
+  },
+  {
+    "law_id": "cn_02_040",
+    "article": "60",
+    "module": "CnLaw.Semantics.Constitutional.NationalSecurity.Duties",
+    "theorem": "CnLaw.Semantics.NationalSecurity.Duties.opinion_only"
+  },
+  {
+    "law_id": "cn_02_040",
+    "article": "83",
+    "module": "CnLaw.Semantics.Constitutional.NationalSecurity.Duties",
+    "theorem": "CnLaw.Semantics.NationalSecurity.Duties.restrictions_iff"
+  },
+  {
+    "law_id": "cn_02_040",
+    "article": "83",
+    "module": "CnLaw.Semantics.Constitutional.NationalSecurity.Duties",
+    "theorem": "CnLaw.Semantics.NationalSecurity.Duties.need_limit"
+  }
+]

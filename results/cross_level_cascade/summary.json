@@ -1,0 +1,257 @@
+{
+  "schema_version": "cnlaw.cross_level_cascade.v1",
+  "as_of": "2026-12-12",
+  "pinned_mirror_commit": "8cfb75cfc5f3fb8a27e225d57c8d5203f5c9c90f",
+  "upstream_input_sha256": {
+    "reports/national_300_skeleton_index.json": "eb3ede288417b8a6f155e7e7f6fff856a1deb989ec75cc4446cd5afba8992eb4",
+    "results/national_310/summary.json": "8f65c40f328466e2c5e1818a37ac0bb4cb85afe9852f505a81d052ed61a10ef5",
+    "results/national_310/faults.jsonl": "df3f5d0ea7b59bbbee8ed63256cadedd573b2d2bd9ff0811415ba72d72fdd2c3",
+    "corpus/catalog/admin_regulations_lock.json": "f9a739659f92661219fd4bb4e101ad067a9e5194d94cf702ee7e2c5f821f8a35",
+    "results/admin_regs/summary.json": "83a2e1a01a31ce2357c65a0be67ae5d18195a7299150f48aa35d5dc4414bb3a1",
+    "results/admin_regs/faults.jsonl": "9fe535abb394e8f24da500001943f47686935ccc3db32212bb594aa961ff1cc7",
+    "results/admin_regs_z3/z3_findings.json": "33a892d2cfc9f898d3454b9f600a2c13d13b862171ee6fe2fb3381e3375f618b",
+    "results/admin_regs/version_regression.json": "45b5f7d935d608553faf9b1e75a50fa7c0df29e0c563f4029e24f18ff54b55de",
+    "results/ji_static_audit/summary.json": "6662ed7c65629a6ff95d51dfe44ca988fe7653f0c6e8fca91c4acf79d8bf3326",
+    "results/ji_static_audit/faults.jsonl": "71d444898d555e090e4ec26c0528d69ffca00bdae789d2fdafd1ee156d1832c5",
+    "results/ji_authority/summary.json": "973a6f1b541ebdff7dac7d919856df5dec95e7b011188c85a84a87e82a21bc15",
+    "results/ji_authority/records.jsonl": "1183fa8e99454ea922dcdb06ebf87ff1b50263fb3041c7fe9cf45c6520672c38",
+    "results/ji_authority/authority_crosswalk.json": "c01cbd878cdf4395815f7181c396c1b7c715139abac45f26075e78358e2294de",
+    "results/judicial_links/summary.json": "8fa6fee43f0fa8a84895b4c5fc2e752d41798549ebcdecc8f753478cc69051e2",
+    "results/judicial_links/sources.jsonl": "566d61f7013f3cb45025ad3f0281659fdec68dd87f7105e9831169c22eafd237",
+    "results/judicial_links/citations.jsonl": "3d99869923cb86a6db02af7d6ace77ef1c8ef7735f2fb0b580db3cbba30b7683",
+    "results/edition_links/alignments.jsonl": "d48261602c6db3e82c049957b6fb1084668fa381234216f9b1ff9c5136a566bf"
+  },
+  "cascade_items_sha256": "71493cde10a4ff85cece55f839744e2480bce6ad5164f0edd02475ef1c810765",
+  "anchor_timeline_sha256": "0b3988c627806b22227669b6223c96d1481a60102ddbbcaca7937f084549a460",
+  "three_tier_inventory": {
+    "national_law": {
+      "catalog_total": 310,
+      "live_scanned": 300,
+      "repealed_in_mirror": 10,
+      "articles_scanned": 23257,
+      "paragraphs_scanned": 37866,
+      "references_checked": 3503,
+      "definitions_extracted": 611,
+      "static_faults_total": 137,
+      "excluded_intratextual_punctuation": 1
+    },
+    "admin_regulation": {
+      "mirror_directories_total": 716,
+      "lock_status_counts": {
+        "in_force": 584,
+        "amended": 15,
+        "repealed": 99,
+        "undetermined": 18
+      },
+      "official_only_not_in_mirror": 3,
+      "upstream_errata_count": 21,
+      "live_scanned": 584,
+      "articles_scanned": 22155,
+      "paragraphs_scanned": 33156,
+      "references_checked": 2756,
+      "definitions_extracted": 745,
+      "static_faults_total": 534,
+      "z3_total_findings": 95,
+      "z3_upper_law_limitation_clashes": 35,
+      "enacting_basis_repealed_count": 12,
+      "known_stale_mechanical_false_positives": 1
+    },
+    "judicial_interpretation": {
+      "mirror_directories_total": 727,
+      "historical_trees_excluded": 180,
+      "reconciled_status_counts": {
+        "live_active": 576,
+        "repealed": 137,
+        "amended_or_superseded": 7,
+        "undetermined": 7
+      },
+      "mirror_filtered_candidate_set_note": "576 件系沿用 #1769 冻结覆盖表的镜像筛选待核集合，非官本全量现行有效证明；阶段四已核实其中 5 件（eda1324300e6、a1f065e3ab64、3322cdf6b3ef、f7b5b9df53ed、23381085d8bf）已由最高法后续司法解释明文废止，已单列勘误并将其 8 项引用剔除出现行级联；其余 571 件仍属镜像筛选待核集合，未作全量官本现行有效证明。",
+      "known_officially_repealed_in_frozen_576": 5,
+      "reclassified_repealed_source_static_hits": 8,
+      "articles_scanned": 9016,
+      "references_checked": 4310,
+      "static_faults_total": 80,
+      "excluded_intratextual_punctuation": 4,
+      "enacting_parent_repealed_raw_count": 5,
+      "enacting_parent_repealed_adjusted_count": 3,
+      "enacting_parent_repealed_historical_source_count": 2,
+      "kernel_pending_verification_count": 576,
+      "crosswalk_455_matched": 36,
+      "crosswalk_455_docno_stripped": 35
+    }
+  },
+  "total_cascade_items": 786,
+  "counts_by_category": {
+    "repeal_cascade_lag": 90,
+    "amendment_dangling_ref": 50,
+    "period_limitation_clash": 35,
+    "stale_institution_residual": 544,
+    "cross_tier_definition_divergence": 54,
+    "repealed_source_historical_ref": 8,
+    "frozen_baseline_status_lag": 5
+  },
+  "counts_by_tier": {
+    "national_law": 136,
+    "admin_regulation": 569,
+    "judicial_interpretation": 81
+  },
+  "counts_by_basis": {
+    "mechanical": 598,
+    "official_erratum": 13,
+    "proved": 175
+  },
+  "counts_by_department": {
+    "宪法": 0,
+    "宪法相关法": 5,
+    "民法商法": 105,
+    "行政法": 60,
+    "经济法": 97,
+    "社会法": 25,
+    "生态环境法": 82,
+    "刑法": 3,
+    "诉讼与非诉讼程序法": 40,
+    "跨部门或未标唯一上位法": 369
+  },
+  "counts_by_department_and_category": {
+    "宪法": {
+      "total": 0,
+      "repeal_cascade_lag": 0,
+      "amendment_dangling_ref": 0,
+      "period_limitation_clash": 0,
+      "stale_institution_residual": 0,
+      "cross_tier_definition_divergence": 0,
+      "repealed_source_historical_ref": 0,
+      "frozen_baseline_status_lag": 0
+    },
+    "宪法相关法": {
+      "total": 5,
+      "repeal_cascade_lag": 5,
+      "amendment_dangling_ref": 0,
+      "period_limitation_clash": 0,
+      "stale_institution_residual": 0,
+      "cross_tier_definition_divergence": 0,
+      "repealed_source_historical_ref": 0,
+      "frozen_baseline_status_lag": 0
+    },
+    "民法商法": {
+      "total": 105,
+      "repeal_cascade_lag": 17,
+      "amendment_dangling_ref": 10,
+      "period_limitation_clash": 0,
+      "stale_institution_residual": 61,
+      "cross_tier_definition_divergence": 16,
+      "repealed_source_historical_ref": 0,
+      "frozen_baseline_status_lag": 1
+    },
+    "行政法": {
+      "total": 60,
+      "repeal_cascade_lag": 9,
+      "amendment_dangling_ref": 1,
+      "period_limitation_clash": 21,
+      "stale_institution_residual": 20,
+      "cross_tier_definition_divergence": 9,
+      "repealed_source_historical_ref": 0,
+      "frozen_baseline_status_lag": 0
+    },
+    "经济法": {
+      "total": 97,
+      "repeal_cascade_lag": 9,
+      "amendment_dangling_ref": 12,
+      "period_limitation_clash": 0,
+      "stale_institution_residual": 59,
+      "cross_tier_definition_divergence": 16,
+      "repealed_source_historical_ref": 1,
+      "frozen_baseline_status_lag": 0
+    },
+    "社会法": {
+      "total": 25,
+      "repeal_cascade_lag": 2,
+      "amendment_dangling_ref": 0,
+      "period_limitation_clash": 0,
+      "stale_institution_residual": 21,
+      "cross_tier_definition_divergence": 2,
+      "repealed_source_historical_ref": 0,
+      "frozen_baseline_status_lag": 0
+    },
+    "生态环境法": {
+      "total": 82,
+      "repeal_cascade_lag": 48,
+      "amendment_dangling_ref": 0,
+      "period_limitation_clash": 0,
+      "stale_institution_residual": 14,
+      "cross_tier_definition_divergence": 11,
+      "repealed_source_historical_ref": 7,
+      "frozen_baseline_status_lag": 2
+    },
+    "刑法": {
+      "total": 3,
+      "repeal_cascade_lag": 0,
+      "amendment_dangling_ref": 1,
+      "period_limitation_clash": 0,
+      "stale_institution_residual": 0,
+      "cross_tier_definition_divergence": 0,
+      "repealed_source_historical_ref": 0,
+      "frozen_baseline_status_lag": 2
+    },
+    "诉讼与非诉讼程序法": {
+      "total": 40,
+      "repeal_cascade_lag": 0,
+      "amendment_dangling_ref": 26,
+      "period_limitation_clash": 14,
+      "stale_institution_residual": 0,
+      "cross_tier_definition_divergence": 0,
+      "repealed_source_historical_ref": 0,
+      "frozen_baseline_status_lag": 0
+    },
+    "跨部门或未标唯一上位法": {
+      "total": 369,
+      "repeal_cascade_lag": 0,
+      "amendment_dangling_ref": 0,
+      "period_limitation_clash": 0,
+      "stale_institution_residual": 369,
+      "cross_tier_definition_divergence": 0,
+      "repealed_source_historical_ref": 0,
+      "frozen_baseline_status_lag": 0
+    }
+  },
+  "repeal_anchor_totals": {
+    "eco_code_2026": 50,
+    "civil_code_2021": 25,
+    "supervision_law_2018": 5,
+    "business_tax_repeal_2017": 1,
+    "female_labor_2012": 1,
+    "public_security_law_2006": 8
+  },
+  "repeal_anchor_raw_totals": {
+    "eco_code_2026": 57,
+    "civil_code_2021": 25,
+    "supervision_law_2018": 5,
+    "business_tax_repeal_2017": 1,
+    "female_labor_2012": 1,
+    "public_security_law_2006": 8
+  },
+  "enacting_basis_repealed_totals": {
+    "admin_regulation": 12,
+    "judicial_interpretation_adjusted": 3,
+    "judicial_interpretation_historical_source": 2,
+    "adjusted_total": 15,
+    "raw_total": 17
+  },
+  "stale_institution_mapping_count": 14,
+  "stale_institution_by_reform": {
+    "sc_reform_2023": 2,
+    "sc_reform_2018": 542
+  },
+  "stale_institution_routing_counts": {
+    "enacting_basis_unique_dept": 77,
+    "national_statute_dept": 98,
+    "unassigned_multi_dept_parent_laws": 30,
+    "unassigned_no_national_parent_law": 337,
+    "unassigned_unresolved_parent_laws": 2
+  },
+  "known_stale_mechanical_false_positives": 1,
+  "limitation_clash_by_upper_law": {
+    "admin_reconsideration_law_2023": 21,
+    "admin_litigation_law_2015": 14
+  }
+}

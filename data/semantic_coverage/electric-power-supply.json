@@ -1,0 +1,110 @@
+[
+  {
+    "law_id": "cn_05_025",
+    "article": "25",
+    "module": "CnLaw.Semantics.Economic.ElectricPower.Supply",
+    "theorem": "CnLaw.Semantics.ElectricPower.Supply.division_iff"
+  },
+  {
+    "law_id": "cn_05_025",
+    "article": "25",
+    "module": "CnLaw.Semantics.Economic.ElectricPower.Supply",
+    "theorem": "CnLaw.Semantics.ElectricPower.Supply.count_edges"
+  },
+  {
+    "law_id": "cn_05_025",
+    "article": "25",
+    "module": "CnLaw.Semantics.Economic.ElectricPower.Supply",
+    "theorem": "CnLaw.Semantics.ElectricPower.Supply.licence_iff"
+  },
+  {
+    "law_id": "cn_05_025",
+    "article": "26",
+    "module": "CnLaw.Semantics.Economic.ElectricPower.Supply",
+    "theorem": "CnLaw.Semantics.ElectricPower.Supply.service_iff"
+  },
+  {
+    "law_id": "cn_05_025",
+    "article": "26",
+    "module": "CnLaw.Semantics.Economic.ElectricPower.Supply",
+    "theorem": "CnLaw.Semantics.ElectricPower.Supply.new_applicant"
+  },
+  {
+    "law_id": "cn_05_025",
+    "article": "28",
+    "module": "CnLaw.Semantics.Economic.ElectricPower.Supply",
+    "theorem": "CnLaw.Semantics.ElectricPower.Supply.quality_iff"
+  },
+  {
+    "law_id": "cn_05_025",
+    "article": "29",
+    "module": "CnLaw.Semantics.Economic.ElectricPower.Supply",
+    "theorem": "CnLaw.Semantics.ElectricPower.Supply.notice_iff"
+  },
+  {
+    "law_id": "cn_05_025",
+    "article": "29",
+    "module": "CnLaw.Semantics.Economic.ElectricPower.Supply",
+    "theorem": "CnLaw.Semantics.ElectricPower.Supply.continuity_iff"
+  },
+  {
+    "law_id": "cn_05_025",
+    "article": "29",
+    "module": "CnLaw.Semantics.Economic.ElectricPower.Supply",
+    "theorem": "CnLaw.Semantics.ElectricPower.Supply.maintenance_overlap"
+  },
+  {
+    "law_id": "cn_05_025",
+    "article": "54",
+    "module": "CnLaw.Semantics.Economic.ElectricPower.Supply",
+    "theorem": "CnLaw.Semantics.ElectricPower.Supply.works_iff"
+  },
+  {
+    "law_id": "cn_05_025",
+    "article": "54",
+    "module": "CnLaw.Semantics.Economic.ElectricPower.Supply",
+    "theorem": "CnLaw.Semantics.ElectricPower.Supply.approval_alone"
+  },
+  {
+    "law_id": "cn_05_025",
+    "article": "59",
+    "module": "CnLaw.Semantics.Economic.ElectricPower.Supply",
+    "theorem": "CnLaw.Semantics.ElectricPower.Supply.loss_iff"
+  },
+  {
+    "law_id": "cn_05_025",
+    "article": "59",
+    "module": "CnLaw.Semantics.Economic.ElectricPower.Supply",
+    "theorem": "CnLaw.Semantics.ElectricPower.Supply.damages_iff"
+  },
+  {
+    "law_id": "cn_05_025",
+    "article": "59",
+    "module": "CnLaw.Semantics.Economic.ElectricPower.Supply",
+    "theorem": "CnLaw.Semantics.ElectricPower.Supply.no_interruption"
+  },
+  {
+    "law_id": "cn_05_025",
+    "article": "60",
+    "module": "CnLaw.Semantics.Economic.ElectricPower.Supply",
+    "theorem": "CnLaw.Semantics.ElectricPower.Supply.cause_iff"
+  },
+  {
+    "law_id": "cn_05_025",
+    "article": "60",
+    "module": "CnLaw.Semantics.Economic.ElectricPower.Supply",
+    "theorem": "CnLaw.Semantics.ElectricPower.Supply.liability_iff"
+  },
+  {
+    "law_id": "cn_05_025",
+    "article": "60",
+    "module": "CnLaw.Semantics.Economic.ElectricPower.Supply",
+    "theorem": "CnLaw.Semantics.ElectricPower.Supply.exemption_iff"
+  },
+  {
+    "law_id": "cn_05_025",
+    "article": "60",
+    "module": "CnLaw.Semantics.Economic.ElectricPower.Supply",
+    "theorem": "CnLaw.Semantics.ElectricPower.Supply.outside_case"
+  }
+]

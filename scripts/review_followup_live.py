@@ -105,6 +105,14 @@ def project_endpoint_packets(driver, side):
             if not ((kind in {"opinion", "objection"} and
                      fields in ({"kind", "note", "source"}, {"kind", "note", "source", "pr"}) and
                      isinstance(link["note"], str) and type(link.get("pr", 1)) is int)
+                    # build_review.evidence validates these ledger links against
+                    # the local records. They never enter evidence_material.
+                    or (kind in {"opinion", "self"} and fields == {"kind", "source", "ids"} and
+                        isinstance(link["source"], str) and
+                        re.fullmatch(r"(?:issues|pull|discussions)/[1-9]\d*(?:#[\w-]+)?", link["source"]) and
+                        isinstance(link["ids"], list) and link["ids"] and
+                        all(isinstance(x, str) and x for x in link["ids"]) and
+                        len(set(link["ids"])) == len(link["ids"]))
                     or (kind == "work" and fields == {"kind", "source", "ids"} and
                         isinstance(link["ids"], list) and all(isinstance(x, str) for x in link["ids"]))):
                 raise driver.ReplayError("non_public_binding_input")

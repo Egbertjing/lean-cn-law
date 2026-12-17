@@ -36,7 +36,22 @@ permissions:
   pull-requests: write
 
 concurrency:
-  group: triage-and-label-${{ github.event.issue.number || github.event.workflow_run.id || github.event.inputs.item_number || github.run_id }}
+  # Keep the active label writer. Only supersede pending requests for the
+  # same PR. Fork runs often have no pull_requests entry. Scope their branch
+  # by source repository, never by branch name alone. Missing/ambiguous
+  # metadata, manual runs and scheduled reconciliation stay independent.
+  group: >-
+    triage-and-label-${{
+      github.event.issue.number ||
+      (github.event.workflow_run.event == 'pull_request' &&
+       github.event.workflow_run.pull_requests[0].number &&
+       !github.event.workflow_run.pull_requests[1].number &&
+       format('pr-{0}', github.event.workflow_run.pull_requests[0].number)) ||
+      (github.event.workflow_run.event == 'pull_request' &&
+       !github.event.workflow_run.pull_requests[0].number &&
+       github.event.workflow_run.head_repository.id && github.event.workflow_run.head_branch &&
+       format('source-{0}-{1}', github.event.workflow_run.head_repository.id, github.event.workflow_run.head_branch)) ||
+      format('run-{0}', github.run_id) }}
   cancel-in-progress: false
 
 jobs:
@@ -78,6 +93,35 @@ jobs:
               --event-name "$GITHUB_EVENT_NAME" \
               --repo "$GITHUB_REPOSITORY"
           fi
+
+  nudge-stale-drafts:
+    if: github.event_name == 'schedule' && github.repository == 'lean-cn-law/lean-cn-law'
+    permissions:
+      contents: read
+      issues: write
+      pull-requests: write
+    concurrency:
+      group: nudge-stale-drafts
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout trusted main (never fork PR code)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Nudge stale or CI-green Draft PRs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 scripts/nudge_stale_drafts.py --repo "$GITHUB_REPOSITORY" --apply
 
   archive-done:
     if: github.event_name == 'schedule' && github.repository == 'lean-cn-law/lean-cn-law'

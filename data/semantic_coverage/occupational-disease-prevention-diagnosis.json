@@ -1,0 +1,128 @@
+[
+  {
+    "law_id": "cn_06_015",
+    "article": "5",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.PreventionDiagnosis",
+    "theorem": "CnLaw.Semantics.OccupationalDisease.unit_responsible_for_own_hazard"
+  },
+  {
+    "law_id": "cn_06_015",
+    "article": "6",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.PreventionDiagnosis",
+    "theorem": "CnLaw.Semantics.OccupationalDisease.principal_overall_prevention_duty"
+  },
+  {
+    "law_id": "cn_06_015",
+    "article": "17",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.PreventionDiagnosis",
+    "theorem": "CnLaw.Semantics.OccupationalDisease.pre_evaluation_review_deadline_30_days"
+  },
+  {
+    "law_id": "cn_06_015",
+    "article": "26",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.PreventionDiagnosis",
+    "theorem": "CnLaw.Semantics.OccupationalDisease.periodic_evaluation_requires_file_report_and_publication"
+  },
+  {
+    "law_id": "cn_06_015",
+    "article": "33",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.PreventionDiagnosis",
+    "theorem": "CnLaw.Semantics.OccupationalDisease.complete_written_disclosure_required"
+  },
+  {
+    "law_id": "cn_06_015",
+    "article": "37",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.PreventionDiagnosis",
+    "theorem": "CnLaw.Semantics.OccupationalDisease.acute_incident_requires_immediate_measures_and_report"
+  },
+  {
+    "law_id": "cn_06_015",
+    "article": "43",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.PreventionDiagnosis",
+    "theorem": "CnLaw.Semantics.OccupationalDisease.diagnosis_institution_requires_license_and_three_conditions"
+  },
+  {
+    "law_id": "cn_06_015",
+    "article": "44",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.PreventionDiagnosis",
+    "theorem": "CnLaw.Semantics.OccupationalDisease.all_three_statutory_diagnosis_venues_allowed"
+  },
+  {
+    "law_id": "cn_06_015",
+    "article": "46",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.PreventionDiagnosis",
+    "theorem": "CnLaw.Semantics.OccupationalDisease.no_negating_evidence_requires_diagnosis"
+  },
+  {
+    "law_id": "cn_06_015",
+    "article": "48",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.PreventionDiagnosis",
+    "theorem": "CnLaw.Semantics.OccupationalDisease.alternative_diagnosis_requires_all_evidence_categories"
+  },
+  {
+    "law_id": "cn_06_015",
+    "article": "52",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.PreventionDiagnosis",
+    "theorem": "CnLaw.Semantics.OccupationalDisease.dissatisfied_with_municipal_appraisal_allows_provincial_reappraisal"
+  },
+  {
+    "law_id": "cn_06_015",
+    "article": "55",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.PreventionDiagnosis",
+    "theorem": "CnLaw.Semantics.OccupationalDisease.suspected_patient_requires_notice_to_worker_and_employer"
+  },
+  {
+    "law_id": "cn_06_015",
+    "article": "56",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.PreventionDiagnosis",
+    "theorem": "CnLaw.Semantics.OccupationalDisease.patient_treatment_rehab_and_periodic_check_all_required"
+  },
+  {
+    "law_id": "cn_06_015",
+    "article": "58",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.PreventionDiagnosis",
+    "theorem": "CnLaw.Semantics.OccupationalDisease.civil_compensation_claim_survives_work_injury_insurance"
+  },
+  {
+    "law_id": "cn_06_015",
+    "article": "59",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.PreventionDiagnosis",
+    "theorem": "CnLaw.Semantics.OccupationalDisease.uninsured_employer_bears_medical_and_living_security"
+  },
+  {
+    "law_id": "cn_06_015",
+    "article": "60",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.PreventionDiagnosis",
+    "theorem": "CnLaw.Semantics.OccupationalDisease.benefits_preserved_after_job_change"
+  },
+  {
+    "law_id": "cn_06_015",
+    "article": "61",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.PreventionDiagnosis",
+    "theorem": "CnLaw.Semantics.OccupationalDisease.social_assistance_eligibility_iff"
+  },
+  {
+    "law_id": "cn_06_015",
+    "article": "74",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.PreventionDiagnosis",
+    "theorem": "CnLaw.Semantics.OccupationalDisease.false_report_fine_band_20k_to_50k_edges"
+  },
+  {
+    "law_id": "cn_06_015",
+    "article": "77",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.PreventionDiagnosis",
+    "theorem": "CnLaw.Semantics.OccupationalDisease.serious_harm_fine_band_10w_to_50w_edges"
+  },
+  {
+    "law_id": "cn_06_015",
+    "article": "80",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.PreventionDiagnosis",
+    "theorem": "CnLaw.Semantics.OccupationalDisease.institution_fine_uses_multiplier_at_5000_gain"
+  },
+  {
+    "law_id": "cn_06_015",
+    "article": "81",
+    "module": "CnLaw.Semantics.Social.OccupationalDisease.PreventionDiagnosis",
+    "theorem": "CnLaw.Semantics.OccupationalDisease.committee_bribery_fine_band_3000_to_50k_edges"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "law_id": "cn_04_065",
+    "article": "5",
+    "module": "CnLaw.Semantics.Administrative.NationalIntelligence.NationalIntelligence",
+    "theorem": "CnLaw.Semantics.NationalIntelligence.art5_agency_mem_scope"
+  },
+  {
+    "law_id": "cn_04_065",
+    "article": "15",
+    "module": "CnLaw.Semantics.Administrative.NationalIntelligence.NationalIntelligence",
+    "theorem": "CnLaw.Semantics.NationalIntelligence.art15_authorized_iff"
+  },
+  {
+    "law_id": "cn_04_065",
+    "article": "16",
+    "module": "CnLaw.Semantics.Administrative.NationalIntelligence.NationalIntelligence",
+    "theorem": "CnLaw.Semantics.NationalIntelligence.art16_authorized_iff"
+  },
+  {
+    "law_id": "cn_04_065",
+    "article": "17",
+    "module": "CnLaw.Semantics.Administrative.NationalIntelligence.NationalIntelligence",
+    "theorem": "CnLaw.Semantics.NationalIntelligence.art17p1_passage_iff"
+  },
+  {
+    "law_id": "cn_04_065",
+    "article": "17",
+    "module": "CnLaw.Semantics.Administrative.NationalIntelligence.NationalIntelligence",
+    "theorem": "CnLaw.Semantics.NationalIntelligence.art17p2_loss_triggers_compensation"
+  },
+  {
+    "law_id": "cn_04_065",
+    "article": "17",
+    "module": "CnLaw.Semantics.Administrative.NationalIntelligence.NationalIntelligence",
+    "theorem": "CnLaw.Semantics.NationalIntelligence.art17p2_obligation_statuses"
+  },
+  {
+    "law_id": "cn_04_065",
+    "article": "18",
+    "module": "CnLaw.Semantics.Administrative.NationalIntelligence.NationalIntelligence",
+    "theorem": "CnLaw.Semantics.NationalIntelligence.art18_request_iff"
+  },
+  {
+    "law_id": "cn_04_065",
+    "article": "19",
+    "module": "CnLaw.Semantics.Administrative.NationalIntelligence.NationalIntelligence",
+    "theorem": "CnLaw.Semantics.NationalIntelligence.art19_vs_art29_secret_scope_asymmetry"
+  },
+  {
+    "law_id": "cn_04_065",
+    "article": "23",
+    "module": "CnLaw.Semantics.Administrative.NationalIntelligence.NationalIntelligence",
+    "theorem": "CnLaw.Semantics.NationalIntelligence.art23_protection_iff"
+  },
+  {
+    "law_id": "cn_04_065",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.NationalIntelligence.NationalIntelligence",
+    "theorem": "CnLaw.Semantics.NationalIntelligence.art24p2_2018_departments_count"
+  },
+  {
+    "law_id": "cn_04_065",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.NationalIntelligence.NationalIntelligence",
+    "theorem": "CnLaw.Semantics.NationalIntelligence.art25_relief_iff"
+  },
+  {
+    "law_id": "cn_04_065",
+    "article": "28",
+    "module": "CnLaw.Semantics.Administrative.NationalIntelligence.NationalIntelligence",
+    "theorem": "CnLaw.Semantics.NationalIntelligence.art28_29_detention_authorized_iff"
+  },
+  {
+    "law_id": "cn_04_065",
+    "article": "29",
+    "module": "CnLaw.Semantics.Administrative.NationalIntelligence.NationalIntelligence",
+    "theorem": "CnLaw.Semantics.NationalIntelligence.art28_29_military_intel_no_detention_power"
+  },
+  {
+    "law_id": "cn_04_065",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.NationalIntelligence.NationalIntelligence",
+    "theorem": "CnLaw.Semantics.NationalIntelligence.art30_vs_art31_non_criminal_path"
+  },
+  {
+    "law_id": "cn_04_065",
+    "article": "31",
+    "module": "CnLaw.Semantics.Administrative.NationalIntelligence.NationalIntelligence",
+    "theorem": "CnLaw.Semantics.NationalIntelligence.chapter4_sanction_structure_split"
+  }
+]

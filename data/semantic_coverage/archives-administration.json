@@ -1,0 +1,122 @@
+[
+  {
+    "law_id": "cn_04_011",
+    "article": "14",
+    "module": "CnLaw.Semantics.Administrative.Archives.Administration",
+    "theorem": "CnLaw.Semantics.Archives.Administration.filing_iff"
+  },
+  {
+    "law_id": "cn_04_011",
+    "article": "15",
+    "module": "CnLaw.Semantics.Administrative.Archives.Administration",
+    "theorem": "CnLaw.Semantics.Archives.Administration.ordinary_iff"
+  },
+  {
+    "law_id": "cn_04_011",
+    "article": "15",
+    "module": "CnLaw.Semantics.Administrative.Archives.Administration",
+    "theorem": "CnLaw.Semantics.Archives.Administration.anniversary"
+  },
+  {
+    "law_id": "cn_04_011",
+    "article": "15",
+    "module": "CnLaw.Semantics.Administrative.Archives.Administration",
+    "theorem": "CnLaw.Semantics.Archives.Administration.missing_basis"
+  },
+  {
+    "law_id": "cn_04_011",
+    "article": "15",
+    "module": "CnLaw.Semantics.Administrative.Archives.Administration",
+    "theorem": "CnLaw.Semantics.Archives.Administration.extension_iff"
+  },
+  {
+    "law_id": "cn_04_011",
+    "article": "15",
+    "module": "CnLaw.Semantics.Administrative.Archives.Administration",
+    "theorem": "CnLaw.Semantics.Archives.Administration.early_routes"
+  },
+  {
+    "law_id": "cn_04_011",
+    "article": "15",
+    "module": "CnLaw.Semantics.Administrative.Archives.Administration",
+    "theorem": "CnLaw.Semantics.Archives.Administration.disclosure_switch"
+  },
+  {
+    "law_id": "cn_04_011",
+    "article": "21",
+    "module": "CnLaw.Semantics.Administrative.Archives.Administration",
+    "theorem": "CnLaw.Semantics.Archives.Administration.appraisal_gap"
+  },
+  {
+    "law_id": "cn_04_011",
+    "article": "21",
+    "module": "CnLaw.Semantics.Administrative.Archives.Administration",
+    "theorem": "CnLaw.Semantics.Archives.Administration.report_not_authority"
+  },
+  {
+    "law_id": "cn_04_011",
+    "article": "22",
+    "module": "CnLaw.Semantics.Administrative.Archives.Administration",
+    "theorem": "CnLaw.Semantics.Archives.Administration.custody_iff"
+  },
+  {
+    "law_id": "cn_04_011",
+    "article": "22",
+    "module": "CnLaw.Semantics.Administrative.Archives.Administration",
+    "theorem": "CnLaw.Semantics.Archives.Administration.foreign_gift"
+  },
+  {
+    "law_id": "cn_04_011",
+    "article": "23",
+    "module": "CnLaw.Semantics.Administrative.Archives.Administration",
+    "theorem": "CnLaw.Semantics.Archives.Administration.sale_bans"
+  },
+  {
+    "law_id": "cn_04_011",
+    "article": "23",
+    "module": "CnLaw.Semantics.Administrative.Archives.Administration",
+    "theorem": "CnLaw.Semantics.Archives.Administration.copy_sale_iff"
+  },
+  {
+    "law_id": "cn_04_011",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.Archives.Administration",
+    "theorem": "CnLaw.Semantics.Archives.Administration.unauthorized_iff"
+  },
+  {
+    "law_id": "cn_04_011",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.Archives.Administration",
+    "theorem": "CnLaw.Semantics.Archives.Administration.first_grade"
+  },
+  {
+    "law_id": "cn_04_011",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.Archives.Administration",
+    "theorem": "CnLaw.Semantics.Archives.Administration.separate_approvals"
+  },
+  {
+    "law_id": "cn_04_011",
+    "article": "37",
+    "module": "CnLaw.Semantics.Administrative.Archives.Administration",
+    "theorem": "CnLaw.Semantics.Archives.Administration.electronic_iff"
+  },
+  {
+    "law_id": "cn_04_011",
+    "article": "37",
+    "module": "CnLaw.Semantics.Administrative.Archives.Administration",
+    "theorem": "CnLaw.Semantics.Archives.Administration.irregular_procedure"
+  },
+  {
+    "law_id": "cn_04_011",
+    "article": "43",
+    "module": "CnLaw.Semantics.Administrative.Archives.Administration",
+    "theorem": "CnLaw.Semantics.Archives.Administration.inspection_iff"
+  },
+  {
+    "law_id": "cn_04_011",
+    "article": "43",
+    "module": "CnLaw.Semantics.Administrative.Archives.Administration",
+    "theorem": "CnLaw.Semantics.Archives.Administration.outside_authority"
+  }
+]

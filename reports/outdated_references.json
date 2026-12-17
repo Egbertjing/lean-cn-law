@@ -55,7 +55,7 @@
       "short_title": "民法总则"
     }
   ],
-  "scanned_corpus_count": 133,
+  "scanned_corpus_count": 135,
   "scanned_corpora": [
     "administrative_penalty_law",
     "annual_leave_measures",
@@ -144,8 +144,10 @@
     "personal_pension_measures",
     "personal_pension_tax_notice",
     "personal_pension_withdrawal_notice",
+    "private_fund_regulation",
     "private_lending_interp",
     "property_service_interp",
+    "public_fund_operation_measures",
     "public_institution_absence",
     "public_institution_article_16",
     "public_institution_personnel",

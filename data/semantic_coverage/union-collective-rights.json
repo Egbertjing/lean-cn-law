@@ -1,0 +1,98 @@
+[
+  {
+    "law_id": "cn_06_006",
+    "article": "26",
+    "module": "CnLaw.Semantics.Social.UnionParticipation.CollectiveRights",
+    "theorem": "CnLaw.Semantics.UnionParticipation.CollectiveRights.cooperation_iff"
+  },
+  {
+    "law_id": "cn_06_006",
+    "article": "27",
+    "module": "CnLaw.Semantics.Social.UnionParticipation.CollectiveRights",
+    "theorem": "CnLaw.Semantics.UnionParticipation.CollectiveRights.participation_iff"
+  },
+  {
+    "law_id": "cn_06_006",
+    "article": "27",
+    "module": "CnLaw.Semantics.Social.UnionParticipation.CollectiveRights",
+    "theorem": "CnLaw.Semantics.UnionParticipation.CollectiveRights.inquiry_without_mandatory_participation"
+  },
+  {
+    "law_id": "cn_06_006",
+    "article": "28",
+    "module": "CnLaw.Semantics.Social.UnionParticipation.CollectiveRights",
+    "theorem": "CnLaw.Semantics.UnionParticipation.CollectiveRights.resolution_iff"
+  },
+  {
+    "law_id": "cn_06_006",
+    "article": "28",
+    "module": "CnLaw.Semantics.Social.UnionParticipation.CollectiveRights",
+    "theorem": "CnLaw.Semantics.UnionParticipation.CollectiveRights.pending_demand"
+  },
+  {
+    "law_id": "cn_06_006",
+    "article": "39",
+    "module": "CnLaw.Semantics.Social.UnionParticipation.CollectiveRights",
+    "theorem": "CnLaw.Semantics.UnionParticipation.CollectiveRights.listed_meeting"
+  },
+  {
+    "law_id": "cn_06_006",
+    "article": "39",
+    "module": "CnLaw.Semantics.Social.UnionParticipation.CollectiveRights",
+    "theorem": "CnLaw.Semantics.UnionParticipation.CollectiveRights.other_meeting"
+  },
+  {
+    "law_id": "cn_06_006",
+    "article": "39",
+    "module": "CnLaw.Semantics.Social.UnionParticipation.CollectiveRights",
+    "theorem": "CnLaw.Semantics.UnionParticipation.CollectiveRights.hearing_without_attendance"
+  },
+  {
+    "law_id": "cn_06_006",
+    "article": "39",
+    "module": "CnLaw.Semantics.Social.UnionParticipation.CollectiveRights",
+    "theorem": "CnLaw.Semantics.UnionParticipation.CollectiveRights.unknown_unit"
+  },
+  {
+    "law_id": "cn_06_006",
+    "article": "54",
+    "module": "CnLaw.Semantics.Social.UnionParticipation.CollectiveRights",
+    "theorem": "CnLaw.Semantics.UnionParticipation.CollectiveRights.refusal_iff"
+  },
+  {
+    "law_id": "cn_06_006",
+    "article": "54",
+    "module": "CnLaw.Semantics.Social.UnionParticipation.CollectiveRights",
+    "theorem": "CnLaw.Semantics.UnionParticipation.CollectiveRights.obstruction_iff"
+  },
+  {
+    "law_id": "cn_06_006",
+    "article": "54",
+    "module": "CnLaw.Semantics.Social.UnionParticipation.CollectiveRights",
+    "theorem": "CnLaw.Semantics.UnionParticipation.CollectiveRights.other_infringement"
+  },
+  {
+    "law_id": "cn_06_006",
+    "article": "56",
+    "module": "CnLaw.Semantics.Social.UnionParticipation.CollectiveRights",
+    "theorem": "CnLaw.Semantics.UnionParticipation.CollectiveRights.staff_basis_iff"
+  },
+  {
+    "law_id": "cn_06_006",
+    "article": "56",
+    "module": "CnLaw.Semantics.Social.UnionParticipation.CollectiveRights",
+    "theorem": "CnLaw.Semantics.UnionParticipation.CollectiveRights.staff_outside"
+  },
+  {
+    "law_id": "cn_06_006",
+    "article": "56",
+    "module": "CnLaw.Semantics.Social.UnionParticipation.CollectiveRights",
+    "theorem": "CnLaw.Semantics.UnionParticipation.CollectiveRights.independent_consequences"
+  },
+  {
+    "law_id": "cn_06_006",
+    "article": "56",
+    "module": "CnLaw.Semantics.Social.UnionParticipation.CollectiveRights",
+    "theorem": "CnLaw.Semantics.UnionParticipation.CollectiveRights.violation_needed"
+  }
+]

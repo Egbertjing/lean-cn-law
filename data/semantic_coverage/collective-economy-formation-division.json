@@ -1,0 +1,104 @@
+[
+  {
+    "law_id": "cn_03_024",
+    "article": "19",
+    "module": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.FormationAndDivision",
+    "theorem": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.FormationAndDivision.formation_iff"
+  },
+  {
+    "law_id": "cn_03_024",
+    "article": "20",
+    "module": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.FormationAndDivision",
+    "theorem": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.FormationAndDivision.charter_iff"
+  },
+  {
+    "law_id": "cn_03_024",
+    "article": "23",
+    "module": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.FormationAndDivision",
+    "theorem": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.FormationAndDivision.merger_iff"
+  },
+  {
+    "law_id": "cn_03_024",
+    "article": "23",
+    "module": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.FormationAndDivision",
+    "theorem": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.FormationAndDivision.additional_party"
+  },
+  {
+    "law_id": "cn_03_024",
+    "article": "23",
+    "module": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.FormationAndDivision",
+    "theorem": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.FormationAndDivision.notice_iff"
+  },
+  {
+    "law_id": "cn_03_024",
+    "article": "23",
+    "module": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.FormationAndDivision",
+    "theorem": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.FormationAndDivision.accounts_iff"
+  },
+  {
+    "law_id": "cn_03_024",
+    "article": "24",
+    "module": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.FormationAndDivision",
+    "theorem": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.FormationAndDivision.division_iff"
+  },
+  {
+    "law_id": "cn_03_024",
+    "article": "24",
+    "module": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.FormationAndDivision",
+    "theorem": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.FormationAndDivision.notice_edges"
+  },
+  {
+    "law_id": "cn_03_024",
+    "article": "24",
+    "module": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.FormationAndDivision",
+    "theorem": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.FormationAndDivision.no_approval_clock"
+  },
+  {
+    "law_id": "cn_03_024",
+    "article": "24",
+    "module": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.FormationAndDivision",
+    "theorem": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.FormationAndDivision.agreement_iff"
+  },
+  {
+    "law_id": "cn_03_024",
+    "article": "24",
+    "module": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.FormationAndDivision",
+    "theorem": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.FormationAndDivision.joint_iff"
+  },
+  {
+    "law_id": "cn_03_024",
+    "article": "24",
+    "module": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.FormationAndDivision",
+    "theorem": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.FormationAndDivision.found_agreement"
+  },
+  {
+    "law_id": "cn_03_024",
+    "article": "32",
+    "module": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.FormationAndDivision",
+    "theorem": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.FormationAndDivision.alternative_iff"
+  },
+  {
+    "law_id": "cn_03_024",
+    "article": "32",
+    "module": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.FormationAndDivision",
+    "theorem": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.FormationAndDivision.alternative_edges"
+  },
+  {
+    "law_id": "cn_03_024",
+    "article": "36",
+    "module": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.FormationAndDivision",
+    "theorem": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.FormationAndDivision.partition_iff"
+  },
+  {
+    "law_id": "cn_03_024",
+    "article": "40",
+    "module": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.FormationAndDivision",
+    "theorem": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.FormationAndDivision.quantification_iff"
+  },
+  {
+    "law_id": "cn_03_024",
+    "article": "40",
+    "module": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.FormationAndDivision",
+    "theorem": "CnLaw.Semantics.CivilCommercial.CollectiveEconomy.FormationAndDivision.shares_do_not_override"
+  }
+]
