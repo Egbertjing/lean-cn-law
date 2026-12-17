@@ -21,7 +21,7 @@ open CnLaw CnLaw.Organization
   deriving DecidableEq
 
 @[legal_model] def works : LegalModel (List Work) :=
-  ⟨{ source := .inEdition ⟨"cn_07_019", "2021-03-01"⟩ 26 "2"
+  ⟨{ source := .inEdition ⟨"cn_07_019", "2020-12-26"⟩ 26 "2"
        "禁止在长江干支流岸线一公里范围内新建、扩建化工园区和化工项目。"
      methods := [.literal]
      conclusion := "分别查新建与扩建，不把单纯改建列入。"
@@ -116,7 +116,7 @@ theorem missing_distance (e : Work → Facility → FactStatus) :
 /-- 对实际船舶航行，分别输出禁航区内欠缺必要依据、满足依据却欠缺减扰措施。 -/
 @[legal_model] def navigation :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → FactStatus × FactStatus) :=
-  ⟨{ source := .inEdition ⟨"cn_07_019", "2021-03-01"⟩ 27 "2"
+  ⟨{ source := .inEdition ⟨"cn_07_019", "2020-12-26"⟩ 27 "2"
        "禁止船舶在划定的禁止航行区域内航行。因国家发展战略和国计民生需要，在水生生物重要栖息地禁止航行区域内航行的，应当由国务院交通运输主管部门商国务院农业农村主管部门同意，并应当采取必要措施，减少对重要水生生物的干扰。"
      methods := [.literal]
      conclusion := "禁航区内须有法定需要和法定同意。两者具备仍须减扰。"
@@ -137,7 +137,7 @@ theorem mitigation_survives (m : FactStatus) :
 
 /-- 对同一次长江流域河道采砂，只认有管辖权机关依法给出的许可。 -/
 @[legal_model] def sandPermit : LegalModel (FactStatus → FactStatus → FactStatus) :=
-  ⟨{ source := .inEdition ⟨"cn_07_019", "2021-03-01"⟩ 28 "1"
+  ⟨{ source := .inEdition ⟨"cn_07_019", "2020-12-26"⟩ 28 "1"
        "长江流域河道采砂应当依法取得国务院水行政主管部门有关流域管理机构或者县级以上地方人民政府水行政主管部门的许可。"
      methods := [.literal]
      conclusion := "依法取得任一路径的许可满足许可要件。"
@@ -147,7 +147,7 @@ theorem mitigation_survives (m : FactStatus) :
 
 @[legal_model] def sand :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → FactStatus × FactStatus) :=
-  ⟨{ source := .inEdition ⟨"cn_07_019", "2021-03-01"⟩ 28 "2"
+  ⟨{ source := .inEdition ⟨"cn_07_019", "2020-12-26"⟩ 28 "2"
        "禁止在长江流域禁止采砂区和禁止采砂期从事采砂活动。"
      methods := [.literal, .systematic]
      conclusion := "区与期分别限制地点和时间。许可取得与时空禁止分别输出，持证不能消除禁令。"
@@ -170,7 +170,7 @@ example (b l : FactStatus) :
 /-- 同一跨省方案的制定程序与实施前批准。后补批准不计入先前的批准事实。 -/
 @[legal_model] def allocation :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → FactStatus) :=
-  ⟨{ source := .inEdition ⟨"cn_07_019", "2021-03-01"⟩ 30 "1"
+  ⟨{ source := .inEdition ⟨"cn_07_019", "2020-12-26"⟩ 30 "1"
        "国务院水行政主管部门有关流域管理机构商长江流域省级人民政府依法制定跨省河流水量分配方案，报国务院或者国务院授权的部门批准后实施。制定长江流域跨省河流水量分配方案应当征求国务院有关部门的意见。"
      methods := [.literal]
      conclusion := "商省级政府与征求有关部门意见均须履行，实施前两种法定批准途径满足其一。"
@@ -185,7 +185,7 @@ theorem allocation_iff (p o c d : FactStatus) :
   cases c <;> cases d <;> simp [FactStatus.or]
 
 @[legal_model] def annualBasis : LegalModel (FactStatus → FactStatus → FactStatus) :=
-  ⟨{ source := .inEdition ⟨"cn_07_019", "2021-03-01"⟩ 30 "2"
+  ⟨{ source := .inEdition ⟨"cn_07_019", "2020-12-26"⟩ 30 "2"
        "依据批准的水量分配方案，编制年度水量分配方案和调度计划"
      methods := [.literal]
      conclusion := "年度调度计划所依据的方案须已批准，且计划确以该方案为据。"
@@ -195,7 +195,7 @@ theorem allocation_iff (p o c d : FactStatus) :
 
 @[legal_model] def annualDispatch :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus) :=
-  ⟨{ source := .inEdition ⟨"cn_07_019", "2021-03-01"⟩ 31 "2"
+  ⟨{ source := .inEdition ⟨"cn_07_019", "2020-12-26"⟩ 31 "2"
        "国务院水行政主管部门有关流域管理机构应当将生态水量纳入年度水量调度计划"
      methods := [.literal, .systematic]
      conclusion := "流域管理机构的年度计划须有已批准的方案依据并纳入生态水量。"
@@ -216,7 +216,7 @@ theorem annual_conditions (a b i : FactStatus) :
 /-- 对已核为本款工程的对象，分别查日常调度制度和提出整改措施并监督实施的触发事实。 -/
 @[legal_model] def releaseCheck :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus × FactStatus) :=
-  ⟨{ source := .inEdition ⟨"cn_07_019", "2021-03-01"⟩ 31 "3"
+  ⟨{ source := .inEdition ⟨"cn_07_019", "2020-12-26"⟩ 31 "3"
        "应当将生态用水调度纳入日常运行调度规程，建立常规生态调度机制，保证河湖生态流量；其下泄流量不符合生态流量泄放要求的，由县级以上人民政府水行政主管部门提出整改措施并监督实施。"
      methods := [.literal]
      conclusion := "规程纳入和常规机制并查。下泄不合要求独立触发整改监督。"
@@ -238,7 +238,7 @@ example : releaseCheck.expected .established .established .undetermined =
   deriving DecidableEq
 
 @[legal_model] def cargoes : LegalModel (List Cargo) :=
-  ⟨{ source := .inEdition ⟨"cn_07_019", "2021-03-01"⟩ 51 "2"
+  ⟨{ source := .inEdition ⟨"cn_07_019", "2020-12-26"⟩ 51 "2"
        "禁止在长江流域水上运输剧毒化学品和国家规定禁止通过内河运输的其他危险化学品。"
      methods := [.literal]
      conclusion := "剧毒化学品单列，其他危险化学品须属国家规定内河禁运者。"
@@ -275,7 +275,7 @@ example (other : FactStatus) :
   deriving DecidableEq
 
 @[legal_model] def waters : LegalModel (List Water) :=
-  ⟨{ source := .inEdition ⟨"cn_07_019", "2021-03-01"⟩ 53 "1"
+  ⟨{ source := .inEdition ⟨"cn_07_019", "2020-12-26"⟩ 53 "1"
        "在国家规定的期限内，长江干流和重要支流、大型通江湖泊、长江河口规定区域等重点水域全面禁止天然渔业资源的生产性捕捞。"
      methods := [.literal]
      conclusion := "逐类识别列名水域，河口仅取规定区域。"
@@ -306,7 +306,7 @@ theorem water_scope (i : Water → FactStatus) (o : FactStatus) :
 /-- 同一次捕捞。重点水域值可由 keyWater 求出，期间须针对该地点核实。 -/
 @[legal_model] def fishing :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → FactStatus → FactStatus) :=
-  ⟨{ source := .inEdition ⟨"cn_07_019", "2021-03-01"⟩ 53 "1"
+  ⟨{ source := .inEdition ⟨"cn_07_019", "2020-12-26"⟩ 53 "1"
        "在长江流域水生生物保护区全面禁止生产性捕捞；在国家规定的期限内，长江干流和重要支流、大型通江湖泊、长江河口规定区域等重点水域全面禁止天然渔业资源的生产性捕捞。"
      methods := [.literal]
      conclusion := "两路均须生产性捕捞。保护区一路不附后一路的期限与天然资源条件。"
@@ -337,7 +337,7 @@ theorem period_controls (t : FactStatus) :
   deriving DecidableEq
 
 @[legal_model] def methodsListed : LegalModel (List FishingMethod) :=
-  ⟨{ source := .inEdition ⟨"cn_07_019", "2021-03-01"⟩ 86 "1"
+  ⟨{ source := .inEdition ⟨"cn_07_019", "2020-12-26"⟩ 86 "1"
        "采取电鱼、毒鱼、炸鱼等方式捕捞，或者有其他严重情节的，并处五万元以上五十万元以下罚款。"
      methods := [.literal]
      conclusion := "三个列名方式各自足以满足加重条件，不要求同时具备其他严重情节。"
@@ -365,7 +365,7 @@ theorem period_controls (t : FactStatus) :
 
 /-- 同一生产性捕捞的罚款金额筛查。严重事实包括列明方式、同类方式和其他严重情节。 -/
 @[legal_model] def fishingFine : LegalModel (FactStatus → FactStatus → Nat → FactStatus) :=
-  ⟨{ source := .inEdition ⟨"cn_07_019", "2021-03-01"⟩ 86 "1"
+  ⟨{ source := .inEdition ⟨"cn_07_019", "2020-12-26"⟩ 86 "1"
        "违反本法规定，在长江流域水生生物保护区内从事生产性捕捞，或者在长江干流和重要支流、大型通江湖泊、长江河口规定区域等重点水域禁捕期间从事天然渔业资源的生产性捕捞的，由县级以上人民政府农业农村主管部门没收渔获物、违法所得以及用于违法活动的渔船、渔具和其他工具，并处一万元以上五万元以下罚款；采取电鱼、毒鱼、炸鱼等方式捕捞，或者有其他严重情节的，并处五万元以上五十万元以下罚款。"
      methods := [.literal, .systematic]
      conclusion := "须命中禁捕。一般与加重档以上以下均含本数，严重性未核时仅两档一致的金额判断可确定。"

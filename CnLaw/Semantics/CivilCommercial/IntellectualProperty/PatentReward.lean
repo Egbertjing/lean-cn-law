@@ -17,7 +17,7 @@ open CnLaw
 
 @[legal_source] def article15 : LawSource.SourceText where
   provision := ⟨.registered "cn_03_003", "2021-06-01", .ordinary 15, "1"⟩
-  quotation := "被授予专利权的单位应当对职务发明创造的发明人或者设计人给予奖励；发明创造专利实施后，根据推广应用的范围和取得的经济效益，对发明人或者设计人给予合理的报酬。"
+  quotation := "被授予专利权的单位应当对职务发明创造的发明人或者设计人给予奖励；发明创造专利实施后，根据其推广应用的范围和取得的经济效益，对发明人或者设计人给予合理的报酬。"
 
 @[legal_model] def dutyModel := LegalModel.mk
   { source := article15

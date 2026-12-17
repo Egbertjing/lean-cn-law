@@ -20,7 +20,7 @@ open CnLaw CnLaw.Organization
   deriving DecidableEq
 
 @[legal_model] def events : LegalModel (List Event) :=
-  ⟨{ source := .inEdition ⟨"cn_07_022", "2023-04-01"⟩ 13 "3"
+  ⟨{ source := .inEdition ⟨"cn_07_022", "2022-10-30"⟩ 13 "3"
         "出现严重干旱、省际或者重要控制断面流量降至预警流量、水库运行故障、重大水污染事故"
      methods := [.literal]
      conclusion := "预警流量限省际或者重要控制断面，干旱和水污染事故各有程度限定。"
@@ -34,7 +34,7 @@ open CnLaw CnLaw.Organization
 /-- 黄河流域管理机构组织实施应急调度的义务。风险须与所查情形相关。 -/
 @[legal_model] def emergency :
     LegalModel ((Event → FactStatus) → FactStatus → FactStatus → FactStatus → FactStatus) :=
-  ⟨{ source := .inEdition ⟨"cn_07_022", "2023-04-01"⟩ 13 "3"
+  ⟨{ source := .inEdition ⟨"cn_07_022", "2022-10-30"⟩ 13 "3"
         "出现严重干旱、省际或者重要控制断面流量降至预警流量、水库运行故障、重大水污染事故等情形，可能造成供水危机、黄河断流时，黄河流域管理机构应当组织实施应急调度。"
      methods := [.literal]
      conclusion := "至少一种情形出现，并可能引起任一所列后果，无须等到实际断流。"
@@ -61,7 +61,7 @@ theorem emergency_iff (f : Event → FactStatus) (o c d : FactStatus) :
   deriving DecidableEq
 
 @[legal_model] def plans : LegalModel (List Plan) :=
-  ⟨{ source := .inEdition ⟨"cn_07_022", "2023-04-01"⟩ 46 "2"
+  ⟨{ source := .inEdition ⟨"cn_07_022", "2022-10-30"⟩ 46 "2"
         "黄河流域管理机构商黄河流域省级人民政府制定和调整黄河水量分配方案和跨省支流水量分配方案。"
      methods := [.literal]
      conclusion := "流域管理机构商流域省级人民政府制定和调整的两种方案分别报批。"
@@ -73,7 +73,7 @@ theorem emergency_iff (f : Event → FactStatus) (o c d : FactStatus) :
 /-- 两项审查以本次报送时为界。末两个参数分别核报国务院、报国务院授权的部门。 -/
 @[legal_model] def submission :
     LegalModel (Option Plan → FactStatus → FactStatus → FactStatus → FactStatus → FactStatus → FactStatus) :=
-  ⟨{ source := .inEdition ⟨"cn_07_022", "2023-04-01"⟩ 46 "2"
+  ⟨{ source := .inEdition ⟨"cn_07_022", "2022-10-30"⟩ 46 "2"
         "黄河流域管理机构商黄河流域省级人民政府制定和调整黄河水量分配方案和跨省支流水量分配方案。黄河水量分配方案经国务院发展改革部门、水行政主管部门审查后，报国务院批准。跨省支流水量分配方案报国务院授权的部门批准。"
      methods := [.literal]
      conclusion := "两种方案均需商省级政府制定或调整。黄河方案须两部门先审再报国务院，跨省支流方案报授权部门。"
@@ -96,7 +96,7 @@ theorem plan_routes (c d w g a : FactStatus) :
 /-- 第49条第1款地表水部分。可比的区域总量与方案指标用同一精确单位的整数表示。 -/
 @[legal_model] def surface :
     LegalModel (Option (Nat × Nat) → FactStatus → FactStatus → FactStatus) :=
-  ⟨{ source := .inEdition ⟨"cn_07_022", "2023-04-01"⟩ 49 "1"
+  ⟨{ source := .inEdition ⟨"cn_07_022", "2022-10-30"⟩ 49 "1"
         "黄河流域县级以上行政区域的地表水取用水总量不得超过水量分配方案确定的控制指标，并符合生态流量和生态水位的管控指标要求"
      methods := [.literal]
      conclusion := "总量可以等于上限，生态流量和生态水位须分别符合指标。"
@@ -129,7 +129,7 @@ theorem surface_missing (f l : FactStatus) :
 流域机构须研究取水口所在地省级水行政部门意见。均限依法进入本款的申请。 -/
 @[legal_model] def routing :
     LegalModel (FactStatus → FactStatus → Option (Nat × Nat) → FactStatus × FactStatus × FactStatus) :=
-  ⟨{ source := .inEdition ⟨"cn_07_022", "2023-04-01"⟩ 50 "2"
+  ⟨{ source := .inEdition ⟨"cn_07_022", "2022-10-30"⟩ 50 "2"
         "黄河干流取水，以及跨省重要支流指定河段限额以上取水，由黄河流域管理机构负责审批取水申请，审批时应当研究取水口所在地的省级人民政府水行政主管部门的意见；其他取水由黄河流域县级以上地方人民政府水行政主管部门负责审批取水申请。指定河段和限额标准由国务院水行政主管部门确定公布、适时调整。"
      methods := [.literal]
      conclusion := "干流不限额。跨省重要支流须位于指定河段且达到限额，以上含本数。研究意见不等于取得同意。"
@@ -177,7 +177,7 @@ theorem missing_limit (m d : FactStatus) :
   deriving DecidableEq
 
 @[legal_model] def zones : LegalModel (List Zone) :=
-  ⟨{ source := .inEdition ⟨"cn_07_022", "2023-04-01"⟩ 51 "1"
+  ⟨{ source := .inEdition ⟨"cn_07_022", "2022-10-30"⟩ 51 "1"
         "评估结果作为划定水资源超载地区、临界超载地区、不超载地区的依据。"
      methods := [.literal]
      conclusion := "评估结果是划区依据，三类区域分列。"
@@ -190,7 +190,7 @@ theorem missing_limit (m d : FactStatus) :
 /-- 输入为是否把句首例外延及分号后、分区、新增、民生保障。输出为禁止、严格限制。 -/
 @[legal_model] def restrictions :
     LegalModel (Bool → Option Zone → FactStatus → FactStatus → FactStatus × FactStatus) :=
-  ⟨{ source := .inEdition ⟨"cn_07_022", "2023-04-01"⟩ 51 "3"
+  ⟨{ source := .inEdition ⟨"cn_07_022", "2022-10-30"⟩ 51 "3"
         "除生活用水等民生保障用水外，黄河流域水资源超载地区不得新增取水许可；水资源临界超载地区应当严格限制新增取水许可。"
      methods := [.literal]
      conclusion := "分号前禁止新增并排除民生用水。分号后另列严格限制，比较独立分句与句首例外统领两句的读法。"
@@ -233,7 +233,7 @@ theorem cap_not_zone (k : Nat) (r : Bool) :
 /-- 第54条第1款。同一建设项目分别核准入负面清单和淘汰类目录。
 true 按并列列举任一命中，false 按同时列入。 -/
 @[legal_model] def refusal : LegalModel (Bool → FactStatus → FactStatus → FactStatus) :=
-  ⟨{ source := .inEdition ⟨"cn_07_022", "2023-04-01"⟩ 54 "1"
+  ⟨{ source := .inEdition ⟨"cn_07_022", "2022-10-30"⟩ 54 "1"
         "列入高耗水产业准入负面清单和淘汰类高耗水产业目录的建设项目，取水申请不予批准。"
      methods := [.literal, .systematic]
      conclusion := "比较两种理解。和可连接两种独立制度的对象，也可按列入的累积条件检验。"
@@ -300,7 +300,7 @@ theorem critical_livelihood (extend : Bool) :
   deriving DecidableEq
 
 @[legal_model] def facilities : LegalModel (List Facility) :=
-  ⟨{ source := .inEdition ⟨"cn_07_022", "2023-04-01"⟩ 26 "2"
+  ⟨{ source := .inEdition ⟨"cn_07_022", "2022-10-30"⟩ 26 "2"
         "禁止在黄河干支流岸线管控范围内新建、扩建化工园区和化工项目。禁止在黄河干流岸线和重要支流岸线的管控范围内新建、改建、扩建尾矿库"
      methods := [.literal]
      conclusion := "前句并列化工园区和化工项目，后句另指尾矿库。"
@@ -316,7 +316,7 @@ theorem critical_livelihood (extend : Bool) :
 @[legal_model] def shoreline :
     LegalModel ((Facility → FactStatus) → FactStatus → FactStatus → FactStatus →
       FactStatus → FactStatus → FactStatus × FactStatus) :=
-  ⟨{ source := .inEdition ⟨"cn_07_022", "2023-04-01"⟩ 26 "2"
+  ⟨{ source := .inEdition ⟨"cn_07_022", "2022-10-30"⟩ 26 "2"
         "禁止在黄河干支流岸线管控范围内新建、扩建化工园区和化工项目。禁止在黄河干流岸线和重要支流岸线的管控范围内新建、改建、扩建尾矿库；但是以提升安全水平、生态环境保护水平为目的的改建除外。"
      methods := [.literal]
      conclusion := "化工禁令及于干支流管控区的新扩建，尾矿库限干流和重要支流管控区，提升目的只可能排除改建。"

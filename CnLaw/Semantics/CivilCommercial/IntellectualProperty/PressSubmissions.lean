@@ -27,16 +27,16 @@ open CnLaw CnLaw.Organization CnLaw.TimePeriod
   { source := { provision := ⟨.registered "cn_03_004", "2021-06-01", 35, "1"⟩
                 quotation := "著作权人向报社、期刊社投稿的，自稿件发出之日起十五日内未收到报社通知决定刊登的，或者自稿件发出之日起三十日内未收到期刊社通知决定刊登的，可以将同一作品向其他报社、期刊社投稿。双方另有约定的除外。" }
     supporting := [
-      ⟨{ provision := ⟨.registered "cn_03_001", "2021-01-01", 201, "1"⟩
+      ⟨{ provision := ⟨.registered "cn_03_001", "2020-05-28", 201, "1"⟩
          quotation := "按照年、月、日计算期间的，开始的当日不计入，自下一日开始计算。" },
        .relatedProvision, "按日计，从发稿次日计数。"⟩,
-      ⟨{ provision := ⟨.registered "cn_03_001", "2021-01-01", 203, "1"⟩
+      ⟨{ provision := ⟨.registered "cn_03_001", "2020-05-28", 203, "1"⟩
          quotation := "期间的最后一日是法定休假日的，以法定休假日结束的次日为期间的最后一日。" },
        .relatedProvision, "只对末日作法定休假日顺延。"⟩,
-      ⟨{ provision := ⟨.registered "cn_03_001", "2021-01-01", 203, "2"⟩
+      ⟨{ provision := ⟨.registered "cn_03_001", "2020-05-28", 203, "2"⟩
          quotation := "期间的最后一日的截止时间为二十四时；有业务时间的，停止业务活动的时间为截止时间。" },
        .relatedProvision, "核对末日时刻，等于截止时仍在期间内。"⟩,
-      ⟨{ provision := ⟨.registered "cn_03_001", "2021-01-01", 204, "1"⟩
+      ⟨{ provision := ⟨.registered "cn_03_001", "2020-05-28", 204, "1"⟩
          quotation := "期间的计算方法依照本法的规定，但是法律另有规定或者当事人另有约定的除外。" },
        .relatedProvision, "本计算仅给出一般规则下的比较基准。"⟩]
     methods := [.literal, .systematic]

@@ -22,7 +22,7 @@ open CnLaw CnLaw.Organization
 
 /-- 交付前的余刑。只判断本法短刑门槛，另列刑诉法明示的有期徒刑适用范围。 -/
 @[legal_model] def shortTerm : LegalModel (Option Span → FactStatus) :=
-  ⟨{ source := ⟨⟨.registered "cn_04_022", "2026-11-01", 31, "3"⟩,
+  ⟨{ source := ⟨⟨.registered "cn_04_022", "2026-04-30", 31, "3"⟩,
         "罪犯在被交付执行刑罚前，剩余刑期在三个月以下的，由看守所代为执行。"⟩
      methods := [.literal, .systematic]
      supporting := [⟨⟨⟨.registered "cn_09_001", "2018-10-26", 264, "2"⟩,
@@ -56,7 +56,7 @@ theorem detention_boundary (d : Fin 31) (f : FactStatus) :
     detentionCentre.expected f (some ⟨0,0⟩) = .undetermined := by
   cases f <;> simp [detentionCentre, shortTerm, withinMonths]
 
-@[legal_source] def handover : LawSource.SourceText := ⟨⟨.registered "cn_04_022", "2026-11-01", 31, "2"⟩,
+@[legal_source] def handover : LawSource.SourceText := ⟨⟨.registered "cn_04_022", "2026-04-30", 31, "2"⟩,
         "人民法院应当在判决、裁定生效后十日以内将人民检察院的起诉书副本或者自诉案件的自诉状复印件、判决书、裁定书、执行通知书、结案登记表送达公安机关，生效裁判中有财产性判项的，应当一并送达财产性判项实际执行情况的材料。公安机关应当自收到上述材料之日起一个月以内将该罪犯送交监狱执行刑罚。对交付执行时未被羁押的罪犯，公安机关应当依法先行将罪犯收押或者追捕归案。"⟩
 
 /-- 法院送达公安机关。基本文书齐备与财产性判项材料分别核查。 -/
@@ -130,7 +130,7 @@ theorem missing_clocks (p s c : FactStatus) :
   deriving DecidableEq
 
 @[legal_model] def charging : LegalModel (List Paper) :=
-  ⟨{ source := ⟨⟨.registered "cn_04_022", "2026-11-01", 32, "1.1"⟩,
+  ⟨{ source := ⟨⟨.registered "cn_04_022", "2026-04-30", 32, "1.1"⟩,
         "（一）人民检察院的起诉书副本或者自诉案件的自诉状复印件；"⟩
      methods := [.literal]
      conclusion := "分别对应公诉和自诉，依案件类型择一。"
@@ -140,7 +140,7 @@ theorem missing_clocks (p s c : FactStatus) :
   { entries := [("起诉书副本", [.indictment]), ("自诉状复印件", [.privateComplaint])] }
 
 @[legal_model] def courtPapers : LegalModel (List Paper) :=
-  ⟨{ source := ⟨⟨.registered "cn_04_022", "2026-11-01", 32, "1.2"⟩,
+  ⟨{ source := ⟨⟨.registered "cn_04_022", "2026-04-30", 32, "1.2"⟩,
         "（二）人民法院的判决书、裁定书、执行通知书、结案登记表。"⟩
      methods := [.literal]
      conclusion := "列明法院文书种类。"
@@ -152,7 +152,7 @@ theorem missing_clocks (p s c : FactStatus) :
                 ("执行通知书", [.executionNotice]), ("结案登记表", [.closingForm])] }
 
 @[legal_model] def additional : LegalModel (List Paper) :=
-  ⟨{ source := ⟨⟨.registered "cn_04_022", "2026-11-01", 32, "2"⟩,
+  ⟨{ source := ⟨⟨.registered "cn_04_022", "2026-04-30", 32, "2"⟩,
         "罪犯被撤销缓刑、假释或者被决定收监执行的，公安机关还应当将人民法院的撤销缓刑裁定书、撤销假释裁定书、收监执行决定书送达监狱。"⟩
      methods := [.literal]
      conclusion := "撤销缓刑、撤销假释、决定收监执行各自追加相应文书。"
@@ -166,7 +166,7 @@ theorem missing_clocks (p s c : FactStatus) :
 /-- 逐件核查。适用性由本案裁判及撤销、决定事实确定，送达按各款的时间要求核实。 -/
 @[legal_model] def papers :
     LegalModel (FactStatus → (Paper → FactStatus) → (Paper → FactStatus) → FactStatus) :=
-  ⟨{ source := ⟨⟨.registered "cn_04_022", "2026-11-01", 32, "1"⟩,
+  ⟨{ source := ⟨⟨.registered "cn_04_022", "2026-04-30", 32, "1"⟩,
         "罪犯被交付执行刑罚时，公安机关应当将下列法律文书同时送达监狱："⟩
      methods := [.literal, .systematic]
      supporting := [⟨charging.reading.source, .relatedProvision, "按案件类型选择。"⟩,
@@ -210,7 +210,7 @@ example : papers.expected .negated (fun _ => .negated)
 
 @[legal_model] def screening :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → Initial) :=
-  ⟨{ source := ⟨⟨.registered "cn_04_022", "2026-11-01", 32, "3"⟩,
+  ⟨{ source := ⟨⟨.registered "cn_04_022", "2026-04-30", 32, "3"⟩,
         "监狱没有收到上述文件的，不得收监；上述文件不齐全或者记载有误的，作出生效裁判的人民法院应当及时补充齐全或者作出更正；对其中送交罪犯与法律文书不符、刑罚记载错误等原因可能导致错误收监的，不予收监。监狱不予收监的，应当出具书面说明并抄送人民检察院，人民检察院认为理由不成立，向监狱出具书面意见的，监狱应当收监。"⟩
      methods := [.literal]
      conclusion := "全未收到单列。已有来件时，缺件或记载错误须及时补正，可能错收另触发不予收监。"
@@ -252,7 +252,7 @@ theorem written_opinion (r j w : FactStatus) :
 /-- 第四款的积极依据与第三款初审阻却并列。冲突或未核实时不裁定最终结果。 -/
 @[legal_model] def admission :
     LegalModel (Initial → FactStatus → FactStatus → FactStatus × FactStatus) :=
-  ⟨{ source := ⟨⟨.registered "cn_04_022", "2026-11-01", 32, "4"⟩,
+  ⟨{ source := ⟨⟨.registered "cn_04_022", "2026-04-30", 32, "4"⟩,
         "罪犯被交付执行刑罚，符合第一款、第二款规定，或者作出生效裁判的人民法院及时补充相关文件、作出更正的，应当予以收监。"⟩
      methods := [.literal, .systematic]
      supporting := [⟨screening.reading.source, .relatedProvision, "复查当前材料的阻却事由。"⟩,
@@ -278,7 +278,7 @@ theorem competing_signals (fixed : FactStatus) :
 /-- 每件物品分别核没收、转交近亲属或监护人、监狱代管。 -/
 @[legal_model] def belongings :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus × FactStatus × FactStatus) :=
-  ⟨{ source := ⟨⟨.registered "cn_04_022", "2026-11-01", 33, "1"⟩,
+  ⟨{ source := ⟨⟨.registered "cn_04_022", "2026-04-30", 33, "1"⟩,
         "罪犯收监时，监狱应当严格对其人身和所携带的物品进行检查。违禁品依法予以没收；其他物品征得罪犯同意后转交其近亲属或者监护人，罪犯不同意转交或者无法转交的由监狱代为保管。"⟩
      methods := [.literal]
      conclusion := "违禁品依法没收。其他物品转交须同意且能转交，不同意或无法转交任一即代管。"
@@ -295,7 +295,7 @@ theorem custody_iff (b c f : FactStatus) :
 /-- 收监时须严格检查人身与携带物。女犯另核女性人民警察检查。 -/
 @[legal_model] def inspection :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → FactStatus) :=
-  ⟨{ source := ⟨⟨.registered "cn_04_022", "2026-11-01", 33, "2"⟩,
+  ⟨{ source := ⟨⟨.registered "cn_04_022", "2026-04-30", 33, "2"⟩,
         "女犯由女性人民警察检查。"⟩
      methods := [.literal, .systematic]
      supporting := [⟨belongings.reading.source, .relatedProvision, "人身、所携物品均须检查。"⟩]
@@ -312,7 +312,7 @@ theorem female_inspection (p i w : FactStatus) :
 /-- 收监后体检查出伤残或严重疾病，分别核询问记录义务和书面建议权限。 -/
 @[legal_model] def medical :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus × FactStatus) :=
-  ⟨{ source := ⟨⟨.registered "cn_04_022", "2026-11-01", 34, "1"⟩,
+  ⟨{ source := ⟨⟨.registered "cn_04_022", "2026-04-30", 34, "1"⟩,
         "罪犯收监后，监狱应当对其进行身体检查，发现身体有伤残或者严重疾病的，应当询问情况，做好记录。经检查，对于具有暂予监外执行情形的，监狱可以提出书面建议，报省、自治区、直辖市监狱管理机关批准。"⟩
      methods := [.literal]
      conclusion := "发现伤残或严重疾病须询问并记录。另有暂予监外执行情形才可书面建议报省级监狱管理机关批准。"
@@ -328,7 +328,7 @@ theorem medical_separation (a b : FactStatus) :
 /-- 法定分工与实际送交机关分别取证。仅对公安、国家安全两种机关核职权和送监条件。 -/
 @[legal_model] def competentTransfer :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → FactStatus) :=
-  ⟨{ source := ⟨⟨.registered "cn_04_022", "2026-11-01", 36, "1"⟩,
+  ⟨{ source := ⟨⟨.registered "cn_04_022", "2026-04-30", 36, "1"⟩,
         "依法应当由国家安全机关负责送交监狱执行刑罚的罪犯，由国家安全机关依照本法第三十一条、第三十二条、第三十五条有关公安机关的规定送交监狱。"⟩
      methods := [.literal, .systematic]
      supporting := [⟨handover, .relatedProvision, "送交期限和顺序。"⟩,
@@ -350,7 +350,7 @@ theorem substitution (a t p : FactStatus) :
 @[legal_model] def notice :
     LegalModel (Option Nat → FactStatus → FactStatus → FactStatus → FactStatus →
       FactStatus × FactStatus × FactStatus) :=
-  ⟨{ source := ⟨⟨.registered "cn_04_022", "2026-11-01", 37, "1"⟩,
+  ⟨{ source := ⟨⟨.registered "cn_04_022", "2026-04-30", 37, "1"⟩,
         "罪犯收监后，监狱应当通知罪犯家属或者监护人。罪犯无家属、监护人或者无法通知其家属、监护人的，监狱应当通知罪犯户籍所在地或者居住地居民委员会、村民委员会。通知书应当自收监之日起五个工作日以内发出。"⟩
      methods := [.literal]
      conclusion := "没有家属及监护人或无法通知时转向法定基层组织。第五个工作日发出仍合限。"
@@ -396,7 +396,7 @@ theorem notice_unknown (a u p l : FactStatus) :
   deriving DecidableEq
 
 @[legal_model] def appeal : LegalModel (FactStatus → FactStatus → FactStatus → Response) :=
-  ⟨{ source := ⟨⟨.registered "cn_04_022", "2026-11-01", 39, "1"⟩,
+  ⟨{ source := ⟨⟨.registered "cn_04_022", "2026-04-30", 39, "1"⟩,
         "罪犯对生效的判决、裁定不服提出申诉的，人民检察院或者人民法院收到申诉材料后，应当在规定期限内作出处理，并按照规定将处理结果书面告知监狱和罪犯。"⟩
      methods := [.literal]
      conclusion := "对生效判决或裁定不服的申诉，检法收件后适用规定期限，处理结果书面告知监狱和罪犯。"
@@ -413,7 +413,7 @@ theorem appeal_recipients (q r t : FactStatus) :
 
 /-- 实名附加告知义务适用于两种处理路径。否仅表示本款未触发。 -/
 @[legal_model] def namedNotice : LegalModel (FactStatus → FactStatus → FactStatus) :=
-  ⟨{ source := ⟨⟨.registered "cn_04_022", "2026-11-01", 40, "2"⟩,
+  ⟨{ source := ⟨⟨.registered "cn_04_022", "2026-04-30", 40, "2"⟩,
         "罪犯实名控告、检举的，处理机关还应当按照规定将处理结果书面告知罪犯。"⟩
      methods := [.literal]
      conclusion := "处理机关已核定时，实名触发向罪犯书面告知的附加义务。"
@@ -423,7 +423,7 @@ theorem appeal_recipients (q r t : FactStatus) :
 /-- 内办与转送收件互斥。均成立、均否或路径未核时不推定适用任何一套期限。 -/
 @[legal_model] def complaint :
     LegalModel (FactStatus → FactStatus → Option Span → FactStatus → FactStatus → Response) :=
-  ⟨{ source := ⟨⟨.registered "cn_04_022", "2026-11-01", 40, "1"⟩,
+  ⟨{ source := ⟨⟨.registered "cn_04_022", "2026-04-30", 40, "1"⟩,
         "罪犯提出的控告、检举，由监狱处理的，应当在三个月以内处理完毕；转送监察机关、人民检察院或者公安机关处理的，监察机关、人民检察院或者公安机关收到监狱转递的材料后，应当在规定期限内作出处理，并按照规定将处理结果书面告知监狱。"⟩
      methods := [.literal, .systematic]
      supporting := [⟨namedNotice.reading.source, .relatedProvision, "实名附加告知。"⟩]
