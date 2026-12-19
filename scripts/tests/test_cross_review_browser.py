@@ -15,6 +15,7 @@ import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import build_cross_review as cross
+from verification import ci_scope
 
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -39,6 +40,8 @@ class Handler(SimpleHTTPRequestHandler):
 class CrossReviewBrowserTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
+        if ci_scope.browser_tests_skipped():
+            raise unittest.SkipTest("statute-only change: headless browser probes skipped")
         cls.browser = browser_path()
         if not cls.browser:
             raise unittest.SkipTest("Chrome or Chromium is unavailable")
@@ -51,6 +54,17 @@ class CrossReviewBrowserTests(unittest.TestCase):
 
     def build_page(self, payload, mock, probe, lang="zh"):
         html = cross.render(ROOT, json.dumps(payload, ensure_ascii=False), lang, portable=True)
+        # Read the actual exported bytes before Chrome can exhaust the
+        # virtual time budget. Save the URL API before intercepting downloads.
+        mock = """
+            const nativeBlobURL = URL.createObjectURL.bind(URL);
+            const readDownload = blob => {
+              const url = nativeBlobURL(blob), read = new XMLHttpRequest();
+              read.open("GET", url, false);
+              try { read.send(); } finally { URL.revokeObjectURL(url); }
+              return JSON.parse(read.responseText);
+            };
+        """ + mock
         return html.replace('<div id="cross-review">', f'<script>{mock}</script><div id="cross-review">').replace(
             "</body>", f"""<script>
             (async () => {{
@@ -109,11 +123,15 @@ class CrossReviewBrowserTests(unittest.TestCase):
             </script></body>""")
 
     def visit(self, directory, url, window="1536,1024"):
-        result = subprocess.run([self.browser, "--headless", "--no-sandbox",
+        # This throwaway profile contains only test data. Do not wait for a
+        # desktop keyring when Chromium opens its cookie store on headless Linux.
+        # A sibling headless probe stalled 41.4 s on a shared runner (#2680);
+        # keep a bounded failure with room for cold starts.
+        result = subprocess.run([self.browser, "--headless", "--no-sandbox", "--password-store=basic",
                                  "--disable-background-networking", "--disable-component-update", "--disable-extensions",
                                  "--no-first-run", f"--user-data-dir={directory}/profile",
                                  f"--window-size={window}", "--virtual-time-budget=8000", "--dump-dom", url],
-                                check=True, capture_output=True, timeout=40)
+                                check=True, capture_output=True, timeout=120)
         status = result.stdout.split(b"<body>", 1)[-1].split(b"</body>", 1)[0].strip()
         self.assertEqual(status[:600].decode(errors="replace"), "passed")
 
@@ -317,7 +335,7 @@ class CrossReviewBrowserTests(unittest.TestCase):
             check(markdown.includes("Unsaved") && !markdown.includes("@draft"), "safe markdown fallback");
             closeDrawer("editor");
             el("cr-export").click();
-            const exported = JSON.parse(await download.text());
+            const exported = readDownload(download);
             check(exported.comments.length === 1 && exported.comments[0].reason === "Draft text", "only saved comment exported");
             check(exported.comments[0].batch.replay_sha256 === data.batches[0].sha256, "export version identity");
             el("cr-share").click();
@@ -429,7 +447,7 @@ class CrossReviewBrowserTests(unittest.TestCase):
             };
             const exportComments = async () => {
               el("cr-export").click();
-              return JSON.parse(await download.text());
+              return readDownload(download);
             };
             let pendingRead;
             const upload = (...bundles) => uploadComments(bundles, pendingRead);
@@ -671,7 +689,7 @@ class CrossReviewBrowserTests(unittest.TestCase):
             check(notes().includes("Missing premise") && notes().includes("Local tagged reasoning") &&
               notes().includes("Local tagged evidence"), "saving a tagged whole-question judgment adds its evidence");
             el("cr-export").click();
-            const exported = JSON.parse(await download.text());
+            const exported = readDownload(download);
             const record = exported.comments.find(item => item.target.kind === "question");
             const bundle = (id, comment) => ({schema: exported.schema, reviewer_id: id.repeat(32), comments: [comment]});
             const external = {...record, tags: ["needs_evidence"], reason: "Imported tagged reasoning", evidence: "Imported tagged evidence"};

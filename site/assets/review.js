@@ -8,7 +8,8 @@
   const root = $("review");
   const esc = value => String(value ?? "").replace(/[&<>"']/g, c =>
     ({"&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;"})[c]);
-  const link = (href, text) => /^https:\/\/github\.com\//.test(href)
+  const link = (href, text) => (/^https:\/\/github\.com\//.test(href) ||
+      href === "https://www.cac.gov.cn/2018-03/22/c_1122572643.htm")
     ? '<a target="_blank" rel="noopener noreferrer" href="'+esc(href)+'">'+esc(text)+' ↗</a>' : "";
   const fmt = n => n.toLocaleString("en-US");
   const options = values => values.map(v => '<option value="'+esc(v[0])+'">'+esc(v[1])+'</option>').join("");
@@ -54,7 +55,9 @@
   const pending = r => !closed(r);
   const pilotIds = new Set(data.pilot);
   const parts = r => [r,...(r.other || [])];
-  const proof = r => parts(r).some(x=>x.proof);
+  const normQuestion = r => r.kind?.startsWith("norm_verify/");
+  // A model source link is evidence for a reading, not a proof of that reading.
+  const proof = r => parts(r).some(x=>x.proof && !normQuestion(x));
   const needsProof = r => !!(r.evidence?.files?.length || r.evidence?.theorems?.length ||
     [...parts(r),...(r.evidence?.extra || [])].some(x=>x.proof || x.supportFile || x.theorems?.length || x.support?.length));
   // Default Pages tracks material reviews. Explicit or partial proof metadata
@@ -223,12 +226,13 @@
     }).join("")+'</div>';
   }
   function source(r,owner=r){
+    const norm = normQuestion(r);
     return (r.quote ? quote(r.quote) : "")+
-      para(t("具体情形","Example"),r.example)+para(t("另一种理解","Another reading"),r.objection)+
-      para(t("待核对的推理","Reasoning to check"),r.summary!==r.example ? r.summary : "")+
+      para(t("具体情形","Example"),r.example)+para(norm?t("作答提示","Answer guidance"):t("另一种理解","Another reading"),r.objection)+
+      para(norm?t("技术核对依据","Technical basis"):t("待核对的推理","Reasoning to check"),r.summary!==r.example ? r.summary : "")+
       '<div class="rv-links">'+link(r.url,r.number?t("查看研究报告","Report"):t("查阅原文","Source"))+
       (r.proof ? link((proofURL(owner.proofSource,r.proof) || data.repo+"blob/main/"+r.proof)+(r.line?"#L"+r.line:""),
-        validSource(owner.proofSource)?t("固定版本证明","Pinned proof source"):
+        validSource(owner.proofSource)?(norm?t("固定版本模型源码","Pinned model source"):t("固定版本证明","Pinned proof source")):
           t("当前源码（浮动链接，非历史证据）","Current source (floating, not historical evidence)")) : "")+
       (r.related || []).filter(id=>ids.has(id)&&ids.get(id)!==ids.get(r.id)).map(id=>
         '<a href="review.html#'+esc(id)+'">'+t("相关问题","Related question")+'</a>').join("")+'</div>';
@@ -254,7 +258,7 @@
       [t("有社区意见","With comments"),opinion],[t("未附证明","No linked proof"),r=>!proof(r)]];
     const pairTotal = data.groups[1].length;
     const adminTotal = data.groups[3].filter(r => r.dep === "行政法规").length;
-    const ledgerTotal = data.groups[0].length + data.groups[2].length + data.groups[3].filter(r => r.dep !== "行政法规").length;
+    const ledgerTotal = data.groups[0].filter(r=>!normQuestion(r)).length + data.groups[2].length + data.groups[3].filter(r => r.dep !== "行政法规").length;
     const scopeNote = follow ? "" : en
       ? '<p class="rv-scope-note"><strong>Counting note:</strong> These numbers track review tasks grouped by question type, not statutory defect counts. “Do these two provisions conflict?” lists <strong>'+fmt(pairTotal)+' supplementary provision pairs, including pairs within one article</strong>, and “Are names and citations accurate?” also includes '+fmt(adminTotal)+' administrative-regulation static checks. For the authoritative '+fmt(ledgerTotal)+'-item deduplicated defect ledger, visit the <a href="'+esc(data.reviewCenter)+'">Defect Review Center →</a></p>'
       : '<p class="rv-scope-note"><strong>口径说明：</strong>上方数字代表按问题归类的待核对任务数，不等同于已认定或疑似法律漏洞总数。「两条规定冲突吗？」中的 <strong>'+fmt(pairTotal)+' 组条文配对</strong>属于补充的规范配对核对任务（含同条不同款），「名称和引用对吗？」另含 '+fmt(adminTotal)+' 项行政法规静态检查；完整的 '+fmt(ledgerTotal)+' 项跨来源合并去重总清单，请见 <a href="'+esc(data.reviewCenter)+'">《疑似漏洞复核中心》→</a></p>';

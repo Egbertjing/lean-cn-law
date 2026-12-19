@@ -7,6 +7,7 @@ import re
 import sys
 import unittest
 from collections import Counter
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import element_reference as ref  # noqa: E402
@@ -34,6 +35,18 @@ class ElementReferenceTest(unittest.TestCase):
         self.assertEqual(Counter(r["kind_origin"] for r in self.core),
                          {"ai_source_reading": 482, "rule": 1318})
         self.assertEqual(ref.sample(self.bare[::-1]), self.bare)
+
+    def test_regeneration_rejects_a_changed_sample_before_labeling(self):
+        reduced = self.bare.copy()
+        reduced.remove(next(r for r in reduced if r["split"] == "supplement"))
+        with (
+            patch.object(sys, "argv", ["element_reference.py", "--mirror", ".", "--check"]),
+            patch.object(ref, "candidates", return_value=reduced),
+            patch.object(ref, "label") as label,
+        ):
+            with self.assertRaisesRegex(ValueError, "sample_drift supplement"):
+                ref.main()
+            label.assert_not_called()
 
     def test_every_core_text_matches_local_corpus_and_generated_paragraph(self):
         local = ref.deep_paragraphs(self.index)
@@ -80,6 +93,13 @@ class ElementReferenceTest(unittest.TestCase):
         row["text"] = row["text"].rstrip("。")
         with self.assertRaisesRegex(ValueError, "fresh source reading"):
             ref.label(samples)
+
+    def test_refusal_to_bear_liability_is_not_an_exemption(self):
+        refusal = self.by_article["cn_03_001", "1000"]["text"]
+        exemption = "因正当防卫造成损害的，不承担民事责任。"
+        self.assertNotIn("exemption", ref.annotate(refusal)["kind"])
+        self.assertIn("exemption", ref.annotate(exemption)["kind"])
+        self.assertIn("exemption", ref.annotate(refusal + exemption)["kind"])
 
     def test_multivalue_fields_boundaries_and_abstention(self):
         fields = self.by_article["cn_03_007", "250"]["fields"]

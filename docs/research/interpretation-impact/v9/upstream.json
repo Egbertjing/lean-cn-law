@@ -1,0 +1,15 @@
+{
+  "lean-toolchain": "00f848359b1cdaf7c12cd6b7acc5b4364752e154",
+  "CnLaw/Kernel/Basic.lean": "f2e25bf7fac2df668708eaaa5454947cccb45cfb",
+  "CnLaw/Kernel/Interpretation.lean": "723e1998635204a8542c506dcc9664ce086276b2",
+  "CnLaw/Kernel/TemporalValidity.lean": "970f74e00ee2989578824b621e810724733c9f41",
+  "CnLaw/Kernel/TextPosition.lean": "d5703d9bbb0a1c2904736f395620d20d8af6d5db",
+  "CnLaw/Kernel/Edition.lean": "4d96e895f2e33a789cdd7763062fc339438c314f",
+  "CnLaw/Kernel/LawSource.lean": "823db771dc19f53088ea28a1b4657277f7aea52c",
+  "CnLaw/Kernel/LegalModel.lean": "898c41b16f433a80a636277340cba0e4f5105034",
+  "CnLaw/Kernel/Organization.lean": "e79af672eaca0fb8bac3d487de0b615bb321902c",
+  "CnLaw/Kernel/OrganizationIdentity.lean": "2375705d895e85fa20903d4ca2d21572666705e0",
+  "CnLaw/Kernel/LegalModel/Attributes.lean": "8f3fbc639839780a6a46c233864fdd42e8c371a3",
+  "CnLaw/Semantics/Shared/ActionVocabulary.lean": "b33b3d3aa7cef2b9ffd8011ab8ff381f02e10c53",
+  "CnLaw/Semantics/CivilCommercial/Contracts/PropertyOvercharge.lean": "341906048f0a5d3f8a25e8a1be898ad765526390"
+}

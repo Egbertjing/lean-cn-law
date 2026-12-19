@@ -1,0 +1,98 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+
+Fixed
+CnLaw/Kernel/Basic
+CnLaw/Kernel/Interpretation
+CnLaw/Semantics/CivilCommercial/Succession/Basic
+CnLaw/Semantics/CivilCommercial/GeneralProvisions/CivilTimeLimits
+CnLaw/Semantics/CivilCommercial/Succession/LegacyAcceptance
+Days
+Fields
+Observation
+Impact
+Review
+Fixed 8 theorems
+Days 19 theorems
+Fields 7 theorems
+Observation 6 theorems
+Impact 12 theorems
+Review 24 theorems
+'Fixed.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fixed.bound' depends on axioms: [propext, Quot.sound]
+'Fixed.decode' depends on axioms: [propext, Quot.sound]
+'Fixed.rises' depends on axioms: [propext]
+'Fixed.chain_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fixed.chain_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fixed.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fixed.combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.window' depends on axioms: [propext, Quot.sound]
+'Days.normal' depends on axioms: [propext, Quot.sound]
+'Days.necessary' depends on axioms: [propext, Quot.sound]
+'Days.crosses' depends on axioms: [propext, Quot.sound]
+'Days.clean' depends on axioms: [propext]
+'Days.between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.segment_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.edge16' depends on axioms: [propext]
+'Days.edgeAt' depends on axioms: [propext, Quot.sound]
+'Days.active_all' depends on axioms: [propext, Quot.sound]
+'Days.full_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.triple_mem' depends on axioms: [propext, Quot.sound]
+'Days.sparse_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.same_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.classes62' depends on axioms: [propext, Quot.sound]
+'Days.selected31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fields.reconstruction' depends on axioms: [propext, Quot.sound]
+'Fields.late' depends on axioms: [propext, Quot.sound]
+'Fields.restrict' depends on axioms: [propext]
+'Fields.exactA' depends on axioms: [propext, Quot.sound]
+'Fields.exactB' depends on axioms: [propext, Quot.sound]
+'Fields.exactC' depends on axioms: [propext, Quot.sound]
+'Fields.boundaries' depends on axioms: [propext]
+'Observation.shrink' does not depend on any axioms
+'Observation.compare' does not depend on any axioms
+'Observation.noDecoder' does not depend on any axioms
+'Observation.decoder_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Observation.refinement_changes' depends on axioms: [propext]
+'Observation.intersection_insufficient' depends on axioms: [propext]
+'Impact.old_ex' depends on axioms: [propext, Quot.sound]
+'Impact.delta' depends on axioms: [propext, Quot.sound]
+'Impact.waiver_reuse' depends on axioms: [propext, Quot.sound]
+'Impact.prev_exact' depends on axioms: [propext, Quot.sound]
+'Impact.base' depends on axioms: [propext, Quot.sound]
+'Impact.next' depends on axioms: [propext, Quot.sound]
+'Impact.state_diff' depends on axioms: [propext, Quot.sound]
+'Impact.absorbed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Impact.transfer_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Impact.reuse_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Impact.waiver_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Impact.waiver_counterexample' depends on axioms: [propext]
+'Review.domains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Review.common' depends on axioms: [propext]
+'Review.query' depends on axioms: [propext, Quot.sound]
+'Review.links' depends on axioms: [propext, Quot.sound]
+'Review.clock_exact' depends on axioms: [propext, Quot.sound]
+'Review.state_equiv' depends on axioms: [propext, Quot.sound]
+'Review.equiv' depends on axioms: [propext, Quot.sound]
+'Review.all_equiv' depends on axioms: [propext, Quot.sound]
+'Review.migrated' depends on axioms: [propext, Quot.sound]
+'Review.migrated_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Review.local_diff' depends on axioms: [propext, Quot.sound]
+'Review.changed_and_preserved' depends on axioms: [propext, Quot.sound]
+'Review.pending_iff' depends on axioms: [propext, Quot.sound]
+'Review.join_iff' depends on axioms: [propext, Quot.sound]
+'Review.pending_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Review.waiver_join_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Review.loss_pair' depends on axioms: [propext]
+'Review.loss' depends on axioms: [propext]
+'Review.loss_C' depends on axioms: [propext]
+'Review.strong_diff' depends on axioms: [propext, Quot.sound]
+'Review.partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Review.negative_unknown' depends on axioms: [propext, Quot.sound]
+'Review.disjoint' depends on axioms: [propext, Quot.sound]
+'Review.concrete_opposite' depends on axioms: [propext]
+
+stage, outcome, absorbed, pending, participating, join [[244, 244, 0, 4, 120, 120], [244, 4, 240, 4, 0, 0], [34, 34, 0, 2, 16, 16]]
+PASS 924 rows, 76 research theorems audited

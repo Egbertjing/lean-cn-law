@@ -1,0 +1,37 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+
+Fixed
+CnLaw/Kernel/Basic
+CnLaw/Kernel/Interpretation
+CnLaw/Semantics/CivilCommercial/Succession/Basic
+CnLaw/Semantics/CivilCommercial/GeneralProvisions/CivilTimeLimits
+CnLaw/Semantics/CivilCommercial/Succession/LegacyAcceptance
+Days
+Fields
+'Impact.oldStep' depends on axioms: [propext]
+'Impact.old_ex' depends on axioms: [propext, Quot.sound]
+'Impact.delta' depends on axioms: [propext, Quot.sound]
+'Impact.waiver_reuse' depends on axioms: [propext, Quot.sound]
+'Impact.source' depends on axioms: [propext]
+'Impact.prev' depends on axioms: [propext]
+'Impact.judge' depends on axioms: [propext]
+'Impact.prev_exact' depends on axioms: [propext, Quot.sound]
+'Impact.base' depends on axioms: [propext, Quot.sound]
+'Impact.next' depends on axioms: [propext, Quot.sound]
+'Impact.state_diff' depends on axioms: [propext, Quot.sound]
+'Impact.absorbed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Impact.test' does not depend on any axioms
+'Impact.scope' does not depend on any axioms
+'Impact.before' depends on axioms: [propext]
+'Impact.after' depends on axioms: [propext]
+'Impact.parent' depends on axioms: [propext]
+'Impact.witness' depends on axioms: [propext, Quot.sound]
+'Impact.propagate' depends on axioms: [propext, Quot.sound]
+'Impact.unchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Impact.transfer_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Impact.reuse_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Impact.waiver_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Impact.waiver_counterexample' depends on axioms: [propext]
+
+stage, outcome, absorbed, pending, participating, join [[244, 244, 0, 4, 120, 120], [244, 4, 240, 4, 0, 0], [34, 34, 0, 2, 16, 16]]
+PASS 924 rows, 24 Impact declarations audited

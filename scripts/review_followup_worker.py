@@ -48,14 +48,14 @@ def collect_endpoint(root: Path, sha: str):
                 continue
             rid = row["id"]
             if rid in states:
-                raise ValueError("duplicate unified ledger primary identifier")
+                raise ValueError("duplicate review question identifier")
             states[rid] = {
                 "status": row.get("status", "open"),
                 "claimed": bool(row.get("claimed")),
                 "available": review.available(row),
             }
     if states.keys() != snapshot["questions"].keys():
-        raise ValueError("state coverage differs from the unified ledger snapshot")
+        raise ValueError("state coverage differs from the review snapshot")
     packets = [packet for packet in exchange.packets(data)
                if packet.get("id") in snapshot["questions"]]
     return {"snapshot": snapshot, "states": states, "packets": packets}

@@ -1,0 +1,170 @@
+{
+  "Adaptive.lean": {
+    "commit": "research",
+    "sha256": "fee70437aabac6d709ec9016198f653aaf5f7cdf1efa01de91814841797dfb96"
+  },
+  "AdaptiveCases.lean": {
+    "commit": "research",
+    "sha256": "047d1058c3f856d52b3c77d66f1552f1ed176f2d1bb5f6e28597b2ab893e42f0"
+  },
+  "AdaptiveChecks.lean": {
+    "commit": "research",
+    "sha256": "06f9065b93e33530c880b0bf9a8c6409bc0d197f8b137854a2dc0f1e66e67db7"
+  },
+  "AdaptiveDays.lean": {
+    "commit": "research",
+    "sha256": "e0770b6c4edbffdb9457af42a1208212572478386485b33049357680c126d3a5"
+  },
+  "Appendix.lean": {
+    "commit": "research",
+    "sha256": "197f3c3ac5bdf1833fff56e1d0afbf3f8a87c278439c3cb462c42e4ce3eb5815"
+  },
+  "Audit.lean": {
+    "commit": "research",
+    "sha256": "b60015cc88fd6fabd1dd7089d83f24c09a6a476cfb6e616a842aa3ce7ea36512"
+  },
+  "CnLaw/Kernel/Basic.lean": {
+    "commit": "0e6c4232819ed7e6509673a6206c55f4ea204e1d",
+    "sha256": "666e488b7c743422dacec673b9fd5539bd5e8b9553f745cf34476bea26389df8"
+  },
+  "CnLaw/Kernel/Edition.lean": {
+    "commit": "0e6c4232819ed7e6509673a6206c55f4ea204e1d",
+    "sha256": "af9cc79aa69b583987774864cae9e98788d6b21c0d124797b6b6d228f77be8a2"
+  },
+  "CnLaw/Kernel/Interpretation.lean": {
+    "commit": "0e6c4232819ed7e6509673a6206c55f4ea204e1d",
+    "sha256": "8ac6806505107186aff7912e992504dd68ad1f93fa6293a2b79ae289eb0f9859"
+  },
+  "CnLaw/Kernel/LawSource.lean": {
+    "commit": "0e6c4232819ed7e6509673a6206c55f4ea204e1d",
+    "sha256": "6fa9e7d7f658d8d0d772736e8590e3df8d69821c02a84a365226d3c8f2bbc11e"
+  },
+  "CnLaw/Kernel/LegalModel.lean": {
+    "commit": "0e6c4232819ed7e6509673a6206c55f4ea204e1d",
+    "sha256": "d0119ca98e3b34ca4e057340ca48ba11084da2389a0b5b5faba7a9d3ef43f9fa"
+  },
+  "CnLaw/Kernel/LegalModel/Attributes.lean": {
+    "commit": "0e6c4232819ed7e6509673a6206c55f4ea204e1d",
+    "sha256": "829cb1fec5743c809e4efe93c8c294b50e4427a2b59775f77fb5dacb914dccea"
+  },
+  "CnLaw/Kernel/Organization.lean": {
+    "commit": "0e6c4232819ed7e6509673a6206c55f4ea204e1d",
+    "sha256": "2d7f3f63d2b241cf8654a764eb61b198d8e1d263feedec3b79a4f07afb0ad94c"
+  },
+  "CnLaw/Kernel/OrganizationIdentity.lean": {
+    "commit": "0e6c4232819ed7e6509673a6206c55f4ea204e1d",
+    "sha256": "2db9964026f625f0547fc239a8cf24eef81e01b44d92d134aba69424cfe440c8"
+  },
+  "CnLaw/Kernel/RulePair.lean": {
+    "commit": "0e6c4232819ed7e6509673a6206c55f4ea204e1d",
+    "sha256": "dfed0d7e0c30ca4ca6f95c4170b274462b9ab1939cd5a34db9d40689b4cb7f83"
+  },
+  "CnLaw/Kernel/TemporalValidity.lean": {
+    "commit": "0e6c4232819ed7e6509673a6206c55f4ea204e1d",
+    "sha256": "6c0c01a048320e5b2d6eece69563fd5021085dbf85722182b430d692d97d2eb7"
+  },
+  "CnLaw/Kernel/TextPosition.lean": {
+    "commit": "0e6c4232819ed7e6509673a6206c55f4ea204e1d",
+    "sha256": "8deb476205e80a8b79e55f6f25cf4dba8fd05c81d4f9ad9bac0a944198778d07"
+  },
+  "CnLaw/Semantics/Administrative/FirearmsControl/EntryExit.lean": {
+    "commit": "0e6c4232819ed7e6509673a6206c55f4ea204e1d",
+    "sha256": "4e7f805b5355ddb328d000aba8d74c29e93077fbd19dd4d95b8d4d68968090b8"
+  },
+  "CnLaw/Semantics/Administrative/MentalHealth/DiagnosisAndAdmission.lean": {
+    "commit": "0e6c4232819ed7e6509673a6206c55f4ea204e1d",
+    "sha256": "00d57f094d0b4e20052be2c1205dcc9b5e28dca0d8a519edce41ddba1d27f357"
+  },
+  "CnLaw/Semantics/CivilCommercial/CollectiveEconomy/MemberAssembly.lean": {
+    "commit": "0e6c4232819ed7e6509673a6206c55f4ea204e1d",
+    "sha256": "403cf52437d0af4be804faaa1c94e828e886e371e6ab1fd9bb82f0347eb8534d"
+  },
+  "CnLaw/Semantics/CivilCommercial/GeneralProvisions/CivilTimeLimits.lean": {
+    "commit": "0e6c4232819ed7e6509673a6206c55f4ea204e1d",
+    "sha256": "5332fb17ef08cd40498ee91a2e9e05b169551f2b432a9882e6c6afe1d3fc4933"
+  },
+  "CnLaw/Semantics/CivilCommercial/Succession/Basic.lean": {
+    "commit": "0e6c4232819ed7e6509673a6206c55f4ea204e1d",
+    "sha256": "654b8e0003e497badb9818b558d570dfe0d371b0faa3fd85090952bf6b29fae1"
+  },
+  "CnLaw/Semantics/CivilCommercial/Succession/LegacyAcceptance.lean": {
+    "commit": "0e6c4232819ed7e6509673a6206c55f4ea204e1d",
+    "sha256": "989349c6370fce8eb5321d44d75346315b06d7fa5403da24dd5257333d87bbee"
+  },
+  "CnLaw/Semantics/Economic/PersonalInformation/PiplIncident.lean": {
+    "commit": "0e6c4232819ed7e6509673a6206c55f4ea204e1d",
+    "sha256": "350c3c4f08451ca7c002db126c6958fdccbaeb4e1e5e151c69e207220a1dd01a"
+  },
+  "CnLaw/Semantics/Social/Science/BenefitRecovery.lean": {
+    "commit": "0e6c4232819ed7e6509673a6206c55f4ea204e1d",
+    "sha256": "3b671aa6999d702aad76aacf8e1962154f9111979a6bf065d3e8821bd97f2e51"
+  },
+  "DayLoss.lean": {
+    "commit": "research",
+    "sha256": "114aeccf29fffc3610317d5805fc82f6fc06acae902be89ef6b6f032dc317c01"
+  },
+  "Days.lean": {
+    "commit": "research",
+    "sha256": "83bcb37a2f241bf60e06fe7f350b39a1b3fe8b760d3879c208376d732fae9640"
+  },
+  "Erasure.lean": {
+    "commit": "research",
+    "sha256": "b7a98fb36402fee11fe540d96011a628c3f4813a5a06204e4d7cfeba07fc4874"
+  },
+  "Evidence.lean": {
+    "commit": "research",
+    "sha256": "c60a0ef888bdc7b67f970fa87683a80e35ca08e6cb7b0785691935b54be30211"
+  },
+  "Fields.lean": {
+    "commit": "research",
+    "sha256": "65c2e507cae9700d7ac13acc42b7e5e1509417bd9837672f273802bd33a7e525"
+  },
+  "Fixed.lean": {
+    "commit": "research",
+    "sha256": "31c80e84d83e13640029f94a744251fbcd7edb8619aa3c37eb88f6cd5e549037"
+  },
+  "IncidentChecks.lean": {
+    "commit": "research",
+    "sha256": "c705ae1b87e416a3bf02dddc30d55b54d585c42b4c2095a4194868d26223b7fb"
+  },
+  "Intervals.lean": {
+    "commit": "research",
+    "sha256": "c081e991acdac1e727031c37fcfa38409b63ab9a2f65da06e4b1d492e103d90a"
+  },
+  "LossChecks.lean": {
+    "commit": "research",
+    "sha256": "61406b44306393de690d699c9030c8d3167a4eb6b1e56f65efd730c2394ffe6b"
+  },
+  "Masks.lean": {
+    "commit": "research",
+    "sha256": "99baeda8367fa78684bd2ea637f62d217f6450d9d8bba731c9afdbd54483931b"
+  },
+  "Migration.lean": {
+    "commit": "research",
+    "sha256": "a11c2187cf6c6fd36e6a0ee9393978c3a69798df89a2e16f2b6b191bbe61690a"
+  },
+  "Observation.lean": {
+    "commit": "research",
+    "sha256": "44fea8f0633a17da08d95392885b5e5eb92f4e55582bf833ba5892a92a5a7cef"
+  },
+  "Rank.lean": {
+    "commit": "research",
+    "sha256": "d54b51808121f36d774ccefbabab790757028ce0047cc8a85bf961b4f884283f"
+  },
+  "Reach.lean": {
+    "commit": "research",
+    "sha256": "0f0a6d629174257eed62e6044985685ff341d581d884e80e3d629ad59abd8e23"
+  },
+  "Recount.lean": {
+    "commit": "research",
+    "sha256": "50160f1ff27c287e38a7351404a6a591e524ce1a7be742b6c744980b5ab9038b"
+  },
+  "Replay.lean": {
+    "commit": "research",
+    "sha256": "c875eac6bb52885cb543d13eff2077b78a006406f4dcd0a04bd2ec1d6e5a2a22"
+  },
+  "Runs.lean": {
+    "commit": "research",
+    "sha256": "74fbaa9e7c70bfc5dc6ac145df11f3d981c91bd366d6abe7281776041b91391e"
+  }
+}

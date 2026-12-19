@@ -1,0 +1,122 @@
+[
+  {
+    "law_id": "cn_02_011",
+    "article": "4",
+    "module": "CnLaw.Semantics.Constitutional.DiplomaticPrivileges.Inviolability",
+    "theorem": "CnLaw.Semantics.DiplomaticPrivileges.Inviolability.mission_entry_protection_eq_premises"
+  },
+  {
+    "law_id": "cn_02_011",
+    "article": "4",
+    "module": "CnLaw.Semantics.Constitutional.DiplomaticPrivileges.Inviolability",
+    "theorem": "CnLaw.Semantics.DiplomaticPrivileges.Inviolability.mission_entry_consent_iff"
+  },
+  {
+    "law_id": "cn_02_011",
+    "article": "4",
+    "module": "CnLaw.Semantics.Constitutional.DiplomaticPrivileges.Inviolability",
+    "theorem": "CnLaw.Semantics.DiplomaticPrivileges.Inviolability.mission_entry_missing_authority"
+  },
+  {
+    "law_id": "cn_02_011",
+    "article": "4",
+    "module": "CnLaw.Semantics.Constitutional.DiplomaticPrivileges.Inviolability",
+    "theorem": "CnLaw.Semantics.DiplomaticPrivileges.Inviolability.mission_entry_outside_scope"
+  },
+  {
+    "law_id": "cn_02_011",
+    "article": "6",
+    "module": "CnLaw.Semantics.Constitutional.DiplomaticPrivileges.Inviolability",
+    "theorem": "CnLaw.Semantics.DiplomaticPrivileges.Inviolability.mission_record_basis_iff"
+  },
+  {
+    "law_id": "cn_02_011",
+    "article": "6",
+    "module": "CnLaw.Semantics.Constitutional.DiplomaticPrivileges.Inviolability",
+    "theorem": "CnLaw.Semantics.DiplomaticPrivileges.Inviolability.mission_consent_preserves_records"
+  },
+  {
+    "law_id": "cn_02_011",
+    "article": "10",
+    "module": "CnLaw.Semantics.Constitutional.DiplomaticPrivileges.Inviolability",
+    "theorem": "CnLaw.Semantics.DiplomaticPrivileges.Inviolability.diplomatic_bag_prohibition_iff"
+  },
+  {
+    "law_id": "cn_02_011",
+    "article": "10",
+    "module": "CnLaw.Semantics.Constitutional.DiplomaticPrivileges.Inviolability",
+    "theorem": "CnLaw.Semantics.DiplomaticPrivileges.Inviolability.diplomatic_bag_compliance_iff"
+  },
+  {
+    "law_id": "cn_02_011",
+    "article": "10",
+    "module": "CnLaw.Semantics.Constitutional.DiplomaticPrivileges.Inviolability",
+    "theorem": "CnLaw.Semantics.DiplomaticPrivileges.Inviolability.diplomatic_bag_incomplete_manifest"
+  },
+  {
+    "law_id": "cn_02_011",
+    "article": "10",
+    "module": "CnLaw.Semantics.Constitutional.DiplomaticPrivileges.Inviolability",
+    "theorem": "CnLaw.Semantics.DiplomaticPrivileges.Inviolability.diplomatic_bag_status_unresolved"
+  },
+  {
+    "law_id": "cn_02_011",
+    "article": "21",
+    "module": "CnLaw.Semantics.Constitutional.DiplomaticPrivileges.Inviolability",
+    "theorem": "CnLaw.Semantics.DiplomaticPrivileges.Inviolability.diplomatic_official_limit"
+  },
+  {
+    "law_id": "cn_02_011",
+    "article": "21",
+    "module": "CnLaw.Semantics.Constitutional.DiplomaticPrivileges.Inviolability",
+    "theorem": "CnLaw.Semantics.DiplomaticPrivileges.Inviolability.diplomatic_status_conflict"
+  },
+  {
+    "law_id": "cn_02_011",
+    "article": "12",
+    "module": "CnLaw.Semantics.Constitutional.DiplomaticPrivileges.Inviolability",
+    "theorem": "CnLaw.Semantics.DiplomaticPrivileges.Inviolability.diplomatic_restraint_iff"
+  },
+  {
+    "law_id": "cn_02_011",
+    "article": "13",
+    "module": "CnLaw.Semantics.Constitutional.DiplomaticPrivileges.Inviolability",
+    "theorem": "CnLaw.Semantics.DiplomaticPrivileges.Inviolability.diplomatic_property_only_exception"
+  },
+  {
+    "law_id": "cn_02_011",
+    "article": "21",
+    "module": "CnLaw.Semantics.Constitutional.DiplomaticPrivileges.Inviolability",
+    "theorem": "CnLaw.Semantics.DiplomaticPrivileges.Inviolability.diplomatic_special_private_act"
+  },
+  {
+    "law_id": "cn_02_011",
+    "article": "12",
+    "module": "CnLaw.Semantics.Constitutional.DiplomaticPrivileges.Inviolability",
+    "theorem": "CnLaw.Semantics.DiplomaticPrivileges.Inviolability.diplomatic_unconfirmed_agent"
+  },
+  {
+    "law_id": "cn_02_011",
+    "article": "18",
+    "module": "CnLaw.Semantics.Constitutional.DiplomaticPrivileges.Inviolability",
+    "theorem": "CnLaw.Semantics.DiplomaticPrivileges.Inviolability.diplomatic_inspection_iff"
+  },
+  {
+    "law_id": "cn_02_011",
+    "article": "18",
+    "module": "CnLaw.Semantics.Constitutional.DiplomaticPrivileges.Inviolability",
+    "theorem": "CnLaw.Semantics.DiplomaticPrivileges.Inviolability.diplomatic_exemption_iff"
+  },
+  {
+    "law_id": "cn_02_011",
+    "article": "18",
+    "module": "CnLaw.Semantics.Constitutional.DiplomaticPrivileges.Inviolability",
+    "theorem": "CnLaw.Semantics.DiplomaticPrivileges.Inviolability.diplomatic_inspection_scope"
+  },
+  {
+    "law_id": "cn_02_011",
+    "article": "18",
+    "module": "CnLaw.Semantics.Constitutional.DiplomaticPrivileges.Inviolability",
+    "theorem": "CnLaw.Semantics.DiplomaticPrivileges.Inviolability.diplomatic_quarantine_presence"
+  }
+]

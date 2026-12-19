@@ -1,0 +1,104 @@
+[
+  {
+    "law_id": "cn_05_029",
+    "article": "7",
+    "module": "CnLaw.Semantics.Economic.Construction.Permits",
+    "theorem": "CnLaw.Semantics.Construction.Permits.permit_iff"
+  },
+  {
+    "law_id": "cn_05_029",
+    "article": "7",
+    "module": "CnLaw.Semantics.Economic.Construction.Permits",
+    "theorem": "CnLaw.Semantics.Construction.Permits.exceptions"
+  },
+  {
+    "law_id": "cn_05_029",
+    "article": "9",
+    "module": "CnLaw.Semantics.Economic.Construction.Permits",
+    "theorem": "CnLaw.Semantics.Construction.Permits.lapse_cases"
+  },
+  {
+    "law_id": "cn_05_029",
+    "article": "9",
+    "module": "CnLaw.Semantics.Economic.Construction.Permits",
+    "theorem": "CnLaw.Semantics.Construction.Permits.three_month_limits"
+  },
+  {
+    "law_id": "cn_05_029",
+    "article": "9",
+    "module": "CnLaw.Semantics.Economic.Construction.Permits",
+    "theorem": "CnLaw.Semantics.Construction.Permits.missing_window"
+  },
+  {
+    "law_id": "cn_05_029",
+    "article": "10",
+    "module": "CnLaw.Semantics.Economic.Construction.Permits",
+    "theorem": "CnLaw.Semantics.Construction.Permits.notice_limit"
+  },
+  {
+    "law_id": "cn_05_029",
+    "article": "10",
+    "module": "CnLaw.Semantics.Economic.Construction.Permits",
+    "theorem": "CnLaw.Semantics.Construction.Permits.year_limit"
+  },
+  {
+    "law_id": "cn_05_029",
+    "article": "10",
+    "module": "CnLaw.Semantics.Economic.Construction.Permits",
+    "theorem": "CnLaw.Semantics.Construction.Permits.unknown_duration"
+  },
+  {
+    "law_id": "cn_05_029",
+    "article": "11",
+    "module": "CnLaw.Semantics.Economic.Construction.Permits",
+    "theorem": "CnLaw.Semantics.Construction.Permits.renewal_limit"
+  },
+  {
+    "law_id": "cn_05_029",
+    "article": "11",
+    "module": "CnLaw.Semantics.Economic.Construction.Permits",
+    "theorem": "CnLaw.Semantics.Construction.Permits.suspension_only"
+  },
+  {
+    "law_id": "cn_05_029",
+    "article": "34",
+    "module": "CnLaw.Semantics.Economic.Construction.Permits",
+    "theorem": "CnLaw.Semantics.Construction.Permits.independence"
+  },
+  {
+    "law_id": "cn_05_029",
+    "article": "34",
+    "module": "CnLaw.Semantics.Economic.Construction.Permits",
+    "theorem": "CnLaw.Semantics.Construction.Permits.unidentified_party"
+  },
+  {
+    "law_id": "cn_05_029",
+    "article": "35",
+    "module": "CnLaw.Semantics.Economic.Construction.Permits",
+    "theorem": "CnLaw.Semantics.Construction.Permits.inspection_loss"
+  },
+  {
+    "law_id": "cn_05_029",
+    "article": "35",
+    "module": "CnLaw.Semantics.Economic.Construction.Permits",
+    "theorem": "CnLaw.Semantics.Construction.Permits.joint_loss"
+  },
+  {
+    "law_id": "cn_05_029",
+    "article": "35",
+    "module": "CnLaw.Semantics.Economic.Construction.Permits",
+    "theorem": "CnLaw.Semantics.Construction.Permits.affiliation_insufficient"
+  },
+  {
+    "law_id": "cn_05_029",
+    "article": "45",
+    "module": "CnLaw.Semantics.Economic.Construction.Permits",
+    "theorem": "CnLaw.Semantics.Construction.Permits.safety_split"
+  },
+  {
+    "law_id": "cn_05_029",
+    "article": "75",
+    "module": "CnLaw.Semantics.Economic.Construction.Permits",
+    "theorem": "CnLaw.Semantics.Construction.Permits.warranty_trigger"
+  }
+]

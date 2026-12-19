@@ -1,0 +1,116 @@
+[
+  {
+    "law_id": "cn_04_042",
+    "article": "2",
+    "module": "CnLaw.Semantics.Administrative.IdentityCard.Procedures",
+    "theorem": "CnLaw.Semantics.IdentityCard.Procedures.filing_routes"
+  },
+  {
+    "law_id": "cn_04_042",
+    "article": "7",
+    "module": "CnLaw.Semantics.Administrative.IdentityCard.Procedures",
+    "theorem": "CnLaw.Semantics.IdentityCard.Procedures.filing_end_spec"
+  },
+  {
+    "law_id": "cn_04_042",
+    "article": "7",
+    "module": "CnLaw.Semantics.Administrative.IdentityCard.Procedures",
+    "theorem": "CnLaw.Semantics.IdentityCard.Procedures.window_limits"
+  },
+  {
+    "law_id": "cn_04_042",
+    "article": "11",
+    "module": "CnLaw.Semantics.Administrative.IdentityCard.Procedures",
+    "theorem": "CnLaw.Semantics.IdentityCard.Procedures.loss_routes"
+  },
+  {
+    "law_id": "cn_04_042",
+    "article": "3",
+    "module": "CnLaw.Semantics.Administrative.IdentityCard.Procedures",
+    "theorem": "CnLaw.Semantics.IdentityCard.Procedures.fingerprint_omission"
+  },
+  {
+    "law_id": "cn_04_042",
+    "article": "12",
+    "module": "CnLaw.Semantics.Administrative.IdentityCard.Procedures",
+    "theorem": "CnLaw.Semantics.IdentityCard.Procedures.temporary_iff"
+  },
+  {
+    "law_id": "cn_04_042",
+    "article": "12",
+    "module": "CnLaw.Semantics.Administrative.IdentityCard.Procedures",
+    "theorem": "CnLaw.Semantics.IdentityCard.Procedures.cap_limits"
+  },
+  {
+    "law_id": "cn_04_042",
+    "article": "12",
+    "module": "CnLaw.Semantics.Administrative.IdentityCard.Procedures",
+    "theorem": "CnLaw.Semantics.IdentityCard.Procedures.timely_iff"
+  },
+  {
+    "law_id": "cn_04_042",
+    "article": "12",
+    "module": "CnLaw.Semantics.Administrative.IdentityCard.Procedures",
+    "theorem": "CnLaw.Semantics.IdentityCard.Procedures.unknown_extension"
+  },
+  {
+    "law_id": "cn_04_042",
+    "article": "12",
+    "module": "CnLaw.Semantics.Administrative.IdentityCard.Procedures",
+    "theorem": "CnLaw.Semantics.IdentityCard.Procedures.extension_limits"
+  },
+  {
+    "law_id": "cn_04_042",
+    "article": "15",
+    "module": "CnLaw.Semantics.Administrative.IdentityCard.Procedures",
+    "theorem": "CnLaw.Semantics.IdentityCard.Procedures.venue_iff"
+  },
+  {
+    "law_id": "cn_04_042",
+    "article": "15",
+    "module": "CnLaw.Semantics.Administrative.IdentityCard.Procedures",
+    "theorem": "CnLaw.Semantics.IdentityCard.Procedures.grounds_iff"
+  },
+  {
+    "law_id": "cn_04_042",
+    "article": "15",
+    "module": "CnLaw.Semantics.Administrative.IdentityCard.Procedures",
+    "theorem": "CnLaw.Semantics.IdentityCard.Procedures.inspection_iff"
+  },
+  {
+    "law_id": "cn_04_042",
+    "article": "15",
+    "module": "CnLaw.Semantics.Administrative.IdentityCard.Procedures",
+    "theorem": "CnLaw.Semantics.IdentityCard.Procedures.seizure_exception"
+  },
+  {
+    "law_id": "cn_04_042",
+    "article": "15",
+    "module": "CnLaw.Semantics.Administrative.IdentityCard.Procedures",
+    "theorem": "CnLaw.Semantics.IdentityCard.Procedures.inspection_without_seizure"
+  },
+  {
+    "law_id": "cn_04_042",
+    "article": "19",
+    "module": "CnLaw.Semantics.Administrative.IdentityCard.Procedures",
+    "theorem": "CnLaw.Semantics.IdentityCard.Procedures.breach_iff"
+  },
+  {
+    "law_id": "cn_04_042",
+    "article": "19",
+    "module": "CnLaw.Semantics.Administrative.IdentityCard.Procedures",
+    "theorem": "CnLaw.Semantics.IdentityCard.Procedures.liability_routes"
+  },
+  {
+    "law_id": "cn_04_042",
+    "article": "19",
+    "module": "CnLaw.Semantics.Administrative.IdentityCard.Procedures",
+    "theorem": "CnLaw.Semantics.IdentityCard.Procedures.missing_classification"
+  },
+  {
+    "law_id": "cn_04_042",
+    "article": "19",
+    "module": "CnLaw.Semantics.Administrative.IdentityCard.Procedures",
+    "theorem": "CnLaw.Semantics.IdentityCard.Procedures.civil_iff"
+  }
+]

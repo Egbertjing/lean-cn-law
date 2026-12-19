@@ -1,0 +1,44 @@
+{
+  "binding": {
+    "module": "CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Establishment",
+    "declaration": "CnLaw.Semantics.Constitution.LocalOrgans.standingCommitteeScope",
+    "kind": "scope",
+    "registration": "registered",
+    "law": "cn_01_001",
+    "title": "",
+    "edition": "2018-03-11",
+    "article": 96,
+    "suffix": 0,
+    "paragraph": "2",
+    "quotation": "县级以上的地方各级人民代表大会设立常务委员会。",
+    "reading": "declared",
+    "models": [
+      "CnLaw.Semantics.Constitution.LocalOrgans.requiresStandingCommittee"
+    ],
+    "modelTypes": [
+      "CnLaw.Semantics.Constitution.LocalOrgans.Level",
+      "CnLaw.Semantics.Constitution.LocalOrgans.Organ"
+    ],
+    "supporting": [],
+    "readingDetail": {
+      "assumptions": [],
+      "conclusion": "县级以上包含县级；地方人大属于该层级时适用设置常委会的要求。",
+      "externalFacts": [
+        "该具体机关是地方人大及其实际行政层级。"
+      ],
+      "methods": [
+        "CnLaw.Interpretation.Method.literal"
+      ],
+      "scopeNote": "2018年宪法第96条第二款；地方人民代表大会，不扩及其他机关。",
+      "supports": []
+    }
+  },
+  "sourceDigest": "3df090d7175bb66ad48f3e5cfb9aedacbb5d08625a1ed25cc98164c0220a0a17",
+  "modelDigest": "d370d893c1a21a0e2ce3421ecefed669a167e07b6b10d3fe0314512dc778c04b",
+  "reviewDigest": "3fdf1671d183ab23d32cfc8027bcbece0a08f7e9f5cd9c4b7916f0beec4b6ed5",
+  "url": "https://www.cac.gov.cn/2018-03/22/c_1122572643.htm",
+  "title": "《中华人民共和国宪法》2018 年修正文本第九十六条第二款",
+  "headline": "这一层级划分是否准确反映本款的“县级以上”？",
+  "example": "已确认主体为地方人民代表大会，行政层级已知。模型将设置常委会的要求适用于县级及高于县级的地方人大，排除低于县级者。",
+  "objection": "请独立对照原文，说明理由。如有异议，请指出多纳入或漏掉的层级。依据不足可留待核。"
+}

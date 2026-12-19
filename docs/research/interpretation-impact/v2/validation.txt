@@ -1,0 +1,123 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+
+Fixed
+CnLaw.Semantics.CivilCommercial.Succession.Basic
+CnLaw.Semantics.CivilCommercial.GeneralProvisions.CivilTimeLimits
+CnLaw.Kernel.Basic
+CnLaw.Kernel.Interpretation
+CnLaw.Semantics.CivilCommercial.Succession.LegacyAcceptance
+Days
+Runs
+Observation
+CnLaw.Kernel.TemporalValidity
+CnLaw.Kernel.TextPosition
+CnLaw.Kernel.Edition
+CnLaw.Kernel.LawSource
+CnLaw.Kernel.LegalModel
+CnLaw.Kernel.Organization
+CnLaw.Kernel.OrganizationIdentity
+CnLaw.Kernel.LegalModel.Attributes
+CnLaw.Semantics.Administrative.FirearmsControl.EntryExit
+CnLaw.Semantics.Administrative.MentalHealth.DiagnosisAndAdmission
+CnLaw.Semantics.Social.Science.BenefitRecovery
+CnLaw.Semantics.CivilCommercial.CollectiveEconomy.MemberAssembly
+Replay
+Masks
+CnLaw.Kernel.RulePair
+CnLaw.Semantics.Economic.PersonalInformation.PiplIncident
+IncidentChecks
+Fields
+Intervals
+Rank
+Recount
+Lean and Python counts agree [[162, 8450, 3276, 1, 1, 63, 8385, 528255], [77, 16, 1, 60, 0], [308, 184, 4, 60, 60], [924, 642, 10, 136, 136], [924, 5, 0, 1783], [1386, 6, 32, 1798], [9702, 20, 512, 1903], [29568, 62, 4210, 2806]]
+'Fixed.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fixed.bound' depends on axioms: [propext, Quot.sound]
+'Fixed.decode' depends on axioms: [propext, Quot.sound]
+'Fixed.rises' depends on axioms: [propext]
+'Fixed.chain_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fixed.chain_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fixed.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fixed.combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.window' depends on axioms: [propext, Quot.sound]
+'Days.normal' depends on axioms: [propext, Quot.sound]
+'Days.necessary' depends on axioms: [propext, Quot.sound]
+'Days.crosses' depends on axioms: [propext, Quot.sound]
+'Days.clean' depends on axioms: [propext]
+'Days.between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.segment_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.edge16' depends on axioms: [propext]
+'Days.edgeAt' depends on axioms: [propext, Quot.sound]
+'Days.active_all' depends on axioms: [propext, Quot.sound]
+'Days.full_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.triple_mem' depends on axioms: [propext, Quot.sound]
+'Days.sparse_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.same_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.classes62' depends on axioms: [propext, Quot.sound]
+'Days.selected31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.run_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.suffix_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.arbitrary_dates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.getNext' does not depend on any axioms
+'Replay.certify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.Health.checked' depends on axioms: [propext, Quot.sound]
+'Replay.Health.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.Health.determined' depends on axioms: [propext]
+'Replay.Science.checked' depends on axioms: [propext, Quot.sound]
+'Replay.Science.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.Firearms.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.Firearms.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.Firearms.determined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.Assembly.checked' depends on axioms: [propext, Quot.sound]
+'Replay.Assembly.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.Assembly.determined' depends on axioms: [propext]
+'Observation.shrink' does not depend on any axioms
+'Observation.compare' does not depend on any axioms
+'Observation.noDecoder' does not depend on any axioms
+'Observation.decoder_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Observation.refinement_changes' depends on axioms: [propext]
+'Observation.intersection_insufficient' depends on axioms: [propext]
+'Intervals.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Intervals.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Intervals.exact_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Masks.iff_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Masks.pack_ok' depends on axioms: [propext, Quot.sound]
+'Masks.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Masks.minHealth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Masks.minScience' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Masks.minFirearms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Masks.minAssembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Masks.minPipl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IncidentChecks.profile' depends on axioms: [propext, Quot.sound]
+'IncidentChecks.unique_first' depends on axioms: [propext]
+'IncidentChecks.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IncidentChecks.indispensable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IncidentChecks.matrix' does not depend on any axioms
+'IncidentChecks.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IncidentChecks.reduction' depends on axioms: [propext]
+'IncidentChecks.sorted_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fields.reconstruction' depends on axioms: [propext, Quot.sound]
+'Fields.late' depends on axioms: [propext, Quot.sound]
+'Fields.restrict' depends on axioms: [propext]
+'Fields.exactA' depends on axioms: [propext, Quot.sound]
+'Fields.exactB' depends on axioms: [propext, Quot.sound]
+'Fields.exactC' depends on axioms: [propext, Quot.sound]
+'Fields.boundaries' depends on axioms: [propext]
+'Rank.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank.onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank.no_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank.classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank.old_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank.old_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank.five_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank.thresholds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank.three_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS 30 modules, 88 audited theorems

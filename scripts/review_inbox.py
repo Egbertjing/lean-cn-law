@@ -10,7 +10,8 @@ import review_queue
 import review_exchange
 
 
-# Only the public ledger cards. Future fields need a publication decision.
+# Public fields shared by ledger questions and approved review cards.
+# Future fields need a publication decision.
 FIELDS = frozenset("""id key title headline dep edition evidence aliases other quote example summary objection
     date high line number proof issue url theorems related support supportFile links status claimed
     kind overlap choices group question_url""".split())

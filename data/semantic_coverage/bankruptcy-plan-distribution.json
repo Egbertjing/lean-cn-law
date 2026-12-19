@@ -1,0 +1,44 @@
+[
+  {
+    "law_id": "cn_03_020",
+    "article": "93",
+    "module": "CnLaw.Semantics.CivilCommercial.Bankruptcy.PlanDistribution",
+    "theorem": "CnLaw.Semantics.Bankruptcy.PlanDistribution.account_unavailable"
+  },
+  {
+    "law_id": "cn_03_020",
+    "article": "93",
+    "module": "CnLaw.Semantics.CivilCommercial.Bankruptcy.PlanDistribution",
+    "theorem": "CnLaw.Semantics.Bankruptcy.PlanDistribution.payment_preserved"
+  },
+  {
+    "law_id": "cn_03_020",
+    "article": "93",
+    "module": "CnLaw.Semantics.CivilCommercial.Bankruptcy.PlanDistribution",
+    "theorem": "CnLaw.Semantics.Bankruptcy.PlanDistribution.account_gate_iff"
+  },
+  {
+    "law_id": "cn_03_020",
+    "article": "93",
+    "module": "CnLaw.Semantics.CivilCommercial.Bankruptcy.PlanDistribution",
+    "theorem": "CnLaw.Semantics.Bankruptcy.PlanDistribution.unequal_blocks_all"
+  },
+  {
+    "law_id": "cn_03_020",
+    "article": "93",
+    "module": "CnLaw.Semantics.CivilCommercial.Bankruptcy.PlanDistribution",
+    "theorem": "CnLaw.Semantics.Bankruptcy.PlanDistribution.catchUp_exists_iff"
+  },
+  {
+    "law_id": "cn_03_020",
+    "article": "93",
+    "module": "CnLaw.Semantics.CivilCommercial.Bankruptcy.PlanDistribution",
+    "theorem": "CnLaw.Semantics.Bankruptcy.PlanDistribution.tied_minima"
+  },
+  {
+    "law_id": "cn_03_020",
+    "article": "93",
+    "module": "CnLaw.Semantics.CivilCommercial.Bankruptcy.PlanDistribution",
+    "theorem": "CnLaw.Semantics.Bankruptcy.PlanDistribution.disagreement_iff"
+  }
+]

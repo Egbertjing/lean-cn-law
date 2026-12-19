@@ -1,0 +1,80 @@
+[
+  {
+    "law_id": "cn_04_058",
+    "article": "29",
+    "module": "CnLaw.Semantics.Administrative.EntryExit.StayAndResidence",
+    "theorem": "CnLaw.Semantics.EntryExit.StayAndResidence.visa_only_band"
+  },
+  {
+    "law_id": "cn_04_058",
+    "article": "29",
+    "module": "CnLaw.Semantics.Administrative.EntryExit.StayAndResidence",
+    "theorem": "CnLaw.Semantics.EntryExit.StayAndResidence.cumulative_cap"
+  },
+  {
+    "law_id": "cn_04_058",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.EntryExit.StayAndResidence",
+    "theorem": "CnLaw.Semantics.EntryExit.StayAndResidence.filing_window"
+  },
+  {
+    "law_id": "cn_04_058",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.EntryExit.StayAndResidence",
+    "theorem": "CnLaw.Semantics.EntryExit.StayAndResidence.ordered_decision"
+  },
+  {
+    "law_id": "cn_04_058",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.EntryExit.StayAndResidence",
+    "theorem": "CnLaw.Semantics.EntryExit.StayAndResidence.term_bounds"
+  },
+  {
+    "law_id": "cn_04_058",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.EntryExit.StayAndResidence",
+    "theorem": "CnLaw.Semantics.EntryExit.StayAndResidence.term_unresolved"
+  },
+  {
+    "law_id": "cn_04_058",
+    "article": "32",
+    "module": "CnLaw.Semantics.Administrative.EntryExit.StayAndResidence",
+    "theorem": "CnLaw.Semantics.EntryExit.StayAndResidence.extension_requirements"
+  },
+  {
+    "law_id": "cn_04_058",
+    "article": "33",
+    "module": "CnLaw.Semantics.Administrative.EntryExit.StayAndResidence",
+    "theorem": "CnLaw.Semantics.EntryExit.StayAndResidence.change_window"
+  },
+  {
+    "law_id": "cn_04_058",
+    "article": "34",
+    "module": "CnLaw.Semantics.Administrative.EntryExit.StayAndResidence",
+    "theorem": "CnLaw.Semantics.EntryExit.StayAndResidence.stay_grounds"
+  },
+  {
+    "law_id": "cn_04_058",
+    "article": "34",
+    "module": "CnLaw.Semantics.Administrative.EntryExit.StayAndResidence",
+    "theorem": "CnLaw.Semantics.EntryExit.StayAndResidence.shared_endpoint"
+  },
+  {
+    "law_id": "cn_04_058",
+    "article": "39",
+    "module": "CnLaw.Semantics.Administrative.EntryExit.StayAndResidence",
+    "theorem": "CnLaw.Semantics.EntryExit.StayAndResidence.hotel_pair"
+  },
+  {
+    "law_id": "cn_04_058",
+    "article": "39",
+    "module": "CnLaw.Semantics.Administrative.EntryExit.StayAndResidence",
+    "theorem": "CnLaw.Semantics.EntryExit.StayAndResidence.registration_requirements"
+  },
+  {
+    "law_id": "cn_04_058",
+    "article": "39",
+    "module": "CnLaw.Semantics.Administrative.EntryExit.StayAndResidence",
+    "theorem": "CnLaw.Semantics.EntryExit.StayAndResidence.venue_unresolved"
+  }
+]

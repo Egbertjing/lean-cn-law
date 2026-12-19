@@ -1,0 +1,69 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+
+Fixed
+CnLaw.Semantics.CivilCommercial.Succession.Basic
+CnLaw.Semantics.CivilCommercial.GeneralProvisions.CivilTimeLimits
+CnLaw.Kernel.Basic
+CnLaw.Kernel.Interpretation
+CnLaw.Semantics.CivilCommercial.Succession.LegacyAcceptance
+Days
+Runs
+CnLaw.Kernel.TemporalValidity
+CnLaw.Kernel.TextPosition
+CnLaw.Kernel.Edition
+CnLaw.Kernel.LawSource
+CnLaw.Kernel.LegalModel
+CnLaw.Kernel.Organization
+CnLaw.Kernel.OrganizationIdentity
+CnLaw.Kernel.LegalModel.Attributes
+CnLaw.Semantics.Administrative.FirearmsControl.EntryExit
+CnLaw.Semantics.Administrative.MentalHealth.DiagnosisAndAdmission
+CnLaw.Semantics.Social.Science.BenefitRecovery
+CnLaw.Semantics.CivilCommercial.CollectiveEconomy.MemberAssembly
+Replay
+'Fixed.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fixed.bound' depends on axioms: [propext, Quot.sound]
+'Fixed.decode' depends on axioms: [propext, Quot.sound]
+'Fixed.rises' depends on axioms: [propext]
+'Fixed.chain_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fixed.chain_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fixed.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fixed.combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.window' depends on axioms: [propext, Quot.sound]
+'Days.normal' depends on axioms: [propext, Quot.sound]
+'Days.necessary' depends on axioms: [propext, Quot.sound]
+'Days.crosses' depends on axioms: [propext, Quot.sound]
+'Days.clean' depends on axioms: [propext]
+'Days.between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.segment_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.edge16' depends on axioms: [propext]
+'Days.edgeAt' depends on axioms: [propext, Quot.sound]
+'Days.active_all' depends on axioms: [propext, Quot.sound]
+'Days.full_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.triple_mem' depends on axioms: [propext, Quot.sound]
+'Days.sparse_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.same_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.classes62' depends on axioms: [propext, Quot.sound]
+'Days.selected31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.run_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.suffix_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.arbitrary_dates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.getNext' does not depend on any axioms
+'Replay.certify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.Health.checked' depends on axioms: [propext, Quot.sound]
+'Replay.Health.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.Health.determined' depends on axioms: [propext]
+'Replay.Science.checked' depends on axioms: [propext, Quot.sound]
+'Replay.Science.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.Firearms.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.Firearms.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.Firearms.determined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.Assembly.checked' depends on axioms: [propext, Quot.sound]
+'Replay.Assembly.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.Assembly.determined' depends on axioms: [propext]
+
+PASS 21 modules, 44 audited theorems

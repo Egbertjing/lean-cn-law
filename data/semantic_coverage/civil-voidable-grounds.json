@@ -1,0 +1,20 @@
+[
+  {
+    "law_id": "cn_03_001",
+    "article": "147",
+    "module": "CnLaw.Semantics.CivilCommercial.GeneralProvisions.VoidableGrounds",
+    "theorem": "CnLaw.Semantics.CivilCommercial.VoidableGrounds.art147_mistake_iff"
+  },
+  {
+    "law_id": "cn_03_001",
+    "article": "148",
+    "module": "CnLaw.Semantics.CivilCommercial.GeneralProvisions.VoidableGrounds",
+    "theorem": "CnLaw.Semantics.CivilCommercial.VoidableGrounds.art148_party_fraud_iff"
+  },
+  {
+    "law_id": "cn_03_001",
+    "article": "151",
+    "module": "CnLaw.Semantics.CivilCommercial.GeneralProvisions.VoidableGrounds",
+    "theorem": "CnLaw.Semantics.CivilCommercial.VoidableGrounds.art151_unfairness_iff"
+  }
+]

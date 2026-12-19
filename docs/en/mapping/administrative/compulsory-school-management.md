@@ -1,0 +1,22 @@
+## School grouping, textbooks and fees in compulsory education
+
+[Compulsory Education Law of the People's Republic of China](https://wb.flk.npc.gov.cn/flfg/PDF/d7b6432843a84794ad1d8007f529d708.pdf) · `cn_04_008` · [Current laws listed by the National People's Congress](https://www.npc.gov.cn/c2/c30834/202603/P020260316580245162685.pdf). The second amendment took effect on 2018-12-29 under [Presidential Order No. 22](https://www.sdcourt.gov.cn/jningweisfy/385991/385992/7106187/index.html). Article 63 retains the 2006-09-01 commencement date of the revision. Checked on 2026-12-17 against the Gazette text returned by web search and the pinned mirror. In Article 53(1), item 1, the Gazette text shows `（一）` and the mirror shows `（一)`. The citation starts after the marker. The quoted words match.
+
+Module `CnLaw.Semantics.Administrative.CompulsoryEducation.SchoolManagement` · Namespace `CnLaw.Semantics.CompulsoryEducation.SchoolManagement`
+
+| Provision | Facts that change the result | Proofs |
+| --- | --- | --- |
+| 22.1 | Governments at or above county level and their education departments may not rank schools as key or non-key. Schools may not split classes on that basis. The two findings are independent. An unverified or out-of-scope authority leaves the first finding open. | `classes_without_school_ranking`, `wrong_level` |
+| 22.2 | The same authorities may not change the nature of a public school directly or indirectly, whatever the label. Public status is assessed before the change. | `conversion_iff` |
+| 53.1 | Either act by a covered authority triggers an order to correct within a time limit and a notice of criticism by the higher government or its education department. Personal administrative discipline also requires seriousness and direct responsibility. Class grouping is separate. | `personal_discipline_iff`, `ranking_alone`, `authority_unverified` |
+| 25 | If the school charged a fee but compliance with national rules is unclear, the fee finding remains open. Direct or disguised promotion of goods or services to pupils, or another independently verified covered method, must be linked to seeking a benefit. | `promotion_iff`, `fee_rule_pending` |
+| 38.2 | Either government staff status or textbook reviewer status brings direct and indirect participation in writing textbooks within the prohibition. | `authorship_iff` |
+| 39.2 | Publication and selection each depend on approval at the time of the act. Later approval cannot cure prior publication without approval. If approval at selection is unknown, a confirmed selection leaves that finding open. | `intervening_review`, `selection_independent` |
+| 44.2 | Governments at all levels must supply free textbooks to school-age children in financial hardship. Uncertain boarding status affects only the living subsidy here. Other policies may cover more pupils. | `living_support_iff`, `books_independent` |
+| 56.1 | For unlawful school fees the county education department must order repayment. Uncertain direct responsibility leaves personal discipline open. | `refund_iff`, `refund_without_personal_finding` |
+| 56.2 | The county education department must issue a notice of criticism for a school seeking benefit through covered methods. Confiscation requires unlawful proceeds and personal discipline requires direct responsibility. An out-of-scope actor or proceeds attributed to a disproved breach leaves the relevant response open. | `promotion_consequences`, `conflicting_proceeds`, `outside_school` |
+| 56.3 | Indirect writing by a reviewer triggers an order to correct within a time limit and administrative discipline by the competent government at or above county level or its education department. Confiscation depends on unlawful proceeds. If neither status is established, the response remains open. | `reviewer_indirect`, `writer_outside_scope` |
+
+Each finding concerns one matter governed by this law. Conflicting or missing evidence leaves the affected fact undetermined. Direct responsibility covers supervisors directly in charge and other directly responsible personnel. Article 56 tests proceeds separately for each breach. A negative finding on one ground does not establish general immunity. The model does not select a specific enforcing office or calculate amounts or deadlines.
+
+Article 57 already covers the school's response to unlawful class grouping and selection of unapproved textbooks in `SchoolAccess`. This topic does not repeat it or decide whether a specific grouping is a key class.

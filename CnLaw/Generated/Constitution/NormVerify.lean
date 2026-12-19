@@ -3857,6 +3857,51 @@ end
     CnLaw.Semantics.Constitution.LocalOrgans.ethnicAutonomousAreasProjection
     NormSemanticsPilot.constitution)
 
+-- @norm-verify-typed-projection {"owner":"CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Establishment","key":["cn_01_001","2018-03-11",95,0,"1","省、直辖市、县、市、市辖区、乡、民族乡、镇设立人民代表大会和人民政府。","List CnLaw.Semantics.Constitution.LocalOrgans.Unit","enumeration"]}
+
+#guard (fun results : List Bool => !results.isEmpty && results.all id)
+  (CnLawNormVerify.enumerationProjectionRegressions
+    CnLaw.Semantics.Constitution.LocalOrgans.ordinaryEstablishmentUnits
+    CnLaw.Semantics.Constitution.LocalOrgans.ordinaryEstablishmentProjection
+    NormSemanticsPilot.constitution)
+
+-- @norm-verify-typed-projection {"owner":"CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Establishment","key":["cn_01_001","2018-03-11",95,0,"3","自治区、自治州、自治县设立自治机关。自治机关的组织和工作根据宪法第三章第五节、第六节规定的基本原则由法律规定。","List Nat","enumeration"]}
+
+#guard (fun results : List Bool => !results.isEmpty && results.all id)
+  (CnLawNormVerify.enumerationProjectionRegressions
+    CnLaw.Semantics.Constitution.LocalOrgans.autonomousPrincipleSectionBinding
+    CnLaw.Semantics.Constitution.LocalOrgans.autonomousPrincipleSectionsProjection
+    NormSemanticsPilot.constitution)
+
+#guard (fun results : List Bool => !results.isEmpty && results.all id)
+  (CnLaw.Semantics.Constitution.LocalOrgans.standingCommitteeScopeReview
+    CnLaw.Semantics.Constitution.LocalOrgans.standingCommitteeScope
+    NormSemanticsPilot.constitution)
+
+-- @norm-verify-typed-projection {"owner":"CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Establishment","key":["cn_01_001","2018-03-11",95,0,"3","自治区、自治州、自治县设立自治机关。自治机关的组织和工作根据宪法第三章第五节、第六节规定的基本原则由法律规定。","List (CnLaw.Semantics.Constitution.LocalOrgans.Organ × CnLaw.Semantics.Constitution.LocalOrgans.Matter)","enumeration"]}
+
+#guard (fun results : List Bool => !results.isEmpty && results.all id)
+  (CnLawNormVerify.enumerationProjectionRegressions
+    CnLaw.Semantics.Constitution.LocalOrgans.autonomousStatutoryMatters
+    CnLaw.Semantics.Constitution.LocalOrgans.autonomousStatutoryMattersProjection
+    NormSemanticsPilot.constitution)
+
+-- @norm-verify-typed-projection {"owner":"CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Establishment","key":["cn_01_001","2018-03-11",95,0,"2","地方各级人民代表大会和地方各级人民政府的组织由法律规定。","List (CnLaw.Semantics.Constitution.LocalOrgans.Organ × CnLaw.Semantics.Constitution.LocalOrgans.Matter)","enumeration"]}
+
+#guard (fun results : List Bool => !results.isEmpty && results.all id)
+  (CnLawNormVerify.enumerationProjectionRegressions
+    CnLaw.Semantics.Constitution.LocalOrgans.ordinaryStatutoryMatters
+    CnLaw.Semantics.Constitution.LocalOrgans.ordinaryStatutoryMattersProjection
+    NormSemanticsPilot.constitution)
+
+-- @norm-verify-typed-projection {"owner":"CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Establishment","key":["cn_01_001","2018-03-11",95,0,"3","自治区、自治州、自治县设立自治机关。自治机关的组织和工作根据宪法第三章第五节、第六节规定的基本原则由法律规定。","List CnLaw.Semantics.Constitution.LocalOrgans.Unit","enumeration"]}
+
+#guard (fun results : List Bool => !results.isEmpty && results.all id)
+  (CnLawNormVerify.enumerationProjectionRegressions
+    CnLaw.Semantics.Constitution.LocalOrgans.autonomousEstablishmentUnits
+    CnLaw.Semantics.Constitution.LocalOrgans.autonomousEstablishmentProjection
+    NormSemanticsPilot.constitution)
+
 -- @norm-verify-typed-projection {"owner":"CnLaw.Semantics.Constitution.StateInstitutions.Organizations","key":["cn_01_001","2018-03-11",85,0,"1","中华人民共和国国务院，即中央人民政府，是最高国家权力机关的执行机关，是最高国家行政机关。","CnLaw.Organization.OrgId","subject"]}
 
 #guard (fun results : List Bool => !results.isEmpty && results.all id)
@@ -3951,51 +3996,6 @@ end
   (CnLawNormVerify.organizationActorRegressions
     CnLaw.Semantics.OrganizationAuthority.peopleProcuratorateClass
     CnLaw.Semantics.OrganizationAuthority.peopleProcuratorateNames
-    NormSemanticsPilot.constitution)
-
--- @norm-verify-typed-projection {"owner":"CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Establishment","key":["cn_01_001","2018-03-11",95,0,"1","省、直辖市、县、市、市辖区、乡、民族乡、镇设立人民代表大会和人民政府。","List CnLaw.Semantics.Constitution.LocalOrgans.Unit","enumeration"]}
-
-#guard (fun results : List Bool => !results.isEmpty && results.all id)
-  (CnLawNormVerify.enumerationProjectionRegressions
-    CnLaw.Semantics.Constitution.LocalOrgans.ordinaryEstablishmentUnits
-    CnLaw.Semantics.Constitution.LocalOrgans.ordinaryEstablishmentProjection
-    NormSemanticsPilot.constitution)
-
--- @norm-verify-typed-projection {"owner":"CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Establishment","key":["cn_01_001","2018-03-11",95,0,"3","自治区、自治州、自治县设立自治机关。自治机关的组织和工作根据宪法第三章第五节、第六节规定的基本原则由法律规定。","List Nat","enumeration"]}
-
-#guard (fun results : List Bool => !results.isEmpty && results.all id)
-  (CnLawNormVerify.enumerationProjectionRegressions
-    CnLaw.Semantics.Constitution.LocalOrgans.autonomousPrincipleSectionBinding
-    CnLaw.Semantics.Constitution.LocalOrgans.autonomousPrincipleSectionsProjection
-    NormSemanticsPilot.constitution)
-
-#guard (fun results : List Bool => !results.isEmpty && results.all id)
-  (CnLaw.Semantics.Constitution.LocalOrgans.standingCommitteeScopeReview
-    CnLaw.Semantics.Constitution.LocalOrgans.standingCommitteeScope
-    NormSemanticsPilot.constitution)
-
--- @norm-verify-typed-projection {"owner":"CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Establishment","key":["cn_01_001","2018-03-11",95,0,"3","自治区、自治州、自治县设立自治机关。自治机关的组织和工作根据宪法第三章第五节、第六节规定的基本原则由法律规定。","List (CnLaw.Semantics.Constitution.LocalOrgans.Organ × CnLaw.Semantics.Constitution.LocalOrgans.Matter)","enumeration"]}
-
-#guard (fun results : List Bool => !results.isEmpty && results.all id)
-  (CnLawNormVerify.enumerationProjectionRegressions
-    CnLaw.Semantics.Constitution.LocalOrgans.autonomousStatutoryMatters
-    CnLaw.Semantics.Constitution.LocalOrgans.autonomousStatutoryMattersProjection
-    NormSemanticsPilot.constitution)
-
--- @norm-verify-typed-projection {"owner":"CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Establishment","key":["cn_01_001","2018-03-11",95,0,"2","地方各级人民代表大会和地方各级人民政府的组织由法律规定。","List (CnLaw.Semantics.Constitution.LocalOrgans.Organ × CnLaw.Semantics.Constitution.LocalOrgans.Matter)","enumeration"]}
-
-#guard (fun results : List Bool => !results.isEmpty && results.all id)
-  (CnLawNormVerify.enumerationProjectionRegressions
-    CnLaw.Semantics.Constitution.LocalOrgans.ordinaryStatutoryMatters
-    CnLaw.Semantics.Constitution.LocalOrgans.ordinaryStatutoryMattersProjection
-    NormSemanticsPilot.constitution)
-
--- @norm-verify-typed-projection {"owner":"CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Establishment","key":["cn_01_001","2018-03-11",95,0,"3","自治区、自治州、自治县设立自治机关。自治机关的组织和工作根据宪法第三章第五节、第六节规定的基本原则由法律规定。","List CnLaw.Semantics.Constitution.LocalOrgans.Unit","enumeration"]}
-
-#guard (fun results : List Bool => !results.isEmpty && results.all id)
-  (CnLawNormVerify.enumerationProjectionRegressions
-    CnLaw.Semantics.Constitution.LocalOrgans.autonomousEstablishmentUnits
-    CnLaw.Semantics.Constitution.LocalOrgans.autonomousEstablishmentProjection
     NormSemanticsPilot.constitution)
 
 -- @norm-verify-typed-projection {"owner":"CnLaw.Semantics.Constitution.StateInstitutions.NationalPeopleCongress.CommitteeLists","key":["cn_01_001","2018-03-11",65,0,"8","全国人民代表大会常务委员会的组成人员不得担任国家行政机关、监察机关、审判机关和检察机关的职务。","List CnLaw.Semantics.Constitution.CommitteeLists.OfficeClass","enumeration"]}

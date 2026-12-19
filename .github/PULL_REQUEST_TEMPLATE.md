@@ -1,6 +1,6 @@
 ## 变更摘要 / Summary
-请简要说明本 PR 的目标、关联来源（[Project #1 看板](https://github.com/orgs/lean-cn-law/projects/1) / Issue / Discussion）及可核验的验收边界；若触及高影响基建路径（`.github/workflows/`、`scripts/verify*`、`scripts/check_*`、`scripts/verification/`、`scripts/sync_registry.py`、`CnLaw/Kernel/`、`.agents/skills/` 或目录结构调整），请一并写明**对在途开放 PR 的影响评估**与过渡/迁移说明。
-Briefly state the goal, linked source (Project #1 / Issue / Discussion), and falsifiable acceptance boundary. If touching high-impact infrastructure paths (`.github/workflows/`, `scripts/verify*`, `scripts/check_*`, `scripts/verification/`, `scripts/sync_registry.py`, `CnLaw/Kernel/`, `.agents/skills/`, or layout), include an **in-flight PR impact assessment** and transition/migration plan.
+请站在**未看过你前序聊天的独立审查者视角**简要说明本 PR 的目标、关联来源（[Project #1 看板](https://github.com/orgs/lean-cn-law/projects/1) / Issue / Discussion）及可核验的验收边界，**勿在标题或正文中遗留私聊临时方案代号（如孤立的“方案 A / 方案 1”“刚才说的”）或未附语境的裸 `#编号`**；若本 PR 是完整解决某一开放 Issue 的最终交付，请显式写明 `Closes #<Issue编号>`（阶段性进展或长期跟踪帖请勿写 `Closes`，合入后回原 Issue 留言同步即可）；若触及高影响基建路径（`.github/workflows/`、`scripts/verify*`、`scripts/check_*`、`scripts/verification/`、`scripts/sync_registry.py`、`CnLaw/Kernel/`、`.agents/skills/` 或目录结构调整），请一并写明**对在途开放 PR 的影响评估**与过渡/迁移说明。
+Write for a cold reviewer who has **not** seen your private chat: state the goal, linked source (Project #1 / Issue / Discussion), and falsifiable acceptance boundary, and **never leave orphan chat-menu labels (such as "Option A / Plan 1" or "as discussed above") or bare `#number` references without context**. If this PR is the final delivery that fully resolves an open Issue, explicitly include `Closes #<issue>` (for partial progress or ongoing tracker issues, omit `Closes` and post a progress comment after merge). If touching high-impact infrastructure paths (`.github/workflows/`, `scripts/verify*`, `scripts/check_*`, `scripts/verification/`, `scripts/sync_registry.py`, `CnLaw/Kernel/`, `.agents/skills/`, or layout), include an **in-flight PR impact assessment** and transition/migration plan.
 
 <!-- 仅法律专题保留此段，其他 PR 可删除至下一节。For other PRs, remove this block up to PR Category. -->
 ### 全国法律专题审查导航 / National Statute Review Guide
@@ -40,10 +40,16 @@ Briefly state the goal, linked source (Project #1 / Issue / Discussion), and fal
 <!-- 详细核验记录可折叠，风险与未验事项保持可见。Fold long logs only. Keep risks and unverified claims visible. -->
 
 ## PR 类型 / PR Category
-- [ ] 新增法规 / 司法解释语料骨架（Corpus & Skeleton）
-- [ ] Lean 4 语义建模与全称定理证明（Batched Formal Semantics & Proofs）
-- [ ] 法学复核、立法技术与双语研究文档（Doctrinal Review & Bilingual Docs）
-- [ ] 仓库基建、自动化脚本与测试（Tooling, CI & Tests）
+<!-- 可多选。请在摘要或上表中给出关键事实的原始链接和验证位置。已有证据无需重复，审查结论留给审查者。
+Select all that apply. Link key claims to primary sources and checks in the summary or tables above. Avoid duplicate evidence. Leave verdicts to reviewers. -->
+
+- [ ] 法条语义与语料 · 官方原文、版次和适用条件 / Legal models and corpus · official text, edition and conditions
+- [ ] 数学证明与核验 · 目标函数、定理和适用域 / Proofs and verification · function, theorem and domain
+- [ ] 法律发现与缺陷 · 可达反例及定性依据 / Legal findings · reachable example and grounds for classification
+- [ ] 通用内核与架构 · 接口约束和调用方 / Kernel and architecture · contracts and callers
+- [ ] 工程与自动化 · 复现步骤和回归结果 / Engineering and automation · reproduction and regression results
+- [ ] 研究报告与文档 · 数据来源、口径和结论范围 / Research and docs · data, definitions and scope
+- [ ] 治理与审查流程 · 适用对象、在途影响及过渡 / Governance and review · affected users, open PRs and transition
 
 ## 送审状态 / Ready-for-Review Status
 

@@ -1,0 +1,98 @@
+[
+  {
+    "law_id": "cn_05_028",
+    "article": "16",
+    "module": "CnLaw.Semantics.Economic.FloodControl.Management",
+    "theorem": "CnLaw.Semantics.FloodControl.Management.reserve_steps"
+  },
+  {
+    "law_id": "cn_05_028",
+    "article": "16",
+    "module": "CnLaw.Semantics.Economic.FloodControl.Management",
+    "theorem": "CnLaw.Semantics.FloodControl.Management.reserve_overlap"
+  },
+  {
+    "law_id": "cn_05_028",
+    "article": "22",
+    "module": "CnLaw.Semantics.Economic.FloodControl.Management",
+    "theorem": "CnLaw.Semantics.FloodControl.Management.obstruction_scope"
+  },
+  {
+    "law_id": "cn_05_028",
+    "article": "23",
+    "module": "CnLaw.Semantics.Economic.FloodControl.Management",
+    "theorem": "CnLaw.Semantics.FloodControl.Management.lake_independent"
+  },
+  {
+    "law_id": "cn_05_028",
+    "article": "23",
+    "module": "CnLaw.Semantics.Economic.FloodControl.Management",
+    "theorem": "CnLaw.Semantics.FloodControl.Management.river_path"
+  },
+  {
+    "law_id": "cn_05_028",
+    "article": "23",
+    "module": "CnLaw.Semantics.Economic.FloodControl.Management",
+    "theorem": "CnLaw.Semantics.FloodControl.Management.unknown_rank"
+  },
+  {
+    "law_id": "cn_05_028",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.FloodControl.Management",
+    "theorem": "CnLaw.Semantics.FloodControl.Management.site_trigger"
+  },
+  {
+    "law_id": "cn_05_028",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.FloodControl.Management",
+    "theorem": "CnLaw.Semantics.FloodControl.Management.distinct_reviews"
+  },
+  {
+    "law_id": "cn_05_028",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.FloodControl.Management",
+    "theorem": "CnLaw.Semantics.FloodControl.Management.organizer_unverified"
+  },
+  {
+    "law_id": "cn_05_028",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.FloodControl.Management",
+    "theorem": "CnLaw.Semantics.FloodControl.Management.relocation"
+  },
+  {
+    "law_id": "cn_05_028",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.FloodControl.Management",
+    "theorem": "CnLaw.Semantics.FloodControl.Management.plain_only"
+  },
+  {
+    "law_id": "cn_05_028",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.FloodControl.Management",
+    "theorem": "CnLaw.Semantics.FloodControl.Management.assistance_scope"
+  },
+  {
+    "law_id": "cn_05_028",
+    "article": "33",
+    "module": "CnLaw.Semantics.Economic.FloodControl.Management",
+    "theorem": "CnLaw.Semantics.FloodControl.Management.assessment_complete"
+  },
+  {
+    "law_id": "cn_05_028",
+    "article": "33",
+    "module": "CnLaw.Semantics.Economic.FloodControl.Management",
+    "theorem": "CnLaw.Semantics.FloodControl.Management.report_bar"
+  },
+  {
+    "law_id": "cn_05_028",
+    "article": "33",
+    "module": "CnLaw.Semantics.Economic.FloodControl.Management",
+    "theorem": "CnLaw.Semantics.FloodControl.Management.conflicting_report"
+  },
+  {
+    "law_id": "cn_05_028",
+    "article": "33",
+    "module": "CnLaw.Semantics.Economic.FloodControl.Management",
+    "theorem": "CnLaw.Semantics.FloodControl.Management.independent_bars"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "law_id": "cn_05_063",
+    "article": "1",
+    "module": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation.taxpayerStatus_established_iff"
+  },
+  {
+    "law_id": "cn_05_063",
+    "article": "1",
+    "module": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation.taxpayerStatus_negated_iff"
+  },
+  {
+    "law_id": "cn_05_063",
+    "article": "1",
+    "module": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation.taxpayerStatus_undetermined_cases"
+  },
+  {
+    "law_id": "cn_05_063",
+    "article": "8",
+    "module": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation.taxAmount_of_nonneg"
+  },
+  {
+    "law_id": "cn_05_063",
+    "article": "8",
+    "module": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation.taxAmount_invalid_none"
+  },
+  {
+    "law_id": "cn_05_063",
+    "article": "8",
+    "module": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation.taxAmount_monotone_basis"
+  },
+  {
+    "law_id": "cn_05_063",
+    "article": "8",
+    "module": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation.taxAmount_zero_basis"
+  },
+  {
+    "law_id": "cn_05_063",
+    "article": "9",
+    "module": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation.twoItemAmount_listed"
+  },
+  {
+    "law_id": "cn_05_063",
+    "article": "9",
+    "module": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation.twoItemAmount_unlisted"
+  },
+  {
+    "law_id": "cn_05_063",
+    "article": "9",
+    "module": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation.twoItemAmount_undetermined_none"
+  },
+  {
+    "law_id": "cn_05_063",
+    "article": "9",
+    "module": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation.twoItemAmount_invalid_none"
+  },
+  {
+    "law_id": "cn_05_063",
+    "article": "9",
+    "module": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation.twoItemAmount_unlisted_ge_listed"
+  },
+  {
+    "law_id": "cn_05_063",
+    "article": "9",
+    "module": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation.twoItemAmount_equal_rates"
+  },
+  {
+    "law_id": "cn_05_063",
+    "article": "10",
+    "module": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation.twoPartyAmounts_of_nonneg"
+  },
+  {
+    "law_id": "cn_05_063",
+    "article": "10",
+    "module": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation.twoPartyAmounts_invalid_none"
+  },
+  {
+    "law_id": "cn_05_063",
+    "article": "10",
+    "module": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation.twoPartyAmounts_sum"
+  },
+  {
+    "law_id": "cn_05_063",
+    "article": "11",
+    "module": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation.ledgerIncreaseAmount_of_increase"
+  },
+  {
+    "law_id": "cn_05_063",
+    "article": "11",
+    "module": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation.ledgerIncreaseAmount_no_increase_none"
+  },
+  {
+    "law_id": "cn_05_063",
+    "article": "11",
+    "module": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation.ledgerIncreaseAmount_invalid_none"
+  },
+  {
+    "law_id": "cn_05_063",
+    "article": "11",
+    "module": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation",
+    "theorem": "CnLaw.Semantics.Economic.StampDuty.TaxpayerAndCalculation.ledgerIncreaseAmount_monotone_current"
+  }
+]

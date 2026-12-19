@@ -1,0 +1,38 @@
+[
+  {
+    "law_id": "cn_03_007",
+    "article": "116",
+    "module": "CnLaw.Semantics.CivilCommercial.Company.ReductionRepurchase",
+    "theorem": "CnLaw.Semantics.CompanyLaw.ReductionRepurchase.each_meeting"
+  },
+  {
+    "law_id": "cn_03_007",
+    "article": "146",
+    "module": "CnLaw.Semantics.CivilCommercial.Company.ReductionRepurchase",
+    "theorem": "CnLaw.Semantics.CompanyLaw.ReductionRepurchase.unknown_roster"
+  },
+  {
+    "law_id": "cn_03_007",
+    "article": "146",
+    "module": "CnLaw.Semantics.CivilCommercial.Company.ReductionRepurchase",
+    "theorem": "CnLaw.Semantics.CompanyLaw.ReductionRepurchase.incomplete_ballot"
+  },
+  {
+    "law_id": "cn_03_007",
+    "article": "162",
+    "module": "CnLaw.Semantics.CivilCommercial.Company.ReductionRepurchase",
+    "theorem": "CnLaw.Semantics.CompanyLaw.ReductionRepurchase.separate_approvals"
+  },
+  {
+    "law_id": "cn_03_007",
+    "article": "224",
+    "module": "CnLaw.Semantics.CivilCommercial.Company.ReductionRepurchase",
+    "theorem": "CnLaw.Semantics.CompanyLaw.ReductionRepurchase.clocks_required"
+  },
+  {
+    "law_id": "cn_03_007",
+    "article": "224",
+    "module": "CnLaw.Semantics.CivilCommercial.Company.ReductionRepurchase",
+    "theorem": "CnLaw.Semantics.CompanyLaw.ReductionRepurchase.documented_iff"
+  }
+]

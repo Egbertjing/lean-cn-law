@@ -1,0 +1,56 @@
+[
+  {
+    "law_id": "cn_05_032",
+    "article": "29",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodAgreement",
+    "theorem": "RuleGauge.MethodAgreement.invitation_agrees"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "30",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodAgreement",
+    "theorem": "RuleGauge.MethodAgreement.negotiation_agrees"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "30",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodAgreement",
+    "theorem": "RuleGauge.MethodAgreement.urgency_gap_iff"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "30",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodAgreement",
+    "theorem": "RuleGauge.MethodAgreement.delay_pair"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "31",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodAgreement",
+    "theorem": "RuleGauge.MethodAgreement.top_up_agrees"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "31",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodAgreement",
+    "theorem": "RuleGauge.MethodAgreement.sole_source_agrees"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "31",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodAgreement",
+    "theorem": "RuleGauge.MethodAgreement.zero_increment"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "31",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodAgreement",
+    "theorem": "RuleGauge.MethodAgreement.pending_at_cap"
+  },
+  {
+    "law_id": "cn_05_032",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.GovernmentProcurement.MethodAgreement",
+    "theorem": "RuleGauge.MethodAgreement.inquiry_agrees"
+  }
+]

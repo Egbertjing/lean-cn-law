@@ -1,0 +1,110 @@
+[
+  {
+    "law_id": "cn_04_020",
+    "article": "11",
+    "module": "CnLaw.Semantics.Administrative.Teachers.RightsDuties",
+    "theorem": "CnLaw.Semantics.Teachers.RightsDuties.exam_required_iff"
+  },
+  {
+    "law_id": "cn_04_020",
+    "article": "13",
+    "module": "CnLaw.Semantics.Administrative.Teachers.RightsDuties",
+    "theorem": "CnLaw.Semantics.Teachers.RightsDuties.recognition_iff"
+  },
+  {
+    "law_id": "cn_04_020",
+    "article": "13",
+    "module": "CnLaw.Semantics.Administrative.Teachers.RightsDuties",
+    "theorem": "CnLaw.Semantics.Teachers.RightsDuties.exam_controls_request"
+  },
+  {
+    "law_id": "cn_04_020",
+    "article": "7",
+    "module": "CnLaw.Semantics.Administrative.Teachers.RightsDuties",
+    "theorem": "CnLaw.Semantics.Teachers.RightsDuties.pay_boundary"
+  },
+  {
+    "law_id": "cn_04_020",
+    "article": "7",
+    "module": "CnLaw.Semantics.Administrative.Teachers.RightsDuties",
+    "theorem": "CnLaw.Semantics.Teachers.RightsDuties.missing_pay"
+  },
+  {
+    "law_id": "cn_04_020",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.Teachers.RightsDuties",
+    "theorem": "CnLaw.Semantics.Teachers.RightsDuties.average_boundary"
+  },
+  {
+    "law_id": "cn_04_020",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.Teachers.RightsDuties",
+    "theorem": "CnLaw.Semantics.Teachers.RightsDuties.incomparable"
+  },
+  {
+    "law_id": "cn_04_020",
+    "article": "7",
+    "module": "CnLaw.Semantics.Administrative.Teachers.RightsDuties",
+    "theorem": "CnLaw.Semantics.Teachers.RightsDuties.average_masks_shortfall"
+  },
+  {
+    "law_id": "cn_04_020",
+    "article": "38",
+    "module": "CnLaw.Semantics.Administrative.Teachers.RightsDuties",
+    "theorem": "CnLaw.Semantics.Teachers.RightsDuties.correction_iff"
+  },
+  {
+    "law_id": "cn_04_020",
+    "article": "38",
+    "module": "CnLaw.Semantics.Administrative.Teachers.RightsDuties",
+    "theorem": "CnLaw.Semantics.Teachers.RightsDuties.pending_arrears"
+  },
+  {
+    "law_id": "cn_04_020",
+    "article": "37",
+    "module": "CnLaw.Semantics.Administrative.Teachers.RightsDuties",
+    "theorem": "CnLaw.Semantics.Teachers.RightsDuties.impact_required"
+  },
+  {
+    "law_id": "cn_04_020",
+    "article": "37",
+    "module": "CnLaw.Semantics.Administrative.Teachers.RightsDuties",
+    "theorem": "CnLaw.Semantics.Teachers.RightsDuties.reading_split"
+  },
+  {
+    "law_id": "cn_04_020",
+    "article": "37",
+    "module": "CnLaw.Semantics.Administrative.Teachers.RightsDuties",
+    "theorem": "CnLaw.Semantics.Teachers.RightsDuties.discipline_iff"
+  },
+  {
+    "law_id": "cn_04_020",
+    "article": "37",
+    "module": "CnLaw.Semantics.Administrative.Teachers.RightsDuties",
+    "theorem": "CnLaw.Semantics.Teachers.RightsDuties.criminal_iff"
+  },
+  {
+    "law_id": "cn_04_020",
+    "article": "37",
+    "module": "CnLaw.Semantics.Administrative.Teachers.RightsDuties",
+    "theorem": "CnLaw.Semantics.Teachers.RightsDuties.unresolved_scope"
+  },
+  {
+    "law_id": "cn_04_020",
+    "article": "37",
+    "module": "CnLaw.Semantics.Administrative.Teachers.RightsDuties",
+    "theorem": "CnLaw.Semantics.Teachers.RightsDuties.first_only"
+  },
+  {
+    "law_id": "cn_04_020",
+    "article": "37",
+    "module": "CnLaw.Semantics.Administrative.Teachers.RightsDuties",
+    "theorem": "CnLaw.Semantics.Teachers.RightsDuties.corporal_boundary"
+  },
+  {
+    "law_id": "cn_04_020",
+    "article": "37",
+    "module": "CnLaw.Semantics.Administrative.Teachers.RightsDuties",
+    "theorem": "CnLaw.Semantics.Teachers.RightsDuties.reading_changes_referral"
+  }
+]

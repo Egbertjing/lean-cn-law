@@ -1,0 +1,21 @@
+## Which approvals must precede work in flood-prone areas?
+
+The [Flood Control Law of the People’s Republic of China](https://www.shpt.gov.cn/zhengwu/flfg-yjjzcwj/2024/104/112838/0d419c4e838b4395bc574be2293d2cd8.pdf) took effect on 1998-01-01. The [third amendment](https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/flfggz/fl/202004/t20200422_3727774.htm) took effect on 2016-07-02. The [national legislature’s list of laws in force](https://www.npc.gov.cn/c2/c30834/202603/P020260316580245162685.pdf#page=19) records that edition. The cited text matches the pinned mirror, disregarding PDF layout. Paragraph numbers follow the mirror.
+
+[Model](../../../../CnLaw/Semantics/Economic/FloodControl/Management.lean) · [Evidence](../../../../data/semantic_coverage/flood-control-management.json) · cn_05_028
+
+For a project covered by both Articles 27 and 33, scheme consent cannot substitute for report approval or vice versa. Each result addresses one requirement. A negative finding grants no permission. Unverified facts retain a third, undetermined value.
+
+| Article and paragraph | Scope and result | Lean theorems |
+| --- | --- | --- |
+| 16.3–4 · Planning reserves | The general prohibition covers industrial or mining facilities unrelated to flood control. In special circumstances a state industrial or mining project that needs the land must both apply for approval under the prescribed procedure and seek the water authority’s views. Both sets of conditions can hold. | `reserve_steps`, `reserve_overlap` |
+| 22.2 · River and lake management areas | The cited construction ban requires obstruction of flood flows. Dumping rubbish or spoil needs no such finding. Other activities in the paragraph are outside this test. | `obstruction_scope` |
+| 23.1–2 · Reclamation | Lake reclamation for land remains prohibited. Necessary river reclamation requires scientific assessment and water authority confirmation that neither flood passage nor water conveyance is impeded before submission for government approval at or above provincial level. A lower level fails. Unknown rank leaves the outcome open if all else holds. | `lake_independent`, `river_path`, `unknown_rank` |
+| 27.1–2 · Engineering review | The developer cannot start covered works without water authority consent to the scheme. Occupying managed land, spanning a river or lake, or passing through the riverbed independently requires prior approval of location and boundaries before start formalities. | `site_trigger`, `distinct_reviews` |
+| 32.1 · Safety planning | The competent provincial government organizes safety planning in both zones. Population control concerns flood storage and detention areas. Planned relocation of residents additionally requires frequent use. All three results remain open without a verified authority. | `organizer_unverified`, `relocation`, `plain_only` |
+| 32.2 · Compensation and relief | Regions and units benefiting directly from the storage and detention area owe the prescribed compensation and relief. Unclassified actors and conflicting findings of no benefit but direct benefit remain unresolved. | `assistance_scope` |
+| 33.1 · Flood impact assessment | Non-flood-control projects in either floodplains or flood storage and detention areas require assessment in both directions, a report and proposed defenses. Without water authority approval of the report the developer cannot start. If an unprepared report is said to be approved, the work is incomplete and the start restriction remains unresolved. | `assessment_complete`, `report_bar`, `conflicting_report`, `independent_bars` |
+
+Article 16(4) extends the preceding rule to duly designated artificial flood channel reserves. Article 16 sets no three-year term or three-year extension. Filing and consultation do not decide whether approval was granted or the general prohibition lifted. Article 23 provides no parallel approval route for lake reclamation.
+
+Zone boundaries, project classification, authority and procedural evidence require external verification. The model does not decide technical compliance, compensation amounts, sanctions or the validity of an approval. The examples expose mistaken substitutions between procedures. They establish no legislative defect.

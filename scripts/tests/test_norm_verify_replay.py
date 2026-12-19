@@ -6,6 +6,8 @@ import hashlib
 import io
 import json
 import pathlib
+import shutil
+import subprocess
 import sys
 import tempfile
 import types
@@ -166,6 +168,49 @@ class NormVerifyReplayTest(unittest.TestCase):
                     self.assertEqual(out.getvalue(), "")
                     self.assertIn("norm verify replay:", err.getvalue())
         self.cases.run_cases.assert_not_called()
+
+    def test_replay_process_distinguishes_decoder_errors_from_differences(self):
+        # PR #1797 (39d1e959), reviewed in #1854: an uncaught decoder error
+        # exited with 1, the same process status as a genuine replay difference.
+        digits = "1" * 5_000
+        nested = "[" * 20_000 + "0" + "]" * 20_000
+        actual = dict(row("a"), witness=digits)
+        with tempfile.TemporaryDirectory() as tmp:
+            root = pathlib.Path(tmp)
+            # Run the script entry point with a local registry, without invoking Lean.
+            script = root / "norm_verify_replay.py"
+            shutil.copyfile(replay.__file__, script)
+            (root / "norm_verify_cases.py").write_text(
+                "def list_cases(): return ['a']\n"
+                f"def run_cases(ids): return [{actual!r}]\n", encoding="utf-8")
+            path = root / "snapshot.json"
+
+            def run(source):
+                path.write_text(source, encoding="utf-8")
+                return subprocess.run(
+                    [sys.executable, "-E", "-S", "-X", "int_max_str_digits=4300",
+                     str(script), "replay", str(path)],
+                    capture_output=True, text=True, timeout=10)
+
+            for name, value, quoted_exit in (("integer", digits, 0), ("array", nested, 1)):
+                expected = dict(actual, witness=value)
+                source = json.dumps(rehash({"schema_version": 1, "rows": [expected]}))
+                with self.subTest(value=name, quoted=True):
+                    result = run(source)
+                    differences = [] if quoted_exit == 0 else [
+                        {"case_id": "a", "field": "witness", "expected": value, "actual": digits}
+                    ]
+                    self.assertEqual(result.returncode, quoted_exit, result.stderr)
+                    self.assertEqual(result.stderr, "")
+                    self.assertEqual(json.loads(result.stdout),
+                                     {"match": quoted_exit == 0, "differences": differences})
+                with self.subTest(value=name, quoted=False):
+                    # Remove only the witness quotes, leaving the same characters.
+                    result = run(source.replace(json.dumps(value), value, 1))
+                    self.assertEqual(result.returncode, 2, result.stderr)
+                    self.assertEqual(result.stdout, "")
+                    self.assertTrue(result.stderr.startswith("norm verify replay: "), result.stderr)
+                    self.assertNotIn("Traceback", result.stderr)
 
     def test_missing_dependency_fails_closed(self):
         with patch.dict(sys.modules, {"norm_verify_cases": None}), \

@@ -1,0 +1,122 @@
+[
+  {
+    "law_id": "cn_04_076",
+    "article": "14",
+    "module": "CnLaw.Semantics.Administrative.Physicians.AssessmentTraining",
+    "theorem": "CnLaw.Semantics.Physicians.AssessmentTraining.physician_expansion_route"
+  },
+  {
+    "law_id": "cn_04_076",
+    "article": "14",
+    "module": "CnLaw.Semantics.Administrative.Physicians.AssessmentTraining",
+    "theorem": "CnLaw.Semantics.Physicians.AssessmentTraining.physician_special_reserved"
+  },
+  {
+    "law_id": "cn_04_076",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.Physicians.AssessmentTraining",
+    "theorem": "CnLaw.Semantics.Physicians.AssessmentTraining.physician_records_prohibition"
+  },
+  {
+    "law_id": "cn_04_076",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.Physicians.AssessmentTraining",
+    "theorem": "CnLaw.Semantics.Physicians.AssessmentTraining.physician_certificate_prohibition"
+  },
+  {
+    "law_id": "cn_04_076",
+    "article": "38",
+    "module": "CnLaw.Semantics.Administrative.Physicians.AssessmentTraining",
+    "theorem": "CnLaw.Semantics.Physicians.AssessmentTraining.physician_residency_safeguards"
+  },
+  {
+    "law_id": "cn_04_076",
+    "article": "40",
+    "module": "CnLaw.Semantics.Administrative.Physicians.AssessmentTraining",
+    "theorem": "CnLaw.Semantics.Physicians.AssessmentTraining.physician_education_guarantee"
+  },
+  {
+    "law_id": "cn_04_076",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Physicians.AssessmentTraining",
+    "theorem": "CnLaw.Semantics.Physicians.AssessmentTraining.physician_assessor_authority"
+  },
+  {
+    "law_id": "cn_04_076",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Physicians.AssessmentTraining",
+    "theorem": "CnLaw.Semantics.Physicians.AssessmentTraining.physician_simplification_conditions"
+  },
+  {
+    "law_id": "cn_04_076",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Physicians.AssessmentTraining",
+    "theorem": "CnLaw.Semantics.Physicians.AssessmentTraining.physician_cycle_exact"
+  },
+  {
+    "law_id": "cn_04_076",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Physicians.AssessmentTraining",
+    "theorem": "CnLaw.Semantics.Physicians.AssessmentTraining.physician_cycle_neighbors"
+  },
+  {
+    "law_id": "cn_04_076",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Physicians.AssessmentTraining",
+    "theorem": "CnLaw.Semantics.Physicians.AssessmentTraining.physician_result_recipient"
+  },
+  {
+    "law_id": "cn_04_076",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Physicians.AssessmentTraining",
+    "theorem": "CnLaw.Semantics.Physicians.AssessmentTraining.physician_pause_exact"
+  },
+  {
+    "law_id": "cn_04_076",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Physicians.AssessmentTraining",
+    "theorem": "CnLaw.Semantics.Physicians.AssessmentTraining.physician_pause_neighbors"
+  },
+  {
+    "law_id": "cn_04_076",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Physicians.AssessmentTraining",
+    "theorem": "CnLaw.Semantics.Physicians.AssessmentTraining.physician_order_requirements"
+  },
+  {
+    "law_id": "cn_04_076",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Physicians.AssessmentTraining",
+    "theorem": "CnLaw.Semantics.Physicians.AssessmentTraining.physician_training_not_optional"
+  },
+  {
+    "law_id": "cn_04_076",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Physicians.AssessmentTraining",
+    "theorem": "CnLaw.Semantics.Physicians.AssessmentTraining.physician_retest_sequence"
+  },
+  {
+    "law_id": "cn_04_076",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Physicians.AssessmentTraining",
+    "theorem": "CnLaw.Semantics.Physicians.AssessmentTraining.physician_retest_invalid"
+  },
+  {
+    "law_id": "cn_04_076",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Physicians.AssessmentTraining",
+    "theorem": "CnLaw.Semantics.Physicians.AssessmentTraining.physician_retest_timing"
+  },
+  {
+    "law_id": "cn_04_076",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Physicians.AssessmentTraining",
+    "theorem": "CnLaw.Semantics.Physicians.AssessmentTraining.physician_due_on_anniversary"
+  },
+  {
+    "law_id": "cn_04_076",
+    "article": "49",
+    "module": "CnLaw.Semantics.Administrative.Physicians.AssessmentTraining",
+    "theorem": "CnLaw.Semantics.Physicians.AssessmentTraining.physician_interference_routes"
+  }
+]

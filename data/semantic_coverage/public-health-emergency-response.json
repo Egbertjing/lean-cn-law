@@ -1,0 +1,122 @@
+[
+  {
+    "law_id": "cn_04_081",
+    "article": "2",
+    "module": "CnLaw.Semantics.Administrative.PublicHealthEmergency.Response",
+    "theorem": "CnLaw.Semantics.PublicHealthEmergency.Response.ordinary_iff"
+  },
+  {
+    "law_id": "cn_04_081",
+    "article": "2",
+    "module": "CnLaw.Semantics.Administrative.PublicHealthEmergency.Response",
+    "theorem": "CnLaw.Semantics.PublicHealthEmergency.Response.special_pay"
+  },
+  {
+    "law_id": "cn_04_081",
+    "article": "8",
+    "module": "CnLaw.Semantics.Administrative.PublicHealthEmergency.Response",
+    "theorem": "CnLaw.Semantics.PublicHealthEmergency.Response.deletion_iff"
+  },
+  {
+    "law_id": "cn_04_081",
+    "article": "8",
+    "module": "CnLaw.Semantics.Administrative.PublicHealthEmergency.Response",
+    "theorem": "CnLaw.Semantics.PublicHealthEmergency.Response.release_and_data"
+  },
+  {
+    "law_id": "cn_04_081",
+    "article": "9",
+    "module": "CnLaw.Semantics.Administrative.PublicHealthEmergency.Response",
+    "theorem": "CnLaw.Semantics.PublicHealthEmergency.Response.selection_iff"
+  },
+  {
+    "law_id": "cn_04_081",
+    "article": "9",
+    "module": "CnLaw.Semantics.Administrative.PublicHealthEmergency.Response",
+    "theorem": "CnLaw.Semantics.PublicHealthEmergency.Response.alternatives_unknown"
+  },
+  {
+    "law_id": "cn_04_081",
+    "article": "36",
+    "module": "CnLaw.Semantics.Administrative.PublicHealthEmergency.Response",
+    "theorem": "CnLaw.Semantics.PublicHealthEmergency.Response.warning_routes"
+  },
+  {
+    "law_id": "cn_04_081",
+    "article": "38",
+    "module": "CnLaw.Semantics.Administrative.PublicHealthEmergency.Response",
+    "theorem": "CnLaw.Semantics.PublicHealthEmergency.Response.launch_iff"
+  },
+  {
+    "law_id": "cn_04_081",
+    "article": "38",
+    "module": "CnLaw.Semantics.Administrative.PublicHealthEmergency.Response",
+    "theorem": "CnLaw.Semantics.PublicHealthEmergency.Response.leapfrog_no_substitute"
+  },
+  {
+    "law_id": "cn_04_081",
+    "article": "39",
+    "module": "CnLaw.Semantics.Administrative.PublicHealthEmergency.Response",
+    "theorem": "CnLaw.Semantics.PublicHealthEmergency.Response.plan_iff"
+  },
+  {
+    "law_id": "cn_04_081",
+    "article": "39",
+    "module": "CnLaw.Semantics.Administrative.PublicHealthEmergency.Response",
+    "theorem": "CnLaw.Semantics.PublicHealthEmergency.Response.duty_before_launch"
+  },
+  {
+    "law_id": "cn_04_081",
+    "article": "39",
+    "module": "CnLaw.Semantics.Administrative.PublicHealthEmergency.Response",
+    "theorem": "CnLaw.Semantics.PublicHealthEmergency.Response.listed_not_enough"
+  },
+  {
+    "law_id": "cn_04_081",
+    "article": "40",
+    "module": "CnLaw.Semantics.Administrative.PublicHealthEmergency.Response",
+    "theorem": "CnLaw.Semantics.PublicHealthEmergency.Response.notice_iff"
+  },
+  {
+    "law_id": "cn_04_081",
+    "article": "40",
+    "module": "CnLaw.Semantics.Administrative.PublicHealthEmergency.Response",
+    "theorem": "CnLaw.Semantics.PublicHealthEmergency.Response.missing_duration"
+  },
+  {
+    "law_id": "cn_04_081",
+    "article": "46",
+    "module": "CnLaw.Semantics.Administrative.PublicHealthEmergency.Response",
+    "theorem": "CnLaw.Semantics.PublicHealthEmergency.Response.care_iff"
+  },
+  {
+    "law_id": "cn_04_081",
+    "article": "46",
+    "module": "CnLaw.Semantics.Administrative.PublicHealthEmergency.Response",
+    "theorem": "CnLaw.Semantics.PublicHealthEmergency.Response.pay_iff"
+  },
+  {
+    "law_id": "cn_04_081",
+    "article": "46",
+    "module": "CnLaw.Semantics.Administrative.PublicHealthEmergency.Response",
+    "theorem": "CnLaw.Semantics.PublicHealthEmergency.Response.classes_alone"
+  },
+  {
+    "law_id": "cn_04_081",
+    "article": "49",
+    "module": "CnLaw.Semantics.Administrative.PublicHealthEmergency.Response",
+    "theorem": "CnLaw.Semantics.PublicHealthEmergency.Response.adjustment_iff"
+  },
+  {
+    "law_id": "cn_04_081",
+    "article": "49",
+    "module": "CnLaw.Semantics.Administrative.PublicHealthEmergency.Response",
+    "theorem": "CnLaw.Semantics.PublicHealthEmergency.Response.release_iff"
+  },
+  {
+    "law_id": "cn_04_081",
+    "article": "49",
+    "module": "CnLaw.Semantics.Administrative.PublicHealthEmergency.Response",
+    "theorem": "CnLaw.Semantics.PublicHealthEmergency.Response.outside_government"
+  }
+]

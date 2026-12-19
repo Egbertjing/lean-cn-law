@@ -1,0 +1,7 @@
+{
+  "CnLaw/Kernel/Interpretation.lean": "d384d43dc18330afa497c443cbacb9d77802d134",
+  "CnLaw/Semantics/CivilCommercial/Succession/LegacyAcceptance.lean": "b1768826a0c0604080ec2b5cb54d420332156bcc",
+  "CnLaw/Semantics/CivilCommercial/GeneralProvisions/CivilTimeLimits.lean": "d1085641a98d5f94e32b32e0d785c90e094a2b77",
+  "CnLaw/Kernel/Basic.lean": "f2e25bf7fac2df668708eaaa5454947cccb45cfb",
+  "CnLaw/Semantics/CivilCommercial/Succession/Basic.lean": "bb74b1b0771704f4065d9b3db2f0a37876679d55"
+}

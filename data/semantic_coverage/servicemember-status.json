@@ -1,0 +1,164 @@
+[
+  {
+    "law_id": "cn_04_075",
+    "article": "2",
+    "module": "CnLaw.Semantics.Administrative.ServicememberStatus.ServicememberStatus",
+    "theorem": "CnLaw.Semantics.ServicememberStatus.art2_art69_active_personnel_iff"
+  },
+  {
+    "law_id": "cn_04_075",
+    "article": "32",
+    "module": "CnLaw.Semantics.Administrative.ServicememberStatus.ServicememberStatus",
+    "theorem": "CnLaw.Semantics.ServicememberStatus.art32p2_revocation_permitted_iff"
+  },
+  {
+    "law_id": "cn_04_075",
+    "article": "32",
+    "module": "CnLaw.Semantics.Administrative.ServicememberStatus.ServicememberStatus",
+    "theorem": "CnLaw.Semantics.ServicememberStatus.art32p2_missing_ground_or_procedure_prohibited"
+  },
+  {
+    "law_id": "cn_04_075",
+    "article": "34",
+    "module": "CnLaw.Semantics.Administrative.ServicememberStatus.ServicememberStatus",
+    "theorem": "CnLaw.Semantics.ServicememberStatus.art34p1_supply_system_iff_conscript"
+  },
+  {
+    "law_id": "cn_04_075",
+    "article": "38",
+    "module": "CnLaw.Semantics.Administrative.ServicememberStatus.ServicememberStatus",
+    "theorem": "CnLaw.Semantics.ServicememberStatus.art38p1_compensation_iff"
+  },
+  {
+    "law_id": "cn_04_075",
+    "article": "38",
+    "module": "CnLaw.Semantics.Administrative.ServicememberStatus.ServicememberStatus",
+    "theorem": "CnLaw.Semantics.ServicememberStatus.art38p2_spouse_visit_dismissal_prohibited_iff"
+  },
+  {
+    "law_id": "cn_04_075",
+    "article": "38",
+    "module": "CnLaw.Semantics.Administrative.ServicememberStatus.ServicememberStatus",
+    "theorem": "CnLaw.Semantics.ServicememberStatus.art38p2_parent_excluded_from_visit_travel_expense"
+  },
+  {
+    "law_id": "cn_04_075",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.ServicememberStatus.ServicememberStatus",
+    "theorem": "CnLaw.Semantics.ServicememberStatus.art42p1_accompany_hukou_iff"
+  },
+  {
+    "law_id": "cn_04_075",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.ServicememberStatus.ServicememberStatus",
+    "theorem": "CnLaw.Semantics.ServicememberStatus.art42p1_parent_follow_child_hukou_iff"
+  },
+  {
+    "law_id": "cn_04_075",
+    "article": "44",
+    "module": "CnLaw.Semantics.Administrative.ServicememberStatus.ServicememberStatus",
+    "theorem": "CnLaw.Semantics.ServicememberStatus.art44_discharged_routed_to_veterans_law_iff"
+  },
+  {
+    "law_id": "cn_04_075",
+    "article": "48",
+    "module": "CnLaw.Semantics.Administrative.ServicememberStatus.ServicememberStatus",
+    "theorem": "CnLaw.Semantics.ServicememberStatus.art48_martyr_commendation_exclusive"
+  },
+  {
+    "law_id": "cn_04_075",
+    "article": "50",
+    "module": "CnLaw.Semantics.Administrative.ServicememberStatus.ServicememberStatus",
+    "theorem": "CnLaw.Semantics.ServicememberStatus.art50_family_vs_bereaved_housing_split"
+  },
+  {
+    "law_id": "cn_04_075",
+    "article": "52",
+    "module": "CnLaw.Semantics.Administrative.ServicememberStatus.ServicememberStatus",
+    "theorem": "CnLaw.Semantics.ServicememberStatus.art52p2_spouse_placement_iff"
+  },
+  {
+    "law_id": "cn_04_075",
+    "article": "52",
+    "module": "CnLaw.Semantics.Administrative.ServicememberStatus.ServicememberStatus",
+    "theorem": "CnLaw.Semantics.ServicememberStatus.art52p2_bereaved_illness_omission_vs_art50"
+  },
+  {
+    "law_id": "cn_04_075",
+    "article": "53",
+    "module": "CnLaw.Semantics.Administrative.ServicememberStatus.ServicememberStatus",
+    "theorem": "CnLaw.Semantics.ServicememberStatus.art53_soe_mandatory_vs_private_non_mandatory"
+  },
+  {
+    "law_id": "cn_04_075",
+    "article": "57",
+    "module": "CnLaw.Semantics.Administrative.ServicememberStatus.ServicememberStatus",
+    "theorem": "CnLaw.Semantics.ServicememberStatus.art57p2_three_track_split"
+  },
+  {
+    "law_id": "cn_04_075",
+    "article": "60",
+    "module": "CnLaw.Semantics.Administrative.ServicememberStatus.ServicememberStatus",
+    "theorem": "CnLaw.Semantics.ServicememberStatus.art60_court_priority_and_procuratorate_iff"
+  },
+  {
+    "law_id": "cn_04_075",
+    "article": "61",
+    "module": "CnLaw.Semantics.Administrative.ServicememberStatus.ServicememberStatus",
+    "theorem": "CnLaw.Semantics.ServicememberStatus.art61_legal_aid_and_judicial_relief_iff"
+  },
+  {
+    "law_id": "cn_04_075",
+    "article": "61",
+    "module": "CnLaw.Semantics.Administrative.ServicememberStatus.ServicememberStatus",
+    "theorem": "CnLaw.Semantics.ServicememberStatus.art61_priority_independent_of_infringement_and_suit"
+  },
+  {
+    "law_id": "cn_04_075",
+    "article": "62",
+    "module": "CnLaw.Semantics.Administrative.ServicememberStatus.ServicememberStatus",
+    "theorem": "CnLaw.Semantics.ServicememberStatus.art62_public_interest_suit_iff"
+  },
+  {
+    "law_id": "cn_04_075",
+    "article": "62",
+    "module": "CnLaw.Semantics.Administrative.ServicememberStatus.ServicememberStatus",
+    "theorem": "CnLaw.Semantics.ServicememberStatus.art62_missing_public_interest_or_duty_impact_negated"
+  },
+  {
+    "law_id": "cn_04_075",
+    "article": "66",
+    "module": "CnLaw.Semantics.Administrative.ServicememberStatus.ServicememberStatus",
+    "theorem": "CnLaw.Semantics.ServicememberStatus.art66_fraud_revocation_iff"
+  },
+  {
+    "law_id": "cn_04_075",
+    "article": "67",
+    "module": "CnLaw.Semantics.Administrative.ServicememberStatus.ServicememberStatus",
+    "theorem": "CnLaw.Semantics.ServicememberStatus.art67_civil_independent_of_public_sanctions"
+  },
+  {
+    "law_id": "cn_04_075",
+    "article": "68",
+    "module": "CnLaw.Semantics.Administrative.ServicememberStatus.ServicememberStatus",
+    "theorem": "CnLaw.Semantics.ServicememberStatus.art68_family_implies_bereaved"
+  },
+  {
+    "law_id": "cn_04_075",
+    "article": "68",
+    "module": "CnLaw.Semantics.Administrative.ServicememberStatus.ServicememberStatus",
+    "theorem": "CnLaw.Semantics.ServicememberStatus.art68_family_vs_bereaved_asymmetry"
+  },
+  {
+    "law_id": "cn_04_075",
+    "article": "69",
+    "module": "CnLaw.Semantics.Administrative.ServicememberStatus.ServicememberStatus",
+    "theorem": "CnLaw.Semantics.ServicememberStatus.art2_art69_non_active_negated"
+  },
+  {
+    "law_id": "cn_04_075",
+    "article": "69",
+    "module": "CnLaw.Semantics.Administrative.ServicememberStatus.ServicememberStatus",
+    "theorem": "CnLaw.Semantics.ServicememberStatus.art2_art69_missing_rank_undetermined"
+  }
+]

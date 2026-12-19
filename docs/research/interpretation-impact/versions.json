@@ -1,0 +1,1429 @@
+{
+  "v9": {
+    "archive": "PropertyOvercharge-v9-notice-fixed.zip",
+    "sha256": "a003c7c8af506552182b75b89bc513ef4824a6e81e5ac53d7ee60e9ca130d4d9",
+    "files": {
+      "Checks.lean": [
+        "v9/Checks.lean",
+        "dedfbd7e9d74d2240201ebf88255f38c7d8cc4b27e39548bbb6fcdcfaec507c7",
+        2,
+        false
+      ],
+      "Fee.lean": [
+        "v9/Fee.lean",
+        "3e7cd84d86f536d1c31c0ca52b54473e6026617286764ae2a00565786cfcb106",
+        2,
+        false
+      ],
+      "Observation.lean": [
+        "v8/Observation.lean",
+        "44fea8f0633a17da08d95392885b5e5eb92f4e55582bf833ba5892a92a5a7cef",
+        1,
+        false
+      ],
+      "README.md": [
+        "v9/README.md",
+        "25dc143894ae25e28a2e34a63f8de2fefcbb5461fa2e7a5a4885a2cd84f8b179",
+        1,
+        false
+      ],
+      "upstream.json": [
+        "v9/upstream.json",
+        "369bd39d00b1930d365f4d63ba9a6f0fd434691b99ea1f8e47d16c1cdd1a5468",
+        0,
+        false
+      ],
+      "validation.txt": [
+        "v9/validation.txt",
+        "cb6a66789b63320b358910de88732e680a31a1a52727de84b3d70a333144e53b",
+        1,
+        false
+      ],
+      "verify.py": [
+        "v9/verify.py",
+        "a2608d9d41b1fdb99eb857539cf13814a254f6fb55a8849d2bb8e53b20d9b0e4",
+        2,
+        false
+      ]
+    },
+    "blobs": {
+      "CnLaw/Kernel/Basic.lean": "f2e25bf7fac2df668708eaaa5454947cccb45cfb",
+      "CnLaw/Kernel/Edition.lean": "4d96e895f2e33a789cdd7763062fc339438c314f",
+      "CnLaw/Kernel/Interpretation.lean": "723e1998635204a8542c506dcc9664ce086276b2",
+      "CnLaw/Kernel/LawSource.lean": "823db771dc19f53088ea28a1b4657277f7aea52c",
+      "CnLaw/Kernel/LegalModel.lean": "898c41b16f433a80a636277340cba0e4f5105034",
+      "CnLaw/Kernel/LegalModel/Attributes.lean": "8f3fbc639839780a6a46c233864fdd42e8c371a3",
+      "CnLaw/Kernel/Organization.lean": "e79af672eaca0fb8bac3d487de0b615bb321902c",
+      "CnLaw/Kernel/OrganizationIdentity.lean": "2375705d895e85fa20903d4ca2d21572666705e0",
+      "CnLaw/Kernel/TemporalValidity.lean": "970f74e00ee2989578824b621e810724733c9f41",
+      "CnLaw/Kernel/TextPosition.lean": "d5703d9bbb0a1c2904736f395620d20d8af6d5db",
+      "CnLaw/Semantics/CivilCommercial/Contracts/PropertyOvercharge.lean": "341906048f0a5d3f8a25e8a1be898ad765526390",
+      "CnLaw/Semantics/Shared/ActionVocabulary.lean": "b33b3d3aa7cef2b9ffd8011ab8ff381f02e10c53",
+      "LICENSE": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "NOTICE": "40ccd3d45d7ecec25ade20bc9112d39b0e1b6fe8",
+      "lean-toolchain": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    }
+  },
+  "v8": {
+    "archive": "Impact-v8.zip",
+    "sha256": "8d6f63436f51706984435364101244547727005070b4dcb4f59e77939f5fe2a3",
+    "files": {
+      "Checks.lean": [
+        "v8/Checks.lean",
+        "088ec4372f667f66c7d6e66ce191dfdae38ceb8eba05804578e2005e95071f00",
+        2,
+        false
+      ],
+      "Days.lean": [
+        "v8/Days.lean",
+        "83bcb37a2f241bf60e06fe7f350b39a1b3fe8b760d3879c208376d732fae9640",
+        1,
+        false
+      ],
+      "Fields.lean": [
+        "v8/Fields.lean",
+        "65c2e507cae9700d7ac13acc42b7e5e1509417bd9837672f273802bd33a7e525",
+        1,
+        false
+      ],
+      "Fixed.lean": [
+        "v8/Fixed.lean",
+        "31c80e84d83e13640029f94a744251fbcd7edb8619aa3c37eb88f6cd5e549037",
+        1,
+        false
+      ],
+      "Impact.lean": [
+        "v8/Impact.lean",
+        "c6dd3acf515e842d8e1a466c6ced33d19384147df88183b2764069c0205a8483",
+        2,
+        false
+      ],
+      "Observation.lean": [
+        "v8/Observation.lean",
+        "44fea8f0633a17da08d95392885b5e5eb92f4e55582bf833ba5892a92a5a7cef",
+        1,
+        false
+      ],
+      "README.md": [
+        "v8/README.md",
+        "482e414cbe03ca550be53c2faa1f247af0f37c466d9d1b78ab1cff61137ebd18",
+        2,
+        false
+      ],
+      "Review.lean": [
+        "v8/Review.lean",
+        "18d5eba23db73d541fc5383b0e16aa5e08dfee654afd5a820708ac6f34cf6f64",
+        2,
+        false
+      ],
+      "upstream.json": [
+        "v8/upstream.json",
+        "0e768bb320710e7bcb9bce7840f0ca3eca13373c6e45206ac3b8f1e179a9a0b5",
+        0,
+        false
+      ],
+      "validation.txt": [
+        "v8/validation.txt",
+        "293400ca7284e16c0e1d6baf6f3d1120c2c1f573f07f07a81d24d1fccebe876e",
+        2,
+        true
+      ],
+      "verify.py": [
+        "v8/verify.py",
+        "3e340eb65a50b9996770c1c80c8f7e4ecebcad7e965f9313e67da88abc4dbbcb",
+        2,
+        false
+      ]
+    },
+    "blobs": {
+      "CnLaw/Kernel/Basic.lean": "f2e25bf7fac2df668708eaaa5454947cccb45cfb",
+      "CnLaw/Kernel/Interpretation.lean": "723e1998635204a8542c506dcc9664ce086276b2",
+      "CnLaw/Semantics/CivilCommercial/GeneralProvisions/CivilTimeLimits.lean": "d1085641a98d5f94e32b32e0d785c90e094a2b77",
+      "CnLaw/Semantics/CivilCommercial/Succession/Basic.lean": "bb74b1b0771704f4065d9b3db2f0a37876679d55",
+      "CnLaw/Semantics/CivilCommercial/Succession/LegacyAcceptance.lean": "b1768826a0c0604080ec2b5cb54d420332156bcc",
+      "LICENSE": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "NOTICE": "7cb6df7bd82b0a1625fcf4cc8155d1b53311df28",
+      "lean-toolchain": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    }
+  },
+  "v7": {
+    "archive": "Impact-v7.zip",
+    "sha256": "15313296bb60c0cf83caff25a5730aafd27c720c0aef1e0b10551dd985eefca1",
+    "files": {
+      "Checks.lean": [
+        "v7/Checks.lean",
+        "dce84747eb9aef1cd2e80b46a3ed57048de280c2e8a0b0c0fbc9532ad14ada9c",
+        2,
+        false
+      ],
+      "Days.lean": [
+        "v8/Days.lean",
+        "83bcb37a2f241bf60e06fe7f350b39a1b3fe8b760d3879c208376d732fae9640",
+        1,
+        false
+      ],
+      "Fields.lean": [
+        "v8/Fields.lean",
+        "65c2e507cae9700d7ac13acc42b7e5e1509417bd9837672f273802bd33a7e525",
+        1,
+        false
+      ],
+      "Fixed.lean": [
+        "v8/Fixed.lean",
+        "31c80e84d83e13640029f94a744251fbcd7edb8619aa3c37eb88f6cd5e549037",
+        1,
+        false
+      ],
+      "Impact.lean": [
+        "v7/Impact.lean",
+        "537567e0eddd9c7dc57040e2639d945f0892af99bc1c279da4d17c3539645ce7",
+        2,
+        false
+      ],
+      "README.md": [
+        "v7/README.md",
+        "1379a4fa063bc4dfd50694bfbfa241e90abeb5ac5d3808c37993367e0323ef5d",
+        1,
+        false
+      ],
+      "upstream.json": [
+        "v7/upstream.json",
+        "e0decf6900b4363c972852541e0afc6170a3df67e2706d95bf06730ffa8d9b51",
+        0,
+        false
+      ],
+      "validation.txt": [
+        "v7/validation.txt",
+        "2967b7afe438bd92dc863f86d1d730af7ca613761b3f0605df5dd79f07e78b51",
+        2,
+        true
+      ],
+      "verify.py": [
+        "v7/verify.py",
+        "807529902494c18f4943dc6a0aa19f1f3a957e4a24da2458fbca728eaac61e22",
+        2,
+        false
+      ]
+    },
+    "blobs": {
+      "CnLaw/Kernel/Basic.lean": "f2e25bf7fac2df668708eaaa5454947cccb45cfb",
+      "CnLaw/Kernel/Interpretation.lean": "d384d43dc18330afa497c443cbacb9d77802d134",
+      "CnLaw/Semantics/CivilCommercial/GeneralProvisions/CivilTimeLimits.lean": "d1085641a98d5f94e32b32e0d785c90e094a2b77",
+      "CnLaw/Semantics/CivilCommercial/Succession/Basic.lean": "bb74b1b0771704f4065d9b3db2f0a37876679d55",
+      "CnLaw/Semantics/CivilCommercial/Succession/LegacyAcceptance.lean": "b1768826a0c0604080ec2b5cb54d420332156bcc",
+      "LICENSE": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "NOTICE": "7cb6df7bd82b0a1625fcf4cc8155d1b53311df28",
+      "lean-toolchain": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    }
+  },
+  "v6": {
+    "archive": "FixedObservation-v6.zip",
+    "sha256": "14e3adc8074d4f721bf785506931dc865da5fd7448a22f891d9b9c1f2ef33b15",
+    "files": {
+      "Adaptive.lean": [
+        "v6/Adaptive.lean",
+        "fee70437aabac6d709ec9016198f653aaf5f7cdf1efa01de91814841797dfb96",
+        1,
+        false
+      ],
+      "AdaptiveCases.lean": [
+        "v6/AdaptiveCases.lean",
+        "047d1058c3f856d52b3c77d66f1552f1ed176f2d1bb5f6e28597b2ab893e42f0",
+        1,
+        false
+      ],
+      "AdaptiveChecks.lean": [
+        "v6/AdaptiveChecks.lean",
+        "06f9065b93e33530c880b0bf9a8c6409bc0d197f8b137854a2dc0f1e66e67db7",
+        1,
+        false
+      ],
+      "AdaptiveDays.lean": [
+        "v6/AdaptiveDays.lean",
+        "e0770b6c4edbffdb9457af42a1208212572478386485b33049357680c126d3a5",
+        1,
+        false
+      ],
+      "Align.lean": [
+        "v6/Align.lean",
+        "54afc4cd7a37c7ddf69bbbb979209b6e88bfc1d747cb97488af0692ba5d415ef",
+        1,
+        false
+      ],
+      "Appendix.lean": [
+        "v6/Appendix.lean",
+        "197f3c3ac5bdf1833fff56e1d0afbf3f8a87c278439c3cb462c42e4ce3eb5815",
+        1,
+        false
+      ],
+      "Audit.lean": [
+        "v6/Audit.lean",
+        "d5daaa074a7439f34016d2097fb69344acf100fdb524467615943eac4d129496",
+        1,
+        false
+      ],
+      "DayLoss.lean": [
+        "v6/DayLoss.lean",
+        "114aeccf29fffc3610317d5805fc82f6fc06acae902be89ef6b6f032dc317c01",
+        1,
+        false
+      ],
+      "Days.lean": [
+        "v8/Days.lean",
+        "83bcb37a2f241bf60e06fe7f350b39a1b3fe8b760d3879c208376d732fae9640",
+        1,
+        false
+      ],
+      "Erasure.lean": [
+        "v6/Erasure.lean",
+        "b7a98fb36402fee11fe540d96011a628c3f4813a5a06204e4d7cfeba07fc4874",
+        1,
+        false
+      ],
+      "Evidence.lean": [
+        "v6/Evidence.lean",
+        "c60a0ef888bdc7b67f970fa87683a80e35ca08e6cb7b0785691935b54be30211",
+        1,
+        false
+      ],
+      "Fault.lean": [
+        "v6/Fault.lean",
+        "71053f327a7900e3529191863ec67cabc769235126366d3dbf212cc07de5dd0d",
+        2,
+        false
+      ],
+      "Fields.lean": [
+        "v8/Fields.lean",
+        "65c2e507cae9700d7ac13acc42b7e5e1509417bd9837672f273802bd33a7e525",
+        1,
+        false
+      ],
+      "Fixed.lean": [
+        "v8/Fixed.lean",
+        "31c80e84d83e13640029f94a744251fbcd7edb8619aa3c37eb88f6cd5e549037",
+        1,
+        false
+      ],
+      "IncidentChecks.lean": [
+        "v6/IncidentChecks.lean",
+        "c705ae1b87e416a3bf02dddc30d55b54d585c42b4c2095a4194868d26223b7fb",
+        1,
+        false
+      ],
+      "Intervals.lean": [
+        "v6/Intervals.lean",
+        "c081e991acdac1e727031c37fcfa38409b63ab9a2f65da06e4b1d492e103d90a",
+        1,
+        false
+      ],
+      "LossChecks.lean": [
+        "v6/LossChecks.lean",
+        "61406b44306393de690d699c9030c8d3167a4eb6b1e56f65efd730c2394ffe6b",
+        1,
+        false
+      ],
+      "Masks.lean": [
+        "v6/Masks.lean",
+        "99baeda8367fa78684bd2ea637f62d217f6450d9d8bba731c9afdbd54483931b",
+        1,
+        false
+      ],
+      "Migration.lean": [
+        "v6/Migration.lean",
+        "a11c2187cf6c6fd36e6a0ee9393978c3a69798df89a2e16f2b6b191bbe61690a",
+        1,
+        false
+      ],
+      "Observation.lean": [
+        "v8/Observation.lean",
+        "44fea8f0633a17da08d95392885b5e5eb92f4e55582bf833ba5892a92a5a7cef",
+        1,
+        false
+      ],
+      "Pricing.lean": [
+        "v6/Pricing.lean",
+        "78210cc78d1f2aa2ef6d5d5bcc49230e73e131192f3a98480209abf053c38d0c",
+        2,
+        false
+      ],
+      "README.md": [
+        "v6/README.md",
+        "a05c2a1500676fc59f21b4f7e8bb7851f58380288ed93dcb269325e0d887c21f",
+        1,
+        false
+      ],
+      "Rank.lean": [
+        "v6/Rank.lean",
+        "d54b51808121f36d774ccefbabab790757028ce0047cc8a85bf961b4f884283f",
+        1,
+        false
+      ],
+      "Reach.lean": [
+        "v6/Reach.lean",
+        "0f0a6d629174257eed62e6044985685ff341d581d884e80e3d629ad59abd8e23",
+        1,
+        false
+      ],
+      "Recount.lean": [
+        "v6/Recount.lean",
+        "50160f1ff27c287e38a7351404a6a591e524ce1a7be742b6c744980b5ab9038b",
+        1,
+        false
+      ],
+      "Replay.lean": [
+        "v6/Replay.lean",
+        "8be276285a0559c9fa71180d978c3f754b1c73b23eebcecae5eb7231cf7b695f",
+        2,
+        false
+      ],
+      "Runs.lean": [
+        "v6/Runs.lean",
+        "74fbaa9e7c70bfc5dc6ac145df11f3d981c91bd366d6abe7281776041b91391e",
+        1,
+        false
+      ],
+      "ScoreChecks.lean": [
+        "v6/ScoreChecks.lean",
+        "1065db39b8dcfa695acb10536be4cbdd4f6172050609efc338094ef7b2aed21d",
+        1,
+        false
+      ],
+      "adaptive.py": [
+        "v6/adaptive.py",
+        "e2f0ce9005a0e613e4f64d71d6b13c0fe6afb5e66204f30c99db79ead4c35a52",
+        2,
+        false
+      ],
+      "appendix.py": [
+        "v6/appendix.py",
+        "decfd2e6786f134c18e25288a8f2d96f1a57e03648c2809b43eded785aeac5b4",
+        2,
+        false
+      ],
+      "crosscheck.py": [
+        "v6/crosscheck.py",
+        "1b0e472468c8b9374c4daa5dfb47a2d804ad6616a03e8a3830353ba8b74602cc",
+        2,
+        false
+      ],
+      "joint.py": [
+        "v6/joint.py",
+        "e808d2715e6312ddfad0ce76e52465c869b228fe103d20d005008629c787e600",
+        2,
+        false
+      ],
+      "sources.json": [
+        "v6/sources.json",
+        "a69f9420fa8459ac483b29944d7cce55857b2cfae0535ea6a29330eb9e06a932",
+        0,
+        false
+      ],
+      "validation.txt": [
+        "v6/validation.txt",
+        "716a6f6f3c181a19a192fe478ef5bc5edbfc5c73cfb83fe7c7fe38195ea61c8a",
+        2,
+        true
+      ],
+      "verify.py": [
+        "v6/verify.py",
+        "06359e7109d65172e9c57cd7a03bf0ccdd4837bcf462f240ee6f11654726868d",
+        1,
+        false
+      ]
+    },
+    "blobs": {
+      "CnLaw/Kernel/Basic.lean": "f2e25bf7fac2df668708eaaa5454947cccb45cfb",
+      "CnLaw/Kernel/Edition.lean": "4d96e895f2e33a789cdd7763062fc339438c314f",
+      "CnLaw/Kernel/Interpretation.lean": "723e1998635204a8542c506dcc9664ce086276b2",
+      "CnLaw/Kernel/LawSource.lean": "823db771dc19f53088ea28a1b4657277f7aea52c",
+      "CnLaw/Kernel/LegalModel.lean": "898c41b16f433a80a636277340cba0e4f5105034",
+      "CnLaw/Kernel/LegalModel/Attributes.lean": "8f3fbc639839780a6a46c233864fdd42e8c371a3",
+      "CnLaw/Kernel/Organization.lean": "e79af672eaca0fb8bac3d487de0b615bb321902c",
+      "CnLaw/Kernel/OrganizationIdentity.lean": "2375705d895e85fa20903d4ca2d21572666705e0",
+      "CnLaw/Kernel/RulePair.lean": "64fcc8438c0eb75d622f52d07c551e95a26f16ce",
+      "CnLaw/Kernel/TemporalValidity.lean": "970f74e00ee2989578824b621e810724733c9f41",
+      "CnLaw/Kernel/TextPosition.lean": "d5703d9bbb0a1c2904736f395620d20d8af6d5db",
+      "CnLaw/Semantics/Administrative/FirearmsControl/EntryExit.lean": "7db5a02cdf507c2938e7fde7d416c26a9825610c",
+      "CnLaw/Semantics/Administrative/MentalHealth/DiagnosisAndAdmission.lean": "aa542451e740f96afae64f0b34e093903793e944",
+      "CnLaw/Semantics/CivilCommercial/CollectiveEconomy/MemberAssembly.lean": "b5eddd0f52e2993e2a6424ecf155f20a3319f687",
+      "CnLaw/Semantics/CivilCommercial/GeneralProvisions/CivilTimeLimits.lean": "d1085641a98d5f94e32b32e0d785c90e094a2b77",
+      "CnLaw/Semantics/CivilCommercial/Succession/Basic.lean": "bb74b1b0771704f4065d9b3db2f0a37876679d55",
+      "CnLaw/Semantics/CivilCommercial/Succession/LegacyAcceptance.lean": "b1768826a0c0604080ec2b5cb54d420332156bcc",
+      "CnLaw/Semantics/Economic/PersonalInformation/PiplIncident.lean": "98d798f81df17837f360d9c09e6bb8d2833030db",
+      "CnLaw/Semantics/Social/Science/BenefitRecovery.lean": "2963fefdcde193c32aa8840f67de2cb21664860c",
+      "LICENSE": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "NOTICE": "7cb6df7bd82b0a1625fcf4cc8155d1b53311df28",
+      "lean-toolchain": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    }
+  },
+  "v5-main": {
+    "archive": "FixedObservation-v5-main.zip",
+    "sha256": "383f38f0d488c8eb723b35a39e8f64326be2c5d97347b47bba6d6421f2c6e00f",
+    "files": {
+      "Adaptive.lean": [
+        "v6/Adaptive.lean",
+        "fee70437aabac6d709ec9016198f653aaf5f7cdf1efa01de91814841797dfb96",
+        1,
+        false
+      ],
+      "AdaptiveCases.lean": [
+        "v6/AdaptiveCases.lean",
+        "047d1058c3f856d52b3c77d66f1552f1ed176f2d1bb5f6e28597b2ab893e42f0",
+        1,
+        false
+      ],
+      "AdaptiveChecks.lean": [
+        "v6/AdaptiveChecks.lean",
+        "06f9065b93e33530c880b0bf9a8c6409bc0d197f8b137854a2dc0f1e66e67db7",
+        1,
+        false
+      ],
+      "AdaptiveDays.lean": [
+        "v6/AdaptiveDays.lean",
+        "e0770b6c4edbffdb9457af42a1208212572478386485b33049357680c126d3a5",
+        1,
+        false
+      ],
+      "Appendix.lean": [
+        "v6/Appendix.lean",
+        "197f3c3ac5bdf1833fff56e1d0afbf3f8a87c278439c3cb462c42e4ce3eb5815",
+        1,
+        false
+      ],
+      "Audit.lean": [
+        "v5-main/Audit.lean",
+        "b60015cc88fd6fabd1dd7089d83f24c09a6a476cfb6e616a842aa3ce7ea36512",
+        1,
+        false
+      ],
+      "DayLoss.lean": [
+        "v6/DayLoss.lean",
+        "114aeccf29fffc3610317d5805fc82f6fc06acae902be89ef6b6f032dc317c01",
+        1,
+        false
+      ],
+      "Days.lean": [
+        "v8/Days.lean",
+        "83bcb37a2f241bf60e06fe7f350b39a1b3fe8b760d3879c208376d732fae9640",
+        1,
+        false
+      ],
+      "Erasure.lean": [
+        "v6/Erasure.lean",
+        "b7a98fb36402fee11fe540d96011a628c3f4813a5a06204e4d7cfeba07fc4874",
+        1,
+        false
+      ],
+      "Evidence.lean": [
+        "v6/Evidence.lean",
+        "c60a0ef888bdc7b67f970fa87683a80e35ca08e6cb7b0785691935b54be30211",
+        1,
+        false
+      ],
+      "Fields.lean": [
+        "v8/Fields.lean",
+        "65c2e507cae9700d7ac13acc42b7e5e1509417bd9837672f273802bd33a7e525",
+        1,
+        false
+      ],
+      "Fixed.lean": [
+        "v8/Fixed.lean",
+        "31c80e84d83e13640029f94a744251fbcd7edb8619aa3c37eb88f6cd5e549037",
+        1,
+        false
+      ],
+      "IncidentChecks.lean": [
+        "v6/IncidentChecks.lean",
+        "c705ae1b87e416a3bf02dddc30d55b54d585c42b4c2095a4194868d26223b7fb",
+        1,
+        false
+      ],
+      "Intervals.lean": [
+        "v6/Intervals.lean",
+        "c081e991acdac1e727031c37fcfa38409b63ab9a2f65da06e4b1d492e103d90a",
+        1,
+        false
+      ],
+      "LossChecks.lean": [
+        "v6/LossChecks.lean",
+        "61406b44306393de690d699c9030c8d3167a4eb6b1e56f65efd730c2394ffe6b",
+        1,
+        false
+      ],
+      "Masks.lean": [
+        "v6/Masks.lean",
+        "99baeda8367fa78684bd2ea637f62d217f6450d9d8bba731c9afdbd54483931b",
+        1,
+        false
+      ],
+      "Migration.lean": [
+        "v6/Migration.lean",
+        "a11c2187cf6c6fd36e6a0ee9393978c3a69798df89a2e16f2b6b191bbe61690a",
+        1,
+        false
+      ],
+      "Observation.lean": [
+        "v8/Observation.lean",
+        "44fea8f0633a17da08d95392885b5e5eb92f4e55582bf833ba5892a92a5a7cef",
+        1,
+        false
+      ],
+      "README.md": [
+        "v5-main/README.md",
+        "fed17fe28af296745cbc416a4513e75a2e07276f21b2e98568533ce626ceb6db",
+        1,
+        false
+      ],
+      "Rank.lean": [
+        "v6/Rank.lean",
+        "d54b51808121f36d774ccefbabab790757028ce0047cc8a85bf961b4f884283f",
+        1,
+        false
+      ],
+      "Reach.lean": [
+        "v6/Reach.lean",
+        "0f0a6d629174257eed62e6044985685ff341d581d884e80e3d629ad59abd8e23",
+        1,
+        false
+      ],
+      "Recount.lean": [
+        "v6/Recount.lean",
+        "50160f1ff27c287e38a7351404a6a591e524ce1a7be742b6c744980b5ab9038b",
+        1,
+        false
+      ],
+      "Replay.lean": [
+        "v5-main/Replay.lean",
+        "c875eac6bb52885cb543d13eff2077b78a006406f4dcd0a04bd2ec1d6e5a2a22",
+        2,
+        false
+      ],
+      "Runs.lean": [
+        "v6/Runs.lean",
+        "74fbaa9e7c70bfc5dc6ac145df11f3d981c91bd366d6abe7281776041b91391e",
+        1,
+        false
+      ],
+      "adaptive.py": [
+        "v5-main/adaptive.py",
+        "1faac769dd61690acb40f30c9b3bd4085cdfcec5fcaff72d2612efd20425d544",
+        2,
+        false
+      ],
+      "appendix.py": [
+        "v6/appendix.py",
+        "decfd2e6786f134c18e25288a8f2d96f1a57e03648c2809b43eded785aeac5b4",
+        2,
+        false
+      ],
+      "crosscheck.py": [
+        "v6/crosscheck.py",
+        "1b0e472468c8b9374c4daa5dfb47a2d804ad6616a03e8a3830353ba8b74602cc",
+        2,
+        false
+      ],
+      "sources.json": [
+        "v5-main/sources.json",
+        "7454a87b39008f4dd1544fac060f32eda0d86f85a54fb648c56a19cde7d23851",
+        1,
+        false
+      ],
+      "validation.txt": [
+        "v5-main/validation.txt",
+        "1ea82842393a61722a59f0dedd99ec88d47995049ca69134a7f14fd110198a04",
+        1,
+        false
+      ],
+      "verify.py": [
+        "v5-main/verify.py",
+        "a762c62daf95eff57ff3e5eb74f0cb0538033c80023acb4b4fc256eedfc26a05",
+        1,
+        false
+      ]
+    },
+    "blobs": {
+      "CnLaw/Kernel/Basic.lean": "f2e25bf7fac2df668708eaaa5454947cccb45cfb",
+      "CnLaw/Kernel/Edition.lean": "4d96e895f2e33a789cdd7763062fc339438c314f",
+      "CnLaw/Kernel/Interpretation.lean": "723e1998635204a8542c506dcc9664ce086276b2",
+      "CnLaw/Kernel/LawSource.lean": "823db771dc19f53088ea28a1b4657277f7aea52c",
+      "CnLaw/Kernel/LegalModel.lean": "898c41b16f433a80a636277340cba0e4f5105034",
+      "CnLaw/Kernel/LegalModel/Attributes.lean": "8f3fbc639839780a6a46c233864fdd42e8c371a3",
+      "CnLaw/Kernel/Organization.lean": "e79af672eaca0fb8bac3d487de0b615bb321902c",
+      "CnLaw/Kernel/OrganizationIdentity.lean": "2375705d895e85fa20903d4ca2d21572666705e0",
+      "CnLaw/Kernel/RulePair.lean": "64fcc8438c0eb75d622f52d07c551e95a26f16ce",
+      "CnLaw/Kernel/TemporalValidity.lean": "970f74e00ee2989578824b621e810724733c9f41",
+      "CnLaw/Kernel/TextPosition.lean": "d5703d9bbb0a1c2904736f395620d20d8af6d5db",
+      "CnLaw/Semantics/Administrative/FirearmsControl/EntryExit.lean": "b94e5bf75e9c1f5b4047824af8a020bb8f45cc80",
+      "CnLaw/Semantics/Administrative/MentalHealth/DiagnosisAndAdmission.lean": "0522b32cdc03b6bbd4a57d981d2e7bdb40c4c9c5",
+      "CnLaw/Semantics/CivilCommercial/CollectiveEconomy/MemberAssembly.lean": "01444e9b48c26387f41c95b2f18cdca13274daa5",
+      "CnLaw/Semantics/CivilCommercial/GeneralProvisions/CivilTimeLimits.lean": "d1085641a98d5f94e32b32e0d785c90e094a2b77",
+      "CnLaw/Semantics/CivilCommercial/Succession/Basic.lean": "bb74b1b0771704f4065d9b3db2f0a37876679d55",
+      "CnLaw/Semantics/CivilCommercial/Succession/LegacyAcceptance.lean": "b1768826a0c0604080ec2b5cb54d420332156bcc",
+      "CnLaw/Semantics/Economic/PersonalInformation/PiplIncident.lean": "98d798f81df17837f360d9c09e6bb8d2833030db",
+      "CnLaw/Semantics/Social/Science/BenefitRecovery.lean": "89f49692a39eec1482be4eb73585239d6af826cb",
+      "LICENSE": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "NOTICE": "7cb6df7bd82b0a1625fcf4cc8155d1b53311df28",
+      "lean-toolchain": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    }
+  },
+  "v5": {
+    "archive": "FixedObservation-v5.zip",
+    "sha256": "35aa1c2e58a290846c5d0277681aabf328bdeae484b40364f5b13d461acfb333",
+    "files": {
+      "Adaptive.lean": [
+        "v6/Adaptive.lean",
+        "fee70437aabac6d709ec9016198f653aaf5f7cdf1efa01de91814841797dfb96",
+        1,
+        false
+      ],
+      "AdaptiveCases.lean": [
+        "v6/AdaptiveCases.lean",
+        "047d1058c3f856d52b3c77d66f1552f1ed176f2d1bb5f6e28597b2ab893e42f0",
+        1,
+        false
+      ],
+      "AdaptiveChecks.lean": [
+        "v6/AdaptiveChecks.lean",
+        "06f9065b93e33530c880b0bf9a8c6409bc0d197f8b137854a2dc0f1e66e67db7",
+        1,
+        false
+      ],
+      "AdaptiveDays.lean": [
+        "v6/AdaptiveDays.lean",
+        "e0770b6c4edbffdb9457af42a1208212572478386485b33049357680c126d3a5",
+        1,
+        false
+      ],
+      "Appendix.lean": [
+        "v6/Appendix.lean",
+        "197f3c3ac5bdf1833fff56e1d0afbf3f8a87c278439c3cb462c42e4ce3eb5815",
+        1,
+        false
+      ],
+      "Audit.lean": [
+        "v5-main/Audit.lean",
+        "b60015cc88fd6fabd1dd7089d83f24c09a6a476cfb6e616a842aa3ce7ea36512",
+        1,
+        false
+      ],
+      "DayLoss.lean": [
+        "v6/DayLoss.lean",
+        "114aeccf29fffc3610317d5805fc82f6fc06acae902be89ef6b6f032dc317c01",
+        1,
+        false
+      ],
+      "Days.lean": [
+        "v8/Days.lean",
+        "83bcb37a2f241bf60e06fe7f350b39a1b3fe8b760d3879c208376d732fae9640",
+        1,
+        false
+      ],
+      "Erasure.lean": [
+        "v6/Erasure.lean",
+        "b7a98fb36402fee11fe540d96011a628c3f4813a5a06204e4d7cfeba07fc4874",
+        1,
+        false
+      ],
+      "Evidence.lean": [
+        "v6/Evidence.lean",
+        "c60a0ef888bdc7b67f970fa87683a80e35ca08e6cb7b0785691935b54be30211",
+        1,
+        false
+      ],
+      "Fields.lean": [
+        "v8/Fields.lean",
+        "65c2e507cae9700d7ac13acc42b7e5e1509417bd9837672f273802bd33a7e525",
+        1,
+        false
+      ],
+      "Fixed.lean": [
+        "v8/Fixed.lean",
+        "31c80e84d83e13640029f94a744251fbcd7edb8619aa3c37eb88f6cd5e549037",
+        1,
+        false
+      ],
+      "IncidentChecks.lean": [
+        "v6/IncidentChecks.lean",
+        "c705ae1b87e416a3bf02dddc30d55b54d585c42b4c2095a4194868d26223b7fb",
+        1,
+        false
+      ],
+      "Intervals.lean": [
+        "v6/Intervals.lean",
+        "c081e991acdac1e727031c37fcfa38409b63ab9a2f65da06e4b1d492e103d90a",
+        1,
+        false
+      ],
+      "LossChecks.lean": [
+        "v6/LossChecks.lean",
+        "61406b44306393de690d699c9030c8d3167a4eb6b1e56f65efd730c2394ffe6b",
+        1,
+        false
+      ],
+      "Masks.lean": [
+        "v6/Masks.lean",
+        "99baeda8367fa78684bd2ea637f62d217f6450d9d8bba731c9afdbd54483931b",
+        1,
+        false
+      ],
+      "Migration.lean": [
+        "v6/Migration.lean",
+        "a11c2187cf6c6fd36e6a0ee9393978c3a69798df89a2e16f2b6b191bbe61690a",
+        1,
+        false
+      ],
+      "Observation.lean": [
+        "v8/Observation.lean",
+        "44fea8f0633a17da08d95392885b5e5eb92f4e55582bf833ba5892a92a5a7cef",
+        1,
+        false
+      ],
+      "README.md": [
+        "v5/README.md",
+        "785d8aa67303ca21d83af31581b20fa4d1b9f1911affe3437bfa38fc5a4960ee",
+        2,
+        false
+      ],
+      "Rank.lean": [
+        "v6/Rank.lean",
+        "d54b51808121f36d774ccefbabab790757028ce0047cc8a85bf961b4f884283f",
+        1,
+        false
+      ],
+      "Reach.lean": [
+        "v6/Reach.lean",
+        "0f0a6d629174257eed62e6044985685ff341d581d884e80e3d629ad59abd8e23",
+        1,
+        false
+      ],
+      "Recount.lean": [
+        "v6/Recount.lean",
+        "50160f1ff27c287e38a7351404a6a591e524ce1a7be742b6c744980b5ab9038b",
+        1,
+        false
+      ],
+      "Replay.lean": [
+        "v6/Replay.lean",
+        "8be276285a0559c9fa71180d978c3f754b1c73b23eebcecae5eb7231cf7b695f",
+        2,
+        false
+      ],
+      "Runs.lean": [
+        "v6/Runs.lean",
+        "74fbaa9e7c70bfc5dc6ac145df11f3d981c91bd366d6abe7281776041b91391e",
+        1,
+        false
+      ],
+      "adaptive.py": [
+        "v5-main/adaptive.py",
+        "1faac769dd61690acb40f30c9b3bd4085cdfcec5fcaff72d2612efd20425d544",
+        2,
+        false
+      ],
+      "appendix.py": [
+        "v6/appendix.py",
+        "decfd2e6786f134c18e25288a8f2d96f1a57e03648c2809b43eded785aeac5b4",
+        2,
+        false
+      ],
+      "crosscheck.py": [
+        "v6/crosscheck.py",
+        "1b0e472468c8b9374c4daa5dfb47a2d804ad6616a03e8a3830353ba8b74602cc",
+        2,
+        false
+      ],
+      "sources.json": [
+        "v5/sources.json",
+        "c8f07892955e7b5edabc42848eb24558181a2b42632342d769b43c074ed66fc6",
+        0,
+        false
+      ],
+      "validation.txt": [
+        "v5-main/validation.txt",
+        "75215e8bdb4976466ad333d090dc6b031fe6f4764f2596997b841063d6e5d434",
+        2,
+        true
+      ],
+      "verify.py": [
+        "v5-main/verify.py",
+        "a762c62daf95eff57ff3e5eb74f0cb0538033c80023acb4b4fc256eedfc26a05",
+        1,
+        false
+      ]
+    },
+    "blobs": {
+      "CnLaw/Kernel/Basic.lean": "f2e25bf7fac2df668708eaaa5454947cccb45cfb",
+      "CnLaw/Kernel/Edition.lean": "4d96e895f2e33a789cdd7763062fc339438c314f",
+      "CnLaw/Kernel/Interpretation.lean": "723e1998635204a8542c506dcc9664ce086276b2",
+      "CnLaw/Kernel/LawSource.lean": "823db771dc19f53088ea28a1b4657277f7aea52c",
+      "CnLaw/Kernel/LegalModel.lean": "898c41b16f433a80a636277340cba0e4f5105034",
+      "CnLaw/Kernel/LegalModel/Attributes.lean": "8f3fbc639839780a6a46c233864fdd42e8c371a3",
+      "CnLaw/Kernel/Organization.lean": "e79af672eaca0fb8bac3d487de0b615bb321902c",
+      "CnLaw/Kernel/OrganizationIdentity.lean": "2375705d895e85fa20903d4ca2d21572666705e0",
+      "CnLaw/Kernel/RulePair.lean": "64fcc8438c0eb75d622f52d07c551e95a26f16ce",
+      "CnLaw/Kernel/TemporalValidity.lean": "970f74e00ee2989578824b621e810724733c9f41",
+      "CnLaw/Kernel/TextPosition.lean": "d5703d9bbb0a1c2904736f395620d20d8af6d5db",
+      "CnLaw/Semantics/Administrative/FirearmsControl/EntryExit.lean": "7db5a02cdf507c2938e7fde7d416c26a9825610c",
+      "CnLaw/Semantics/Administrative/MentalHealth/DiagnosisAndAdmission.lean": "aa542451e740f96afae64f0b34e093903793e944",
+      "CnLaw/Semantics/CivilCommercial/CollectiveEconomy/MemberAssembly.lean": "b5eddd0f52e2993e2a6424ecf155f20a3319f687",
+      "CnLaw/Semantics/CivilCommercial/GeneralProvisions/CivilTimeLimits.lean": "d1085641a98d5f94e32b32e0d785c90e094a2b77",
+      "CnLaw/Semantics/CivilCommercial/Succession/Basic.lean": "bb74b1b0771704f4065d9b3db2f0a37876679d55",
+      "CnLaw/Semantics/CivilCommercial/Succession/LegacyAcceptance.lean": "b1768826a0c0604080ec2b5cb54d420332156bcc",
+      "CnLaw/Semantics/Economic/PersonalInformation/PiplIncident.lean": "98d798f81df17837f360d9c09e6bb8d2833030db",
+      "CnLaw/Semantics/Social/Science/BenefitRecovery.lean": "2963fefdcde193c32aa8840f67de2cb21664860c",
+      "LICENSE": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "NOTICE": "7cb6df7bd82b0a1625fcf4cc8155d1b53311df28",
+      "lean-toolchain": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    }
+  },
+  "v4": {
+    "archive": "FixedObservation-v4.zip",
+    "sha256": "5e6c111280b0c92e0b80cafd4a6b66fe7aff0e774148bdea32c2e6a4519a4026",
+    "files": {
+      "Appendix.lean": [
+        "v6/Appendix.lean",
+        "197f3c3ac5bdf1833fff56e1d0afbf3f8a87c278439c3cb462c42e4ce3eb5815",
+        1,
+        false
+      ],
+      "Audit.lean": [
+        "v4/Audit.lean",
+        "a6d1b8420e8a3924044362dcdc3b3d19c1abebdbd6862dc42d31b5d9f30c5a40",
+        1,
+        false
+      ],
+      "DayLoss.lean": [
+        "v6/DayLoss.lean",
+        "114aeccf29fffc3610317d5805fc82f6fc06acae902be89ef6b6f032dc317c01",
+        1,
+        false
+      ],
+      "Days.lean": [
+        "v8/Days.lean",
+        "83bcb37a2f241bf60e06fe7f350b39a1b3fe8b760d3879c208376d732fae9640",
+        1,
+        false
+      ],
+      "Erasure.lean": [
+        "v6/Erasure.lean",
+        "b7a98fb36402fee11fe540d96011a628c3f4813a5a06204e4d7cfeba07fc4874",
+        1,
+        false
+      ],
+      "Evidence.lean": [
+        "v6/Evidence.lean",
+        "c60a0ef888bdc7b67f970fa87683a80e35ca08e6cb7b0785691935b54be30211",
+        1,
+        false
+      ],
+      "Fields.lean": [
+        "v8/Fields.lean",
+        "65c2e507cae9700d7ac13acc42b7e5e1509417bd9837672f273802bd33a7e525",
+        1,
+        false
+      ],
+      "Fixed.lean": [
+        "v8/Fixed.lean",
+        "31c80e84d83e13640029f94a744251fbcd7edb8619aa3c37eb88f6cd5e549037",
+        1,
+        false
+      ],
+      "IncidentChecks.lean": [
+        "v6/IncidentChecks.lean",
+        "c705ae1b87e416a3bf02dddc30d55b54d585c42b4c2095a4194868d26223b7fb",
+        1,
+        false
+      ],
+      "Intervals.lean": [
+        "v6/Intervals.lean",
+        "c081e991acdac1e727031c37fcfa38409b63ab9a2f65da06e4b1d492e103d90a",
+        1,
+        false
+      ],
+      "LossChecks.lean": [
+        "v6/LossChecks.lean",
+        "61406b44306393de690d699c9030c8d3167a4eb6b1e56f65efd730c2394ffe6b",
+        1,
+        false
+      ],
+      "Masks.lean": [
+        "v6/Masks.lean",
+        "99baeda8367fa78684bd2ea637f62d217f6450d9d8bba731c9afdbd54483931b",
+        1,
+        false
+      ],
+      "Migration.lean": [
+        "v6/Migration.lean",
+        "a11c2187cf6c6fd36e6a0ee9393978c3a69798df89a2e16f2b6b191bbe61690a",
+        1,
+        false
+      ],
+      "Observation.lean": [
+        "v8/Observation.lean",
+        "44fea8f0633a17da08d95392885b5e5eb92f4e55582bf833ba5892a92a5a7cef",
+        1,
+        false
+      ],
+      "README.md": [
+        "v4/README.md",
+        "e91d5439104441556050b660b87a89f5a6126465cf568d9b2fbe031f9e767178",
+        2,
+        false
+      ],
+      "Rank.lean": [
+        "v6/Rank.lean",
+        "d54b51808121f36d774ccefbabab790757028ce0047cc8a85bf961b4f884283f",
+        1,
+        false
+      ],
+      "Reach.lean": [
+        "v6/Reach.lean",
+        "0f0a6d629174257eed62e6044985685ff341d581d884e80e3d629ad59abd8e23",
+        1,
+        false
+      ],
+      "Recount.lean": [
+        "v6/Recount.lean",
+        "50160f1ff27c287e38a7351404a6a591e524ce1a7be742b6c744980b5ab9038b",
+        1,
+        false
+      ],
+      "Replay.lean": [
+        "v6/Replay.lean",
+        "8be276285a0559c9fa71180d978c3f754b1c73b23eebcecae5eb7231cf7b695f",
+        2,
+        false
+      ],
+      "Runs.lean": [
+        "v6/Runs.lean",
+        "74fbaa9e7c70bfc5dc6ac145df11f3d981c91bd366d6abe7281776041b91391e",
+        1,
+        false
+      ],
+      "appendix.py": [
+        "v4/appendix.py",
+        "95be3f0fa08b9fa26ea31acf0b52c29cf1a7999c18c9ca4da176996fb289baec",
+        2,
+        false
+      ],
+      "crosscheck.py": [
+        "v6/crosscheck.py",
+        "1b0e472468c8b9374c4daa5dfb47a2d804ad6616a03e8a3830353ba8b74602cc",
+        2,
+        false
+      ],
+      "sources.json": [
+        "v4/sources.json",
+        "e2d577c745a626980ae80a726364fd0da316e336464dc76d4b4d0cfee3d613d2",
+        0,
+        false
+      ],
+      "validation.txt": [
+        "v4/validation.txt",
+        "5d20974b616d5888858029447dc362daf7bd5a67d5b8777f0dcef12362052899",
+        2,
+        true
+      ],
+      "verify.py": [
+        "v4/verify.py",
+        "a9e44b6667296f6fcb696e4872a4a71758328924435e723969237e633563201d",
+        1,
+        false
+      ]
+    },
+    "blobs": {
+      "CnLaw/Kernel/Basic.lean": "f2e25bf7fac2df668708eaaa5454947cccb45cfb",
+      "CnLaw/Kernel/Edition.lean": "4d96e895f2e33a789cdd7763062fc339438c314f",
+      "CnLaw/Kernel/Interpretation.lean": "723e1998635204a8542c506dcc9664ce086276b2",
+      "CnLaw/Kernel/LawSource.lean": "823db771dc19f53088ea28a1b4657277f7aea52c",
+      "CnLaw/Kernel/LegalModel.lean": "898c41b16f433a80a636277340cba0e4f5105034",
+      "CnLaw/Kernel/LegalModel/Attributes.lean": "8f3fbc639839780a6a46c233864fdd42e8c371a3",
+      "CnLaw/Kernel/Organization.lean": "e79af672eaca0fb8bac3d487de0b615bb321902c",
+      "CnLaw/Kernel/OrganizationIdentity.lean": "2375705d895e85fa20903d4ca2d21572666705e0",
+      "CnLaw/Kernel/RulePair.lean": "64fcc8438c0eb75d622f52d07c551e95a26f16ce",
+      "CnLaw/Kernel/TemporalValidity.lean": "970f74e00ee2989578824b621e810724733c9f41",
+      "CnLaw/Kernel/TextPosition.lean": "d5703d9bbb0a1c2904736f395620d20d8af6d5db",
+      "CnLaw/Semantics/Administrative/FirearmsControl/EntryExit.lean": "7db5a02cdf507c2938e7fde7d416c26a9825610c",
+      "CnLaw/Semantics/Administrative/MentalHealth/DiagnosisAndAdmission.lean": "aa542451e740f96afae64f0b34e093903793e944",
+      "CnLaw/Semantics/CivilCommercial/CollectiveEconomy/MemberAssembly.lean": "b5eddd0f52e2993e2a6424ecf155f20a3319f687",
+      "CnLaw/Semantics/CivilCommercial/GeneralProvisions/CivilTimeLimits.lean": "d1085641a98d5f94e32b32e0d785c90e094a2b77",
+      "CnLaw/Semantics/CivilCommercial/Succession/Basic.lean": "bb74b1b0771704f4065d9b3db2f0a37876679d55",
+      "CnLaw/Semantics/CivilCommercial/Succession/LegacyAcceptance.lean": "b1768826a0c0604080ec2b5cb54d420332156bcc",
+      "CnLaw/Semantics/Economic/PersonalInformation/PiplIncident.lean": "98d798f81df17837f360d9c09e6bb8d2833030db",
+      "CnLaw/Semantics/Social/Science/BenefitRecovery.lean": "2963fefdcde193c32aa8840f67de2cb21664860c",
+      "LICENSE": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "NOTICE": "7cb6df7bd82b0a1625fcf4cc8155d1b53311df28",
+      "lean-toolchain": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    }
+  },
+  "v3": {
+    "archive": "FixedObservation-v3.zip",
+    "sha256": "4f2d1fa4bea0dfd1ed430851edff599b034f99c5f4838456a5b7d7214448407d",
+    "files": {
+      "Audit.lean": [
+        "v3/Audit.lean",
+        "909a745c856e20fc30a5657790297dad9d8b19b5e0d0f001be669a0168cf88f7",
+        1,
+        false
+      ],
+      "DayLoss.lean": [
+        "v6/DayLoss.lean",
+        "114aeccf29fffc3610317d5805fc82f6fc06acae902be89ef6b6f032dc317c01",
+        1,
+        false
+      ],
+      "Days.lean": [
+        "v8/Days.lean",
+        "83bcb37a2f241bf60e06fe7f350b39a1b3fe8b760d3879c208376d732fae9640",
+        1,
+        false
+      ],
+      "Erasure.lean": [
+        "v6/Erasure.lean",
+        "b7a98fb36402fee11fe540d96011a628c3f4813a5a06204e4d7cfeba07fc4874",
+        1,
+        false
+      ],
+      "Evidence.lean": [
+        "v6/Evidence.lean",
+        "c60a0ef888bdc7b67f970fa87683a80e35ca08e6cb7b0785691935b54be30211",
+        1,
+        false
+      ],
+      "Fields.lean": [
+        "v8/Fields.lean",
+        "65c2e507cae9700d7ac13acc42b7e5e1509417bd9837672f273802bd33a7e525",
+        1,
+        false
+      ],
+      "Fixed.lean": [
+        "v8/Fixed.lean",
+        "31c80e84d83e13640029f94a744251fbcd7edb8619aa3c37eb88f6cd5e549037",
+        1,
+        false
+      ],
+      "IncidentChecks.lean": [
+        "v6/IncidentChecks.lean",
+        "c705ae1b87e416a3bf02dddc30d55b54d585c42b4c2095a4194868d26223b7fb",
+        1,
+        false
+      ],
+      "Intervals.lean": [
+        "v6/Intervals.lean",
+        "c081e991acdac1e727031c37fcfa38409b63ab9a2f65da06e4b1d492e103d90a",
+        1,
+        false
+      ],
+      "LossChecks.lean": [
+        "v6/LossChecks.lean",
+        "61406b44306393de690d699c9030c8d3167a4eb6b1e56f65efd730c2394ffe6b",
+        1,
+        false
+      ],
+      "Masks.lean": [
+        "v6/Masks.lean",
+        "99baeda8367fa78684bd2ea637f62d217f6450d9d8bba731c9afdbd54483931b",
+        1,
+        false
+      ],
+      "Observation.lean": [
+        "v8/Observation.lean",
+        "44fea8f0633a17da08d95392885b5e5eb92f4e55582bf833ba5892a92a5a7cef",
+        1,
+        false
+      ],
+      "README.md": [
+        "v3/README.md",
+        "935fed889865bfdcba31c1b5b08ed2fef3cd2036f938570c32814ef1e8792058",
+        2,
+        false
+      ],
+      "Rank.lean": [
+        "v6/Rank.lean",
+        "d54b51808121f36d774ccefbabab790757028ce0047cc8a85bf961b4f884283f",
+        1,
+        false
+      ],
+      "Recount.lean": [
+        "v6/Recount.lean",
+        "50160f1ff27c287e38a7351404a6a591e524ce1a7be742b6c744980b5ab9038b",
+        1,
+        false
+      ],
+      "Replay.lean": [
+        "v6/Replay.lean",
+        "8be276285a0559c9fa71180d978c3f754b1c73b23eebcecae5eb7231cf7b695f",
+        2,
+        false
+      ],
+      "Runs.lean": [
+        "v6/Runs.lean",
+        "74fbaa9e7c70bfc5dc6ac145df11f3d981c91bd366d6abe7281776041b91391e",
+        1,
+        false
+      ],
+      "crosscheck.py": [
+        "v6/crosscheck.py",
+        "1b0e472468c8b9374c4daa5dfb47a2d804ad6616a03e8a3830353ba8b74602cc",
+        2,
+        false
+      ],
+      "sources.json": [
+        "v3/sources.json",
+        "cbc3ff0fcc3a3e33e6c50e0d08e6d6ef5f2d7de9b693803257bc4cb3b4356fdc",
+        0,
+        false
+      ],
+      "validation.txt": [
+        "v3/validation.txt",
+        "888d1c090787f9544c9e67bfe3165ba05bf267a222e362630bb6132235f70d71",
+        2,
+        true
+      ],
+      "verify.py": [
+        "v3/verify.py",
+        "fe316ff55c2bd155e9cec9b25a65c27ecece238bb0add1a0efd881079cc7ac28",
+        1,
+        false
+      ]
+    },
+    "blobs": {
+      "CnLaw/Kernel/Basic.lean": "f2e25bf7fac2df668708eaaa5454947cccb45cfb",
+      "CnLaw/Kernel/Edition.lean": "4d96e895f2e33a789cdd7763062fc339438c314f",
+      "CnLaw/Kernel/Interpretation.lean": "723e1998635204a8542c506dcc9664ce086276b2",
+      "CnLaw/Kernel/LawSource.lean": "823db771dc19f53088ea28a1b4657277f7aea52c",
+      "CnLaw/Kernel/LegalModel.lean": "898c41b16f433a80a636277340cba0e4f5105034",
+      "CnLaw/Kernel/LegalModel/Attributes.lean": "8f3fbc639839780a6a46c233864fdd42e8c371a3",
+      "CnLaw/Kernel/Organization.lean": "e79af672eaca0fb8bac3d487de0b615bb321902c",
+      "CnLaw/Kernel/OrganizationIdentity.lean": "2375705d895e85fa20903d4ca2d21572666705e0",
+      "CnLaw/Kernel/RulePair.lean": "64fcc8438c0eb75d622f52d07c551e95a26f16ce",
+      "CnLaw/Kernel/TemporalValidity.lean": "970f74e00ee2989578824b621e810724733c9f41",
+      "CnLaw/Kernel/TextPosition.lean": "d5703d9bbb0a1c2904736f395620d20d8af6d5db",
+      "CnLaw/Semantics/Administrative/FirearmsControl/EntryExit.lean": "7db5a02cdf507c2938e7fde7d416c26a9825610c",
+      "CnLaw/Semantics/Administrative/MentalHealth/DiagnosisAndAdmission.lean": "aa542451e740f96afae64f0b34e093903793e944",
+      "CnLaw/Semantics/CivilCommercial/CollectiveEconomy/MemberAssembly.lean": "b5eddd0f52e2993e2a6424ecf155f20a3319f687",
+      "CnLaw/Semantics/CivilCommercial/GeneralProvisions/CivilTimeLimits.lean": "d1085641a98d5f94e32b32e0d785c90e094a2b77",
+      "CnLaw/Semantics/CivilCommercial/Succession/Basic.lean": "bb74b1b0771704f4065d9b3db2f0a37876679d55",
+      "CnLaw/Semantics/CivilCommercial/Succession/LegacyAcceptance.lean": "b1768826a0c0604080ec2b5cb54d420332156bcc",
+      "CnLaw/Semantics/Economic/PersonalInformation/PiplIncident.lean": "98d798f81df17837f360d9c09e6bb8d2833030db",
+      "CnLaw/Semantics/Social/Science/BenefitRecovery.lean": "2963fefdcde193c32aa8840f67de2cb21664860c",
+      "LICENSE": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "NOTICE": "7cb6df7bd82b0a1625fcf4cc8155d1b53311df28",
+      "lean-toolchain": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    }
+  },
+  "v2": {
+    "archive": "FixedObservation-v2.zip",
+    "sha256": "b2472f425374c3a28346f9dcb734f02d1a5c2786833e94479a5f61629070ae9f",
+    "files": {
+      "Audit.lean": [
+        "v2/Audit.lean",
+        "47d0cd9bb896b777d75bff42efdb62edfa1114c10a15aa83e92be6bf6546239b",
+        1,
+        false
+      ],
+      "Days.lean": [
+        "v8/Days.lean",
+        "83bcb37a2f241bf60e06fe7f350b39a1b3fe8b760d3879c208376d732fae9640",
+        1,
+        false
+      ],
+      "Fields.lean": [
+        "v8/Fields.lean",
+        "65c2e507cae9700d7ac13acc42b7e5e1509417bd9837672f273802bd33a7e525",
+        1,
+        false
+      ],
+      "Fixed.lean": [
+        "v8/Fixed.lean",
+        "31c80e84d83e13640029f94a744251fbcd7edb8619aa3c37eb88f6cd5e549037",
+        1,
+        false
+      ],
+      "IncidentChecks.lean": [
+        "v6/IncidentChecks.lean",
+        "c705ae1b87e416a3bf02dddc30d55b54d585c42b4c2095a4194868d26223b7fb",
+        1,
+        false
+      ],
+      "Intervals.lean": [
+        "v6/Intervals.lean",
+        "c081e991acdac1e727031c37fcfa38409b63ab9a2f65da06e4b1d492e103d90a",
+        1,
+        false
+      ],
+      "Masks.lean": [
+        "v6/Masks.lean",
+        "99baeda8367fa78684bd2ea637f62d217f6450d9d8bba731c9afdbd54483931b",
+        1,
+        false
+      ],
+      "Observation.lean": [
+        "v8/Observation.lean",
+        "44fea8f0633a17da08d95392885b5e5eb92f4e55582bf833ba5892a92a5a7cef",
+        1,
+        false
+      ],
+      "README.md": [
+        "v2/README.md",
+        "c88acc2b6284f18cbb3fc8b2677d71c20c0e2f3927ebef01d0f1f33dcd77a955",
+        2,
+        false
+      ],
+      "Rank.lean": [
+        "v6/Rank.lean",
+        "d54b51808121f36d774ccefbabab790757028ce0047cc8a85bf961b4f884283f",
+        1,
+        false
+      ],
+      "Recount.lean": [
+        "v6/Recount.lean",
+        "50160f1ff27c287e38a7351404a6a591e524ce1a7be742b6c744980b5ab9038b",
+        1,
+        false
+      ],
+      "Replay.lean": [
+        "v6/Replay.lean",
+        "8be276285a0559c9fa71180d978c3f754b1c73b23eebcecae5eb7231cf7b695f",
+        2,
+        false
+      ],
+      "Runs.lean": [
+        "v6/Runs.lean",
+        "74fbaa9e7c70bfc5dc6ac145df11f3d981c91bd366d6abe7281776041b91391e",
+        1,
+        false
+      ],
+      "crosscheck.py": [
+        "v2/crosscheck.py",
+        "dec47eaf1fcadece4e608f4e8cd9d00810bf6c586591b3d5ce9f0628b06bcb19",
+        2,
+        false
+      ],
+      "sources.json": [
+        "v2/sources.json",
+        "9e2d65849151b976f8386b24eb46c6351647d474666460dc34055d5a43dee931",
+        0,
+        false
+      ],
+      "validation.txt": [
+        "v2/validation.txt",
+        "aa1840582d682d5066a4e38ac06bc5051ec19c5228dd16ae3497b25ebe4be659",
+        2,
+        true
+      ],
+      "verify.py": [
+        "v2/verify.py",
+        "065f1faf7fd785ff5a1429dccc10e322b2ff24140a48c6093383c4d19ea584d6",
+        1,
+        false
+      ]
+    },
+    "blobs": {
+      "CnLaw/Kernel/Basic.lean": "f2e25bf7fac2df668708eaaa5454947cccb45cfb",
+      "CnLaw/Kernel/Edition.lean": "4d96e895f2e33a789cdd7763062fc339438c314f",
+      "CnLaw/Kernel/Interpretation.lean": "723e1998635204a8542c506dcc9664ce086276b2",
+      "CnLaw/Kernel/LawSource.lean": "823db771dc19f53088ea28a1b4657277f7aea52c",
+      "CnLaw/Kernel/LegalModel.lean": "898c41b16f433a80a636277340cba0e4f5105034",
+      "CnLaw/Kernel/LegalModel/Attributes.lean": "8f3fbc639839780a6a46c233864fdd42e8c371a3",
+      "CnLaw/Kernel/Organization.lean": "e79af672eaca0fb8bac3d487de0b615bb321902c",
+      "CnLaw/Kernel/OrganizationIdentity.lean": "2375705d895e85fa20903d4ca2d21572666705e0",
+      "CnLaw/Kernel/RulePair.lean": "64fcc8438c0eb75d622f52d07c551e95a26f16ce",
+      "CnLaw/Kernel/TemporalValidity.lean": "970f74e00ee2989578824b621e810724733c9f41",
+      "CnLaw/Kernel/TextPosition.lean": "d5703d9bbb0a1c2904736f395620d20d8af6d5db",
+      "CnLaw/Semantics/Administrative/FirearmsControl/EntryExit.lean": "7db5a02cdf507c2938e7fde7d416c26a9825610c",
+      "CnLaw/Semantics/Administrative/MentalHealth/DiagnosisAndAdmission.lean": "aa542451e740f96afae64f0b34e093903793e944",
+      "CnLaw/Semantics/CivilCommercial/CollectiveEconomy/MemberAssembly.lean": "b5eddd0f52e2993e2a6424ecf155f20a3319f687",
+      "CnLaw/Semantics/CivilCommercial/GeneralProvisions/CivilTimeLimits.lean": "d1085641a98d5f94e32b32e0d785c90e094a2b77",
+      "CnLaw/Semantics/CivilCommercial/Succession/Basic.lean": "bb74b1b0771704f4065d9b3db2f0a37876679d55",
+      "CnLaw/Semantics/CivilCommercial/Succession/LegacyAcceptance.lean": "b1768826a0c0604080ec2b5cb54d420332156bcc",
+      "CnLaw/Semantics/Economic/PersonalInformation/PiplIncident.lean": "98d798f81df17837f360d9c09e6bb8d2833030db",
+      "CnLaw/Semantics/Social/Science/BenefitRecovery.lean": "2963fefdcde193c32aa8840f67de2cb21664860c",
+      "LICENSE": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "NOTICE": "7cb6df7bd82b0a1625fcf4cc8155d1b53311df28",
+      "lean-toolchain": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    }
+  },
+  "v1": {
+    "archive": "FixedObservation.zip",
+    "sha256": "4c60db93acbc00ec6239150c6b3b40fa0e4eefeef9dbc0aa6f2e288791b2c602",
+    "files": {
+      "Audit.lean": [
+        "v1/Audit.lean",
+        "7940540b0e26b097474d4c2e7286969f4f2fddcf98d1b77d1d39eb240e00aa48",
+        2,
+        false
+      ],
+      "Days.lean": [
+        "v8/Days.lean",
+        "83bcb37a2f241bf60e06fe7f350b39a1b3fe8b760d3879c208376d732fae9640",
+        1,
+        false
+      ],
+      "Fixed.lean": [
+        "v8/Fixed.lean",
+        "31c80e84d83e13640029f94a744251fbcd7edb8619aa3c37eb88f6cd5e549037",
+        1,
+        false
+      ],
+      "README.md": [
+        "v1/README.md",
+        "0bcc35eca5572bf63bc6e4e638d62a572b4f0009142cb37bc606c262b7860f95",
+        2,
+        false
+      ],
+      "Replay.lean": [
+        "v6/Replay.lean",
+        "8be276285a0559c9fa71180d978c3f754b1c73b23eebcecae5eb7231cf7b695f",
+        2,
+        false
+      ],
+      "Runs.lean": [
+        "v6/Runs.lean",
+        "74fbaa9e7c70bfc5dc6ac145df11f3d981c91bd366d6abe7281776041b91391e",
+        1,
+        false
+      ],
+      "sources.json": [
+        "v1/sources.json",
+        "831a5b7ea460077b12231848f86975ce2a0b4368557142cf119732f514798b14",
+        0,
+        false
+      ],
+      "validation.txt": [
+        "v1/validation.txt",
+        "c894496e076ae8e5c424cb48b7050fd4f0445371222eb12073b08098b8a0493a",
+        2,
+        true
+      ],
+      "verify.py": [
+        "v1/verify.py",
+        "ea02ebd60d1480ac76b78fd8fc4b718e6ea4bffdda057746632324a652ae9100",
+        1,
+        false
+      ]
+    },
+    "blobs": {
+      "CnLaw/Kernel/Basic.lean": "f2e25bf7fac2df668708eaaa5454947cccb45cfb",
+      "CnLaw/Kernel/Edition.lean": "4d96e895f2e33a789cdd7763062fc339438c314f",
+      "CnLaw/Kernel/Interpretation.lean": "723e1998635204a8542c506dcc9664ce086276b2",
+      "CnLaw/Kernel/LawSource.lean": "823db771dc19f53088ea28a1b4657277f7aea52c",
+      "CnLaw/Kernel/LegalModel.lean": "898c41b16f433a80a636277340cba0e4f5105034",
+      "CnLaw/Kernel/LegalModel/Attributes.lean": "8f3fbc639839780a6a46c233864fdd42e8c371a3",
+      "CnLaw/Kernel/Organization.lean": "e79af672eaca0fb8bac3d487de0b615bb321902c",
+      "CnLaw/Kernel/OrganizationIdentity.lean": "2375705d895e85fa20903d4ca2d21572666705e0",
+      "CnLaw/Kernel/TemporalValidity.lean": "970f74e00ee2989578824b621e810724733c9f41",
+      "CnLaw/Kernel/TextPosition.lean": "d5703d9bbb0a1c2904736f395620d20d8af6d5db",
+      "CnLaw/Semantics/Administrative/FirearmsControl/EntryExit.lean": "7db5a02cdf507c2938e7fde7d416c26a9825610c",
+      "CnLaw/Semantics/Administrative/MentalHealth/DiagnosisAndAdmission.lean": "aa542451e740f96afae64f0b34e093903793e944",
+      "CnLaw/Semantics/CivilCommercial/CollectiveEconomy/MemberAssembly.lean": "b5eddd0f52e2993e2a6424ecf155f20a3319f687",
+      "CnLaw/Semantics/CivilCommercial/GeneralProvisions/CivilTimeLimits.lean": "d1085641a98d5f94e32b32e0d785c90e094a2b77",
+      "CnLaw/Semantics/CivilCommercial/Succession/Basic.lean": "bb74b1b0771704f4065d9b3db2f0a37876679d55",
+      "CnLaw/Semantics/CivilCommercial/Succession/LegacyAcceptance.lean": "b1768826a0c0604080ec2b5cb54d420332156bcc",
+      "CnLaw/Semantics/Social/Science/BenefitRecovery.lean": "2963fefdcde193c32aa8840f67de2cb21664860c",
+      "LICENSE": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "NOTICE": "7cb6df7bd82b0a1625fcf4cc8155d1b53311df28",
+      "lean-toolchain": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    }
+  }
+}

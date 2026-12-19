@@ -9,9 +9,13 @@ raw JSON witness payloads, stale hardcoded skill counts, or malformed GFM bold.
 
 from __future__ import annotations
 
+import argparse
+from contextlib import redirect_stderr, redirect_stdout
+import io
 import json
 import re
 import sys
+import tempfile
 import unicodedata
 import unittest
 from pathlib import Path
@@ -35,6 +39,41 @@ BANNED_PUBLIC_JARGON: tuple[tuple[str, re.Pattern[str]], ...] = (
         re.compile(r"六个官方|官方\s*6\s*[大模]|six\s+official\s+skills|Official\s+6(?:-Module)?\s+Agent", re.I),
     ),
     ("Option A", re.compile(r"\bOption\s+A\b")),
+    (
+        "中文孤立私聊菜单代号",
+        re.compile(r"(?:方案|选项)\s*[A-Da-d1-4](?![0-9A-Za-z])|变体\s*[1-4][A-Da-d]?(?![0-9A-Za-z])"),
+    ),
+    (
+        "私聊会话指示词",
+        re.compile(r"刚才|上轮讨论|上一轮聊|本轮对话|按你的要求|按你说的|按你推荐"),
+    ),
+)
+
+DRAFT_CHAT_DEICTICS = re.compile(
+    r"刚才|上轮讨论|上一轮聊|本轮对话|按你的要求|按你说的|按你推荐|你刚刚|前面提到的方案|as discussed above|as we just discussed",
+    re.I,
+)
+
+# Match a label boundary, not the first character of 一致、一律 or a longer numeral.
+_CN_OPTION_NUMBER = (
+    r"([一二三四])(?=$|\W|[和与或及](?:方案|选项)"
+    r"|为准|即可|改为|采用|保留|对比|比较|是)"
+)
+
+ORPHAN_OPTION_FAMILIES: tuple[tuple[str, re.Pattern[str]], ...] = (
+    ("方案[A-D]", re.compile(r"方案\s*([A-Da-d])(?![0-9A-Za-z])")),
+    ("方案[一至四]", re.compile(r"方案\s*" + _CN_OPTION_NUMBER)),
+    ("方案[1-4]", re.compile(r"方案\s*([1-4])(?![0-9A-Za-z])")),
+    ("选项[A-D]", re.compile(r"选项\s*([A-Da-d])(?![0-9A-Za-z])")),
+    ("选项[一至四]", re.compile(r"选项\s*" + _CN_OPTION_NUMBER)),
+    ("选项[1-4]", re.compile(r"选项\s*([1-4])(?![0-9A-Za-z])")),
+    ("Option [A-D]", re.compile(r"\bOption\s+([A-D])\b")),
+    ("Option [1-4]", re.compile(r"\bOption\s+([1-4])\b")),
+    ("变体", re.compile(r"变体\s*([1-4][A-Da-d]?)(?![0-9A-Za-z])")),
+)
+
+DECISION_HEADING_ORPHAN_RE = re.compile(
+    r"(?:方案|选项)\s*[A-Da-d1-4](?![0-9A-Za-z])|\bOption\s+[A-D1-4]\b"
 )
 
 BANNED_LEDGER_TEXT: tuple[tuple[str, re.Pattern[str]], ...] = (
@@ -138,6 +177,70 @@ def find_commonmark_bold_flanking_errors(text: str) -> list[tuple[int, str, str]
             if _is_punct(inner[-1]) and _is_word(next_c):
                 errors.append((lineno, "close", line[max(0, s - 8) : min(len(line), e + 8)]))
     return errors
+
+
+def _iter_non_fenced_lines(text: str) -> list[tuple[int, str]]:
+    """Return (1-based lineno, line) pairs outside fenced code blocks."""
+    out: list[tuple[int, str]] = []
+    fence_char: str | None = None
+    fence_len = 0
+    for lineno, line in enumerate(text.splitlines(), 1):
+        if fence_char is not None:
+            if re.match(rf"^[ \t]*(?:>[ \t]*)*{re.escape(fence_char)}{{{fence_len},}}[ \t]*$", line):
+                fence_char = None
+                fence_len = 0
+            continue
+        fm = FENCE_OPEN_RE.match(line)
+        if fm:
+            marker, info = fm.group(1), fm.group(2)
+            if not (marker[0] == "`" and "`" in info):
+                fence_char = marker[0]
+                fence_len = len(marker)
+                continue
+        out.append((lineno, line))
+    return out
+
+
+def find_draft_readability_issues(text: str) -> list[str]:
+    """Cold-reader pre-publish linter for PR titles/bodies, Issues, comments, and docs."""
+    issues: list[str] = []
+    plain_lines = _iter_non_fenced_lines(text)
+
+    # 1. Orphan option labels (e.g. '方案 A' without contrasting '方案 B' in the same draft)
+    for fam_label, rx in ORPHAN_OPTION_FAMILIES:
+        hits: list[tuple[int, str, str]] = []
+        distinct: set[str] = set()
+        for lineno, line in plain_lines:
+            masked = CODE_SPAN_RE.sub("", line)
+            for m in rx.finditer(masked):
+                tok = m.group(1).upper()
+                distinct.add(tok)
+                hits.append((lineno, m.group(0), line.strip()[:100]))
+        if len(distinct) == 1:
+            for lineno, matched, snippet in hits:
+                issues.append(f"L{lineno} [孤立私聊方案代号 {fam_label}: {matched}] {snippet}")
+
+    # 2. Chat-session deictics, banned internal jargon, and raw JSON witness payloads
+    draft_jargon = tuple(
+        (label, rx)
+        for label, rx in BANNED_PUBLIC_JARGON
+        if label not in {"Option A", "中文孤立私聊菜单代号", "私聊会话指示词"}
+    )
+    for lineno, line in plain_lines:
+        masked = CODE_SPAN_RE.sub("", line)
+        if DRAFT_CHAT_DEICTICS.search(masked):
+            issues.append(f"L{lineno} [私聊会话指示词] {line.strip()[:100]}")
+        for label, rx in draft_jargon:
+            if rx.search(masked):
+                issues.append(f"L{lineno} [内部黑话 {label}] {line.strip()[:100]}")
+        if re.search(r'Z3\s*边界见证：\{|\{"[a-z_]+":', line):
+            issues.append(f"L{lineno} [原始 JSON 算例] {line.strip()[:100]}")
+
+    # 3. CommonMark bold flanking errors
+    for lineno, side, snippet in find_commonmark_bold_flanking_errors(text):
+        issues.append(f"L{lineno} [CommonMark 粗体粘连 ({side})] {snippet}")
+
+    return issues
 
 
 class HumanReadabilityGuardTests(unittest.TestCase):
@@ -287,6 +390,102 @@ class HumanReadabilityGuardTests(unittest.TestCase):
             "CommonMark/GFM bold flanking defects found (move punctuation outside **...**):\n" + "\n".join(findings),
         )
 
+    def test_decisions_headings_and_clear_writing_contract(self) -> None:
+        decisions = (ROOT / "docs/decisions.md").read_text(encoding="utf-8")
+        bad_headings = [
+            f"docs/decisions.md:{lineno}: {line}"
+            for lineno, line in enumerate(decisions.splitlines(), 1)
+            if line.startswith("## ") and DECISION_HEADING_ORPHAN_RE.search(line)
+        ]
+        self.assertEqual(
+            bad_headings,
+            [],
+            "docs/decisions.md headings must be self-contained without orphan option labels:\n"
+            + "\n".join(bad_headings),
+        )
+
+        clear_skill = (ROOT / ".agents/skills/lean-cn-law-clear-writing/SKILL.md").read_text(encoding="utf-8")
+        self.assertIn("私聊语境防火墙", clear_skill)
+        self.assertIn("--check-draft", clear_skill)
+
+        pr_tpl = (ROOT / ".github/PULL_REQUEST_TEMPLATE.md").read_text(encoding="utf-8")
+        self.assertIn("方案 A / 方案 1", pr_tpl)
+
+    def test_draft_numbered_options_and_ordinary_chinese(self) -> None:
+        for draft in (
+            "改用选项一。", "以方案三为准。", "改用选项一即可。", "采用方案二：合并登记。",
+            "选项 a：保留旧入口", "方案 b",
+        ):
+            with self.subTest(draft=draft):
+                self.assertTrue(any("孤立" in issue for issue in find_draft_readability_issues(draft)))
+        for draft in (
+            "选项一：保留旧入口。\n选项二：合并登记。",
+            "方案一与方案二：分别列示两种处理方式。",
+            "方案一改为按月，方案二：改为按周。",
+            "选项一与选项二对比。",
+            "方案 a：保留旧入口。方案 B：合并登记。",
+            "各地方案一致，每个选项一行。方案一律公开，选项一共四个。",
+            "编号为方案十一、选项二十。", "示例：`选项一`。",
+            "```text\n方案一\n```",
+        ):
+            with self.subTest(draft=draft):
+                self.assertEqual(find_draft_readability_issues(draft), [])
+
+    def test_draft_readability_linter_catches_chat_context_leaks(self) -> None:
+        # Exact regression sample: leaking private chat labels '方案 A' and '方案 1' into a PR body
+        leaky_pr = (
+            "## 变更摘要\n"
+            "1. **官网页脚（方案 A：全员圆形头像墙）**\n"
+            "2. **GitHub README（方案 1：流式头像墙）**\n"
+            "按你推荐的来改，刚才讨论的细节已补齐。\n"
+        )
+        found = find_draft_readability_issues(leaky_pr)
+        self.assertTrue(any("方案 A" in item for item in found), found)
+        self.assertTrue(any("方案 1" in item for item in found), found)
+        self.assertTrue(any("私聊会话指示词" in item for item in found), found)
+
+        # Negative control 1: genuine self-contained side-by-side comparison in the same document
+        side_by_side = (
+            "## 备选修法对照\n"
+            "- 方案 A：解除 12 年年限限制。\n"
+            "- 方案 B：统一 36 倍社平总额封顶。\n"
+            "See Option 1 and Option 2 below.\n"
+        )
+        self.assertEqual(find_draft_readability_issues(side_by_side), [])
+
+        # Negative control 2: clean self-contained PR body passes via --check-draft helper
+        clean_pr = (
+            "## 变更摘要\n"
+            "1. **官网全站页脚（通栏圆形头像墙 + 一键展开姓名胶囊）**\n"
+            "2. **GitHub 双语 README（流式头像墙 + 原生折叠字母名录）**\n"
+        )
+        self.assertEqual(find_draft_readability_issues(clean_pr), [])
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp) / "draft.md"
+            p.write_text(clean_pr, encoding="utf-8", newline="\n")
+            with redirect_stdout(io.StringIO()), redirect_stderr(io.StringIO()):
+                self.assertEqual(_cli_check_draft(p), 0)
+            p.write_text(leaky_pr, encoding="utf-8", newline="\n")
+            with redirect_stdout(io.StringIO()), redirect_stderr(io.StringIO()):
+                self.assertEqual(_cli_check_draft(p), 1)
+
+
+def _cli_check_draft(path: Path) -> int:
+    text = path.read_text(encoding="utf-8")
+    issues = find_draft_readability_issues(text)
+    if issues:
+        print(f"Readability / context-leak issues in {path}:", file=sys.stderr)
+        for item in issues:
+            print(f"  - {item}", file=sys.stderr)
+        return 1
+    print(f"Draft readability check passed: {path}")
+    return 0
+
 
 if __name__ == "__main__":
+    if "--check-draft" in sys.argv:
+        parser = argparse.ArgumentParser(description="Pre-publish cold-reader readability check for a Markdown draft.")
+        parser.add_argument("--check-draft", type=Path, required=True, help="Path to a PR/Issue/comment Markdown draft.")
+        parsed = parser.parse_args()
+        raise SystemExit(_cli_check_draft(parsed.check_draft))
     unittest.main()

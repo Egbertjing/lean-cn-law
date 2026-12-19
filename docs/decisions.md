@@ -5,6 +5,25 @@
 
 ---
 
+## 2026-12-19 · 根目录 `ARCHITECTURE.md` 目录契约、CI 布局适应度门禁与分期清债棘轮
+
+- **主导/共识**：仓库架构治理提案 [Discussion #3149](https://github.com/lean-cn-law/lean-cn-law/discussions/3149)（衔接 `@crazywoola` 全仓目录审计与测试分片修复）
+- **决定**：
+  1. **确立顶层命名铁律与正交产物分工**：根目录仅 `lakefile.toml` 声明的 3 个 Lake Lean 库（`CnLaw/`、`CnLawNational/`、`CnLawNormVerify/`）使用 PascalCase，其余全部非库顶层目录（含统一后的小写 `tests/`）一律全小写；全仓严禁大小写折叠冲突。终局撤除顶层 `reports/`，数据、产物与文档正交收敛为 `corpus/`（不可变原文）、`data/`（手工结构化输入）、`results/`（纯机器 JSON/JSONL/CSV 与 `SCHEMA.md`）、`docs/`（一切人类可读 Markdown，按 `runbooks/`、`tooling/`、`review/`、`reports/`、`mapping/`、`topics/`、`research/`、`en/` 分子目录）与 `site/`（双语静态门户）。
+  2. **新增根目录 `ARCHITECTURE.md`（中文单语，< 180 行）与零重复分工**：作为目录契约、跨层导入边界与架构不变量的唯一权威地图，纳入 `.github/CODEOWNERS`（`@lean-cn-law/governance`）、`scripts/verification/ci_scope.py` 文档白名单与高影响基建审查范围；同步精简 `docs/{,en/}developer-guide.md` 中已漂移的目录树指向它，并将 `.github/national-z3-replay.md` 迁至 `docs/runbooks/national-z3-replay.md`、4 份 `scripts/*.md` 迁至 `docs/{review,tooling}/`。
+  3. **上线 CI 布局适应度门禁与只减不增单向棘轮**：新增 `scripts/verification/repo_layout.py`、`scripts/verification/repo_layout_ratchet.json` 与 `scripts/tests/test_repo_layout.py`（同时接入全量回归与 `docs_only` 快速通道），零例外拦截大小写冲突、未声明顶层条目、`.github/` 非平台文件、`scripts/` 散落 Markdown 及 `ARCHITECTURE.md` 漏列顶层目录；以路径级单向棘轮冻结 `reports/` 禁新增、`results/` 越界后缀、`data/` 生成快照、`docs/` 历史 `.lean`、`docs/{,en/}` 根目录扁平 Markdown，以及正式生产脚本读取测试样本目录（`scripts/tests/` 或 `tests/`），并相对目标分支 `HEAD^1` 的棘轮做子集比较（L11），同一 PR 新增白名单条目即失败，后续拆为独立小 PR 逐批清零。
+- **理由 / 适用范围**：在多 Agent 高并发 PR 节奏下仅靠静态说明文档无法阻止目录漂移与跨平台冲突，必须将目录契约编译为确定性 CI 适应度检查，同时以单向棘轮保护 50+ 个在途 PR 与自动同步工作流不被一次性重构打断。适用于全仓目录结构、`ARCHITECTURE.md`、`scripts/verification/repo_layout.py`、`.github/workflows/ci.yml`、`.github/CODEOWNERS` 与 `.agents/skills/`。
+- **出处**：[Discussion #3149](https://github.com/lean-cn-law/lean-cn-law/discussions/3149)
+
+## 2026-12-19 · 治理架构升级第二批：GitHub Teams 分工与 CODEOWNERS 精简
+
+- **主导/共识**：治理架构升级提案 [Discussion #2739](https://github.com/lean-cn-law/lean-cn-law/discussions/2739) 经社区讨论对齐（含 Teams 名单细化）后进入第二批落地
+- **决定**：
+  1. **建立 16 个 GitHub Teams 承接分工**：`governance`、`maintainers`、`triage-reviewers`、`kernel-and-ci`、`site-and-docs`、`engineering`、`community-ops`、`legal-review` 与 8 个 `dept-*` 部门团队；`.github/CODEOWNERS` 只引用具备仓库 write 权限的守门组（`kernel-and-ci`、`governance`、`site-and-docs`）。
+  2. **精简 `.github/CODEOWNERS` 为 Teams 路由**：核心 Lean 内核、校验脚本、工作流与 actions 路由 `@lean-cn-law/kernel-and-ci`；宪法与治理文件、`.github/` 与 `.agents/skills/` 路由 `@lean-cn-law/governance`；双语官网页路由 `@lean-cn-law/site-and-docs`（两张微信群二维码另保留社区负责人）。不再为八大法律部门语义子树、生成骨架、示例、findings、语料、`/docs/` 与 `docs/mapping/` 设置个人 Owner，日常路径改由自动打标与开放审查池承接；继续禁止全局 `*` 通配符。
+- **理由 / 适用范围**：减少 CODEOWNERS 对具体个人的依赖与分配不均，高影响路径由可轮换的团队按负载均衡指派。`scripts/tests/test_triage_and_rsi.py` 与 `scripts/tests/test_repo_infra.py` 锁定新路由表，`docs/{,en/}maintainer-playbook.md` 同步更新；规则集拆分与 `require_code_owner_review` 等门禁在第二批后续 PR 另行落地。
+- **出处**：[Discussion #2739](https://github.com/lean-cn-law/lean-cn-law/discussions/2739)
+
 ## 2026-12-17 · 跨学科社区最宽松平等署名原则（恢复 Issue / Discussion / 评论全渠道纳入贡献者墙）
 
 - **主导/共识**：`@YinkaiYu` 明确长期治理原则（回退 [PR #2358](https://github.com/lean-cn-law/lean-cn-law/pull/2358) 对贡献者墙采集范围的收窄并向 `@maix00` 同步说明）
@@ -23,6 +42,7 @@
   2. **写作规范与独立审查双保险**：在 `.agents/skills/lean-cn-law-clear-writing/SKILL.md` 固化“读者意识与反 AI 自造黑话红线”，并在 `.agents/skills/lean-cn-law-pr-review/tracks/{governance,publishing,semantics}.md` 将反黑话、零裸 JSON、零裸代码枚举与表单-脚本同步契约列为必查项。
   3. **确定性 CI 防退化测试（同时覆盖全量与纯文档快速 CI）**：新增 [`scripts/tests/test_human_readability.py`](../scripts/tests/test_human_readability.py) 并接入 `.github/workflows/ci.yml`（同时在 `verify-regressions` 全量回归与 `docs_only` 快速通道运行，由 `test_ci_scope.py` 锁定不可误删），持续拦截：① 台账 JSON 中的原始 JSON 字符串与内部黑话；② 官网页面、入口文档与路线图/状态页中的内部黑话与过时硬编码技能数；③ 法学复核表单与法学复核技能第四节中的英文代码枚举；④ `.agents/skills/README.md` 漏登新技能目录；⑤ 入口 `SKILL.md` 超过 160 行渐进式披露预算；⑥ 核心文档与 Skills 中的 CommonMark `**...**` 标点粘连渲染错误。
   4. **表单—分流脚本契约测试**：在 `scripts/tests/test_triage_and_rsi.py` 中直接读取 `.github/ISSUE_TEMPLATE/*.yml` 验证 `repo_rsi_digest.classify_issue()`，防止后续优化表单可读性时静默破坏自动标签分流。
+  5. **私聊语境防火墙与发稿前冷读清洗闸门（2026-12-17 补充加固）**：复盘 PR 正文将私聊临时菜单代号（如孤立的“方案 A / 方案 1”）惯性带入公开文本的问题后，在 `.agents/skills/lean-cn-law-clear-writing/SKILL.md` 新增独立「私聊语境防火墙」与「外发前硬闸门」，联动 `lean-cn-law-formalize`、`lean-cn-law-pr-review`（含 `publishing`/`governance` 专项）、`lean-cn-law-start`、`.github/PULL_REQUEST_TEMPLATE.md` 与 `.agents/skills/README.md` 回放表；同步清理本文件历史标题中的孤立代号，并在 `scripts/tests/test_human_readability.py` 扩展中文孤立方案代号/会话指示词拦截、`docs/decisions.md` 标题检查及 `--check-draft` 发稿前确定性预检能力。
 - **理由 / 适用范围**：确保项目在高度 AI 协同的节奏下长期保持“人类看得懂、法学界用得上、新 Agent 接得住”，从机制上根治 AI 自造黑话回潮。适用于全仓面向人类与 Agent 的文档、表单、官网生成脚本、`.agents/skills/` 与 `.github/workflows/ci.yml`。
 - **出处**：[PR #2295](https://github.com/lean-cn-law/lean-cn-law/pull/2295)、[PR #2296](https://github.com/lean-cn-law/lean-cn-law/pull/2296)、[PR #2297](https://github.com/lean-cn-law/lean-cn-law/pull/2297)、[PR #2298](https://github.com/lean-cn-law/lean-cn-law/pull/2298)
 
@@ -91,7 +111,7 @@
 - **理由 / 适用范围**：以编译期确定性元数据杜绝“只写注释不绑定法源、同法复制版本函数、静默吞掉条款边界”等形式化漂移。适用于全部新增与修改的 `CnLaw/Semantics/` 模块及 `scripts/check_semantics_conformance.py`。
 - **出处**：[PR #1847](https://github.com/lean-cn-law/lean-cn-law/pull/1847)、[PR #1864](https://github.com/lean-cn-law/lean-cn-law/pull/1864)、[PR #2049](https://github.com/lean-cn-law/lean-cn-law/pull/2049)、[PR #2073](https://github.com/lean-cn-law/lean-cn-law/pull/2073)、[PR #2001](https://github.com/lean-cn-law/lean-cn-law/pull/2001)
 
-## 2026-12-13 · 深度语义覆盖进度条准入红线（方案 A，防范古德哈特定律）
+## 2026-12-13 · 深度语义覆盖进度条准入红线（仅计实质多要件模型，防范古德哈特定律）
 
 - **主导/共识**：`@YinkaiYu` 结合 [PR #1755](https://github.com/lean-cn-law/lean-cn-law/pull/1755) 社区讨论确认
 - **决定**：首页与仪表盘的全国性法律深度语义建模进度条（`data/semantic_coverage/`）**仅统计具备实质多要件或完整条文逻辑的深度 Lean 4 模型**，绝不将单句定额罚款模板或薄壳占位文件计入主进度条；批量单条数值校验（如 `#1771`）作为独立辅助核验子轨归档，待升级为实质建模后再计入主进度条。

@@ -20,7 +20,7 @@ Lean CN Law 是一项纯公益、非商业、永久开源的社区事业，项�
 
 | 已知兴趣或可用经验 | 直接执行 |
 |---|---|
-| 原样复制、愿捐算力、想做开发或评测基准 | 读[形式化与工程](../lean-cn-law-formalize/SKILL.md)。自主比较可行专题，选一个能解除多人阻塞、检验一组规则或改变已有结论的任务，做到可验证、可交接（含检验边界条件是否漏测的[语义证明变异测试](../../../docs/semantic-mutation-testing.md)、[语义 Agent 离线评测](../../../docs/semantic-agent-runtime.md)及法律形式化基准 [`LeanLawBench`](https://github.com/lean-cn-law/lean-cn-law/issues/2000) 等前沿研究赛道）。 |
+| 原样复制、愿捐算力、想做开发或评测基准 | 读[形式化与工程](../lean-cn-law-formalize/SKILL.md)与[建模与证明自查清单](../lean-cn-law-formalize/proof-and-modeling-checklist.md)。自主比较可行专题，选一个能解除多人阻塞、检验一组规则或改变已有结论的任务，做到可验证、可交接（提交前运行 `python scripts/preflight_pr.py --base origin/main` 完成一键预检，另含检验边界条件是否漏测的[语义证明变异测试](../../../docs/semantic-mutation-testing.md)、[语义 Agent 离线评测](../../../docs/semantic-agent-runtime.md)及法律形式化基准 [`LeanLawBench`](https://github.com/lean-cn-law/lean-cn-law/issues/2000) 等前沿研究赛道）。 |
 | 法学师生、律师、实务把关或自带法学 AI | 读[法学复核](../lean-cn-law-legal-review/SKILL.md)。把原文、版本、模型额外前提和争议压成一屏；请人判断最能改变结果的一点。可口述转交、用已有 MCP/知识库分批备料、按争点拆分校验，或认领[公开案例实务检验](../../../docs/review/practice.md)。 |
 | 财税、人事、数据、历史语料、翻译、教学、读者体验等 | 先在其熟悉的实际流程里定位问题。请人给一个脱敏的例外、指出哪一步不符合实践，或判断哪句容易误解。AI 把答案变成对照算例、数据核查、双语纠偏或回归测试；对历史法规原件整理或官网门户协作，也可协同组织公开仓 [`cn-law-files`](https://github.com/lean-cn-law/cn-law-files) 与 [`lean-cn-law.github.io`](https://github.com/lean-cn-law/lean-cn-law.github.io)。技术与法学环节分别交给相应技能。 |
 | 想跟进社区意见、只有几分钟或只想留言 | 按下节在原线程解决一个具体疑点。任何人都可以做，无须担任负责人。 |
@@ -31,7 +31,7 @@ Lean CN Law 是一项纯公益、非商业、永久开源的社区事业，项�
 
 1. 沿原链接读到最后一次实质回复，分清提议、已决定、已实现和仍待核实。对照相关 Issue、PR 和 Project 卡片，引用具体链接，保留提出者的贡献。
 2. 补上至少一件原帖缺少的东西。可以是能复现的最小输入和期望结果、不同解释下会改变结论的事实，或逐卡核对的处置建议。已有材料足够就当场给出结果，避免只列计划或复述。工程修复延伸到同类输入，做回归验证。
-3. 交付时讲清**解决了什么、证据在哪里、怎样验证、哪一点仍需谁判断**。已有线程回原处，跨专题方案进 Discussion，任务认领进 Project，新的实质问题用对应 Issue 表单，代码与可重复测试走聚焦 PR。法律意见按[复核记录](../../../docs/review/README.md)关联原题，保留原意和异议。
+3. 交付时讲清**解决了什么、证据在哪里、怎样验证、哪一点仍需谁判断**。公开发布 PR、Issue、评论或文档前，按[读者意识与清晰写作](../lean-cn-law-clear-writing/SKILL.md)做一次零上下文冷读清洗，绝不把私聊中的临时选项代号（如“方案 A / 方案 1”）或未附语境的裸编号带进公开帖。已有线程回原处，跨专题方案进 Discussion，任务认领进 Project，新的实质问题用对应 Issue 表单，代码与可重复测试走聚焦 PR。法律意见按[复核记录](../../../docs/review/README.md)关联原题，保留原意和异议。
 
 一次评论也算贡献。身份、权限与贡献价值分开看。按用户已给的授权发布或回填，未授权时交付可直接使用的回复、差异或任务说明和目标链接。发布后回读链接和状态。保留待法学复核事项，独立审查与公开定性按仓库分工执行。
 

@@ -1,7 +1,7 @@
 {
   "reference": "blind_source_rules",
   "mirror": "8cfb75cfc5f3fb8a27e225d57c8d5203f5c9c90f",
-  "source_sha256": "1017663b3d193fc3e20cc456499e2b6be52d466097e41f5356d19ae3451f6d31",
+  "source_sha256": "9022ac96d64a0d51b48b52c69c048f07c7904cc78b5fb33a8411af5ce9009c8a",
   "compiled_export_sha256": "11f2731bb9375615f088a5d8484f98320bec63fa1c568bb4256b40ceea18ac4e",
   "statutes": 300,
   "paragraphs": 37893,
@@ -66,7 +66,7 @@
         "kind": {
           "tp": 1453,
           "fp": 702,
-          "fn": 684,
+          "fn": 683,
           "exact": 1032,
           "n": 1800,
           "both_present": 1800,
@@ -74,9 +74,9 @@
           "only_pred": 0,
           "literal_hits": 1453,
           "precision": "1453/2155",
-          "recall": "1453/2137",
-          "f1": "2906/4292",
-          "literal_recall": "1453/2137",
+          "recall": "1453/2136",
+          "f1": "2906/4291",
+          "literal_recall": "1453/2136",
           "presence_precision": "1800/1800",
           "presence_recall": "1800/1800"
         },
@@ -393,7 +393,7 @@
         "kind": {
           "tp": 976,
           "fp": 490,
-          "fn": 455,
+          "fn": 454,
           "exact": 695,
           "n": 1215,
           "both_present": 1215,
@@ -401,9 +401,9 @@
           "only_pred": 0,
           "literal_hits": 976,
           "precision": "976/1466",
-          "recall": "976/1431",
-          "f1": "1952/2897",
-          "literal_recall": "976/1431",
+          "recall": "976/1430",
+          "f1": "1952/2896",
+          "literal_recall": "976/1430",
           "presence_precision": "1215/1215",
           "presence_recall": "1215/1215"
         },

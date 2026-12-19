@@ -13,11 +13,14 @@
 ## 一、核心设计原则：只动模型、不动定理、零污染隔离
 
 1. **严格作用域隔离**：词法掩码器完整屏蔽单行注释（`--`）、嵌套块注释（`/- ... -/`）、文档注释（`/-- ... -/`）以及字符串与字符字面量（同时保留 `x'`、`sv'` 等带撇号标识符），再按顶层声明边界将文件切分为模型定义与证明命题。引擎**只允许修改 `def` / `abbrev` 的定义体**（位于顶层 `:=` 或首条模式匹配 `|` 之后），绝不触碰 `theorem`、`lemma`、`example`、`structure`、`inductive`、类型签名或纯展示 `IO`/`String` 辅助函数。
-2. **四类法律领域语义变异算子**：
+2. **四类核心算子 + 两类单文件扩展算子**：
    - `comparison_flip`（边界比较符翻转）：互换 `<`↔`≤`、`>`↔`≥`，专门检验法条“以上/以下/不满/超过”的端点含否是否被定理锁死。
    - `threshold_perturb`（法定阈值扰动）：对法定天数、月数、金额门槛施加 `+1`/`-1` 偏移，对比例/税率/加罚系数（如 `80%`、`3%`）施加比例偏移，并对 `gainFen = 0` 等零值守卫测试 `0 → 1`。
    - `guard_branch_swap`（守卫与分支互换）：互换布尔/命题连接词 `&&`↔`||`、`∧`↔`∨`，并对配平的 `if ... then ... else ...` 条件表达式互换真假分支。
    - `option_branch_omit`（返回值与枚举分支省略）：将 `some <expr>` 退化为 `none`、在带兜底分支的或模式（如 `| .stateCouncil | .militaryCommission | ... => true`）中逐个删除单一法定主体或文书类型，或将模式匹配臂塌缩至默认返回值。
+   - `fact_status_collapse`（`--file` 默认开启，三值逻辑塌缩与连接词变异）：在 `FactStatus.and`/`FactStatus.or`、`FactStatus.all`/`FactStatus.any` 与 `.undetermined` 返回分支上执行三态塌缩（把 `.undetermined` 塌缩为 `.negated`）、互换合取/析取以及删去单边操作数，专门拦截“只证明 `= .established ↔ ...` 而未刻画否定/待核分支”的弱证明。
+   - `tuple_component_corrupt`（`--file` 默认开启，多分量元组错接变异）：对语义函数返回的多分量元组 `(e₁, e₂, ...)` 尝试互换相邻/首尾分量、用首分量覆盖次分量或将次分量塌缩为 `.negated`（自动跳过 `LegalModel` 等法源包装对），专门拦截“只锁首分量或仅用全同算例充数”的弱证明。
+   - 为保证历史 8 大法律部门实测基准可逐字节复现，`--benchmark` 与 `--check` 仍严格保持上述 4 类核心算子；`--file` 模式默认启用全部 6 类算子（可通过 `--core-only` 切回 4 类核心算子，并可配合 `--fail-on-survived` 在出现任意 `SURVIVED` 或零有效样本时返回非零退出码）。
 3. **零污染临时目录编译与下游 `.olean` 覆盖检验**：引擎从不在仓库内原地修改任何文件。所有变异源码均写入系统临时目录编译；开启 `--check-downstream` 时，引擎仅在临时目录构造只读符号链接镜像覆盖单个变异模块的 `.olean`，再通过 `LEAN_PATH` 隔离复编纳入检查计划的直接下游模块（包括直接导入被变异模块的生成 `NormVerify` 入口，不计聚合根），完全不触动仓库的 `.lake/build`。生成器输入 `scripts/norm_verify_witnesses.lean` 若直接导入被变异模块，仅在 `downstream_unchecked_sources` 中单列，不独立编译。
 4. **诚实的三分法分类（杜绝虚增击杀率）**：
    - `KILLED`：变异后的模型作为替代法律规则通过自身类型与终止性检查，随后被本模块定理（`local`）或直接下游模块定理（`downstream`）拒绝，并记录精确的拦截定理名。
@@ -94,10 +97,11 @@ python3 scripts/semantic_mutation_check.py --check
 python3 scripts/semantic_mutation_check.py \
   --file CnLaw/Semantics/Social/LaborContract/Basic.lean --dry-run
 
-# 3. 对单个模块运行真实 Lean 4.36.0 变异测试（含隔离下游复编）
+# 3. 对单个模块运行真实 Lean 4.36.0 变异测试（默认启用全部 6 类算子 + 隔离下游复编；
+#    追加 --fail-on-survived 可在出现幸存变异时直接报错，追加 --core-only 可仅跑 4 类核心算子）
 python3 scripts/semantic_mutation_check.py \
   --file CnLaw/Semantics/Social/LaborContract/Basic.lean \
-  --max-mutants-per-module 24 --jobs 4 --check-downstream
+  --max-mutants-per-module 24 --jobs 4 --check-downstream --fail-on-survived
 
 # 4. 重跑全部 8 大法律部门实测基准并刷新产物
 python3 scripts/semantic_mutation_check.py \
@@ -108,6 +112,14 @@ python3 -m unittest discover -s scripts/tests -p test_semantic_mutation_check.py
 ```
 
 欢迎社区协作者在 [`scripts/semantic_mutation_check.py`](../scripts/semantic_mutation_check.py) 基础上继续扩展更多法律领域算子（例如 `min`↔`max` 封顶/保底互换、除数/取整方向切换、日期起算点 `±1` 偏移，以及针对幸存变异的自动边界锚定理补全）。
+
+### PR 增量抽样
+
+单文件模式指定 `--prefer-base <完整提交 SHA>` 时，优先从与 Git 差异行相交的定义中分层抽样，剩余额度由同模块其他定义补足。纯删除以删除位置的前一行为锚点。只改证明或没有匹配候选时仍按模块抽样，因此结果不代表变更行覆盖率。
+
+Ready PR 的核心核验成功后，`verify` 以试合提交的第一父提交为基线，跳过轻量文档路径。对新增或修改的语义模块按路径取前两个，每个模块按算子和定义分层抽取至多 6 个变异，复编直接下游。抽样步骤限时 90 秒，不影响合入。已构建的检出可运行 `python3 scripts/mutation_advisory.py --base <基线提交>` 复查，比较基线与 HEAD，先确认工作区与 HEAD 一致。
+
+步骤摘要列出耗时、有效样本、模块内与下游检出、存活、无效及未抽取数量。日志保留模块、变异指纹、检查路径和诊断。无有效样本、超时或基线失败均不能证明覆盖充分。存活时按[审查清单](../.agents/skills/lean-cn-law-pr-review/tracks/lean.md)复核承诺和可达输入，并检查未运行的间接下游证明。检出数不能直接换算为误报率。
 
 ## 五、存活变异改变了什么
 

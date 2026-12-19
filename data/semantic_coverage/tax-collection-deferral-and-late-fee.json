@@ -1,0 +1,140 @@
+[
+  {
+    "law_id": "cn_05_012",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee",
+    "theorem": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee.deferredFilingEligibility_established_iff"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee",
+    "theorem": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee.deferredFilingEligibility_negated_iff"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee",
+    "theorem": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee.deferredFilingEligibility_undetermined_cases"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee",
+    "theorem": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee.deferredFilingPrepayment_prior_paid"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee",
+    "theorem": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee.deferredFilingPrepayment_assessed"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee",
+    "theorem": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee.deferredFilingPrepayment_unchosen_irrelevant"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee",
+    "theorem": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee.deferredFilingPrepayment_not_approved_none"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee",
+    "theorem": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee.deferredFilingPrepayment_negative_chosen_none"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee",
+    "theorem": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee.deferredFilingPrepayment_result_nonneg"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "31",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee",
+    "theorem": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee.deferredPaymentMonths_some_iff"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "31",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee",
+    "theorem": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee.deferredPaymentMonths_result_bounds"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "31",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee",
+    "theorem": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee.deferredPaymentMonths_boundary"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "31",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee",
+    "theorem": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee.deferredPaymentMonths_unmet_none"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee",
+    "theorem": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee.lateFee_formula"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee",
+    "theorem": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee.lateFee_either_trigger_alone"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee",
+    "theorem": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee.lateFee_no_trigger_none"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee",
+    "theorem": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee.lateFee_negative_amount_none"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee",
+    "theorem": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee.lateFee_result_nonneg"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee",
+    "theorem": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee.lateFee_monotone_days"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee",
+    "theorem": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee.lateFee_boundary_values"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "33",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee",
+    "theorem": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee.unauthorizedReliefDecisionVoid_established_iff"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "33",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee",
+    "theorem": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee.unauthorizedReliefDecisionVoid_negated_iff"
+  },
+  {
+    "law_id": "cn_05_012",
+    "article": "33",
+    "module": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee",
+    "theorem": "CnLaw.Semantics.Economic.TaxCollection.DeferralAndLateFee.unauthorizedReliefDecisionVoid_undetermined_cases"
+  }
+]

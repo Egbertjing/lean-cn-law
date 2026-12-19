@@ -739,9 +739,85 @@ def extract_fixed_fines(text: str) -> list[tuple[int, int, int, int, str]]:
     return out
 
 
-PERSONAL_ACTOR_RE = re.compile(
-    r"(?:直接负责的主管人员|其他直接责任人员|法定代表人|主要负责人|个人责任|对个人处)"
+# A personal sanction ends the unit's lookahead only if it introduces its
+# own fine. Consume known fine components, never arbitrary text up to 罚款:
+# 处以警告或者通报批评不影响单位应缴罚款 still refers to the unit.
+_MINIMUM = r"(?:不(?:得|能|可|应当?)?|未)(?:低于|少于)"
+_PERSONAL_ROLE = r"(?:主管人员|(?:直接|其他|有关)责任人员?|法定代表人|主要负责人|高级管理人员|实际控制人|对个人)"
+_PERSONAL_CONDITION = (
+    r"(?:情节(?:特别)?严重|(?:违法所得|货值金额|违法经营额|销售额|营业额)"
+    rf"(?:不足|低于|不满|未达到|{_MINIMUM}){FINE_N}{YUAN_U})的"
 )
+_PRIOR_SANCTION = (
+    r"(?:没收违法所得|(?:给予|处以?)(?:警告|记过处分|"
+    rf"(?:{CN_INT_N}日(?:以上{CN_INT_N}日)?(?:以下)?)?(?:行政)?拘留))"
+)
+_FINE_BASIS = (
+    r"(?:每平方米|每次飞行|对?该?单位罚款数额|(?:上一年度)?(?:从本企业事业单位取得)?收入"
+    r"|违法所得|货值金额|销售额|营业额|与违法所得相对应且)"
+)
+_FINE_VALUE = rf"(?:(?:人民币)?{FINE_N}{YUAN_U}|{RATE_TOK})"
+_FINE_AMOUNT = (
+    rf"{_FINE_BASIS}?(?:{_MINIMUM})?{_FINE_VALUE}"
+    rf"(?:(?:以上|至){_FINE_VALUE})?(?:以上|以下)?的?"
+)
+PERSONAL_FINE_RE = re.compile(
+    rf"{_PERSONAL_ROLE}(?:[，,]{_PERSONAL_CONDITION})?"
+    r"[，,]?(?:依法|可以?|应当)?(?:分别)?"
+    rf"(?:{_PRIOR_SANCTION}[，,]?(?:可以?)?(?:并|另|或者?)?(?:处以?|予以)?"
+    r"|(?:并|另)?(?:处以?|予以)|的?)"
+    rf"(?:{_FINE_AMOUNT})?罚[款金]"
+)
+# Retain conservative exclusions for ambiguous personal pairings unless the
+# context explicitly returns to a unit fine after mentioning the role.
+PERSONAL_ACTOR_RE = re.compile(
+    rf"{PERSONAL_FINE_RE.pattern}"
+    r"|(?:直接负责的主管人员|其他直接责任人员|法定代表人|主要负责人|个人责任|对个人处)"
+    r"(?![^；;。]*(?:单位|企业|公司)(?:的|应缴)?罚[款金])"
+)
+# A low-amount branch must start at its comparison word, never inside an
+# externally negated comparison. Keep the amount captures for parse_yuan_fen.
+STRICT_LOW_AMOUNT_RE = re.compile(
+    rf"(?<!不)(?<!未)(?<!不[得能可应])(?<!不应当)(?:不足|不满|低于|未达到){AMT_RE}"
+)
+# An implicit floor must immediately continue this fine. Across a semicolon
+# require an explicit fine subject, not an income condition for another sanction.
+_FINE_SUBJECT = r"罚[款金](?:的?(?:最低)?(?:数额|金额|总额|额))?"
+_FINE_CONTINUATION = r"^[，,]?(?:但是?|并?且)?"
+# Allow one intervening condition ending in 的, without crossing a penalty.
+_FINE_CONDITION = r"^[，,][^，,；;。罚]+的[，,]"
+_FINE_QUALIFIER = r"(?:其|该|最低|所处以?的?|对其处以?的)?"
+# A later penalty can repeat “罚款不得” or “罚款应当” even for a role
+# outside _PERSONAL_ROLE. Both forms need the same subject boundary.
+UNMODELED_MINIMUM_AMOUNT_RE = re.compile(
+    rf"(?:{_FINE_CONTINUATION}(?:{_FINE_QUALIFIER}{_FINE_SUBJECT})?"
+    rf"|(?:^[；;](?:但是?)?|{_FINE_CONDITION}){_FINE_QUALIFIER}{_FINE_SUBJECT}"
+    rf"|(?:单位|公司|企业)(?:的|应缴|所处以?的?|处以?的)?{_FINE_SUBJECT})"
+    rf"(?:最低|至少)?(?:应当)?{_MINIMUM}(?:人民币)?{AMT_RE}"
+)
+
+
+def _same_actor_lookahead(
+    sent: str,
+    start: int,
+    *,
+    next_prop_start: int | None = None,
+    lookahead: int = 100,
+) -> str:
+    """Return up to `lookahead` chars after `start`, stopping at sentence end,
+    the next proportional fine, or an explicit switch to another penalty actor."""
+    end = min(len(sent), start + lookahead)
+    if next_prop_start is not None:
+        end = min(end, next_prop_start)
+    after = sent[start:end]
+    stop = len(after)
+    period = after.find("。")
+    if period != -1:
+        stop = min(stop, period)
+    m_actor = PERSONAL_FINE_RE.search(after, 0, stop)
+    if m_actor:
+        stop = m_actor.start()
+    return after[:stop]
 
 
 def _light_tier_label(fix_clause: str) -> str:
@@ -820,14 +896,21 @@ def scan_class_a_sentence(sent: str) -> tuple[list[dict[str, Any]], int, int]:
 
     # Check whether each proportional fine already has its own adjacent `不足X` fallback
     prop_has_own_threshold: dict[int, bool] = {}
+    prop_has_unmodeled_minimum: dict[int, bool] = {}
     for idx, (_, _, ps, pe, p_raw) in enumerate(props):
         pc = _clause_context(sent, ps, p_raw)
-        # Look at immediate next clause after this prop fine
-        after = sent[pe : min(len(sent), pe + 100)]
+        next_ps = min((other_ps for _, _, other_ps, _, _ in props if other_ps >= pe), default=None)
+        # Look only within the same actor's immediate continuation after this prop fine
+        after = _same_actor_lookahead(sent, pe, next_prop_start=next_ps)
         prop_has_own_threshold[idx] = bool(
-            re.search(rf"(?:不足|不满|低于){AMT_RE}", after)
+            STRICT_LOW_AMOUNT_RE.search(after)
             or re.search(rf"{AMT_RE}以上", pc)
         )
+        # Preserve the conservative severity gate for a following minimum on the
+        # same actor, including 罚款不得低于X. It is not a low-base fallback;
+        # without modeling it, the unconstrained proportional band proves no
+        # severity inversion or monotonicity.
+        prop_has_unmodeled_minimum[idx] = bool(UNMODELED_MINIMUM_AMOUNT_RE.search(after))
 
     for f_lo, f_hi, fs, fe, f_raw in fixes:
         fc = _clause_context(sent, fs, f_raw)
@@ -844,8 +927,7 @@ def scan_class_a_sentence(sent: str) -> tuple[list[dict[str, Any]], int, int]:
             continue
         p_idx, (p_lo, p_hi, ps, pe, p_raw) = min(unit_props, key=lambda ip: abs(ip[1][2] - fs))
         pc = _clause_context(sent, ps, p_raw)
-
-        m_lt = re.search(rf"(?:不足|不满|低于|未达到){AMT_RE}", fc)
+        m_lt = STRICT_LOW_AMOUNT_RE.search(fc)
         m_le_candidates = [
             m
             for pattern in (
@@ -897,6 +979,7 @@ def scan_class_a_sentence(sent: str) -> tuple[list[dict[str, Any]], int, int]:
                 re.search(r"情节严重|已经发行|具有或者可能具有", pc)
                 and not re.search(r"情节严重|情节特别严重", fc)
                 and not prop_has_own_threshold[p_idx]
+                and not prop_has_unmodeled_minimum[p_idx]
             )
         ):
             thr_fen = 0

@@ -1,0 +1,25 @@
+## Withholding, pay reductions and loss compensation in one pay month
+
+[DeductionGrounds](../../../../CnLaw/Semantics/Social/WagePayment/DeductionGrounds.lean) covers Articles 15–16 of the [Interim Provisions on Wage Payment](https://www.bjxch.gov.cn/file/20231121/1700536819294067507.pdf#page=267) (Ministry of Labor No. 489 of 1994, effective January 1, 1995) and section III of the [Supplementary Provisions](https://www.sz.gov.cn/zfgb/2002/gb298/content/post_4969442.html) (No. 226, May 12, 1995).
+
+Section III follows [page 270 of the Xicheng government compilation](https://www.bjxch.gov.cn/file/20231121/1700536819294067507.pdf#page=270). The notice is dated May 12. The [Ministry’s distribution record](https://rst.fujian.gov.cn/zw/zfxxgk/zfxxgkml/flfggfxwj/gfxwj/202210/P020221031792812163705.pdf#page=5) gives May 18. Neither date establishes when the provisions took effect.
+
+Check Article 2 first. Domestic enterprises and individual economic organizations must have a labor relationship with the worker. State organs, public institutions and social organizations must have a labor contract relationship with the worker. Check each payment separately. Unresolved facts remain open unless the known facts determine the outcome.
+
+| Question | Proof and limits |
+| --- | --- |
+| Does Article 15 cover this withholding? | `withholding_iff` covers income tax remittance, the worker’s own social insurance contributions, child or parental support subject to a court judgment or ruling requiring withholding, and other fees deductible under laws or regulations. A support obligation alone does not meet the third ground. |
+| Is the reduction expressly excluded from improper deductions? | `reduction_iff` checks explicit provisions in national laws or regulations, a lawfully concluded labor contract, or lawfully adopted workplace rules approved by the workers’ congress. It also covers corresponding reductions for personal leave and similar reasons. Item (4) applies when the enterprise’s total payroll is tied to its economic results, those results decline, wages must therefore fall, and pay remains at or above the local minimum wage. A missed match leaves entitlement and justification open. |
+| Does Article 16 support the positive monthly total? | `compensation_iff` requires actual economic loss to the employer caused by the worker and a relevant compensation clause in the labor contract. The total must fit both the verified amount due and 20% of monthly wages while preserving the local monthly minimum. Other grounds for pay reductions cannot supply the clause. |
+
+At the time of calculation, add any new liability to the opening balance and subtract payments made outside payroll. Count deductions already made this month only in the payroll total. `compensation_ledger_iff` proves that both kinds of payment together must fit the total liability. With the wages and minimum below, a newly confirmed CNY 1,000 debt can support a CNY 100 deduction. A CNY 1,000 debt already paid in full outside payroll cannot. The calculation does not decide whether earlier deductions were justified when made.
+
+Amounts use integer fen. With wages of CNY 3,000, a local minimum of 2,600 and a verified liability of 1,000, the percentage cap allows 600 but the floor allows only 400. After 300, another 100 fits and 100.01 fails. Even with no further deduction, `already_excessive` detects a prior excess. A zero minimum signals missing information. A zero total falls outside the positive deduction test and carries no finding of illegality.
+
+The model checks one compensation obligation at a time. If several debts exist, verify liability and the amount due separately, then apply the percentage cap and minimum wage floor to all compensation deductions for the employee in that month. Two CNY 300 deductions that pass in isolation would exceed the shared CNY 400 limit in this example.
+
+Even with an unverified minimum, `compensation_negated_iff` and `excessive_total` rule out known excesses. With wages of CNY 3,000 and a verified liability of 1,000, a prior deduction of 600.01 exceeds 20% even if nothing is added. With a verified liability of 1, another 0.01 after deducting 1 exceeds the balance. Under `unknown_standard`, the result stays open exactly when the total is positive, both limits are met and none of causation, actual loss or the contract clause has been ruled out. A verified minimum also rules out deductions that leave pay below that minimum.
+
+The wage base, liability, amount due and local standard require external verification. The cap proofs reuse the [LossDeduction](../../../../CnLaw/Semantics/Social/WagePayment/LossDeduction.lean) cap. The model leaves payment ordering, tax and contribution amounts and local rules open.
+
+`withholding_negated_iff` and `reduction_negated_iff` characterize exclusion of all listed grounds. With every other ground ruled out, an unknown personal insurance share or unknown employee congress approval leaves the respective conclusion open. An independently established tax remittance or express lawful contract term suffices even while the other ground is unresolved.

@@ -1,0 +1,239 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+
+Fixed
+CnLaw.Semantics.CivilCommercial.Succession.Basic
+CnLaw.Semantics.CivilCommercial.GeneralProvisions.CivilTimeLimits
+CnLaw.Kernel.Basic
+CnLaw.Kernel.Interpretation
+CnLaw.Semantics.CivilCommercial.Succession.LegacyAcceptance
+Days
+Runs
+Observation
+CnLaw.Kernel.TemporalValidity
+CnLaw.Kernel.TextPosition
+CnLaw.Kernel.Edition
+CnLaw.Kernel.LawSource
+CnLaw.Kernel.LegalModel
+CnLaw.Kernel.Organization
+CnLaw.Kernel.OrganizationIdentity
+CnLaw.Kernel.LegalModel.Attributes
+CnLaw.Semantics.Administrative.FirearmsControl.EntryExit
+CnLaw.Semantics.Administrative.MentalHealth.DiagnosisAndAdmission
+CnLaw.Semantics.Social.Science.BenefitRecovery
+CnLaw.Semantics.CivilCommercial.CollectiveEconomy.MemberAssembly
+Replay
+Masks
+CnLaw.Kernel.RulePair
+CnLaw.Semantics.Economic.PersonalInformation.PiplIncident
+IncidentChecks
+Fields
+Intervals
+Rank
+Recount
+Erasure
+DayLoss
+Evidence
+Reach
+Migration
+Adaptive
+AdaptiveCases
+AdaptiveDays
+Lean and Python counts agree [[162, 8450, 3276, 1, 1, 63, 8385, 528255], [77, 16, 1, 60, 0], [308, 184, 4, 60, 60], [924, 642, 10, 136, 136], [924, 5, 0, 1783], [1386, 6, 32, 1798], [9702, 20, 512, 1903], [29568, 62, 4210, 2806]]
+Erasure checks agree [[154, 548, 770, 68, 914, 10], [5544, 4620], [31, 31, 62, 0], [62, 60, 62, 60], [1770, 60, 59, 1]]
+Appendix PASS 18446744073709551615 nonempty subsets via DP, 360 pairs of K/M, 1053360 date pair checks, 78732 direct masks, 196 old optima, 1 new optimum, edits [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1]
+Adaptive PASS: binary depths [2, 2, 3, 3, 2] PIPL feasible roots 63 chain and equality sizes 1..12, date (depth, partitions, undominated) [(5, 63, 60), (6, 43, 41)]
+'Fixed.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fixed.bound' depends on axioms: [propext, Quot.sound]
+'Fixed.decode' depends on axioms: [propext, Quot.sound]
+'Fixed.rises' depends on axioms: [propext]
+'Fixed.chain_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fixed.chain_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fixed.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fixed.combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.window' depends on axioms: [propext, Quot.sound]
+'Days.normal' depends on axioms: [propext, Quot.sound]
+'Days.necessary' depends on axioms: [propext, Quot.sound]
+'Days.crosses' depends on axioms: [propext, Quot.sound]
+'Days.clean' depends on axioms: [propext]
+'Days.between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.segment_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.edge16' depends on axioms: [propext]
+'Days.edgeAt' depends on axioms: [propext, Quot.sound]
+'Days.active_all' depends on axioms: [propext, Quot.sound]
+'Days.full_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.triple_mem' depends on axioms: [propext, Quot.sound]
+'Days.sparse_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.same_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.classes62' depends on axioms: [propext, Quot.sound]
+'Days.selected31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.run_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.suffix_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Days.arbitrary_dates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.getNext' does not depend on any axioms
+'Replay.certify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.Health.checked' depends on axioms: [propext, Quot.sound]
+'Replay.Health.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.Health.determined' depends on axioms: [propext]
+'Replay.Science.checked' depends on axioms: [propext, Quot.sound]
+'Replay.Science.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.Firearms.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.Firearms.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.Firearms.determined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.Assembly.checked' depends on axioms: [propext, Quot.sound]
+'Replay.Assembly.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.Assembly.determined' depends on axioms: [propext]
+'Observation.shrink' does not depend on any axioms
+'Observation.compare' does not depend on any axioms
+'Observation.noDecoder' does not depend on any axioms
+'Observation.decoder_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Observation.refinement_changes' depends on axioms: [propext]
+'Observation.intersection_insufficient' depends on axioms: [propext]
+'Intervals.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Intervals.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Intervals.exact_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Masks.iff_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Masks.pack_ok' depends on axioms: [propext, Quot.sound]
+'Masks.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Masks.minHealth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Masks.minScience' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Masks.minFirearms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Masks.minAssembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Masks.minPipl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IncidentChecks.profile' depends on axioms: [propext, Quot.sound]
+'IncidentChecks.unique_first' depends on axioms: [propext]
+'IncidentChecks.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IncidentChecks.indispensable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IncidentChecks.matrix' does not depend on any axioms
+'IncidentChecks.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IncidentChecks.reduction' depends on axioms: [propext]
+'IncidentChecks.sorted_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fields.reconstruction' depends on axioms: [propext, Quot.sound]
+'Fields.late' depends on axioms: [propext, Quot.sound]
+'Fields.restrict' depends on axioms: [propext]
+'Fields.exactA' depends on axioms: [propext, Quot.sound]
+'Fields.exactB' depends on axioms: [propext, Quot.sound]
+'Fields.exactC' depends on axioms: [propext, Quot.sound]
+'Fields.boundaries' depends on axioms: [propext]
+'Rank.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank.onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank.no_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank.classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank.old_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank.old_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank.five_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank.thresholds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rank.three_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erasure.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erasure.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erasure.binary_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erasure.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erasure.no_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erasure.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erasure.sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erasure.interval_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erasure.five_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erasure.singleton_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erasure.single_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DayLoss.calendar_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DayLoss.calendar_nd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DayLoss.backup_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DayLoss.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DayLoss.needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DayLoss.only_two' depends on axioms: [propext, Quot.sound]
+'DayLoss.every_silent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DayLoss.dates_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DayLoss.declaration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DayLoss.tests_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DayLoss.two_days_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DayLoss.exact_failures' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DayLoss.robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Evidence.always_pending' depends on axioms: [propext]
+'Evidence.status' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Evidence.description' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Evidence.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Evidence.combined_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Evidence.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Evidence.unique_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach.unique' depends on axioms: [propext]
+'Reach.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach.singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach.from_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach.stacks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach.widths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach.pair_count' does not depend on any axioms
+'Migration.active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Migration.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Migration.old_runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Migration.new_runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Migration.costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Migration.unchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Migration.preserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Migration.cons_cover' depends on axioms: [propext]
+'Migration.weight' depends on axioms: [propext, Quot.sound]
+'Migration.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Migration.count_indices' depends on axioms: [propext, Quot.sound]
+'Migration.size' depends on axioms: [propext, Quot.sound]
+'Migration.selected' depends on axioms: [propext, Quot.sound]
+'Migration.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Migration.exact_plans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Migration.new_unique' depends on axioms: [propext]
+'Migration.old_count' depends on axioms: [propext]
+'Migration.unique_words' depends on axioms: [propext, Quot.sound]
+'Migration.distinct_old' depends on axioms: [propext, Quot.sound]
+'Migration.no_shortening' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Migration.distribution' depends on axioms: [propext]
+'Migration.limits' depends on axioms: [propext]
+'Migration.unused' depends on axioms: [propext, Quot.sound]
+'Migration.drop_unused' depends on axioms: [propext, Quot.sound]
+'Migration.migration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adaptive.size' depends on axioms: [propext, Quot.sound]
+'Adaptive.reached' depends on axioms: [propext]
+'Adaptive.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adaptive.log_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adaptive.optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adaptive.bisect' depends on axioms: [propext, Quot.sound]
+'Adaptive.cuts_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adaptive.chain_cuts' depends on axioms: [propext, Quot.sound]
+'Adaptive.chain_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adaptive.spine_size' depends on axioms: [propext, Quot.sound]
+'Adaptive.along' depends on axioms: [propext]
+'Adaptive.scan_ok' depends on axioms: [propext, Quot.sound]
+'Adaptive.equality_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adaptive.same_path' depends on axioms: [propext]
+'Adaptive.bank_separates' depends on axioms: [propext]
+'Adaptive.chain_bank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdaptiveCases.health_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdaptiveCases.science_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdaptiveCases.firearm_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdaptiveCases.assembly_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdaptiveCases.pipl_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdaptiveCases.one_more' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdaptiveCases.root_required' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdaptiveCases.second_required' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdaptiveCases.five_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdaptiveCases.policy_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdaptiveCases.interval_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdaptiveDays.branches' depends on axioms: [propext, Quot.sound]
+'AdaptiveDays.constant' depends on axioms: [propext, Quot.sound]
+'AdaptiveDays.capacity' depends on axioms: [propext, Quot.sound]
+'AdaptiveDays.at_least_five' depends on axioms: [propext, Quot.sound]
+'AdaptiveDays.forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdaptiveDays.sparse_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdaptiveDays.full_best' depends on axioms: [propext, Quot.sound]
+'AdaptiveDays.sparse_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS 38 modules, 193 audited theorems

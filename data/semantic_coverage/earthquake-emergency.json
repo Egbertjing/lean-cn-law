@@ -1,0 +1,74 @@
+[
+  {
+    "law_id": "cn_04_033",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.EarthquakeEmergency.Response",
+    "theorem": "CnLaw.Semantics.EarthquakeEmergency.Response.avoidance_iff"
+  },
+  {
+    "law_id": "cn_04_033",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.EarthquakeEmergency.Response",
+    "theorem": "CnLaw.Semantics.EarthquakeEmergency.Response.unknown_project"
+  },
+  {
+    "law_id": "cn_04_033",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.EarthquakeEmergency.Response",
+    "theorem": "CnLaw.Semantics.EarthquakeEmergency.Response.remedy_routes"
+  },
+  {
+    "law_id": "cn_04_033",
+    "article": "48",
+    "module": "CnLaw.Semantics.Administrative.EarthquakeEmergency.Response",
+    "theorem": "CnLaw.Semantics.EarthquakeEmergency.Response.declaration_iff"
+  },
+  {
+    "law_id": "cn_04_033",
+    "article": "49",
+    "module": "CnLaw.Semantics.Administrative.EarthquakeEmergency.Response",
+    "theorem": "CnLaw.Semantics.EarthquakeEmergency.Response.activation_routes"
+  },
+  {
+    "law_id": "cn_04_033",
+    "article": "51",
+    "module": "CnLaw.Semantics.Administrative.EarthquakeEmergency.Response",
+    "theorem": "CnLaw.Semantics.EarthquakeEmergency.Response.command_and_activation"
+  },
+  {
+    "law_id": "cn_04_033",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.EarthquakeEmergency.Response",
+    "theorem": "CnLaw.Semantics.EarthquakeEmergency.Response.safe_placement_iff"
+  },
+  {
+    "law_id": "cn_04_033",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.EarthquakeEmergency.Response",
+    "theorem": "CnLaw.Semantics.EarthquakeEmergency.Response.safety_independent"
+  },
+  {
+    "law_id": "cn_04_033",
+    "article": "60",
+    "module": "CnLaw.Semantics.Administrative.EarthquakeEmergency.Response",
+    "theorem": "CnLaw.Semantics.EarthquakeEmergency.Response.fault_veto"
+  },
+  {
+    "law_id": "cn_04_033",
+    "article": "61",
+    "module": "CnLaw.Semantics.Administrative.EarthquakeEmergency.Response",
+    "theorem": "CnLaw.Semantics.EarthquakeEmergency.Response.handback_order"
+  },
+  {
+    "law_id": "cn_04_033",
+    "article": "66",
+    "module": "CnLaw.Semantics.Administrative.EarthquakeEmergency.Response",
+    "theorem": "CnLaw.Semantics.EarthquakeEmergency.Response.planning_routes"
+  },
+  {
+    "law_id": "cn_04_033",
+    "article": "66",
+    "module": "CnLaw.Semantics.Administrative.EarthquakeEmergency.Response",
+    "theorem": "CnLaw.Semantics.EarthquakeEmergency.Response.unknown_grade"
+  }
+]

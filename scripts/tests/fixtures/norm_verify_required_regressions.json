@@ -849,5 +849,38 @@
         "declaration": "NormSemanticsPilot.constitution"
       }
     ]
+  },
+  {
+    "function": "CnLaw.Semantics.CompanyLaw.ReductionRepurchase.votesBindingReview",
+    "arguments": [
+      {
+        "declaration": "CnLaw.Semantics.CompanyLaw.ReductionRepurchase.votesBinding"
+      },
+      {
+        "declaration": "NormSemanticsPilot.companyLaw"
+      }
+    ]
+  },
+  {
+    "function": "CnLaw.Semantics.CompanyLaw.ReductionRepurchase.timesBindingReview",
+    "arguments": [
+      {
+        "declaration": "CnLaw.Semantics.CompanyLaw.ReductionRepurchase.timesBinding"
+      },
+      {
+        "declaration": "NormSemanticsPilot.companyLaw"
+      }
+    ]
+  },
+  {
+    "function": "CnLaw.Semantics.CompanyLaw.ReductionRepurchase.documentedBindingReview",
+    "arguments": [
+      {
+        "declaration": "CnLaw.Semantics.CompanyLaw.ReductionRepurchase.documentedBinding"
+      },
+      {
+        "declaration": "NormSemanticsPilot.companyLaw"
+      }
+    ]
   }
 ]

@@ -1,63 +1,35 @@
 # Code Ownership & Automated Review Routing for lean-cn-law
 # See GOVERNANCE.md and docs/maintainer-playbook.md for domain-matched review standards.
 #
-# Anti-flood & opt-in routing policy:
-# - CODEOWNERS is a soft review-routing list (`require_code_owner_review` is disabled on main),
-#   not an attribution roster (see README.md / site/assets/contributors.json for equal credits).
+# Routing policy (Discussion #2739, Batch 2):
+# - High-impact paths point at GitHub Teams; individual review routing is retired.
+# - Routine paths — department-law semantics, generated skeletons, examples, findings,
+#   corpora, general docs and docs/mapping — stay OUT of CODEOWNERS and are handled by
+#   triage labels plus the open review pool.
 # - No global `*` wildcard owner rule (prevents review-email floods on routine PRs).
-# - @YinkaiYu is pinged only for constitutional and governance files below;
-#   @taohuang1998th-droid is pinged only for the six governance files below.
-# - Community & technical coordinators and domain maintainers can opt in, rotate, or trim
-#   their routes anytime via PR or GitHub Discussions:
-#   https://github.com/lean-cn-law/lean-cn-law/discussions
-# - Pending maintain-invitation handles (add once accepted):
-#   @1152405245hwc-coder (Findings / Legal Review / Economic / Administrative),
-#   @yuhaodi11-maker (Findings / Doctrinal & Semantics),
-#   @Luminous50 (Economic/Taxation),
-#   @congwen-dotcom (Criminal / Economic/Taxation).
+# - Not an attribution roster: equal credits live in README.md and site/assets/contributors.json.
+# - Every team referenced here must keep write permission on this repository.
+#   Team rosters: https://github.com/orgs/lean-cn-law/teams
 
-# Core Lean 4 kernel, generated skeletons, examples, findings, tooling, and Agent Skills
-/CnLaw/Kernel/ @zaenzhang @maix00 @Sierror0908 @Charlie-Wang-03 @Penryn-wu
-/CnLaw/Generated/ @zaenzhang @maix00 @laazy @mengmengjiang1999
-/CnLaw/Examples/ @zaenzhang @maix00
-/CnLaw/Findings/ @Penryn-wu @King-ty @ripple-zhu @Charlie-Wang-03
-/scripts/ @zaenzhang @Acfufu @laazy @King-ty @Sierror0908 @mengmengjiang1999 @asecond001
-/.agents/skills/ @crazywoola @Acfufu @laazy @zaenzhang @Penryn-wu
+# Core Lean 4 kernel, verification tooling, workflows, and Agent Skills
+/CnLaw/Kernel/ @lean-cn-law/kernel-and-ci
+/scripts/ @lean-cn-law/kernel-and-ci
+/.agents/skills/ @lean-cn-law/governance
 
-# Statutory corpora & semantic audit review packets
-/corpus/ @laazy @WenjieChenfromChina @mengmengjiang1999 @asecond001
-/reports/national_300_semantic_audit/ @maix00 @Nimm0ny @King-ty
+# Bilingual web portal (site reviewers; QR images additionally always include the community lead)
+/site/ @lean-cn-law/site-and-docs
+/site/assets/wechat-group-qr.png @lean-cn-law/site-and-docs @crazywoola
+/site/wechat/uplocal/qrcode.png @lean-cn-law/site-and-docs @crazywoola
 
-# Legal Semantics — Constitution + all 8 PRC legal departments + shared primitives (opt-in domain routing)
-/CnLaw/Semantics/Constitution/ @Sierror0908 @youwei16
-/CnLaw/Semantics/Constitutional/ @Sierror0908 @youwei16
-/CnLaw/Semantics/CivilCommercial/ @laazy @WenjieChenfromChina @GarrisonDivision @ripple-zhu
-/CnLaw/Semantics/CivilCommercial/Bankruptcy/ @weartem13 @ripple-zhu
-/CnLaw/Semantics/Administrative/ @King-ty @asecond001
-/CnLaw/Semantics/Economic/ @GarrisonDivision @King-ty @alexfanzong
-/CnLaw/Semantics/Economic/Taxation/ @GarrisonDivision @zaenzhang
-/CnLaw/Semantics/Social/ @laazy @WenjieChenfromChina @King-ty
-/CnLaw/Semantics/Ecology/ @youwei16 @xueli142 @Nimm0ny
-/CnLaw/Semantics/Criminal/ @weartem13 @tongkeliu
-/CnLaw/Semantics/Procedural/ @King-ty @tongkeliu
-/CnLaw/Semantics/Shared/ @zaenzhang @maix00 @Sierror0908
-
-# General documentation & bilingual web portal
-/docs/ @laazy @WenjieChenfromChina @alexfanzong
-/site/ @LianghongMo @Acfufu
-# Keep the site reviewers and include the community lead on both WeChat QR images.
-/site/assets/wechat-group-qr.png @LianghongMo @Acfufu @crazywoola
-/site/wechat/uplocal/qrcode.png @LianghongMo @Acfufu @crazywoola
-
-# Constitutional, Governance & Strategic Decision files
-# Placed LAST so GitHub's last-matching-pattern rule ensures these override /docs/.
-/AGENTS.md @YinkaiYu @taohuang1998th-droid @crazywoola @Penryn-wu
-/GOVERNANCE.md @YinkaiYu @taohuang1998th-droid @crazywoola @laazy
-/LICENSE @YinkaiYu @taohuang1998th-droid @crazywoola
-/docs/decisions.md @YinkaiYu @taohuang1998th-droid @crazywoola @Penryn-wu
-/docs/ROADMAP.md @YinkaiYu @taohuang1998th-droid @crazywoola
-/docs/en/ROADMAP.md @YinkaiYu @taohuang1998th-droid @crazywoola
-/.github/ @YinkaiYu @zaenzhang @crazywoola
-# Preserve governance reviewers on the more specific Actions routes and add co-technical leads.
-/.github/workflows/ @YinkaiYu @zaenzhang @crazywoola @Acfufu @laazy
-/.github/actions/ @YinkaiYu @zaenzhang @crazywoola @Acfufu @laazy
+# Constitution, governance & strategic decision files
+# Placed LAST so GitHub's last-matching-pattern rule keeps these overrides intact.
+/AGENTS.md @lean-cn-law/governance
+/ARCHITECTURE.md @lean-cn-law/governance
+/GOVERNANCE.md @lean-cn-law/governance
+/LICENSE @lean-cn-law/governance
+/docs/decisions.md @lean-cn-law/governance
+/docs/ROADMAP.md @lean-cn-law/governance
+/docs/en/ROADMAP.md @lean-cn-law/governance
+/.github/ @lean-cn-law/governance
+/.github/workflows/ @lean-cn-law/kernel-and-ci
+/.github/actions/ @lean-cn-law/kernel-and-ci

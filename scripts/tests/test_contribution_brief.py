@@ -184,6 +184,47 @@ class EntryTests(unittest.TestCase):
         self.assertEqual(sample["history"], ["objection issues/1#issuecomment-1"])
         self.assertEqual(list(brief.batches(groups, "fixed", "missing")), [])
 
+    def test_same_clause_keeps_distinct_historical_targets(self):
+        targets = {"74b6f4018558": "水污染防治法", "b76773a1b92b": "大气污染防治法",
+                   "d0a030b320e3": "海洋环境保护法"}
+        rows = [dict(id=rid, title="《示例解释》第1条第3款", dep="司法解释",
+                     evidence={"sources": [["ji_static_audit", rid]]}) for rid in targets]
+        batch, = brief.batches([[], [], [], rows], "fixed")
+        self.assertEqual(batch["count"], 3)
+        self.assertEqual([x["id"] for x in batch["examples"]], list(targets))
+        data = dict(batches=[batch], github="offline", roadmap=[], seed="fixed", next="")
+        lines = list(brief.concise(data, ""))
+        for item in batch["examples"]:
+            note, = item["historical_references"]
+            self.assertEqual(note["source_id"], item["id"])
+            self.assertEqual(note["target_short_title"], targets[item["id"]])
+            line, = [line for line in lines if f"历史引证 {item['id']}" in line]
+            self.assertIn(targets[item["id"]], line)
+            self.assertIn("2023-09-01", line)
+            self.assertIn("2026-08-15", line)
+            self.assertIn("法释〔2023〕5号", line)
+            self.assertIn("https://www.court.gov.cn/zixun/xiangqing/408932.html", line)
+
+    @patch.object(brief.build_review, "rows")
+    def test_source_repeal_requires_matching_channel_and_category(self, read):
+        read.return_value = [
+            dict(category="repeal_cascade_lag", source_artifact="results/ji_static_audit/faults.jsonl",
+                 source_id="active"),
+            dict(category="repealed_source_historical_ref", source_artifact="other", source_id="active"),
+            dict(category="repealed_source_historical_ref", source_artifact="results/ji_static_audit/faults.jsonl",
+                 source_id="old", target_short_title="甲法", source_repealed_on="2020-01-01",
+                 anchor_date="2021-01-01", source_repealing_instrument="乙解释",
+                 source_repealing_official_url="https://example.org"),
+        ]
+        rows = [dict(id="active", title="《甲解释》", dep="测试",
+                     evidence={"sources": [["ji_static_audit", "active"], ["other", "old"]]}),
+                dict(id="merged", title="《甲解释》", dep="测试", aliases=["old"],
+                     evidence={"sources": [["ji_static_audit", "old"]]})]
+        batch, = brief.batches([[], [], [], rows], "fixed")
+        active, merged = batch["examples"]
+        self.assertNotIn("historical_references", active)
+        self.assertEqual(merged["historical_references"][0]["source_id"], "old")
+
     def test_seed_replays_and_spreads_equivalent_batches(self):
         rows = [{"id": str(i), "title": f"法{i}", "dep": "测试"} for i in range(12)]
         groups = [[], rows, [], []]

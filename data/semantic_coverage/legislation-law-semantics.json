@@ -1,0 +1,728 @@
+[
+  {
+    "law_id": "cn_02_035",
+    "article": "1",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.GeneralAndAuthority",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.GeneralAndAuthority.art1_purpose_requires_constitutional_basis"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "2",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.GeneralAndAuthority",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.GeneralAndAuthority.art2_rules_use_relevant_provisions_tier"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "3",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.GeneralAndAuthority",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.GeneralAndAuthority.art3_guidance_conjunction"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "4",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.GeneralAndAuthority",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.GeneralAndAuthority.art4_development_principle_conjunction"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "5",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.GeneralAndAuthority",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.GeneralAndAuthority.art5_legality_fails_on_competence_or_procedure_defect"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "6",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.GeneralAndAuthority",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.GeneralAndAuthority.art6_democracy_requires_openness_and_participation"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "7",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.GeneralAndAuthority",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.GeneralAndAuthority.art7_norm_quality_requires_executability"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "8",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.GeneralAndAuthority",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.GeneralAndAuthority.art8_core_values_conjunction"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "9",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.GeneralAndAuthority",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.GeneralAndAuthority.art9_reform_unity_requires_both_axes"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "10",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.GeneralAndAuthority",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.GeneralAndAuthority.art10_npcsc_cannot_enact_basic_law_without_delegation"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "10",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.GeneralAndAuthority",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.GeneralAndAuthority.art10_npcsc_recess_amendment_iff"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "14",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.GeneralAndAuthority",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.GeneralAndAuthority.art14_enacted_law_terminates_delegation"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "15",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.GeneralAndAuthority",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.GeneralAndAuthority.art15_compliance_iff"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "15",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.GeneralAndAuthority",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.GeneralAndAuthority.art15_subdelegation_invalidates_exercise"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "16",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.GeneralAndAuthority",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.GeneralAndAuthority.art16_followup_tracks_maturity"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "16",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.GeneralAndAuthority",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.GeneralAndAuthority.art16_pilot_requires_npc_or_npcsc"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "17",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.NpcProcedure",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.NpcProcedure.art17_presidium_direct_others_require_listing"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "18",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.NpcProcedure",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.NpcProcedure.art18_thirty_deputy_threshold"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "19",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.NpcProcedure",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.NpcProcedure.art19_requires_deputy_feedback"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "20",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.NpcProcedure",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.NpcProcedure.art20_invalid_date_undetermined"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "20",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.NpcProcedure",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.NpcProcedure.art20_one_month_cutoff_boundary"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "21",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.NpcProcedure",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.NpcProcedure.art21_briefing_required_when_requested"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "22",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.NpcProcedure",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.NpcProcedure.art22_review_conjunction"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "23",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.NpcProcedure",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.NpcProcedure.art23_missing_constitutionality_explanation_fails"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "24",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.NpcProcedure",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.NpcProcedure.art24_conference_must_report_to_presidium"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "25",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.NpcProcedure",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.NpcProcedure.art25_withdrawal_requires_presidium_consent"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "26",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.NpcProcedure",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.NpcProcedure.art26_requires_plenary_decision"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "27",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.NpcProcedure",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.NpcProcedure.art27_exact_half_fails"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "27",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.NpcProcedure",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.NpcProcedure.art27_strict_majority_boundary"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "28",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.NpcProcedure",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.NpcProcedure.art28_promulgation_requires_presidential_order"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "29",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure.art29_council_direct_others_gated"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "30",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure.art30_ten_member_threshold_and_non_inclusion_duty"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "31",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure.art31_special_exception_does_not_waive_deputy_invitation"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "32",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure.art32_fewer_than_three_readings_fails_default"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "33",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure.art33_single_reading_requires_narrow_consensus_or_emergency"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "34",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure.art34_sponsor_attendance_mandatory"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "35",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure.art35_committee_opinion_required"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "36",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure.art36_unadopted_opinion_requires_feedback"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "37",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure.art37_plenary_required"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "38",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure.art38_disagreement_requires_report"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "39",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure.art39_hearing_mandatory_on_major_interest_shift"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "40",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure.art40_thirty_day_comment_boundary"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "41",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure.art41_compilation_iff"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "42",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure.art42_conducted_assessment_must_be_explained"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "43",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure.art43_withdrawal_requires_council_consent"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "44",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure.art44_strict_majority_and_deferral"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "45",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure.art45_before_two_years_not_terminable"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "46",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure.art46_requires_council_decision"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "47",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.StandingCommitteeProcedure.art47_promulgation_iff"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "48",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.InterpretationAndWork",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.InterpretationAndWork.art48_exclusive_to_npcsc_and_requires_ground"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "49",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.InterpretationAndWork",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.InterpretationAndWork.art49_provincial_npcsc_cannot_submit_related_bill"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "50",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.InterpretationAndWork",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.InterpretationAndWork.art50_agenda_iff"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "51",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.InterpretationAndWork",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.InterpretationAndWork.art51_deliberation_conjunction"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "52",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.InterpretationAndWork",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.InterpretationAndWork.art52_interp_strict_majority_boundary"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "53",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.InterpretationAndWork",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.InterpretationAndWork.art53_interpretation_has_statutory_force"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "54",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.InterpretationAndWork",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.InterpretationAndWork.art54_leading_role_belongs_to_npc_or_npcsc"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "55",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.InterpretationAndWork",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.InterpretationAndWork.art55_codification_shares_quality_mandate"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "56",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.InterpretationAndWork",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.InterpretationAndWork.art56_plan_must_be_approved_and_published"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "57",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.InterpretationAndWork",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.InterpretationAndWork.art57_early_participation_mandatory"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "58",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.InterpretationAndWork",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.InterpretationAndWork.art58_amendment_requires_comparison_text"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "59",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.InterpretationAndWork",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.InterpretationAndWork.art59_unconditional_before_agenda_blocked_after"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "60",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.SupportingAndTechnical",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.SupportingAndTechnical.art60_npc_rejected_bill_must_return_to_npc"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "61",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.SupportingAndTechnical",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.SupportingAndTechnical.art61_missing_or_invalid_date_rejected"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "62",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.SupportingAndTechnical",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.SupportingAndTechnical.art62_only_npcsc_gazette_is_standard_text"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "63",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.SupportingAndTechnical",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.SupportingAndTechnical.art63_standalone_repeal_requires_order_but_superseding_law_exempts"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "64",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.SupportingAndTechnical",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.SupportingAndTechnical.art64_inconsistency_triggers_explanation_and_necessary_bill"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "65",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.SupportingAndTechnical",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.SupportingAndTechnical.art65_numbering_styles_exact"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "66",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.SupportingAndTechnical",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.SupportingAndTechnical.art66_overdue_without_explanation_fails"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "67",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.SupportingAndTechnical",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.SupportingAndTechnical.art67_conducted_evaluation_must_report"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "68",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.SupportingAndTechnical",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.SupportingAndTechnical.art68_applies_to_npc_and_npcsc_decisions"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "69",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.SupportingAndTechnical",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.SupportingAndTechnical.art69_reply_must_be_filed_with_npcsc"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "70",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.SupportingAndTechnical",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.SupportingAndTechnical.art70_outreach_office_conjunction"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "71",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.SupportingAndTechnical",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.SupportingAndTechnical.art71_publicity_conjunction"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "72",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.AdministrativeRegulations",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.AdministrativeRegulations.art72_delegated_mature_requires_law_request"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "73",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.AdministrativeRegulations",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.AdministrativeRegulations.art73_law_projects_must_align_with_npcsc"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "74",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.AdministrativeRegulations",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.AdministrativeRegulations.art74_no_publication_exception_preserves_consultation"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "75",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.AdministrativeRegulations",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.AdministrativeRegulations.art75_review_conjunction"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "76",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.AdministrativeRegulations",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.AdministrativeRegulations.art76_decision_follows_organic_law"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "77",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.AdministrativeRegulations",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.AdministrativeRegulations.art77_joint_order_restricted_to_defense"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "78",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.AdministrativeRegulations",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.AdministrativeRegulations.art78_only_state_council_gazette_standard"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "79",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.AdministrativeRegulations",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.AdministrativeRegulations.art79_requires_state_council_and_bounded_scope"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "80",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.LocalLegislation",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.LocalLegislation.art80_conflict_with_superior_law_blocks"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "81",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.LocalLegislation",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.LocalLegislation.art81_conflict_branch_has_no_statutory_deadline"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "81",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.LocalLegislation",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.LocalLegislation.art81_non_exempt_city_needs_schedule_and_filing"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "83",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.LocalLegislation",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.LocalLegislation.art83_regional_legislation_conjunction"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "84",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.LocalLegislation",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.LocalLegislation.art84_distinct_authorization_bases"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "85",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.LocalLegislation",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.LocalLegislation.art85_three_adaptation_red_lines"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "86",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.LocalLegislation",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.LocalLegislation.art86_major_matter_cannot_bypass_plenary"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "87",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.LocalLegislation",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.LocalLegislation.art87_unified_deliberation_report_required"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "88",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.LocalLegislation",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.LocalLegislation.art88_approval_required_before_municipal_or_autonomous_announcement"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "89",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.LocalLegislation",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.LocalLegislation.art89_only_local_gazette_is_standard"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "90",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.LocalLegislation",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.LocalLegislation.art90_local_outreach_conjunction"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "91",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.RulesAndSpecialNorms",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.RulesAndSpecialNorms.art91_no_basis_blocks_rights_reduction_and_power_expansion"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "92",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.RulesAndSpecialNorms",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.RulesAndSpecialNorms.art92_two_or_more_departments_forbids_unilateral"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "93",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.RulesAndSpecialNorms",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.RulesAndSpecialNorms.art93_provisional_two_year_triggers_local_legislation"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "94",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.RulesAndSpecialNorms",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.RulesAndSpecialNorms.art94_procedure_delegation_iff"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "95",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.RulesAndSpecialNorms",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.RulesAndSpecialNorms.art91_art95_non_ministry_meeting_mismatch"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "96",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.RulesAndSpecialNorms",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.RulesAndSpecialNorms.art96_department_and_local_heads_disjoint"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "97",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.RulesAndSpecialNorms",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.RulesAndSpecialNorms.art97_standard_text_distinct_by_rule_kind"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "98",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview.art98_constitution_binds_all_other_norms"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "99",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview.art99_central_hierarchy_strict_asymmetric"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "100",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview.art100_municipal_local_reg_not_above_provincial_gov_rule"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "101",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview.art101_priority_requires_lawful_adaptation_and_territory"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "102",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview.art102_departmental_and_local_rules_equal_force"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "103",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview.art103_new_general_vs_old_special_unresolved"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "107",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview.art107_rule_only_grounds_excluded_for_statutes"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "108",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview.art108_npcsc_cannot_revoke_its_own_approved_autonomous_reg"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "109",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview.art109_thirty_day_and_adaptation_explanation_required"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "110",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview.art110_six_organs_request_and_target_scope"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "111",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview.art111_npc_et_al_leaves_supervision_reg_open"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "112",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview.art108_art112_autonomous_region_revocation_deadlock"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "112",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview.art112_two_month_feedback_boundary"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "113",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview.art110_art113_request_feedback_gap"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "114",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview.art114_other_organ_procedure_iff"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "115",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview.art115_out_of_remit_request_must_be_transferred"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "116",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview.art116_cleanup_iff"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "117",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.RulesAndSpecialNorms",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.RulesAndSpecialNorms.art117_military_norms_confined_to_armed_forces"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "118",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.ApplicationAndReview.art118_supervision_regulation_filing_and_review_gap"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "118",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.RulesAndSpecialNorms",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.RulesAndSpecialNorms.art118_supervision_regulation_has_no_explicit_filing_days"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "119",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.RulesAndSpecialNorms",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.RulesAndSpecialNorms.art119_thirty_day_filing_and_local_court_bar"
+  },
+  {
+    "law_id": "cn_02_035",
+    "article": "120",
+    "module": "CnLaw.Semantics.Constitutional.LegislationLaw.RulesAndSpecialNorms",
+    "theorem": "CnLaw.Semantics.Constitutional.LegislationLaw.RulesAndSpecialNorms.art120_2023_amendment_effective_boundary"
+  }
+]

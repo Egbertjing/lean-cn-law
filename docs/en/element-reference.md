@@ -13,6 +13,14 @@ Once the Layer-2 pipeline compiles all 300 national statutes into 48,546 Hohfeld
 3. **Core split (`core`, 1,800 paragraphs)**: Prior to annotation, compute the SHA-256 digest of the UTF-8 string `element-v1/{law_id}/{article}/{para}`. Keep the lowest-digest paragraph per article, then rank articles using paragraph index `0`. Reserve each statute's top-ranked article first and fill remaining slots in global digest order to reach 1,800 distinct articles across 15 laws (892 from the *Civil Code*).
 4. **Targeted departmental split (`supplement`, 130 paragraphs)**: Drawn outside the core frame across all nine normative categories (the Constitution plus all eight legal departments). Within each department, take up to three distinct articles in order for monetary/proportional cues, time limits, provisos, conditions, and general prose (ranked by digest and requiring a final Chinese full stop), producing 10 rows for the Constitution and 15 for each of the other eight departments. This split is always scored separately from `core`.
 
+### How to check that reviewers received the same sample
+
+The sample includes paragraph 1 of Civil Code Article 18. Substituting paragraph 2 with its own text and line numbers would still give 1,800 distinct articles with valid sources, yet reviewers would see a different condition.
+
+Before generating the reference, exporting a blind sheet or scoring, the scripts check separate SHA-256 digests for the core and supplemental samples. Each group is sorted by law ID, article string and paragraph number. The digests cover text, edition and source locations. They exclude `fields` and `kind_origin`, so reordering rows or revising annotations leaves them unchanged.
+
+On `sample_drift`, rerun the pinned-mirror check below and compare the affected group's locations, texts and sources. For an intentional sample revision, rerun selection over the full candidate pool and review the changes before labeling. Then update `SAMPLE_SHA256` in `scripts/element_reference.py` and record the version. Reordering the submitted rows alone cannot reveal which original paragraph was displaced.
+
 ## Six-field schema and abstention semantics
 
 Each JSONL record identifies a unique `(law_id, article, para)` (inserted articles use forms like `17-1`, paragraphs start at `1`). Mirror provenance uses `title`, `effective_date`, `mirror_path`, and `line`, while core rows add `corpus_id`, `corpus_path`, and `corpus_line`; `text` preserves the parsed paragraph. Every entry under `fields` is a deduplicated string array—modalities use kernel enum names, while the other five fields contain contiguous spans from the source paragraph.

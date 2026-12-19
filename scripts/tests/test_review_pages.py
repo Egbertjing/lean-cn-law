@@ -13,6 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import build_defect_ledger
 import build_review as review
 import review_proof_version
+from verification import ci_scope
 
 
 class ReviewTests(unittest.TestCase):
@@ -76,6 +77,10 @@ class ReviewTests(unittest.TestCase):
         semantic, _, numeric, static = self.data["groups"]
         ledger = self.ledger
         merged = [r for r in semantic + numeric + static if r["dep"] != "行政法规"]
+        scope, = [r for r in merged if r["id"] == "361dfe5b9568"]
+        self.assertEqual(scope["evidence"]["sources"], [["norm_verify", scope["id"]]])
+        self.assertNotIn(scope["id"], {item["primary_id"] for item in ledger["items"]})
+        merged.remove(scope)
         self.assertEqual({r["id"] for r in merged}, {r["primary_id"] for r in ledger["items"]})
         self.assertEqual({i for r in merged for i in [r["id"], *r["aliases"]]},
                          {x["id"] for item in ledger["items"] for x in item["source_ids"]})
@@ -375,6 +380,8 @@ class ReviewTests(unittest.TestCase):
                 self.run_pilot(incomplete, missing_part_probe, lang, setup)
 
     def run_pilot(self, data, probe, lang="zh", setup=""):
+        if ci_scope.browser_tests_skipped():
+            self.skipTest("statute-only change: headless browser probes skipped")
         browser = shutil.which("google-chrome") or shutil.which("chromium") or shutil.which("chrome")
         if not browser:
             self.skipTest("Chrome or Chromium not on PATH")
@@ -385,9 +392,11 @@ class ReviewTests(unittest.TestCase):
             page.write_text(f'<html lang="{lang}"><meta charset="utf-8"><main id="review"></main>'
                             f'<script type="application/json" id="review-data">{payload}</script>'
                             f'<script>{setup}</script><script>{script}</script><script>{probe}</script>', encoding="utf-8")
+            # A sibling headless probe stalled 41.4 s on a shared runner (#2680);
+            # keep a bounded failure with room for cold starts.
             result = subprocess.run([browser, "--headless", "--disable-background-networking",
                                      f"--user-data-dir={tmp}/profile", "--dump-dom", page.as_uri()],
-                                    check=True, capture_output=True, timeout=40)
+                                    check=True, capture_output=True, timeout=120)
             self.assertIn(b"<body>passed</body>", result.stdout[-300:], result.stderr[-500:])
 
     def test_follow_up_isolates_same_key_history_and_exports_complete_results(self):
@@ -423,6 +432,7 @@ class ReviewTests(unittest.TestCase):
           if(!el("earlier") || el("why").value || !el("save").disabled ||
              !el("case").textContent.includes("Example.helper"))return;
           let blob;
+          const blobUrl=URL.createObjectURL.bind(URL);
           URL.createObjectURL=x=>{blob=x;return "blob:test";};
           HTMLAnchorElement.prototype.click=()=>{};
           el("results").click();
@@ -436,10 +446,43 @@ class ReviewTests(unittest.TestCase):
           if(blob || !el("message").textContent.includes(id))return;
           el("why").value="current";el("why").oninput();
           el("finish").click();el("results").click();
-          const result=JSON.parse(await blob.text());
+          // Chrome can dump the DOM before an asynchronous Blob read completes.
+          // Read the exported bytes from the real in-memory URL before returning.
+          const url=blobUrl(blob), read=new XMLHttpRequest();
+          read.open("GET",url,false);
+          try { read.send(); } finally { URL.revokeObjectURL(url); }
+          const result=JSON.parse(read.responseText);
           if(result.id===id && result.key===key && result.reason==="current" &&
              result.assessment==="yes" && result.sources[0]==="public reference")
             document.body.textContent="passed";
+        })();
+        """
+        for lang in ("zh", "en"):
+            with self.subTest(lang=lang):
+                self.run_pilot(data, probe, lang)
+
+    def test_norm_card_is_not_a_ledger_finding_or_proof(self):
+        scope, = [r for r in self.data["groups"][0] if r["id"] == "361dfe5b9568"]
+        finding = dict(scope, id="finding", kind="other", title="Finding",
+                       url=scope["url"] + "?other", theorems=["Example.theorem"])
+        data = dict(self.data, groups=[[scope, finding], [], [], []], practice=False, pilot=[])
+        probe = r"""
+        (()=>{
+          const [scope,finding]=JSON.parse(document.getElementById("review-data").textContent).groups[0];
+          const entry=r=>document.getElementById("r-"+r.id);
+          const material=document.getElementById("material");
+          const select=value=>{material.value=value; material.oninput();};
+          document.getElementById("state").value="4";
+          select("0");
+          if(!/1 项跨来源合并去重总清单|1-item deduplicated defect ledger/.test(
+              document.querySelector(".rv-tabs + .rv-scope-note").textContent))return;
+          if(!entry(scope).querySelector('a[href="'+scope.url+'"]') ||
+              entry(finding).querySelector('a[href="'+finding.url+'"]'))return;
+          select("1");
+          if(entry(scope) || !entry(finding))return;
+          select("3");
+          if(!entry(scope) || entry(finding))return;
+          document.body.textContent="passed";
         })();
         """
         for lang in ("zh", "en"):

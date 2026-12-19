@@ -1,56 +1,20 @@
 # 仓库架构与开发者指南
 
-> **定位说明**：仓库最高原则与不可妥协红线见根目录 [`AGENTS.md`](../AGENTS.md)；PR 审查与发布维护实操见 [`docs/maintainer-playbook.md`](maintainer-playbook.md)；阶段快照与维护者决策见 [`docs/STATUS.md`](STATUS.md) 与 [`docs/decisions.md`](decisions.md)。本文档属于仓库普通文档系统，提供目录结构、工具链环境、全量校验流水线以及新增一部中国法律的标准开发步骤。
+> **定位说明**：仓库最高原则与不可妥协红线见根目录 [`AGENTS.md`](../AGENTS.md)；顶层目录正交契约与架构不变量见根目录 [`ARCHITECTURE.md`](../ARCHITECTURE.md)；PR 审查与发布维护实操见 [`docs/maintainer-playbook.md`](maintainer-playbook.md)；阶段快照与维护者决策见 [`docs/STATUS.md`](STATUS.md) 与 [`docs/decisions.md`](decisions.md)。本文档聚焦工具链环境、全量校验流水线以及新增一部中国法律的标准开发步骤。
 
 ---
 
-## 一、目录结构与变更边界
+## 一、目录契约与变更边界
 
-```text
-lean-cn-law/
-├── .agents/skills/         # 官方 Agent Skills 套件与索引（面向所有兼容 AI 助手）
-├── corpus/                 # 官方规范性文本逐字原文 + manifest.json（仅通过 fetch_corpus.py 更新）
-├── CnLaw/
-│   ├── Kernel/             # 手写核心原语（Basic, Fault, Norm, Index, Edition, TemporalValidity, LawSource, LegalModel, TextPosition, TimePeriod, StatutoryHolidayCalendar, Allocation, VotingThreshold, RulePair, ThresholdChange, Organization, Interpretation, InterpretiveAuthority 等）
-│   ├── Generated/          # scripts/build_skeleton.py 自动生成（按法律部门分目录），严禁手改！
-│   ├── Semantics/          # 手写深度语义建模与修法补丁定理（按 8 大目录 CnLaw/Semantics/<Dept>/ 维护）
-│   ├── Findings/           # 全网扫描与深度证成的机器证明汇总模块
-│   ├── Examples/           # 跨法条冲突、边界示例与演示模块
-│   └── AxiomAudit.lean     # 全量公开定理 #print axioms 审计文件（自动同步，专题 PR 勿手改）
-├── CnLawNational/          # 独立 Lake 库：全国 300 部法律 Layer-1 骨架（S/）与 Layer-2 Norm IR（N/）
-├── scripts/
-│   ├── civil_source_specs.json # 民法典及民事司法解释官方来源、文号、版本与 SHA-256 锁定配置
-│   ├── civil_sources.py    # 民事司法解释规格加载与 fail-closed 完整性校验
-│   ├── court_sources.py    # 最高法/政府官网限定正文抓取与 SHA-256 锁定器
-│   ├── fetch_corpus.py     # 拉取官方条文并生成 SHA-256 清单
-│   ├── parsers.py          # 多格式解析器（单文件、逐条目录及无条号批复）
-│   ├── build_skeleton.py   # 生成 Lean 骨架、分块引用证明（allRefsOk_append）、reports/ 与 results/（含 --check）
-│   ├── build_defect_ledger.py # 汇总跨来源线索并构建去重复核总清单 results/unified_defects_ledger.json（含 --check / --check-topic）
-│   ├── build_site.py       # 合成双语研究报告、进度仪表盘、疑似漏洞复核中心与在线项目文档（含 --check / --check-topic）
-│   ├── build_review.py     # 生成在线及离线复核页、试点页
-│   ├── generation/site_output.py # 按需写入文件、生成 Pages 发布目录并检查本地链接
-│   ├── repo_rsi_digest.py  # 维护者协同治理体检（RSI）摘要与高信噪比 Issue/PR 标签分流引擎
-│   ├── sync_contributors.py # 汇总提交、PR、Issue 及讨论与逐行审查评论的作者，刷新网站与双语 README 贡献者墙
-│   ├── test_labor_corpus.py # 官网抓取范围及局部废止回归测试
-│   ├── tests/              # 官网正文抽取、民事语料防篡改、贡献者同步与仓库基建单元测试（目录布局见 scripts/README.md，含 generation/、verification/、reporting/）
-│   ├── check_semantics_conformance.py # Semantics 架构、法源、版别与 scripts/**/*.lean 边界的增量门禁（驱动 CnLawNormVerify/Conformance.lean）
-│   ├── verify.py           # 核心核验套件（语料、测试、Lean 构建、CnLawNormVerify/Inventory.lean 清单与公理审计）
-│   └── verify_all.py       # 本地全量验收入口，复用 CI 核验阶段
-├── reports/                # 骨架审计统计 JSON（自动生成）
-├── results/                # 对齐 lexifina/lean-us-law SCHEMA.md 的结构化缺陷表（自动生成）
-├── docs/                   # 中英双语研究文档、分片映射（mapping/）、专题笔记（topics/<dept>/）、开发者指南与维护者手册（含 docs/en/）
-├── site/                   # 中英双语在线门户、assets/{app.js, contributors.json}、分期报告与科普页面
-├── build/site/             # 由 --output-dir 生成的 Pages 发布目录，Git 忽略
-├── Main.lean               # 可执行审计入口（lake exe cnlaw-audit）
-├── LICENSE                 # Apache License 2.0
-├── NOTICE                  # 官方规范性文本公有领域版权说明（著作权法第5条第1项）
-├── .gitattributes          # 统一 LF 换行（防止 Windows CRLF 破坏 --check 与 lean-toolchain）
-├── lakefile.toml           # Lake 构建清单（纯 Lean 4，无外部包依赖）
-├── lake-manifest.json      # 锁定零外部包依赖清单
-└── .github/                # CI 验证（ci.yml）、Pages 部署（pages.yml）、贡献者同步（contributors.yml）与 Issue/PR 模板
-```
+全仓顶层目录职责、命名规则、跨层导入边界与 CI 布局适应度门禁（`scripts/verification/repo_layout.py`）统一维护在根目录 [**`ARCHITECTURE.md`**](../ARCHITECTURE.md)，Python 工具目录布局见 [`scripts/README.md`](../scripts/README.md)，此处不再重复抄录完整目录树。日常开发重点记住五组核心落点：
 
-**严禁手改文件**：`CnLaw/Generated/*.lean`、`CnLaw/Generated/**/*.lean`、`CnLaw.lean`、`CnLaw/AxiomAudit.lean`、`reports/skeleton_audit.json`、`results/*`、`site/assets/defects_ledger.json`、`site/defects/*.html`、`site/en/defects/*.html`、`site/research/*.html`、`site/docs/*.html`（除手写 `about-lean.html` 外）、`data/theorem_map_article_texts.json`、`data/theorem_map_coverage_snapshot.json`、`site/assets/theorem-map/{progress,explain}-data.js`、`site/{,en/}theorem-map/index.html`，以及 `README*.md`、`docs/{,en/}STATUS.md`、`docs/{,en/}legal-mapping.md` 和 `site/{,en/}index.html` 中由自动化脚本维护的标记区块。
+- **形式化源码与非库测试**：手写核心原语在 `CnLaw/Kernel/`、深度语义建模在 `CnLaw/Semantics/<Dept>/`、全网发现证明在 `CnLaw/Findings/`、独立核验层在 `CnLawNormVerify/`、非库 Lean 回归与样本归顶层测试目录（正统一至小写 `tests/`）；
+- **权威语料与手工登记**：官方原文原件在 `corpus/`（仅由 `fetch_corpus.py` 锁定），语义覆盖分片等手工输入事实在 `data/`；
+- **机器数据与人类文档**：纯机器结构化数据在 `results/`（对齐 `lexifina/lean-us-law` `SCHEMA.md`），面向人类阅读的指南、分片映射（`mapping/`）、专题笔记（`topics/`）、法学复核（`review/`）、运维手册（`runbooks/`）、工具契约（`tooling/`）与新审计报告（`reports/`）归 `docs/`；旧顶层 `reports/` 已冻结禁止新增文件；
+- **工程脚本与静态站点**：Python 管线与工具单测在 `scripts/`（含 `scripts/tests/`），双语官网门户在 `site/`（发布预演输出到 Git 忽略的 `build/site/`）；
+- **平台配置与官方技能**：`.github/` 仅保留 GitHub 平台识别的模板、CODEOWNERS 与工作流；`.agents/skills/` 存放官方 Agent Skills。
+
+**严禁手改文件**：`CnLaw/Generated/*.lean`、`CnLaw/Generated/**/*.lean`、`CnLaw.lean`、`CnLaw/AxiomAudit.lean`、`CnLawNational/AxiomAudit.lean`、`CnLawNormVerify/AxiomAudit.lean`、`reports/skeleton_audit.json`、`results/*`、`site/assets/defects_ledger.json`、`site/defects/*.html`、`site/en/defects/*.html`、`site/research/*.html`、`site/docs/*.html`（除手写 `about-lean.html` 外）、`data/theorem_map_article_texts.json`、`data/theorem_map_coverage_snapshot.json`、`site/assets/theorem-map/{progress,explain}-data.js`、`site/{,en/}theorem-map/index.html`，以及 `README*.md`、`docs/{,en/}STATUS.md`、`docs/{,en/}legal-mapping.md` 和 `site/{,en/}index.html` 中由自动化脚本维护的标记区块。
 
 ---
 
@@ -74,7 +38,7 @@ python scripts/check_semantics_conformance.py --base "<base-ref>"
 
 在 `main` 上执行无基线核验时，安装相同依赖后运行 `python scripts/verify_all.py --no-base` 与 `python scripts/sync_registry.py --check-semantics-imports`（`check_semantics_conformance.py` 为增量差异门禁，不接受 `--no-base`；全仓盘点请使用 `--inventory`）。PR 的 CI 核验使用实际检出的合并提交的第一父提交 `HEAD^1`。
 
-`scripts/verify_all.py` 是全量验收入口，覆盖注册表、缺陷台账、站点、Z3 边界反例、贡献者墙、部门隔离冷构建、核心库与全国库。其中 `scripts/verify.py` 是核心核验套件，主要包括以下 8 项：
+`scripts/verify_all.py` 是全量验收入口，覆盖注册表、缺陷台账、站点、Z3 边界反例、贡献者墙、部门隔离冷构建、核心库、全国库，以及独立验证层与跨层 advisory 桥的公理审计。其中 `scripts/verify.py` 是核心核验套件，主要包括以下 8 项：
 1. 现行及历史语料整文件 SHA-256 核验（对比 `corpus/manifest.json`），逐一核对逐条语料目录中的所有文件；对 `fetch_corpus.SPECS` 中配置官方来源的文本，另行核对固定正文指纹及来源、版本元数据，并保留民事司法解释专项检查；
 2. `scripts/tests/` 单元测试套件；
 3. `build_skeleton.py --check` 与 `sync_contributors.py --check`（离线同步一致性检查）；
@@ -87,6 +51,8 @@ python scripts/check_semantics_conformance.py --base "<base-ref>"
 定理清单以 Lean 给出的完整名称为准，支持跨行声明、Unicode 标识符、`«转义名称»`、命名空间和 `_root_`；`private theorem`、结构的证明字段投影及编译器生成的辅助定理不计入显式公开定理。源码中的每个显式公开声明都必须与编译后元数据的声明位置对应，缺少对应项会失败。当前支持标准声明及命名空间、section、mutual、`in` 等已列明的命令形式；自定义命令宏、`run_cmd` 和其他未支持的命令会明确报错，不会静默跳过。本检查不声称支持任意 Lean 元编程。
 
 递归上限检查覆盖上述源码模块、审计清单及判例回放。模块根作用域内的独立 `set_option maxRecDepth` 会报告文件、行和列，即使命令之前已有声明。源码模块和判例回放仍可在 `section`、`namespace` 或限于当前命令的 `in` 作用域内设置该选项。注释、字符串和其他选项不触发此检查。
+
+`CnLawNormVerify/AxiomAudit.lean` 是第三套审计清单，与上述两套并列：它覆盖独立验证层 `CnLawNormVerify/**` 与带 `-- @norm-verify-advisory` 标记的跨层 advisory 桥，由 `scripts/generation/build_norm_verify_audit.py` 从固定 Git 树生成，门禁为 `scripts/verification/verify_norm_verify_audit.py`（即 `verify_all.py --stage norm-verify`）。该门禁先从 Git 树枚举全部被跟踪的 `.lean` 对象并要求每个对象落入唯一声明的审计范围，新增未分类路径按路径报错；无清单的范围必须记录理由，没有替代检查的研究回放源在台账中显式记为 `GAP` 而非豁免，`COVERAGE_EXCEPTIONS` 逐项记录例外范围、原因、替代检查与尚未覆盖的部分。生成清单与门禁按名比对同一公开定理集合并一致后才把清单作为内核命令执行：内核可枚举模块的定理名由编译器环境元数据独立重新推导；扫描器覆盖对象的名字枚举在生成器与门禁两侧共用仓库扫描器，其独立证据是内核执行的实际 `#print axioms` 输出。其中携带 `#guard` 的生成桥、携带 `#guard` 的 `CnLawNormVerify/Adapter.lean` 与使用 `export` 的 `CnLawNormVerify/Comparison.lean` 不在内核清单枚举的既有命令白名单内，公开定理名改由仓库扫描器提供，审计记录仍以内核执行的 `#print axioms` 输出为准；该白名单与核心库共用，未为此放宽。核心库与全国库任何模块以任意空白或 `import all` 形式 `import CnLawNormVerify` 都会失败，仅允许 `CnLaw/Generated/**/NormVerify.lean` 形态的 advisory 桥接模块导入；对无标记模块添加 advisory 标记会被门禁拒绝，不能借此绕过内核清单。门禁还会拒绝被修改、未跟踪、被索引标记隐藏或改名为非 `.lean` 的源文件，因为内核证据必须描述固定 Git 树。
 
 `CnLaw/AxiomAudit.lean` 是仅含导入、注释和 `#print axioms` 的审计清单；定义、字符串载体或其他命令均会被拒绝。使用完整声明名登记审计；Lean 原生解析器负责名称规范化，例如 `Example.«plain»` 与 `Example.plain` 相同，而 `Example.«a.b»` 与 `Example.a.b` 不同。实际输出按规范名称逐项核对。
 

@@ -4,5 +4,6 @@ import CnLaw.Generated.Constitution.NormVerify
 import CnLaw.Generated.CivilCommercial.NormVerify
 import CnLaw.Generated.Constitutional.NormVerify
 import CnLaw.Generated.Procedural.NormVerify
+import CnLaw.Generated.Social.NormVerify
 
 /-! 汇集各法律的独立生成核验模块。 -/

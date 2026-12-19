@@ -8,9 +8,13 @@ import CnLaw.Semantics.CivilCommercial.Contracts.PropertyRenewal
 import CnLaw.Semantics.CivilCommercial.Contracts.PropertyTransition
 import CnLaw.Semantics.Shared.StatutoryTimePeriodBridge
 import CnLaw.Semantics.Shared.ComparisonConditions
+import CnLaw.Semantics.CivilCommercial.Company.ReductionRepurchase
+import CnLawNormVerify.ReductionRepurchase
 import CnLawNormVerify.Adapter
 import CnLawNational.N.CivilCommercial.S001
 import CnLawNational.S.CivilCommercial.S001
+import CnLawNational.N.CivilCommercial.S007
+import CnLawNational.S.CivilCommercial.S007
 
 /-! 按法律归属生成的独立核验入口。 -/
 
@@ -18,6 +22,11 @@ def NormSemanticsPilot.civilCode : CnLawNormVerify.Snapshot :=
   { law := "cn_03_001", edition := "2020-05-28", items := CnLawNational.N.CivilCommercial.S001.items }
 #guard CnLawNormVerify.snapshotMatchesSource NormSemanticsPilot.civilCode CnLawNational.S.CivilCommercial.S001.statute "2021-01-01"
 #guard CnLawNational.S.CivilCommercial.S001.sha256 == "326230a203be22abd8c7f14235a117b80018bbdb9f97288c69f5c0345b9cdbe5"
+
+def NormSemanticsPilot.companyLaw : CnLawNormVerify.Snapshot :=
+  { law := "cn_03_007", edition := "2023-12-29", items := CnLawNational.N.CivilCommercial.S007.items }
+#guard CnLawNormVerify.snapshotMatchesSource NormSemanticsPilot.companyLaw CnLawNational.S.CivilCommercial.S007.statute "2024-07-01"
+#guard CnLawNational.S.CivilCommercial.S007.sha256 == "e424c4b58fe9ef2c6a68fb830244f500894b4df3f3842330f162f7f7434fca34"
 
 -- @norm-verify-text-mapping {"key":["cn_03_001","2020-05-28",36,0,"2","学校、医疗机构、妇女联合会"],"owners":["CnLaw.Semantics.Social.FamilyViolence.Protection"],"spans":[[0,2],[3,7],[8,13]],"unmappedClauses":[]}
 
@@ -275,3 +284,18 @@ theorem art194_exact_calendar_and_residual_witness :
 
 end NormSemanticsPilot.ExactTimePeriod
 end
+
+#guard (fun results : List Bool => !results.isEmpty && results.all id)
+  (CnLaw.Semantics.CompanyLaw.ReductionRepurchase.timesBindingReview
+    CnLaw.Semantics.CompanyLaw.ReductionRepurchase.timesBinding
+    NormSemanticsPilot.companyLaw)
+
+#guard (fun results : List Bool => !results.isEmpty && results.all id)
+  (CnLaw.Semantics.CompanyLaw.ReductionRepurchase.votesBindingReview
+    CnLaw.Semantics.CompanyLaw.ReductionRepurchase.votesBinding
+    NormSemanticsPilot.companyLaw)
+
+#guard (fun results : List Bool => !results.isEmpty && results.all id)
+  (CnLaw.Semantics.CompanyLaw.ReductionRepurchase.documentedBindingReview
+    CnLaw.Semantics.CompanyLaw.ReductionRepurchase.documentedBinding
+    NormSemanticsPilot.companyLaw)

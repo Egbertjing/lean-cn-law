@@ -62,8 +62,10 @@ def export(statutes: list[dict]) -> bytes:
             raise ValueError(f"unsafe module name {module!r}")
         names.append(module.replace(".S.", ".N.") + ".items")
     chunks = [", ".join(names[i:i+30]) for i in range(0, len(names), 30)]
-    code = EXPORT + "".join(f"#eval emit #[{s}]\n" for s in chunks)
-    return subprocess.run(lean_cmd("lake env lean --stdin"), input=code.encode(), cwd=ROOT,
+    # Stream the same rows directly. #eval would buffer and pretty-print
+    # megabytes of JSON as elaborator diagnostics for each chunk.
+    code = EXPORT + "def main : IO Unit := do\n" + "".join(f"  emit #[{s}]\n" for s in chunks) + "  pure ()\n"
+    return subprocess.run(lean_cmd("lake env lean --stdin --run"), input=code.encode(), cwd=ROOT,
                           stdout=subprocess.PIPE, check=True).stdout.replace(b"\r\n", b"\n")
 
 
@@ -287,6 +289,7 @@ def load_reference(src: bytes, laws: dict) -> list:
                 raise ValueError(f"missing_source paragraph/{law_id}/{article}/{para}")
             paragraph, corpus_id, path = deep[key]
             check_reference_paragraph(row, paragraph, path, corpus_id=corpus_id)
+    source.check_sample(rows)
     return rows
 
 

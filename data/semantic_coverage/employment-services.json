@@ -1,0 +1,122 @@
+[
+  {
+    "law_id": "cn_06_019",
+    "article": "52",
+    "module": "CnLaw.Semantics.Social.EmploymentPromotion.Services",
+    "theorem": "CnLaw.Semantics.EmploymentPromotion.Services.difficulty_iff"
+  },
+  {
+    "law_id": "cn_06_019",
+    "article": "52",
+    "module": "CnLaw.Semantics.Social.EmploymentPromotion.Services",
+    "theorem": "CnLaw.Semantics.EmploymentPromotion.Services.independent_routes"
+  },
+  {
+    "law_id": "cn_06_019",
+    "article": "35",
+    "module": "CnLaw.Semantics.Social.EmploymentPromotion.Services",
+    "theorem": "CnLaw.Semantics.EmploymentPromotion.Services.free_iff"
+  },
+  {
+    "law_id": "cn_06_019",
+    "article": "35",
+    "module": "CnLaw.Semantics.Social.EmploymentPromotion.Services",
+    "theorem": "CnLaw.Semantics.EmploymentPromotion.Services.assistance_only"
+  },
+  {
+    "law_id": "cn_06_019",
+    "article": "53",
+    "module": "CnLaw.Semantics.Social.EmploymentPromotion.Services",
+    "theorem": "CnLaw.Semantics.EmploymentPromotion.Services.priority_iff"
+  },
+  {
+    "law_id": "cn_06_019",
+    "article": "56",
+    "module": "CnLaw.Semantics.Social.EmploymentPromotion.Services",
+    "theorem": "CnLaw.Semantics.EmploymentPromotion.Services.application_iff"
+  },
+  {
+    "law_id": "cn_06_019",
+    "article": "56",
+    "module": "CnLaw.Semantics.Social.EmploymentPromotion.Services",
+    "theorem": "CnLaw.Semantics.EmploymentPromotion.Services.roster_boundary"
+  },
+  {
+    "law_id": "cn_06_019",
+    "article": "56",
+    "module": "CnLaw.Semantics.Social.EmploymentPromotion.Services",
+    "theorem": "CnLaw.Semantics.EmploymentPromotion.Services.offer_iff"
+  },
+  {
+    "law_id": "cn_06_019",
+    "article": "56",
+    "module": "CnLaw.Semantics.Social.EmploymentPromotion.Services",
+    "theorem": "CnLaw.Semantics.EmploymentPromotion.Services.confirmation_limit"
+  },
+  {
+    "law_id": "cn_06_019",
+    "article": "56",
+    "module": "CnLaw.Semantics.Social.EmploymentPromotion.Services",
+    "theorem": "CnLaw.Semantics.EmploymentPromotion.Services.offer_count"
+  },
+  {
+    "law_id": "cn_06_019",
+    "article": "56",
+    "module": "CnLaw.Semantics.Social.EmploymentPromotion.Services",
+    "theorem": "CnLaw.Semantics.EmploymentPromotion.Services.offer_endpoints"
+  },
+  {
+    "law_id": "cn_06_019",
+    "article": "40",
+    "module": "CnLaw.Semantics.Social.EmploymentPromotion.Services",
+    "theorem": "CnLaw.Semantics.EmploymentPromotion.Services.setup_iff"
+  },
+  {
+    "law_id": "cn_06_019",
+    "article": "40",
+    "module": "CnLaw.Semantics.Social.EmploymentPromotion.Services",
+    "theorem": "CnLaw.Semantics.EmploymentPromotion.Services.sequence_iff"
+  },
+  {
+    "law_id": "cn_06_019",
+    "article": "40",
+    "module": "CnLaw.Semantics.Social.EmploymentPromotion.Services",
+    "theorem": "CnLaw.Semantics.EmploymentPromotion.Services.sequence_edges"
+  },
+  {
+    "law_id": "cn_06_019",
+    "article": "40",
+    "module": "CnLaw.Semantics.Social.EmploymentPromotion.Services",
+    "theorem": "CnLaw.Semantics.EmploymentPromotion.Services.barred_iff"
+  },
+  {
+    "law_id": "cn_06_019",
+    "article": "40",
+    "module": "CnLaw.Semantics.Social.EmploymentPromotion.Services",
+    "theorem": "CnLaw.Semantics.EmploymentPromotion.Services.request_insufficient"
+  },
+  {
+    "law_id": "cn_06_019",
+    "article": "40",
+    "module": "CnLaw.Semantics.Social.EmploymentPromotion.Services",
+    "theorem": "CnLaw.Semantics.EmploymentPromotion.Services.ordinary_iff"
+  },
+  {
+    "law_id": "cn_06_019",
+    "article": "47",
+    "module": "CnLaw.Semantics.Social.EmploymentPromotion.Services",
+    "theorem": "CnLaw.Semantics.EmploymentPromotion.Services.trained_iff"
+  },
+  {
+    "law_id": "cn_06_019",
+    "article": "67",
+    "module": "CnLaw.Semantics.Social.EmploymentPromotion.Services",
+    "theorem": "CnLaw.Semantics.EmploymentPromotion.Services.correction_iff"
+  },
+  {
+    "law_id": "cn_06_019",
+    "article": "67",
+    "module": "CnLaw.Semantics.Social.EmploymentPromotion.Services",
+    "theorem": "CnLaw.Semantics.EmploymentPromotion.Services.training_and_diversion"
+  }
+]

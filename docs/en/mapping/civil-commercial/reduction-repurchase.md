@@ -1,0 +1,13 @@
+## Evidence for a non-listed joint stock company's acquisition of its shares to reduce capital
+
+[Model](../../../../CnLaw/Semantics/CivilCommercial/Company/ReductionRepurchase.lean) · [Company Law](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_067c072db6ef4679a2e0180996be4cf8.html) (`cn_03_007`, revised and promulgated 2023-12-29, effective 2024-07-01) · [Corpus](../../../../corpus/company_law.md).
+
+Use evidence for one non-listed joint stock company, one ordinary non-proportional reduction and one creditor. Establish the applicable edition at the relevant time. A repurchase promise alone does not establish a capital reduction purpose. The checklist returns `documented = false` for out-of-scope, missing or contrary evidence. This does not establish illegality or defeat a claim. Inspect the inputs, votes and timing separately.
+
+| Scenario | Source | Check | Proof and control |
+|---|---|---|---|
+| S1 Reduction votes | Arts. 116(3), 146(1)–(2) | `votes` uses `capitalReductionVotes` for each meeting. Verify the full roster of potentially affected classes and charter requirements. An unknown roster must not be encoded as empty. Zero attendance fails. Duplicate IDs, missing ballots or inconsistent counts remain unresolved. | `unknown_roster`, `incomplete_ballot`, `each_meeting`. With 120 eligible votes, 60 of 90 present passes exactly. A class falling from 2/3 to 1/3 fails. |
+| S2 Notice and publication | Art. 224(2) | `times` uses `CreditorNotice`. Verify recipient, publication method and sequence. Under ordinary counting, the resolution is day 0. Check extensions and closing times separately. | `clocks_required`. With no extension and before closing, notice on day 10 and publication on day 30 pass. Either one day later fails. An unresolved final-day time differs from no record. |
+| S3 Acquisition and departure from proportionality | Arts. 162(1)(1), 162(2), 224(3) | `documented` separately requires shareholder approval of the acquisition and statutory or charter grounds for the departure. The reduction tally alone cannot show acquisition approval. No meeting count is inferred. | `documented_iff`, `separate_approvals`, `controls`. Either missing or negative item prevents a pass despite S1 and S2. |
+
+Ordinary periods follow [Civil Code](https://www.court.gov.cn/zixun/xiangqing/233181.html) Arts. 201, 203 and 204 (promulgated 2020-05-28, effective 2021-01-01). Review loss coverage under Company Law Art. 225 and other acquisition purposes separately. The model leaves agreement validity, payment maturity and defenses, meeting procedure, protection of all creditors, inventory, balance sheet, registration and cancellation after acquisition open. A pass establishes neither completion nor enforceability.

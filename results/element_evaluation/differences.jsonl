@@ -2123,7 +2123,7 @@
 {"law_id":"cn_03_001","article":"477","para":1,"split":"core","field":"kind","missing":["duty"],"extra":["procedure"]}
 {"law_id":"cn_03_001","article":"477","para":1,"split":"core","field":"cond","missing":["撤销要约的意思表示以对话方式作出的","撤销要约的意思表示以非对话方式作出的"],"extra":[]}
 {"law_id":"cn_03_001","article":"35","para":3,"split":"core","field":"who","missing":[],"extra":["成年人的监护人"]}
-{"law_id":"cn_03_001","article":"1000","para":2,"split":"core","field":"kind","missing":["exemption","permission"],"extra":["duty","power"]}
+{"law_id":"cn_03_001","article":"1000","para":2,"split":"core","field":"kind","missing":["permission"],"extra":["duty","power"]}
 {"law_id":"cn_03_001","article":"1000","para":2,"split":"core","field":"cond","missing":["行为人拒不承担前款规定的民事责任的"],"extra":["人民法院采取在报刊、网络等媒体上发布公告或者公布生效裁判文书等方式执行","行为人拒不承担前款规定的民事责任"]}
 {"law_id":"cn_08_001","article":"66","para":1,"split":"core","field":"kind","missing":["effect"],"extra":["definition"]}
 {"law_id":"cn_08_001","article":"66","para":1,"split":"core","field":"cond","missing":["危害国家安全犯罪、恐怖活动犯罪、黑社会性质的组织犯罪的犯罪分子，在刑罚执行完毕或者赦免以后"],"extra":["刑罚执行完毕或者赦免以后","危害国家安全犯罪、恐怖活动犯罪、黑社会性质的组织犯罪","在任何时候再犯上述任一类罪"]}

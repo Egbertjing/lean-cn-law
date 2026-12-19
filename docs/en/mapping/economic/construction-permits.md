@@ -1,0 +1,24 @@
+## Construction Law from commencement to warranty
+
+The [Construction Law of the People's Republic of China in the NPC Standing Committee Gazette](https://wb.flk.npc.gov.cn/flfg/PDF/f97d419bf7844da1ade2dc129d503ce0.pdf) was amended for the second time on 2019-04-23. The [amending decision](https://www.samr.gov.cn/fgs/fzxc/art/2023/art_ada6b4f0f86e497c81028ed97a8f1ab7.html) made these amendments effective on promulgation that day. The [list of laws in force as of 2026-08-28](https://www.samr.gov.cn/fgs/sjdt/art/2026/art_93a4fbac2ce14ab6baab60b0cd452ef4.html) records this edition. Quoted passages match the pinned repository copy.
+
+National ID `cn_05_029`, module `CnLaw.Semantics.Economic.Construction.Permits`, namespace `CnLaw.Semantics.Construction.Permits`.
+
+| Provision | Rule and boundary | Proofs |
+| --- | --- | --- |
+| 7(1–2) | The developer normally applies before work starts. Either a designated small project below the limit or a commencement report approved under the prescribed powers and procedures removes this duty. | `permit_iff`, `exceptions` |
+| 9 | Start within 3 months of receipt. If unable to start on time for cause, apply to the issuer for an extension. Only 0 or 1 prior extensions leave room for another. Exactly 3 months fits the second extension. Even a shorter third exceeds the count. The permit lapses automatically if neither commencement nor application occurs by expiry, or the extended limit is exceeded. | `lapse_cases`, `three_month_limits`, `missing_window` |
+| 10(1–2) | Notify the issuer within 1 month of suspension for cause and report again upon resumption. At 1 year (12 months) or more, submit the permit for verification before resuming. If resumption is confirmed but duration is unknown, only the verification duty remains uncertain. | `notice_limit`, `year_limit`, `unknown_duration` |
+| 11 | After report approval, delay for cause or suspension requires prompt notice to the approving authority. Only inability to start on time for more than 6 months triggers renewed approval. Suspension alone does not. | `renewal_limit`, `suspension_only` |
+| 34(3) | Affiliation or another interest linking the supervisor to the project contractor or a supplier of building materials, components or equipment triggers the prohibition. | `independence`, `unidentified_party` |
+| 35(1–2) | Breach of supervision duties through omitted or improper mandatory checks causing the developer loss triggers corresponding compensation. Collusion with the contractor to seek unlawful benefits for it causing developer loss triggers joint and several liability. Affiliation alone does not establish collusion. | `inspection_loss`, `joint_loss`, `affiliation_insufficient` |
+| 45 | Under general contracting the general contractor remains responsible for site safety even without subcontracting. Its subcontractors answer to it and must follow its safety management. | `safety_split` |
+| 75 | Unlawful failure or delay by the construction enterprise owing warranty duties triggers the common condition for mandatory correction and a discretionary fine. | `warranty_trigger` |
+
+### Dates, facts and scope
+
+Use the corresponding calendar date or the last day of a shorter month. “Within” and “no more than” include that date, “a full year” starts on it, and “more than” starts the next day. For delay measured from 2024-08-31, 2025-02-28 is exactly 6 months and 2025-03-01 exceeds it. Holiday adjustments are outside scope. Missing, impossible or reversed dates leave the time comparison unresolved (`invalid_dates`). [Article 8 of the construction permitting measures](https://ghzrzyw.beijing.gov.cn/zhengwuxinxi/zcfg/gz/202205/t20220529_2723695.html) also requires applying before expiry and giving reasons. Application compliance, approval, actual extension dates and the Article 11 delay anchor require separate verification. Meeting the limits or applying does not establish approval.
+
+Each assessment concerns the same project, relevant party and event. Date functions for permitted projects only compare time. Unknown or conflicting evidence leaves the affected fact unresolved. Independent conditions can still determine the result. Where a subject check applies, an incorrect or unconfirmed subject yields no conclusion (`outside_scope`). Alleging an overrun of an extension despite timely commencement or no application leaves lapse unresolved. Denying general contracting while asserting a subcontract under that general contractor leaves both allocations unresolved.
+
+Existing work covers Article 8 issuance conditions and Articles 24–29 contracting rules. Maintenance during suspension, compliance with general site safety duties, warranty scope and minimum periods, actual fines and warranty damages are outside scope. The results address only the questions above and establish no legislative defect.

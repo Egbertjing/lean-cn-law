@@ -1,0 +1,22 @@
+## Employment assistance, free services, agency entry and training funds
+
+The [Employment Promotion Law of the PRC](https://www.jyg.gov.cn/rsj/zwxxgk/zc/gjfg/jycy/art/2022/art_e4fecc8f78e7429ab0c267e397024588.html) (`cn_06_019`) took effect on 2008-01-01. The [amending decision](https://www.samr.gov.cn/djzcj/zcfg/fl/art/2023/art_b1691ebb86de439abaaeae675d4947d7.html) took effect on 2015-04-24. The [NPC catalogue](https://www.npc.gov.cn/c2/c30834/202603/P020260316580245162685.pdf#page=24) lists that revision. The selected passages match the repository mirror.
+
+Module `CnLaw.Semantics.Social.EmploymentPromotion.Services` · Namespace `CnLaw.Semantics.EmploymentPromotion.Services`
+
+| Provision | Test and limits | Theorems |
+| --- | --- | --- |
+| 52.2 | Health, skills, family circumstances, land loss or another cause must impede employment. Alternatively, continuous unemployment must meet the applicable duration and persist. Both routes require a check against provincial criteria. | `difficulty_iff`, `independent_routes` |
+| 35.1 | For workers served by public employment agencies, the six categories cover advice, information, guidance or placement, assistance, registration and related matters, and other public employment services. Only item 4 tests individual difficulty. A negative result gives no permission to charge. | `free_iff`, `assistance_only` |
+| 53.1 | Priority for a government-funded public welfare post also requires a job match. Priority proves neither placement nor payment of a subsidy. | `priority_iff` |
+| 56.2 | Check unemployment for each urban household member of statutory working age. An unverified or empty roster leaves eligibility open. This route requires an eligible household to apply to the neighbourhood or community agency at its domicile and receive confirmation. Confirmation contradicting a disproved application or eligibility leaves the duty unresolved. | `application_iff`, `roster_boundary`, `offer_iff`, `confirmation_limit` |
+| 56.2 | Once the duty is established, count distinct household members offered suitable jobs. 0 fails, 1 and 2 suffice, and an unknown count leaves performance unresolved. An offer does not prove employment. | `offer_count`, `offer_endpoints` |
+| 40.1–4 | Check governance, premises, facilities, capital, sufficient qualified full-time staff and other legal conditions together. Registration must precede application. Simultaneity fails and unknown order remains open. Missing either registration or permission bars operation under the general rule. Check special national rules separately for foreign investment and overseas employment services. | `setup_iff`, `sequence_iff`, `sequence_edges`, `barred_iff`, `request_insufficient`, `ordinary_iff` |
+| 47.3 | Check the required enterprise education fund allocation together with vocational skills training and continuing education for workers. | `trained_iff` |
+| 67 | Improper allocation or diversion independently grounds a correction order and punishment according to law by the labour authority. Missing training alone does not establish diversion. | `correction_iff`, `training_and_diversion` |
+
+The two routes in Article 52 describe separate groups. [Jilin’s 2022 notice](https://xxgk.jl.gov.cn/PDFfile/202206/8477466.pdf#page=1) illustrates alternative categories without prescribing a national duration. [Employment Service and Management Provisions, Articles 40–43](https://rst.fj.gov.cn/zw/zxwj/rsbwj/202505/t20250514_6913783.htm) distinguish individuals from zero-employment households. Article 56(2) does not import the employment demand in paragraph 1. Review is needed where no member is of working age. An empty list alone cannot settle eligibility.
+
+Apply the Article 40(4) check to each general result. If a relevant special rule applies or may apply, the model leaves the outcome open. [Human Resources Service Agency Management Provisions, Articles 5–6](https://chinajob.mohrss.gov.cn/c/2023-07-03/381610.shtml) confirm the sequence for commercial agencies and specify at least 3 full-time staff. Headcount alone does not establish qualifications under the statute. Event positions are ordinal, not dates.
+
+Unverified or inconsistent evidence for a single fact remains unknown. Service scope and enterprise status must be established before assessing the corresponding duties. The model sets no funding rate or penalty amount. Independent text-to-rule comparison and legal review remain pending. No legislative defect is claimed.

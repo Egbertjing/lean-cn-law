@@ -126,7 +126,8 @@ python scripts/review_points.py scripts/tests/fixtures/review_points/points.json
 
 ### 数据归并与确定性核对规则
 
-- **共用去重引擎**：页面构建时直接调用 `build_defect_ledger.build_ledger` 合并多通道重复项，保留原始材料与历史编号；含数值算例的条目归入「计算结果合理吗？」，其余按主要来源分入对应问题栏，并补充台账外的规范配对与行政法规静态检查。
+- **共用去重引擎**：页面构建时直接调用 `build_defect_ledger.build_ledger` 合并多通道重复项，保留原始材料与历史编号；含数值算例的条目归入「计算结果合理吗？」，其余按主要来源分入对应问题栏。
+- **台账外的题源**包括规范配对、行政法规静态检查和经核准的读法复核题。[宪法第九十六条第二款登记卡](standing-committee-scope.json)通过 `norm_verify` 渠道进入「原文支持结论吗？」栏，核对模型对层级范围的理解。这道题不计入统一台账总数。
 - **语义与配对回溯**：
   - 语义线索取自九份部门分册（宪法与宪法相关法共用同一部门入口），按原始 ID 关联 `proof_index_part_a.json` / `proof_index_part_b.json` 及数值发现；证明链接仅指向对应 Lean 模型中的定理。
   - 规范配对采用原始对象规范化 SHA-256 编号（实现见 [`scripts/build_review.py`](../../scripts/build_review.py)），按法律、条款、主体、规范类型、行为和引文离线查回生成文件中的条件与例外，并采用骨架实际记录的语料镜像路径（原文未写明条件时绝不推定无限制）。
@@ -143,7 +144,9 @@ python scripts/review_impact.py snapshot --lean -o ../after.json
 python scripts/review_impact.py diff ../before.json ../after.json
 ```
 
-快照只收录统一账本题目的公开材料，含已认领与已复核项。工具记录 Git HEAD，工作区有修改时加上 `+local`。需要复现确切提交时请用干净检出。摘要校验用于发现文件损坏，不能证明来源或署名。
+快照收录带有 `evidence` 的公开材料，包括统一账本题目（按 `primary_id` 对应题号）和通过校验的已核准登记卡。已认领与已复核的题目也在其中。工具记录 Git HEAD，工作区有修改时加上 `+local`。需要复现确切提交时请用干净检出。摘要校验用于发现文件损坏，不能证明来源或署名。
+
+以读法题 `361dfe5b9568` 为例，法源、模型或核验依据与登记卡摘要失配时，系统会停发整道题。与上次含该题的快照比较，`material` 显示 `removed`，恢复后与停发期间的快照比较则显示 `added`。这两个标记只说明题目在两版快照中的有无，不能据此推断人工撤回或台账增删。
 
 - 只查材料变化可省略 `--lean`。启用时，工具先构建 `CnLaw`，从定理命题追踪项目内定义与类型。编译失败或依赖图缺项时会终止。`uncompiled_sides` 列出未启用编译核验的版本（`before` 或 `after`）。只有两侧都启用时，`compared_declarations` 才为真。
 - 先按题号和版本查看覆盖范围。`unlinked` 列出没有关联任何根定理的题目，含未启用编译核验的版本。`unresolved` 仅列出已启用核验、已有定理名却未能解析的依据。覆盖缺口本身不会让题目进入 `affected`。
@@ -151,6 +154,12 @@ python scripts/review_impact.py diff ../before.json ../after.json
 - 结果供安排复验。工具不比较证明策略或外部库实现，不判定数学等价、法源适用性或法律结论。未关联的依据和未解析的声明仍需另查。报告不会自动改动浏览器进度、公开事件或确认统计。
 
 维护提取器时，可用 `lake build CnLawNormVerify.ReviewDeclarations` 单独构建 `CnLawNormVerify/ReviewDeclarations.lean`。运行 `python scripts/tests/review_declarations_e2e.py` 可检查同名定理的前提变化和依赖定义变化。
+
+### 更新读法复核题的登记卡
+
+1. **重新核准依据。** 对照 2018 年宪法原文、版别和条款位置，复核 `standingCommitteeScope` 的读法、模型、见证和登记的回归调用。核对生成模块实际导入的快照及生效的 `#guard`。未核准时保持停发。
+2. **重算摘要。** 按 [`scope_question`](../../scripts/build_review.py) 的顺序核对绑定、版别正文和全国库快照的 SHA-256。快照按 N、S 顺序读取，每层先取 `Constitution/S001.lean`，再按文件名排序读取其 `Part*.lean`。结构化数据使用 `canonical`，模型与见证按 `matches` 的起止标记截取并去除首尾空白，见证源文件和生成模块中的片段须一致。
+3. **同步登记卡并复验。** 同步更新已核准的固定摘要和登记卡的 `binding`、`sourceDigest`、`modelDigest`、`reviewDigest`。题号取自声明全名。核对 `scripts/tests/` 下引用该题号的 `test_norm_review_question.py`、`test_review_evidence.py` 和 `test_review_pages.py`，运行这三组回归并比较更新前后的快照。不要仅替换摘要来恢复出题。
 
 ### 跨版本核对模型绑定
 
@@ -278,7 +287,7 @@ python scripts/verify.py
 - 原题包协议要求保留历史而与无个人信息交付冲突时，该题的 `distribution.status=anonymous_only`；`anonymous-hints.json` 单列只读匿名提示、状态资格、完整影响路径和原因。受影响数仍包括它，不让一条历史阻断其他题包或以后无关区间。历史未变且没有新影响时不重复生成匿名提示；移除仍单列，已确认和仍被认领项仍只提示。
 - `coverage.privacy_projected` 明示两端隐藏了原文的主编号，`counts` 分开列受影响数、受影响且状态可领数、原题包数及仅匿名提示数。声明未解析等比较失败仍是 `incomplete`；可完成的完整比较不因原包分发受限变成永久未完成。公开见证可复算比较，但无法从中恢复署名/理由原文，也不能单凭摘要证明原 Git 来源；核对隐藏材料与原提交的对应关系须可信端点重放。
 
-工作流的 concurrency key 含完整 `before` 和 `after`，不同连续推送不会替换彼此的待执行区间。GitHub 默认会替换同组的旧 pending 运行，即使 `cancel-in-progress` 为 false，因此这里不以 `main` 或 workflow 名单独分组。相同区间副本串行，通过只读 Actions 查询复用仍可下载的完整产物。来源必须是同仓库 main 分支上由推送或手动触发的同一工作流。查询失败时明确未完成。只有比较步骤成功、报告与本次计划的产物标识一致，并且写入可选的安装耗时记录后通过离线复算，才会发布可供复用的完整材料。比较异常退出、清单残缺或复算失败时改用未完成报告。未完成产物的名称包含运行号与尝试次数，允许修复后重放。产物过期后可以重新计算，不把已经过期的链接当作有效交付。[GitHub 并发说明](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/control-workflow-concurrency)；[artifact 查询接口](https://docs.github.com/en/rest/actions/artifacts)。
+自动复查和手动重放共用一个并发组，每次只运行一个比较任务。`queue: max` 最多保留 100 个等待项。超过上限或任务取消时，请按运行标题中的两个提交号手动补跑。每次比较仍使用原始推送区间。相同区间副本串行，通过只读 Actions 查询复用仍可下载的完整产物。来源必须是同仓库 main 分支上由推送或手动触发的同一工作流。查询失败时明确未完成。只有比较步骤成功、报告与本次计划的产物标识一致，并且写入可选的安装耗时记录后通过离线复算，才会发布可供复用的完整材料。比较异常退出、清单残缺或复算失败时改用未完成报告。未完成产物的名称包含运行号与尝试次数，允许修复后重放。产物过期后可以重新计算，不把已经过期的链接当作有效交付。[GitHub 并发说明](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/control-workflow-concurrency)；[artifact 查询接口](https://docs.github.com/en/rest/actions/artifacts)。
 
 下载 Actions artifact 后先读 `summary.md` 和 `report.json`，再看快照、比较 JSON 与题包目录。`cost.json` 单列本地阶段耗时；工作流另提供 `toolchain-setup-cost.json`（实际执行过安装步骤时）。保留整个下载包和原始提交号，离线重算应复用包内快照，不用最新仓库材料替换其中一侧。`questions.jsonl` 仅包含已通过当前材料、标识和可用性检查的公开题包。是否支持法学结论仍须人判断。
 

@@ -47,6 +47,28 @@ class ReviewEvidenceTests(unittest.TestCase):
             }}}]},
         }
 
+    def test_semantics_and_proof_evidence_before_core(self):
+        body = f"""### Independent PR Audit (`{HEAD}`)
+
+**Scope**: S, K
+
+| 编号与示例规则 | 前提与结论 | 语义核对 | 数学核对 |
+|---|---|---|---|
+| 1 · 达到阈值 | n ≥ 3 时触发 | 3 触发，2 不触发 | 全称等价式在 3 排除严格大于的变体 |
+
+- **Intent**: PASS — 复核阈值是否含本数。
+- **System**: PASS — 核对调用方采用相同单位。
+- **Safety**: PASS — 只读核对示例。
+- **S**: PASS — 应核 1 项，已核 1 项（见表 1），未核 0 项。
+- **K**: PASS — 见表 1 的全称等价式及边界反例。
+
+**VERDICT: CONVERGED**"""
+        self.assertEqual(rsi._audit_details(body, HEAD), ("CONVERGED", "v2", False))
+        pending = body.replace("**S**: PASS", "**S**: UNVERIFIED").replace(
+            "已核 1 项（见表 1），未核 0 项", "已核 0 项，未核 1 项（原文待核）"
+        )
+        self.assertIsNone(rsi._audit_details(pending, HEAD)[0])
+
     def test_review_flows_to_digest_without_approval(self):
         node = self.node(self.review())
         graphql = {"data": {"repository": {"pullRequests": {

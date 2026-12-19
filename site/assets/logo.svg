@@ -25,7 +25,7 @@
     }
     .cn-seal {
       font-family: "STZhongsong", "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", Georgia, serif;
-      font-size: 18.5px;
+      font-size: 17px;
       font-weight: 600;
       letter-spacing: 0.26em;
       fill: url(#oratriceLight);
@@ -47,6 +47,6 @@
   <polygon class="gold" points="16,14.2 19.8,18 16,21.8 12.2,18"/>
 
   <!-- Primary English serif wordmark + minimalist Chinese inscription -->
-  <text x="44" y="25.2" class="word ink">LEAN<tspan font-family="Georgia, 'Times New Roman', serif">-</tspan><tspan class="cobalt">CHINA</tspan><tspan font-family="Georgia, 'Times New Roman', serif">-</tspan>LAW</text>
-  <text x="322" y="24.2" class="cn-seal">谕示裁定枢机</text>
+  <text x="44" y="25.7" class="word ink">LEAN<tspan font-family="Georgia, 'Times New Roman', serif">-</tspan><tspan class="cobalt">CHINA</tspan><tspan font-family="Georgia, 'Times New Roman', serif">-</tspan>LAW</text>
+  <text x="322" y="23.0" class="cn-seal">谕示裁定枢机</text>
 </svg>

@@ -1,0 +1,140 @@
+[
+  {
+    "law_id": "cn_09_001",
+    "article": "67",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.BailResidence",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.BailResidence.bail_listed_grounds"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "67",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.BailResidence",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.BailResidence.bail_scope_unresolved"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "68",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.BailResidence",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.BailResidence.bail_single_security"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "69",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.BailResidence",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.BailResidence.bail_surety_requirements"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "71",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.BailResidence",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.BailResidence.bail_general_breach_iff"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "71",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.BailResidence",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.BailResidence.bail_change_clock"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "71",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.BailResidence",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.BailResidence.bail_matching_order"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "71",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.BailResidence",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.BailResidence.bail_forfeiture_trigger"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "71",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.BailResidence",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.BailResidence.bail_response_screen"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "71",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.BailResidence",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.BailResidence.bail_detention_without_deposit"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "73",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.BailResidence",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.BailResidence.bail_collection_documents"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "73",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.BailResidence",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.BailResidence.bail_forfeiture_blocks_collection"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "74",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.BailResidence",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.BailResidence.residence_arrest_route_iff"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "74",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.BailResidence",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.BailResidence.residence_routes_established_iff"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "74",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.BailResidence",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.BailResidence.residence_routes_negated_iff"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "74",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.BailResidence",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.BailResidence.residence_routes_undetermined_iff"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "74",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.BailResidence",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.BailResidence.residence_without_arrest"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "75",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.BailResidence",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.BailResidence.residence_site_iff"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "75",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.BailResidence",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.BailResidence.residence_forbidden_site"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "75",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.BailResidence",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.BailResidence.residence_notice_duty_eq"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "75",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.BailResidence",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.BailResidence.residence_notice_overdue"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "75",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.BailResidence",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.BailResidence.residence_notice_exception"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "75",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.BailResidence",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.BailResidence.residence_notice_clock"
+  }
+]

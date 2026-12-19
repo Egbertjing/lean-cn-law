@@ -1,0 +1,140 @@
+[
+  {
+    "law_id": "cn_09_001",
+    "article": "227",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.AppealProcedure",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.AppealProcedure.appeal_deprivation_status"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "227",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.AppealProcedure",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.AppealProcedure.appeal_principal_forms"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "227",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.AppealProcedure",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.AppealProcedure.appeal_delegated_consent"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "227",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.AppealProcedure",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.AppealProcedure.appeal_missing_identity"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "227",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.AppealProcedure",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.AppealProcedure.appeal_civil_scope"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "228",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.AppealProcedure",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.AppealProcedure.appeal_protest_trigger"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "230",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.AppealProcedure",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.AppealProcedure.appeal_next_day"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "230",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.AppealProcedure",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.AppealProcedure.appeal_day_windows"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "230",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.AppealProcedure",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.AppealProcedure.appeal_adjacent_days"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "233",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.AppealProcedure",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.AppealProcedure.appeal_full_review_status"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "233",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.AppealProcedure",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.AppealProcedure.appeal_joint_breach_status"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "233",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.AppealProcedure",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.AppealProcedure.appeal_joint_review"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "234",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.AppealProcedure",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.AppealProcedure.appeal_panel_grounds"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "234",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.AppealProcedure",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.AppealProcedure.appeal_unresolved_hearing"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "237",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.AppealProcedure",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.AppealProcedure.appeal_bars_by_stage"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "237",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.AppealProcedure",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.AppealProcedure.appeal_exception_scope"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "238",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.AppealProcedure",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.AppealProcedure.appeal_procedural_remand"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "243",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.AppealProcedure",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.AppealProcedure.appeal_extension_grounds"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "243",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.AppealProcedure",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.AppealProcedure.appeal_further_approval"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "243",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.AppealProcedure",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.AppealProcedure.appeal_calendar_none"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "243",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.AppealProcedure",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.AppealProcedure.appeal_calendar_pair"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "243",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.AppealProcedure",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.AppealProcedure.appeal_month_order"
+  },
+  {
+    "law_id": "cn_09_001",
+    "article": "243",
+    "module": "CnLaw.Semantics.Procedural.CriminalProcedure.AppealProcedure",
+    "theorem": "CnLaw.Semantics.CriminalProcedure.AppealProcedure.appeal_term_neighbors"
+  }
+]

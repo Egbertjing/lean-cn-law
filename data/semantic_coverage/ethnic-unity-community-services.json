@@ -1,0 +1,86 @@
+[
+  {
+    "law_id": "cn_02_055",
+    "article": "22",
+    "module": "CnLaw.Semantics.Constitutional.EthnicUnity.CommunityServices",
+    "theorem": "CnLaw.Semantics.Constitutional.EthnicUnity.CommunityServices.coordination_iff"
+  },
+  {
+    "law_id": "cn_02_055",
+    "article": "23",
+    "module": "CnLaw.Semantics.Constitutional.EthnicUnity.CommunityServices",
+    "theorem": "CnLaw.Semantics.Constitutional.EthnicUnity.CommunityServices.participation_iff"
+  },
+  {
+    "law_id": "cn_02_055",
+    "article": "23",
+    "module": "CnLaw.Semantics.Constitutional.EthnicUnity.CommunityServices",
+    "theorem": "CnLaw.Semantics.Constitutional.EthnicUnity.CommunityServices.local_boundary"
+  },
+  {
+    "law_id": "cn_02_055",
+    "article": "24",
+    "module": "CnLaw.Semantics.Constitutional.EthnicUnity.CommunityServices",
+    "theorem": "CnLaw.Semantics.Constitutional.EthnicUnity.CommunityServices.area_iff"
+  },
+  {
+    "law_id": "cn_02_055",
+    "article": "24",
+    "module": "CnLaw.Semantics.Constitutional.EthnicUnity.CommunityServices",
+    "theorem": "CnLaw.Semantics.Constitutional.EthnicUnity.CommunityServices.mobility_iff"
+  },
+  {
+    "law_id": "cn_02_055",
+    "article": "25",
+    "module": "CnLaw.Semantics.Constitutional.EthnicUnity.CommunityServices",
+    "theorem": "CnLaw.Semantics.Constitutional.EthnicUnity.CommunityServices.protection_iff"
+  },
+  {
+    "law_id": "cn_02_055",
+    "article": "25",
+    "module": "CnLaw.Semantics.Constitutional.EthnicUnity.CommunityServices",
+    "theorem": "CnLaw.Semantics.Constitutional.EthnicUnity.CommunityServices.mobility_without_work"
+  },
+  {
+    "law_id": "cn_02_055",
+    "article": "24",
+    "module": "CnLaw.Semantics.Constitutional.EthnicUnity.CommunityServices",
+    "theorem": "CnLaw.Semantics.Constitutional.EthnicUnity.CommunityServices.inconsistent_area"
+  },
+  {
+    "law_id": "cn_02_055",
+    "article": "24",
+    "module": "CnLaw.Semantics.Constitutional.EthnicUnity.CommunityServices",
+    "theorem": "CnLaw.Semantics.Constitutional.EthnicUnity.CommunityServices.unknown_destination"
+  },
+  {
+    "law_id": "cn_02_055",
+    "article": "26",
+    "module": "CnLaw.Semantics.Constitutional.EthnicUnity.CommunityServices",
+    "theorem": "CnLaw.Semantics.Constitutional.EthnicUnity.CommunityServices.school_iff"
+  },
+  {
+    "law_id": "cn_02_055",
+    "article": "50",
+    "module": "CnLaw.Semantics.Constitutional.EthnicUnity.CommunityServices",
+    "theorem": "CnLaw.Semantics.Constitutional.EthnicUnity.CommunityServices.provision_iff"
+  },
+  {
+    "law_id": "cn_02_055",
+    "article": "50",
+    "module": "CnLaw.Semantics.Constitutional.EthnicUnity.CommunityServices",
+    "theorem": "CnLaw.Semantics.Constitutional.EthnicUnity.CommunityServices.budget_independent"
+  },
+  {
+    "law_id": "cn_02_055",
+    "article": "50",
+    "module": "CnLaw.Semantics.Constitutional.EthnicUnity.CommunityServices",
+    "theorem": "CnLaw.Semantics.Constitutional.EthnicUnity.CommunityServices.missing_level"
+  },
+  {
+    "law_id": "cn_02_055",
+    "article": "22",
+    "module": "CnLaw.Semantics.Constitutional.EthnicUnity.CommunityServices",
+    "theorem": "CnLaw.Semantics.Constitutional.EthnicUnity.CommunityServices.authority_boundary"
+  }
+]

@@ -32,6 +32,21 @@ def priority(row):
     return (row.get("status") == "reopened", "objection" in kinds, bool(row.get("high")))
 
 
+def historical_references():
+    """Index the cascade audit's source repeals separately from target-law status."""
+    index = defaultdict(list)
+    for item in build_review.rows(ROOT / "results/cross_level_cascade/cascade_items.jsonl"):
+        if (item["category"] == "repealed_source_historical_ref"
+                and item["source_artifact"] == "results/ji_static_audit/faults.jsonl"):
+            index[item["source_id"]].append({
+                key: item[key] for key in (
+                    "source_id", "target_short_title", "source_repealed_on", "anchor_date",
+                    "source_repealing_instrument", "source_repealing_official_url",
+                )
+            })
+    return index
+
+
 def batches(groups, seed, focus=""):
     """One shortlist per question type. Never infer a legal conclusion or a vacant task."""
     for kind, rows in zip(build_review.GROUP_NAMES, groups, strict=True):
@@ -52,17 +67,25 @@ def batches(groups, seed, focus=""):
 
         law = max(by_law, key=rank)
         items = sorted(by_law[law], key=priority, reverse=True)
+        historical = historical_references() if kind == "references" else {}
         examples = []
         for row in items[:3]:
             title = row["title"]
             if row.get("sides"):
                 title += " " + " / ".join(side["label"] for side in row["sides"])
             proofs = sorted({part["proof"] for part in [row, *row.get("other", [])] if part.get("proof")})
-            examples.append({
+            example = {
                 "title": title, "id": row["id"], "status": row.get("status", "pending"),
                 "proof_files": proofs, "history": [f"{link['kind']} {link['source']}" for link in row.get("links", [])],
                 "url": f"https://lean-cn-law.com/review.html#{row['id']}",
-            })
+            }
+            notes = [
+                note for channel, rid in row.get("evidence", {}).get("sources", [])
+                if channel == "ji_static_audit" for note in historical.get(rid, [])
+            ]
+            if notes:
+                example["historical_references"] = notes
+            examples.append(example)
         yield {"kind": kind, "law": law, "count": len(items), "examples": examples}
 
 
@@ -165,6 +188,10 @@ def concise(brief, focus):
         yield f"{batch['kind']} · {batch['law']} ({batch['count']})"
         for item in batch["examples"]:
             yield "  " + " ".join([item["title"], item["url"], *item["proof_files"], *item["history"]])
+            for note in item.get("historical_references", []):
+                yield (f"    历史引证 {note['source_id']} → 《{note['target_short_title']}》"
+                       f" · 来源司法解释于 {note['source_repealed_on']} 废止，早于对照日 {note['anchor_date']}"
+                       f" · {note['source_repealing_instrument']} {note['source_repealing_official_url']}")
     if brief["github"] == "offline":
         yield "GitHub offline"
     else:

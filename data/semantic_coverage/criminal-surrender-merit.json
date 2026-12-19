@@ -1,0 +1,56 @@
+[
+  {
+    "law_id": "cn_08_001",
+    "article": "67",
+    "module": "CnLaw.Semantics.Criminal.GeneralProvisions.SurrenderAndMerit",
+    "theorem": "CnLaw.Semantics.CriminalSurrenderAndMerit.art67p1_surrender_iff"
+  },
+  {
+    "law_id": "cn_08_001",
+    "article": "67",
+    "module": "CnLaw.Semantics.Criminal.GeneralProvisions.SurrenderAndMerit",
+    "theorem": "CnLaw.Semantics.CriminalSurrenderAndMerit.art67p1_leniency_iff"
+  },
+  {
+    "law_id": "cn_08_001",
+    "article": "67",
+    "module": "CnLaw.Semantics.Criminal.GeneralProvisions.SurrenderAndMerit",
+    "theorem": "CnLaw.Semantics.CriminalSurrenderAndMerit.art67_relative_routes_iff"
+  },
+  {
+    "law_id": "cn_08_001",
+    "article": "67",
+    "module": "CnLaw.Semantics.Criminal.GeneralProvisions.SurrenderAndMerit",
+    "theorem": "CnLaw.Semantics.CriminalSurrenderAndMerit.art67_recantation_iff"
+  },
+  {
+    "law_id": "cn_08_001",
+    "article": "67",
+    "module": "CnLaw.Semantics.Criminal.GeneralProvisions.SurrenderAndMerit",
+    "theorem": "CnLaw.Semantics.CriminalSurrenderAndMerit.art67_joint_principal_iff"
+  },
+  {
+    "law_id": "cn_08_001",
+    "article": "68",
+    "module": "CnLaw.Semantics.Criminal.GeneralProvisions.SurrenderAndMerit",
+    "theorem": "CnLaw.Semantics.CriminalSurrenderAndMerit.art68_merit_iff"
+  },
+  {
+    "law_id": "cn_08_001",
+    "article": "68",
+    "module": "CnLaw.Semantics.Criminal.GeneralProvisions.SurrenderAndMerit",
+    "theorem": "CnLaw.Semantics.CriminalSurrenderAndMerit.art68_major_merit_iff"
+  },
+  {
+    "law_id": "cn_08_001",
+    "article": "68",
+    "module": "CnLaw.Semantics.Criminal.GeneralProvisions.SurrenderAndMerit",
+    "theorem": "CnLaw.Semantics.CriminalSurrenderAndMerit.art68_assist_arrest_iff"
+  },
+  {
+    "law_id": "cn_08_001",
+    "article": "68",
+    "module": "CnLaw.Semantics.Criminal.GeneralProvisions.SurrenderAndMerit",
+    "theorem": "CnLaw.Semantics.CriminalSurrenderAndMerit.art68_leniency_iff"
+  }
+]

@@ -1,0 +1,116 @@
+[
+  {
+    "law_id": "cn_04_007",
+    "article": "19",
+    "module": "CnLaw.Semantics.Administrative.DrugAdministration.MarketAccess",
+    "theorem": "CnLaw.Semantics.DrugAdministration.MarketAccess.silence_iff"
+  },
+  {
+    "law_id": "cn_04_007",
+    "article": "19",
+    "module": "CnLaw.Semantics.Administrative.DrugAdministration.MarketAccess",
+    "theorem": "CnLaw.Semantics.DrugAdministration.MarketAccess.trial_boundary"
+  },
+  {
+    "law_id": "cn_04_007",
+    "article": "19",
+    "module": "CnLaw.Semantics.Administrative.DrugAdministration.MarketAccess",
+    "theorem": "CnLaw.Semantics.DrugAdministration.MarketAccess.trial_routes"
+  },
+  {
+    "law_id": "cn_04_007",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.DrugAdministration.MarketAccess",
+    "theorem": "CnLaw.Semantics.DrugAdministration.MarketAccess.eligible_iff"
+  },
+  {
+    "law_id": "cn_04_007",
+    "article": "33",
+    "module": "CnLaw.Semantics.Administrative.DrugAdministration.MarketAccess",
+    "theorem": "CnLaw.Semantics.DrugAdministration.MarketAccess.release_iff"
+  },
+  {
+    "law_id": "cn_04_007",
+    "article": "33",
+    "module": "CnLaw.Semantics.Administrative.DrugAdministration.MarketAccess",
+    "theorem": "CnLaw.Semantics.DrugAdministration.MarketAccess.standard_veto"
+  },
+  {
+    "law_id": "cn_04_007",
+    "article": "61",
+    "module": "CnLaw.Semantics.Administrative.DrugAdministration.MarketAccess",
+    "theorem": "CnLaw.Semantics.DrugAdministration.MarketAccess.online_iff"
+  },
+  {
+    "law_id": "cn_04_007",
+    "article": "61",
+    "module": "CnLaw.Semantics.Administrative.DrugAdministration.MarketAccess",
+    "theorem": "CnLaw.Semantics.DrugAdministration.MarketAccess.open_scope"
+  },
+  {
+    "law_id": "cn_04_007",
+    "article": "76",
+    "module": "CnLaw.Semantics.Administrative.DrugAdministration.MarketAccess",
+    "theorem": "CnLaw.Semantics.DrugAdministration.MarketAccess.local_iff"
+  },
+  {
+    "law_id": "cn_04_007",
+    "article": "76",
+    "module": "CnLaw.Semantics.Administrative.DrugAdministration.MarketAccess",
+    "theorem": "CnLaw.Semantics.DrugAdministration.MarketAccess.separate_sale"
+  },
+  {
+    "law_id": "cn_04_007",
+    "article": "78",
+    "module": "CnLaw.Semantics.Administrative.DrugAdministration.MarketAccess",
+    "theorem": "CnLaw.Semantics.DrugAdministration.MarketAccess.intervention_iff"
+  },
+  {
+    "law_id": "cn_04_007",
+    "article": "78",
+    "module": "CnLaw.Semantics.Administrative.DrugAdministration.MarketAccess",
+    "theorem": "CnLaw.Semantics.DrugAdministration.MarketAccess.pending_research"
+  },
+  {
+    "law_id": "cn_04_007",
+    "article": "144",
+    "module": "CnLaw.Semantics.Administrative.DrugAdministration.MarketAccess",
+    "theorem": "CnLaw.Semantics.DrugAdministration.MarketAccess.claim_iff"
+  },
+  {
+    "law_id": "cn_04_007",
+    "article": "144",
+    "module": "CnLaw.Semantics.Administrative.DrugAdministration.MarketAccess",
+    "theorem": "CnLaw.Semantics.DrugAdministration.MarketAccess.claimant_unknown"
+  },
+  {
+    "law_id": "cn_04_007",
+    "article": "144",
+    "module": "CnLaw.Semantics.Administrative.DrugAdministration.MarketAccess",
+    "theorem": "CnLaw.Semantics.DrugAdministration.MarketAccess.conflicting_knowledge"
+  },
+  {
+    "law_id": "cn_04_007",
+    "article": "144",
+    "module": "CnLaw.Semantics.Administrative.DrugAdministration.MarketAccess",
+    "theorem": "CnLaw.Semantics.DrugAdministration.MarketAccess.floor_iff"
+  },
+  {
+    "law_id": "cn_04_007",
+    "article": "144",
+    "module": "CnLaw.Semantics.Administrative.DrugAdministration.MarketAccess",
+    "theorem": "CnLaw.Semantics.DrugAdministration.MarketAccess.amounts"
+  },
+  {
+    "law_id": "cn_04_007",
+    "article": "144",
+    "module": "CnLaw.Semantics.Administrative.DrugAdministration.MarketAccess",
+    "theorem": "CnLaw.Semantics.DrugAdministration.MarketAccess.no_estimate"
+  },
+  {
+    "law_id": "cn_04_007",
+    "article": "144",
+    "module": "CnLaw.Semantics.Administrative.DrugAdministration.MarketAccess",
+    "theorem": "CnLaw.Semantics.DrugAdministration.MarketAccess.threshold_steps"
+  }
+]

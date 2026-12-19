@@ -1,0 +1,416 @@
+[
+  {
+    "law_id": "cn_04_046",
+    "article": "47",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article47_established"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "47",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article47_gates"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "47",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article47_characterization"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "48",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article48_established"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "48",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article48_gates"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "48",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article48_characterization"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "49",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article49Paragraph1_established"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "49",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article49Paragraph1_gates"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "49",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article49Paragraph1_characterization"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "49",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article49Paragraph2_established"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "49",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article49Paragraph2_gates"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "49",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article49Paragraph2_characterization"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "50",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article50Paragraph1_established"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "50",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article50Paragraph1_gates"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "50",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article50Paragraph1_characterization"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "50",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article50Paragraph2Ban_established"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "50",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article50Paragraph2Ban_gates"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "50",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article50Paragraph2Ban_characterization"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "50",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article50Paragraph2Violation_established"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "50",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article50Paragraph2Violation_gates"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "50",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article50Paragraph2Violation_characterization"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "51",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article51Paragraph1_established"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "51",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article51Paragraph1_gates"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "51",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article51Paragraph1_characterization"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "51",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article51Paragraph2_established"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "51",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article51Paragraph2_gates"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "51",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article51Paragraph2_characterization"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "52",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article52Paragraph1_established"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "52",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article52Paragraph1_gates"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "52",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article52Paragraph1_characterization"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "52",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article52Paragraph2_established"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "52",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article52Paragraph2_gates"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "52",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article52Paragraph2_characterization"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "53",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article53_established"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "53",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article53_gates"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "53",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article53_characterization"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "54",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article54_established"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "54",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article54_gates"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "54",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article54_characterization"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "55",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article55_established"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "55",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article55_gates"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "55",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article55_characterization"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article56Paragraph1_established"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article56Paragraph1_gates"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article56Paragraph1_characterization"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article56Paragraph2_established"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article56Paragraph2_gates"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article56Paragraph2_characterization"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "57",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article57_established"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "57",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article57_gates"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "57",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article57_characterization"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "58",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article58_established"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "58",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article58_gates"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "58",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article58_characterization"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article59_established"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article59_gates"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article59_characterization"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "60",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article60Paragraph1_established"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "60",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article60Paragraph1_gates"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "60",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article60Paragraph1_characterization"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "60",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article60Paragraph2_established"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "60",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article60Paragraph2_gates"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "60",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article60Paragraph2_characterization"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "47",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article47_mandatory_fine_floor_only_in_base_tier"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "50",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article50_ban_requires_approval"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "52",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article52_victim_category_gate"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "53",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article53_request_gate"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article56_sale_or_provide_independent"
+  },
+  {
+    "law_id": "cn_04_046",
+    "article": "60",
+    "module": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights",
+    "theorem": "CnLaw.Semantics.Administrative.PublicSecurityPenalty.PersonalPropertyRights.article60_dispositions_without_tier"
+  }
+]

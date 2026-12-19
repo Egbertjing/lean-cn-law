@@ -1,0 +1,122 @@
+[
+  {
+    "law_id": "cn_05_062",
+    "article": "18",
+    "module": "CnLaw.Semantics.Economic.HainanFreeTradePort.Investment",
+    "theorem": "CnLaw.Semantics.HainanFreeTradePort.Investment.hainan_opening_iff"
+  },
+  {
+    "law_id": "cn_05_062",
+    "article": "18",
+    "module": "CnLaw.Semantics.Economic.HainanFreeTradePort.Investment",
+    "theorem": "CnLaw.Semantics.HainanFreeTradePort.Investment.hainan_redline_blocks"
+  },
+  {
+    "law_id": "cn_05_062",
+    "article": "19",
+    "module": "CnLaw.Semantics.Economic.HainanFreeTradePort.Investment",
+    "theorem": "CnLaw.Semantics.HainanFreeTradePort.Investment.hainan_foreign_regime_iff"
+  },
+  {
+    "law_id": "cn_05_062",
+    "article": "19",
+    "module": "CnLaw.Semantics.Economic.HainanFreeTradePort.Investment",
+    "theorem": "CnLaw.Semantics.HainanFreeTradePort.Investment.hainan_publication_iff"
+  },
+  {
+    "law_id": "cn_05_062",
+    "article": "20",
+    "module": "CnLaw.Semantics.Economic.HainanFreeTradePort.Investment",
+    "theorem": "CnLaw.Semantics.HainanFreeTradePort.Investment.hainan_joint_instruments"
+  },
+  {
+    "law_id": "cn_05_062",
+    "article": "20",
+    "module": "CnLaw.Semantics.Economic.HainanFreeTradePort.Investment",
+    "theorem": "CnLaw.Semantics.HainanFreeTradePort.Investment.hainan_distinct_lists"
+  },
+  {
+    "law_id": "cn_05_062",
+    "article": "20",
+    "module": "CnLaw.Semantics.Economic.HainanFreeTradePort.Investment",
+    "theorem": "CnLaw.Semantics.HainanFreeTradePort.Investment.hainan_filing_iff"
+  },
+  {
+    "law_id": "cn_05_062",
+    "article": "20",
+    "module": "CnLaw.Semantics.Economic.HainanFreeTradePort.Investment",
+    "theorem": "CnLaw.Semantics.HainanFreeTradePort.Investment.hainan_filing_scope"
+  },
+  {
+    "law_id": "cn_05_062",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.HainanFreeTradePort.Investment",
+    "theorem": "CnLaw.Semantics.HainanFreeTradePort.Investment.hainan_sales_stage_iff"
+  },
+  {
+    "law_id": "cn_05_062",
+    "article": "30",
+    "module": "CnLaw.Semantics.Economic.HainanFreeTradePort.Investment",
+    "theorem": "CnLaw.Semantics.HainanFreeTradePort.Investment.hainan_income_separation"
+  },
+  {
+    "law_id": "cn_05_062",
+    "article": "30",
+    "module": "CnLaw.Semantics.Economic.HainanFreeTradePort.Investment",
+    "theorem": "CnLaw.Semantics.HainanFreeTradePort.Investment.hainan_company_rate_iff"
+  },
+  {
+    "law_id": "cn_05_062",
+    "article": "30",
+    "module": "CnLaw.Semantics.Economic.HainanFreeTradePort.Investment",
+    "theorem": "CnLaw.Semantics.HainanFreeTradePort.Investment.hainan_company_rate_status"
+  },
+  {
+    "law_id": "cn_05_062",
+    "article": "30",
+    "module": "CnLaw.Semantics.Economic.HainanFreeTradePort.Investment",
+    "theorem": "CnLaw.Semantics.HainanFreeTradePort.Investment.hainan_company_unverified"
+  },
+  {
+    "law_id": "cn_05_062",
+    "article": "30",
+    "module": "CnLaw.Semantics.Economic.HainanFreeTradePort.Investment",
+    "theorem": "CnLaw.Semantics.HainanFreeTradePort.Investment.hainan_sixty_percent"
+  },
+  {
+    "law_id": "cn_05_062",
+    "article": "30",
+    "module": "CnLaw.Semantics.Economic.HainanFreeTradePort.Investment",
+    "theorem": "CnLaw.Semantics.HainanFreeTradePort.Investment.hainan_excess_iff"
+  },
+  {
+    "law_id": "cn_05_062",
+    "article": "30",
+    "module": "CnLaw.Semantics.Economic.HainanFreeTradePort.Investment",
+    "theorem": "CnLaw.Semantics.HainanFreeTradePort.Investment.hainan_excess_status"
+  },
+  {
+    "law_id": "cn_05_062",
+    "article": "30",
+    "module": "CnLaw.Semantics.Economic.HainanFreeTradePort.Investment",
+    "theorem": "CnLaw.Semantics.HainanFreeTradePort.Investment.hainan_excess_unverified"
+  },
+  {
+    "law_id": "cn_05_062",
+    "article": "30",
+    "module": "CnLaw.Semantics.Economic.HainanFreeTradePort.Investment",
+    "theorem": "CnLaw.Semantics.HainanFreeTradePort.Investment.hainan_fifteen_percent"
+  },
+  {
+    "law_id": "cn_05_062",
+    "article": "34",
+    "module": "CnLaw.Semantics.Economic.HainanFreeTradePort.Investment",
+    "theorem": "CnLaw.Semantics.HainanFreeTradePort.Investment.hainan_waste_ban_iff"
+  },
+  {
+    "law_id": "cn_05_062",
+    "article": "34",
+    "module": "CnLaw.Semantics.Economic.HainanFreeTradePort.Investment",
+    "theorem": "CnLaw.Semantics.HainanFreeTradePort.Investment.hainan_opening_with_ban"
+  }
+]

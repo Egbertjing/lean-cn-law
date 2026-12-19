@@ -4,6 +4,7 @@
     "claude",
     "codex",
     "copilot",
+    "cursoragent",
     "dependabot",
     "fdu-math-admin",
     "github-actions",
@@ -28,6 +29,12 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/246461481?u=6a74395546173f1dc11e649a5e15eeb2dddf13bd&v=4",
       "html_url": "https://github.com/394112866-spec",
       "id": 246461481
+    },
+    {
+      "login": "940919261",
+      "avatar_url": "https://avatars.githubusercontent.com/u/353994453?v=4",
+      "html_url": "https://github.com/940919261",
+      "id": 353994453
     },
     {
       "login": "Acfufu",
@@ -91,7 +98,7 @@
     },
     {
       "login": "cjlmwcy",
-      "avatar_url": "https://avatars.githubusercontent.com/u/20314787?u=37d0e69aeafc470a18a5f95cc1c3450fa9a6cbbd&v=4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20314787?v=4",
       "html_url": "https://github.com/cjlmwcy",
       "id": 20314787
     },
@@ -114,10 +121,10 @@
       "id": 270274574
     },
     {
-      "login": "cursoragent",
-      "avatar_url": "https://avatars.githubusercontent.com/u/199161495?u=78542e6d0b901fe0aa5207ee195f992d2cc6cb3d&v=4",
-      "html_url": "https://github.com/cursoragent",
-      "id": 199161495
+      "login": "cydjohn",
+      "avatar_url": "https://avatars.githubusercontent.com/u/3670895?v=4",
+      "html_url": "https://github.com/cydjohn",
+      "id": 3670895
     },
     {
       "login": "Egbertjing",
@@ -138,10 +145,28 @@
       "id": 178565715
     },
     {
+      "login": "Fzufixer",
+      "avatar_url": "https://avatars.githubusercontent.com/u/147059765?v=4",
+      "html_url": "https://github.com/Fzufixer",
+      "id": 147059765
+    },
+    {
       "login": "GarrisonDivision",
       "avatar_url": "https://avatars.githubusercontent.com/u/143795476?v=4",
       "html_url": "https://github.com/GarrisonDivision",
       "id": 143795476
+    },
+    {
+      "login": "gugu1031",
+      "avatar_url": "https://avatars.githubusercontent.com/u/286720428?v=4",
+      "html_url": "https://github.com/gugu1031",
+      "id": 286720428
+    },
+    {
+      "login": "HammudLee",
+      "avatar_url": "https://avatars.githubusercontent.com/u/317372354?v=4",
+      "html_url": "https://github.com/HammudLee",
+      "id": 317372354
     },
     {
       "login": "haotw",
@@ -154,6 +179,12 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/64251988?v=4",
       "html_url": "https://github.com/HDH666",
       "id": 64251988
+    },
+    {
+      "login": "howtoenter",
+      "avatar_url": "https://avatars.githubusercontent.com/u/89368772?v=4",
+      "html_url": "https://github.com/howtoenter",
+      "id": 89368772
     },
     {
       "login": "jianhaoling0610-dot",
@@ -169,7 +200,7 @@
     },
     {
       "login": "Juwan-Hwang",
-      "avatar_url": "https://avatars.githubusercontent.com/u/180104975?u=7b8dc77d23537f0b1012c58814a91be301cf531c&v=4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/180104975?v=4",
       "html_url": "https://github.com/Juwan-Hwang",
       "id": 180104975
     },
@@ -178,6 +209,12 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/56447783?v=4",
       "html_url": "https://github.com/King-ty",
       "id": 56447783
+    },
+    {
+      "login": "KoshiBebop",
+      "avatar_url": "https://avatars.githubusercontent.com/u/95186835?v=4",
+      "html_url": "https://github.com/KoshiBebop",
+      "id": 95186835
     },
     {
       "login": "Kuwernv",
@@ -204,6 +241,12 @@
       "id": 41116918
     },
     {
+      "login": "lawyerding",
+      "avatar_url": "https://avatars.githubusercontent.com/u/370571359?u=69d7adeea469af6ee673e088cba23dc7d2da224e&v=4",
+      "html_url": "https://github.com/lawyerding",
+      "id": 370571359
+    },
+    {
       "login": "LianghongMo",
       "avatar_url": "https://avatars.githubusercontent.com/u/119024240?v=4",
       "html_url": "https://github.com/LianghongMo",
@@ -220,6 +263,12 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/367756206?v=4",
       "html_url": "https://github.com/Luminous50",
       "id": 367756206
+    },
+    {
+      "login": "luwenkai1997",
+      "avatar_url": "https://avatars.githubusercontent.com/u/36141363?v=4",
+      "html_url": "https://github.com/luwenkai1997",
+      "id": 36141363
     },
     {
       "login": "maix00",
@@ -241,7 +290,7 @@
     },
     {
       "login": "Mikkalis2",
-      "avatar_url": "https://avatars.githubusercontent.com/u/348165494?u=3eeb1f33c69699eb6521f02250e6007408e48bd0&v=4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/348165494?v=4",
       "html_url": "https://github.com/Mikkalis2",
       "id": 348165494
     },
@@ -268,6 +317,12 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/256015767?v=4",
       "html_url": "https://github.com/Nimm0ny",
       "id": 256015767
+    },
+    {
+      "login": "Ningqifeng2026",
+      "avatar_url": "https://avatars.githubusercontent.com/u/318164941?u=8ac97522b4c7fde97688fd836b3fe80c06b95716&v=4",
+      "html_url": "https://github.com/Ningqifeng2026",
+      "id": 318164941
     },
     {
       "login": "nintendomustdie",
@@ -355,7 +410,7 @@
     },
     {
       "login": "Shinyeiceblue",
-      "avatar_url": "https://avatars.githubusercontent.com/u/90507671?u=4b30a832167bec3d869cc998933cad8d91843d0d&v=4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/90507671?v=4",
       "html_url": "https://github.com/Shinyeiceblue",
       "id": 90507671
     },
@@ -370,6 +425,12 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/102862945?v=4",
       "html_url": "https://github.com/Sorenyou",
       "id": 102862945
+    },
+    {
+      "login": "Sunburst07",
+      "avatar_url": "https://avatars.githubusercontent.com/u/304531735?u=18fbc1923acc4d1ae71fe6718e896fd0ac24136c&v=4",
+      "html_url": "https://github.com/Sunburst07",
+      "id": 304531735
     },
     {
       "login": "sunyufeilaw",
@@ -468,6 +529,12 @@
       "id": 258487684
     },
     {
+      "login": "yiningchen1996",
+      "avatar_url": "https://avatars.githubusercontent.com/u/252845515?v=4",
+      "html_url": "https://github.com/yiningchen1996",
+      "id": 252845515
+    },
+    {
       "login": "YinkaiYu",
       "avatar_url": "https://avatars.githubusercontent.com/u/104674783?v=4",
       "html_url": "https://github.com/YinkaiYu",
@@ -510,10 +577,22 @@
       "id": 197412012
     },
     {
+      "login": "ziwangprincex",
+      "avatar_url": "https://avatars.githubusercontent.com/u/148463879?v=4",
+      "html_url": "https://github.com/ziwangprincex",
+      "id": 148463879
+    },
+    {
       "login": "ztygemini-tech",
       "avatar_url": "https://avatars.githubusercontent.com/u/262260210?v=4",
       "html_url": "https://github.com/ztygemini-tech",
       "id": 262260210
+    },
+    {
+      "login": "zzr20060225-design",
+      "avatar_url": "https://avatars.githubusercontent.com/u/370580185?v=4",
+      "html_url": "https://github.com/zzr20060225-design",
+      "id": 370580185
     }
   ]
 }

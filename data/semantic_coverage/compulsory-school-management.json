@@ -1,0 +1,122 @@
+[
+  {
+    "law_id": "cn_04_008",
+    "article": "22",
+    "module": "CnLaw.Semantics.Administrative.CompulsoryEducation.SchoolManagement",
+    "theorem": "CnLaw.Semantics.CompulsoryEducation.SchoolManagement.classes_without_school_ranking"
+  },
+  {
+    "law_id": "cn_04_008",
+    "article": "22",
+    "module": "CnLaw.Semantics.Administrative.CompulsoryEducation.SchoolManagement",
+    "theorem": "CnLaw.Semantics.CompulsoryEducation.SchoolManagement.wrong_level"
+  },
+  {
+    "law_id": "cn_04_008",
+    "article": "22",
+    "module": "CnLaw.Semantics.Administrative.CompulsoryEducation.SchoolManagement",
+    "theorem": "CnLaw.Semantics.CompulsoryEducation.SchoolManagement.conversion_iff"
+  },
+  {
+    "law_id": "cn_04_008",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.CompulsoryEducation.SchoolManagement",
+    "theorem": "CnLaw.Semantics.CompulsoryEducation.SchoolManagement.promotion_iff"
+  },
+  {
+    "law_id": "cn_04_008",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.CompulsoryEducation.SchoolManagement",
+    "theorem": "CnLaw.Semantics.CompulsoryEducation.SchoolManagement.fee_rule_pending"
+  },
+  {
+    "law_id": "cn_04_008",
+    "article": "38",
+    "module": "CnLaw.Semantics.Administrative.CompulsoryEducation.SchoolManagement",
+    "theorem": "CnLaw.Semantics.CompulsoryEducation.SchoolManagement.authorship_iff"
+  },
+  {
+    "law_id": "cn_04_008",
+    "article": "39",
+    "module": "CnLaw.Semantics.Administrative.CompulsoryEducation.SchoolManagement",
+    "theorem": "CnLaw.Semantics.CompulsoryEducation.SchoolManagement.intervening_review"
+  },
+  {
+    "law_id": "cn_04_008",
+    "article": "39",
+    "module": "CnLaw.Semantics.Administrative.CompulsoryEducation.SchoolManagement",
+    "theorem": "CnLaw.Semantics.CompulsoryEducation.SchoolManagement.selection_independent"
+  },
+  {
+    "law_id": "cn_04_008",
+    "article": "44",
+    "module": "CnLaw.Semantics.Administrative.CompulsoryEducation.SchoolManagement",
+    "theorem": "CnLaw.Semantics.CompulsoryEducation.SchoolManagement.living_support_iff"
+  },
+  {
+    "law_id": "cn_04_008",
+    "article": "44",
+    "module": "CnLaw.Semantics.Administrative.CompulsoryEducation.SchoolManagement",
+    "theorem": "CnLaw.Semantics.CompulsoryEducation.SchoolManagement.books_independent"
+  },
+  {
+    "law_id": "cn_04_008",
+    "article": "53",
+    "module": "CnLaw.Semantics.Administrative.CompulsoryEducation.SchoolManagement",
+    "theorem": "CnLaw.Semantics.CompulsoryEducation.SchoolManagement.personal_discipline_iff"
+  },
+  {
+    "law_id": "cn_04_008",
+    "article": "53",
+    "module": "CnLaw.Semantics.Administrative.CompulsoryEducation.SchoolManagement",
+    "theorem": "CnLaw.Semantics.CompulsoryEducation.SchoolManagement.ranking_alone"
+  },
+  {
+    "law_id": "cn_04_008",
+    "article": "53",
+    "module": "CnLaw.Semantics.Administrative.CompulsoryEducation.SchoolManagement",
+    "theorem": "CnLaw.Semantics.CompulsoryEducation.SchoolManagement.authority_unverified"
+  },
+  {
+    "law_id": "cn_04_008",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.CompulsoryEducation.SchoolManagement",
+    "theorem": "CnLaw.Semantics.CompulsoryEducation.SchoolManagement.refund_iff"
+  },
+  {
+    "law_id": "cn_04_008",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.CompulsoryEducation.SchoolManagement",
+    "theorem": "CnLaw.Semantics.CompulsoryEducation.SchoolManagement.refund_without_personal_finding"
+  },
+  {
+    "law_id": "cn_04_008",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.CompulsoryEducation.SchoolManagement",
+    "theorem": "CnLaw.Semantics.CompulsoryEducation.SchoolManagement.promotion_consequences"
+  },
+  {
+    "law_id": "cn_04_008",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.CompulsoryEducation.SchoolManagement",
+    "theorem": "CnLaw.Semantics.CompulsoryEducation.SchoolManagement.conflicting_proceeds"
+  },
+  {
+    "law_id": "cn_04_008",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.CompulsoryEducation.SchoolManagement",
+    "theorem": "CnLaw.Semantics.CompulsoryEducation.SchoolManagement.outside_school"
+  },
+  {
+    "law_id": "cn_04_008",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.CompulsoryEducation.SchoolManagement",
+    "theorem": "CnLaw.Semantics.CompulsoryEducation.SchoolManagement.reviewer_indirect"
+  },
+  {
+    "law_id": "cn_04_008",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.CompulsoryEducation.SchoolManagement",
+    "theorem": "CnLaw.Semantics.CompulsoryEducation.SchoolManagement.writer_outside_scope"
+  }
+]

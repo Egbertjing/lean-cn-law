@@ -329,6 +329,122 @@ def scan_inputs(root, edition):
     return scans
 
 
+def scope_question(root):
+    """Offer one audited model comparison for review, outside the defect ledger.
+
+    The curated card pins the compiled reading and witness. Never carry it forward
+    to edited sources automatically. No theorem, approval or reviewer is inferred.
+    """
+    card = root / "docs/review/standing-committee-scope.json"
+    if not card.is_file():
+        return None
+    spec = json.loads(read(card))
+    binding = spec["binding"]
+    declaration = "CnLaw.Semantics.Constitution.LocalOrgans.standingCommitteeScope"
+    module = "CnLaw.Semantics.Constitution.StateInstitutions.LocalOrgans.Establishment"
+    model = module.replace(".", "/") + ".lean"
+    witness = "scripts/norm_verify_witnesses.lean"
+    generated = "CnLaw/Generated/Constitution/NormVerify.lean"
+    registry = "scripts/norm_verify_registrations.json"
+    regressions = "scripts/tests/fixtures/norm_verify_required_regressions.json"
+    if not all((root / p).is_file() for p in (model, witness, generated, registry, regressions)):
+        return None
+    # Exact reading projection from Discovery + ReviewReadings, reviewed separately
+    # from the question wording. A different reading needs a new reviewed mapping.
+    if digest(canonical(binding)) != "fd96a1b017945fc2232256e99fee2b0898b54ee0d531731e424feec89a1c1470":
+        return None
+    # Keep the reviewed edition separate from the portal's corpus-wide edition.
+    corpus = root / "corpus/constitution-history"
+    text = corpus / "edition-2018.txt"
+    if not text.is_file() or not (corpus / "sources.json").is_file():
+        return None
+    editions = [e for e in json.loads(read(corpus / "sources.json")) if e["file"] == text.name]
+    body = read(text)
+    if (len(editions) != 1 or editions[0]["edition"] != binding["edition"] or
+            editions[0]["law_id"] != binding["law"] or editions[0]["source"] != spec["url"] or
+            editions[0]["body_sha256"] != "68431ae41b965d0f9c2c06588f0933873c91c6b7e8de1987f865a63485804cdb" or
+            digest(body) != editions[0]["body_sha256"] or binding["quotation"] not in body.splitlines()):
+        return None
+    registrations = json.loads(read(root / registry))
+    sources = [s for s in registrations["sources"]
+               if s["law"] == binding["law"] and s["edition"] == binding["edition"]]
+    if (len(sources) != 1 or sources[0]["declaration"] != "NormSemanticsPilot.constitution" or
+            digest(canonical(sources[0])) != spec["sourceDigest"]):
+        return None
+    snapshot = sources[0]["declaration"]
+    owners = [g for g in registrations["groups"] if g["module"] == sources[0]["owner"]]
+    if (len(owners) != 1 or module not in owners[0]["imports"] or
+            snapshot not in owners[0].get("sources", [])):
+        return None
+    # The generated guard alone can survive a removed or replaced snapshot.
+    # Pin its compiled N and S inputs, including the imported parts, as a unit.
+    leaves = [root / "CnLawNational" / layer / "Constitution/S001.lean" for layer in ("N", "S")]
+    files = [f for leaf in leaves for f in (leaf, *sorted(leaf.with_suffix("").glob("Part*.lean")))]
+    if not all(f.is_file() for f in files):
+        return None
+    snapshot_digest = digest(canonical([read(f) for f in files]))
+    if snapshot_digest != "7c1ae5f2227ceeb0810d10cdb3a5d61b5694e479faf043e5b5decef00d13d33e":
+        return None
+    function = declaration + "Review"
+    check = dict(function=function, arguments=[dict(declaration=declaration), dict(declaration=snapshot)])
+    checks = json.loads(read(root / regressions))
+    if [c for c in checks if c["function"] == function] != [check]:
+        return None
+
+    owner = read(root / generated)
+    call = f"({function}\n    {declaration}\n    {snapshot})"
+    guard = "#guard (fun results : List Bool => !results.isEmpty && results.all id)\n  " + call
+    # Compare the exact source and its active lines at the same position.
+    # A copied guard inside a comment must not validate a different live guard.
+    from sync_registry import strip_lean_comments_and_strings
+
+    def active_blocks(text, blocks):
+        lines = strip_lean_comments_and_strings(text).splitlines()
+        for block in blocks:
+            target = "\n" + block + "\n"
+            if text.count(target) != 1:
+                return False
+            start = text.count("\n", 0, text.index(target) + 1)
+            expected = strip_lean_comments_and_strings(block).splitlines()
+            if lines[start:start + len(expected)] != expected:
+                return False
+        return True
+
+    def matches(text, first, last, expected):
+        if text.count(first) != 1 or text.count(last) != 1:
+            return False
+        fragment = text[text.index(first):text.index(last)].strip()
+        return digest(fragment) == expected and active_blocks(text, [fragment])
+
+    source = sources[0]
+    snapshot_block = (
+        f"def {snapshot} : CnLawNormVerify.Snapshot :=\n"
+        f'  {{ law := "{source["law"]}", edition := "{source["edition"]}", items := {source["items"]} }}\n'
+        f'#guard CnLawNormVerify.snapshotMatchesSource {snapshot} {source["statute"]} "{source["effective"]}"\n'
+        f'#guard {source["fingerprint"]} == "{source["sha256"]}"'
+    )
+    entry = root / "CnLaw/Generated/NormVerify.lean"
+    if (not entry.is_file() or not active_blocks(read(entry), ["import " + source["owner"]]) or
+            not active_blocks(owner, ["import " + module, "import CnLawNational.N.Constitution.S001",
+                                      "import CnLawNational.S.Constitution.S001", snapshot_block, guard]) or
+            not matches(read(root / model), "@[legal_model] def requiresStandingCommittee ",
+                        "@[legal_model] def standingCommitteeScopeMapping ", spec["modelDigest"]) or
+            not all(matches(text, "private def standingTemplate : Norm", "def compareRoles ",
+                            spec["reviewDigest"]) for text in (read(root / witness), owner))):
+        return None
+    rid = digest("norm-review/" + declaration)[:12]
+    fields = {k: spec[k] for k in ("title", "headline", "example", "objection", "url")}
+    if (any(not isinstance(v, str) or not v.strip() for v in fields.values()) or
+            fields["url"] != "https://www.cac.gov.cn/2018-03/22/c_1122572643.htm"):
+        return None
+    return dict(**fields, id=rid, dep="宪法", date=binding["edition"], quote=binding["quotation"],
+                summary=f"仅核对层级范围。{binding['readingDetail']['scopeNote']} "
+                        f"{function}({declaration}, {snapshot})",
+                proof=model, aliases=[], other=[], high=False, theorems=[],
+                kind="norm_verify/" + digest(canonical([spec, check, snapshot_digest])),
+                evidence=dict(sources=[["norm_verify", rid]], files=[model, witness, generated], theorems=[]))
+
+
 def collect(root=ROOT, *, ledger=None):
     skeleton = json.loads(read(root / "reports/national_300_skeleton_index.json"))
     edition = skeleton["pinned_mirror_commit"]
@@ -352,6 +468,9 @@ def collect(root=ROOT, *, ledger=None):
         from build_defect_ledger import build_ledger
         ledger = build_ledger(root, include_source_proofs=True)
     groups = questions(ledger, semantic, pairs, z3, static)
+    scope = scope_question(root)
+    if scope is not None:
+        groups[0].append(scope)
     records = [r for group in groups for r in group]
     for r in records:
         for part in [r, *r.get("other", [])]:

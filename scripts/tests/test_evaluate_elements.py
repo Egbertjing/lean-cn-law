@@ -145,6 +145,54 @@ class ElementTests(unittest.TestCase):
             output.buffer.write.assert_not_called()
             export.assert_not_called()
 
+    def test_real_sibling_paragraph_cannot_replace_the_sampled_one(self):
+        rows = [json.loads(line) for line in e.REF.read_bytes().splitlines()]
+        row = next(r for r in rows if e.location(r) == ("cn_03_001", "18", 1))
+        statutes = json.loads(e.INDEX.read_bytes())["statutes"]
+        paragraph, corpus_id, path = e.source.deep_paragraphs(statutes)["cn_03_001", 18, 2]
+        # Both paragraphs exist in the same edition. Even the local line, mirror
+        # line and automatic labels now belong to the replacement paragraph.
+        row.update(para=2, text=paragraph.text, corpus_id=corpus_id, corpus_path=path,
+                   corpus_line=paragraph.line_no, line=5, fields=e.source.annotate(paragraph.text))
+        data = "\n".join(map(json.dumps, rows)).encode()
+        for mode in ("--blind", "--write"):
+            with (
+                self.subTest(mode=mode),
+                patch.object(e, "REF") as source,
+                patch.object(sys, "argv", ["evaluate_elements.py", mode]),
+                patch.object(sys, "stdout") as output,
+                patch.object(e, "export") as export,
+            ):
+                source.read_bytes.return_value = data
+                with self.assertRaisesRegex(ValueError, "sample_drift core"):
+                    e.main()
+                output.buffer.write.assert_not_called()
+                export.assert_not_called()
+
+    def test_frozen_sample_checks_both_groups_without_predictions_or_labels(self):
+        rows = [json.loads(line) for line in e.REF.read_bytes().splitlines()]
+        laws = {r["law_id"]: r for r in json.loads(e.INDEX.read_bytes())["statutes"]}
+        bare = [{k: v for k, v in r.items() if k not in ("fields", "kind_origin")} for r in rows]
+        # Membership is independent of JSON serialization, row order and annotations.
+        def load(batch):
+            return e.load_reference("\n".join(map(json.dumps, batch)).encode(), laws)
+
+        self.assertEqual(load(bare[::-1]), bare[::-1])
+        core = [r for r in bare if r["split"] == "core"]
+        extra = [r for r in bare if r["split"] == "supplement"]
+        for case, replacement in (
+            ("missing", []),
+            ("duplicate", [extra[-2]]),
+            ("text", [dict(extra[-1], text=extra[-1]["text"] + "!")]),
+            ("line", [dict(extra[-1], line=extra[-1]["line"] + 1)]),
+        ):
+            with self.subTest(case=case), self.assertRaisesRegex(ValueError, "sample_drift supplement"):
+                load(core + extra[:-1] + replacement)
+        with self.assertRaisesRegex(ValueError, "sample_drift core"):
+            load([dict(core[0], line=999)] + core[1:] + extra)
+        with self.assertRaisesRegex(ValueError, "unknown.*split"):
+            load(bare + [dict(extra[0], split="other")])
+
     def test_core_provenance_is_checked_even_without_predictions(self):
         laws = {r["law_id"]: r for r in json.loads(e.INDEX.read_bytes())["statutes"]}
         first, rest = e.REF.read_bytes().split(b"\n", 1)

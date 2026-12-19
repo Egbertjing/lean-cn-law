@@ -1,0 +1,92 @@
+[
+  {
+    "law_id": "cn_04_045",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.CivilServant.Discipline",
+    "theorem": "CnLaw.Semantics.CivilServant.Discipline.civil_post_qualifications"
+  },
+  {
+    "law_id": "cn_04_045",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.CivilServant.Discipline",
+    "theorem": "CnLaw.Semantics.CivilServant.Discipline.civil_recruitment_veto"
+  },
+  {
+    "law_id": "cn_04_045",
+    "article": "34",
+    "module": "CnLaw.Semantics.Administrative.CivilServant.Discipline",
+    "theorem": "CnLaw.Semantics.CivilServant.Discipline.civil_probation_cutoff"
+  },
+  {
+    "law_id": "cn_04_045",
+    "article": "34",
+    "module": "CnLaw.Semantics.Administrative.CivilServant.Discipline",
+    "theorem": "CnLaw.Semantics.CivilServant.Discipline.civil_probation_incomplete"
+  },
+  {
+    "law_id": "cn_04_045",
+    "article": "34",
+    "module": "CnLaw.Semantics.Administrative.CivilServant.Discipline",
+    "theorem": "CnLaw.Semantics.CivilServant.Discipline.civil_probation_neighbours"
+  },
+  {
+    "law_id": "cn_04_045",
+    "article": "38",
+    "module": "CnLaw.Semantics.Administrative.CivilServant.Discipline",
+    "theorem": "CnLaw.Semantics.CivilServant.Discipline.civil_rating_notice"
+  },
+  {
+    "law_id": "cn_04_045",
+    "article": "39",
+    "module": "CnLaw.Semantics.Administrative.CivilServant.Discipline",
+    "theorem": "CnLaw.Semantics.CivilServant.Discipline.civil_rating_uses"
+  },
+  {
+    "law_id": "cn_04_045",
+    "article": "62",
+    "module": "CnLaw.Semantics.Administrative.CivilServant.Discipline",
+    "theorem": "CnLaw.Semantics.CivilServant.Discipline.civil_penalty_catalogue"
+  },
+  {
+    "law_id": "cn_04_045",
+    "article": "63",
+    "module": "CnLaw.Semantics.Administrative.CivilServant.Discipline",
+    "theorem": "CnLaw.Semantics.CivilServant.Discipline.civil_discipline_procedure"
+  },
+  {
+    "law_id": "cn_04_045",
+    "article": "64",
+    "module": "CnLaw.Semantics.Administrative.CivilServant.Discipline",
+    "theorem": "CnLaw.Semantics.CivilServant.Discipline.civil_discipline_cutoff"
+  },
+  {
+    "law_id": "cn_04_045",
+    "article": "64",
+    "module": "CnLaw.Semantics.Administrative.CivilServant.Discipline",
+    "theorem": "CnLaw.Semantics.CivilServant.Discipline.civil_discipline_no_clock"
+  },
+  {
+    "law_id": "cn_04_045",
+    "article": "64",
+    "module": "CnLaw.Semantics.Administrative.CivilServant.Discipline",
+    "theorem": "CnLaw.Semantics.CivilServant.Discipline.civil_term_neighbours"
+  },
+  {
+    "law_id": "cn_04_045",
+    "article": "65",
+    "module": "CnLaw.Semantics.Administrative.CivilServant.Discipline",
+    "theorem": "CnLaw.Semantics.CivilServant.Discipline.civil_automatic_release"
+  },
+  {
+    "law_id": "cn_04_045",
+    "article": "65",
+    "module": "CnLaw.Semantics.Administrative.CivilServant.Discipline",
+    "theorem": "CnLaw.Semantics.CivilServant.Discipline.civil_release_effects"
+  },
+  {
+    "law_id": "cn_04_045",
+    "article": "65",
+    "module": "CnLaw.Semantics.Administrative.CivilServant.Discipline",
+    "theorem": "CnLaw.Semantics.CivilServant.Discipline.civil_repeat_threshold"
+  }
+]

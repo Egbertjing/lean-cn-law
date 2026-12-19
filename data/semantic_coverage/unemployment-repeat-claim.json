@@ -1,0 +1,20 @@
+[
+  {
+    "law_id": "cn_06_020",
+    "article": "46",
+    "module": "CnLaw.Semantics.Social.UnemploymentInsurance.RepeatClaim",
+    "theorem": "CnLaw.Semantics.UnemploymentRepeatClaim.combined_record_iff"
+  },
+  {
+    "law_id": "cn_06_020",
+    "article": "46",
+    "module": "CnLaw.Semantics.Social.UnemploymentInsurance.RepeatClaim",
+    "theorem": "CnLaw.Semantics.UnemploymentRepeatClaim.next_balance_iff"
+  },
+  {
+    "law_id": "cn_06_020",
+    "article": "46",
+    "module": "CnLaw.Semantics.Social.UnemploymentInsurance.RepeatClaim",
+    "theorem": "CnLaw.Semantics.UnemploymentRepeatClaim.carried_excess_exact"
+  }
+]

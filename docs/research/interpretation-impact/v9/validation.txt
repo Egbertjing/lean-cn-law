@@ -1,0 +1,54 @@
+v9 9b29779c489af25eb7f2b63954aea8f85642162c Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+
+Fee.lean 3e7cd84d86f536d1c31c0ca52b54473e6026617286764ae2a00565786cfcb106
+Checks.lean dedfbd7e9d74d2240201ebf88255f38c7d8cc4b27e39548bbb6fcdcfaec507c7
+Observation.lean 44fea8f0633a17da08d95392885b5e5eb92f4e55582bf833ba5892a92a5a7cef
+verify.py a2608d9d41b1fdb99eb857539cf13814a254f6fb55a8849d2bb8e53b20d9b0e4
+upstream.json 369bd39d00b1930d365f4d63ba9a6f0fd434691b99ea1f8e47d16c1cdd1a5468
+CnLaw/Kernel/Basic.lean
+CnLaw/Kernel/Interpretation.lean
+CnLaw/Kernel/TemporalValidity.lean
+CnLaw/Kernel/TextPosition.lean
+CnLaw/Kernel/Edition.lean
+CnLaw/Kernel/LawSource.lean
+CnLaw/Kernel/LegalModel.lean
+CnLaw/Kernel/Organization.lean
+CnLaw/Kernel/OrganizationIdentity.lean
+CnLaw/Kernel/LegalModel/Attributes.lean
+CnLaw/Semantics/Shared/ActionVocabulary.lean
+CnLaw/Semantics/CivilCommercial/Contracts/PropertyOvercharge.lean
+Observation.lean
+Fee 23 theorems
+Observation 6 theorems
+'Fee.domains' depends on axioms: [propext]
+'Fee.common' depends on axioms: [propext]
+'Fee.local_diff' depends on axioms: [propext]
+'Fee.links' depends on axioms: [propext]
+'Fee.pass_iff' depends on axioms: [propext]
+'Fee.table' depends on axioms: [propext]
+'Fee.region' depends on axioms: [propext]
+'Fee.defense' depends on axioms: [propext]
+'Fee.refund' depends on axioms: [propext]
+'Fee.amount_gate' depends on axioms: [propext, Quot.sound]
+'Fee.amount' depends on axioms: [propext, Quot.sound]
+'Fee.unpaid' depends on axioms: [propext]
+'Fee.no_demand' depends on axioms: [propext]
+'Fee.concrete' depends on axioms: [propext]
+'Fee.alt_domain' depends on axioms: [propext]
+'Fee.deMorgan' depends on axioms: [propext]
+'Fee.equivalent' depends on axioms: [propext]
+'Fee.preserve' depends on axioms: [propext]
+'Fee.migrate' depends on axioms: [propext]
+'Fee.migrate_fen' depends on axioms: [propext]
+'Fee.loss' depends on axioms: [propext]
+'Fee.distinctions' depends on axioms: [propext, Quot.sound]
+'Fee.boundaries' depends on axioms: [propext]
+'Observation.shrink' does not depend on any axioms
+'Observation.compare' does not depend on any axioms
+'Observation.noDecoder' does not depend on any axioms
+'Observation.decoder_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Observation.refinement_changes' depends on axioms: [propext]
+'Observation.intersection_insufficient' depends on axioms: [propext]
+
+PASS 81 breach combinations; 26244 reduced rows; differences illegal, defense, refund, amount [2916, 540, 540, 144]
+elapsed seconds 13.95

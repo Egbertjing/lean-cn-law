@@ -71,6 +71,10 @@ def _make_reg(
 class OfflineArtifactIntegrityTests(unittest.TestCase):
     """Unconditional offline tests (run with or without z3-solver installed)."""
 
+    def test_theorem_word_index_keeps_unicode_boundaries_and_overlapping_keywords(self):
+        text = "xtheorem hidden\ntheorem   longer_name\ntheorem\n中文名\ntheorem theorem following"
+        self.assertEqual(az3._theorem_words(text), {"longer_name", "中文名", "theorem", "following"})
+
     def test_committed_artifacts_and_cli_check_pass(self) -> None:
         self.assertEqual(az3.check_committed_outputs(), [])
         with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()) as err:
@@ -418,6 +422,76 @@ class AdminRegsZ3EngineTests(unittest.TestCase):
         b_rows = [f for f in res["findings"] if f["defect_class"] == "class_b_integer_ratio_unsat"]
         self.assertEqual(len(b_rows), 1)
         self.assertEqual(json.loads(b_rows[0]["z3_witness"])["unsat_seats_n"], [1, 2, 3, 4])
+
+    def _boundary_counts(self, upper: str, lower: str, equality: str = "") -> tuple[int, int]:
+        guard = f"数值为{equality}或者" if equality else ""
+        text = f"数值大于{upper}的，按甲处理；{guard}不满{lower}的，按乙处理。"
+        reg = _make_reg("测试条例", {1: ("行政法规/测试条例/第001条.md", [Paragraph(1, text, line_no=3)])})
+        result = az3.run_sweep_on_records([reg], xzfy_art20=XZFY_ANCHOR, xzss_art46=XZSS_ANCHOR)
+        gaps = sum(f["kind"] == "boundary-gap" for f in result["findings"])
+        return gaps, len(result["summary"]["explicit_equal_guards_filtered"])
+
+    def test_class_c_repeated_item_numbers_across_paragraphs(self) -> None:
+        def gaps(paragraphs):
+            reg = _make_reg("合成对照", {1: ("行政法规/合成对照/第001条.md", paragraphs)})
+            result = az3.run_sweep_on_records([reg], xzfy_art20=XZFY_ANCHOR, xzss_art46=XZSS_ANCHOR)
+            return {f["provision_id"].split("/art1")[-1]: f["id"]
+                    for f in result["findings"] if f["kind"] == "boundary-gap"}
+
+        for left, right in (("8公里", "8000米"), ("8000米", "8公里"),
+                            ("8公斤", "8000克"), ("8000克", "8公斤"), ("8公里", "8公里")):
+            with self.subTest(left=left, right=right):
+                a, b = [Paragraph(i, "情形：", items=[f"大于{x}的，按甲处理；小于{x}的，按乙处理。"],
+                                  line_no=2*i+1) for i, x in enumerate((left, right), 1)]
+                together = gaps([a, b])
+                self.assertEqual(set(together), {"/p1/i1", "/p2/i1"})
+                self.assertEqual(len(set(together.values())), 2)
+                self.assertEqual(together["/p1/i1"], gaps([a])["/p1/i1"])
+                if left != right:
+                    self.assertEqual(together["/p2/i1"], gaps([b])["/p2/i1"])
+
+    def test_class_c_physical_unit_controls(self) -> None:
+        for threshold in ("8公里", "8千米", "8000米", "8公斤", "8千克", "8000克"):
+            with self.subTest(threshold=threshold):
+                self.assertEqual(self._boundary_counts(threshold, threshold), (1, 0))
+                self.assertEqual(self._boundary_counts(threshold, threshold, threshold), (0, 1))
+        for other in ("8公斤", "9公里", "8米"):
+            with self.subTest(other=other):
+                self.assertEqual(self._boundary_counts("8公里", other), (0, 0))
+                self.assertEqual(self._boundary_counts("8公里", "8公里", other), (1, 0))
+
+    def test_class_c_equivalent_physical_units(self) -> None:
+        for a, b in (
+            ("8公里", "8千米"),
+            ("8公里", "8000米"),
+            ("0.125千米", "125米"),
+            ("8公斤", "8千克"),
+            ("8公斤", "8000克"),
+            ("0.008吨", "8千克"),
+            ("0.001千克", "1克"),
+        ):
+            for first, second in ((a, b), (b, a)):
+                with self.subTest(first=first, second=second, case="gap"):
+                    self.assertEqual(self._boundary_counts(first, second), (1, 0))
+                with self.subTest(first=first, second=second, case="guard"):
+                    self.assertEqual(self._boundary_counts(first, first, second), (0, 1))
+        self.assertEqual(self._boundary_counts("8公斤", "8克"), (0, 0))
+        self.assertEqual(self._boundary_counts("8公斤", "8公斤", "8001克"), (1, 0))
+
+    def test_class_c_mixed_units_preserve_tokens_and_evidence_scope(self) -> None:
+        text = "数值大于125米的，按甲处理；数值不满0.125千米的，按乙处理。"
+        reg = _make_reg("测试条例", {1: ("行政法规/测试条例/第001条.md", [Paragraph(1, text, line_no=3)])})
+        result = az3.run_sweep_on_records([reg], xzfy_art20=XZFY_ANCHOR, xzss_art46=XZSS_ANCHOR)
+        gap, = [f for f in result["findings"] if f["kind"] == "boundary-gap"]
+        self.assertEqual((gap["basis"], gap["lean_decl"], gap["lean_file"]), ("mechanical", "", ""))
+        witness = json.loads(gap["z3_witness"])
+        self.assertEqual(witness["matched_tokens"], ["大于125米", "不满0.125千米"])
+        self.assertTrue(witness["patch_gap_free_verified"])
+        hint = gap["amendment_hint_zh"]
+        self.assertIn("Z3", hint)
+        self.assertIn("不超过", hint)
+        self.assertNotIn("Lean", hint)
+        self.assertNotIn("互斥", hint)
 
     def test_class_c_gaps_explicit_equal_guard_and_geological_vs_sibling_tiers(self) -> None:
         # 1. Strict gap (Flight Rules Art. 72) + explicit equal guard (1955 Work Years)

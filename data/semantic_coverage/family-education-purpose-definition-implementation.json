@@ -1,0 +1,182 @@
+[
+  {
+    "law_id": "cn_06_028",
+    "article": "1",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation.article1_established"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "1",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation.article1_gates"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "1",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation.article1_characterization"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "2",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation.article2_established"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "2",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation.article2_gates"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "2",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation.article2_characterization"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "3",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation.article3_established"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "3",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation.article3_gates"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "3",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation.article3_characterization"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "5",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation.article5_established"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "5",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation.article5_gates"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "5",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation.article5_characterization"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "14",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation.article14Paragraph1_established"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "14",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation.article14Paragraph1_gates"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "14",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation.article14Paragraph1_characterization"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "14",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation.article14Paragraph2_established"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "14",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation.article14Paragraph2_gates"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "14",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation.article14Paragraph2_characterization"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "15",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation.article15_established"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "15",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation.article15_gates"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "15",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation.article15_characterization"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "16",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation.article16_established"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "16",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation.article16_gates"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "16",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation.article16_characterization"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "17",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation.article17_established"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "17",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation.article17_gates"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "17",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation.article17_characterization"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "18",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation.article18_established"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "18",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation.article18_gates"
+  },
+  {
+    "law_id": "cn_06_028",
+    "article": "18",
+    "module": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation",
+    "theorem": "CnLaw.Semantics.Social.FamilyEducation.PurposeDefinitionImplementation.article18_characterization"
+  }
+]

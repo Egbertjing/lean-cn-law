@@ -1,0 +1,19 @@
+## Driver education credits per session and per scoring cycle
+
+The [State Council Gazette](https://www.gov.cn/gongbao/content/2022/content_5679697.htm) and [Beijing traffic police](https://jtgl.beijing.gov.cn/jgj/jgxx/flfg/gabgz/11186803/index.html) reproduce the Measures on Recording Points for Road Traffic Safety Violations (Ministry of Public Security Order 163, signed 17 December 2021, effective 1 April 2022). The [Lean module](../../../../CnLaw/Semantics/Administrative/DriverPoints/Education.lean) covers Articles 25–27 of this edition.
+
+A driver with at least two points outstanding has already received five points of credit this cycle. An hour of qualifying classroom study and a passed exam carry a two-point rate. Only one point remains under the cycle cap. Crediting both would exceed six. Whether partial credit is available, how to process it and what was actually credited require separate evidence.
+
+| Provision | Question tested | Theorems |
+| --- | --- | --- |
+| Art. 26, items 1–5 | For a confirmed driver applying for education, any exclusion requires refusal. Acceptance requires all exclusions to be ruled out. Check full-point education separately in the current and previous cycles. One attendance in each does not reach two in either. Check listed penalties and education fraud over the last three cycles, licence status and vehicles registered to the driver separately. | `acceptance_iff`, `refusal_iff` |
+| Art. 27, paras. 1–3 | Personal attendance at the specified traffic police programme. Online study requires 30 cumulative minutes in a verified three-day window and a pass for a one-point rate. Classroom study requires 60 minutes and a pass for two. Public service requires 60 minutes for one, with no exam condition. | `online_iff`, `onsite_iff`, `service_iff` and corresponding `_unit` theorems |
+| Art. 25 | Applying for a reduction requires a driver with completed processing, fewer than 12 points and qualifying education. Zero outstanding points leave zero room. | `application_iff`, `within_iff` |
+| Arts. 25 and 27 | Sum new postings for this driver and cycle. A repeat filing confirmed to add nothing preserves the total. Unresolved posting identity leaves the total unknown. | `posting_step`, `repeated_request`, `missing_batch_iff`, `complete_history` |
+| Arts. 25 and 27 | Check the session rate, outstanding points and cycle cap together. Preserve excessive historical totals and leave unverified outcomes unresolved. | `onsite_crossing`, `exhausted`, `check_iff`, `check_unknown` |
+
+Verify identity, programme, window, cycle, session boundaries and distinct postings externally. The rate is returned separately from qualification. Use it for review only after confirming qualification. Extra time does not automatically create extra sessions. Article 26 duties remain unevaluated outside a confirmed driver application. The model leaves repeat filing validity, carryover and liability open.
+
+Zero points satisfy the numerical threshold of fewer than 12 points in Article 25. When the other listed conditions hold, `mayApply` returns a positive result. For every known prior total and session rate, `zero_balance` proves that the upper bound is zero. This result alone cannot establish eligibility in practice. The [Shenzhen Public Security Bureau’s guidance of 30 May 2026](https://ga.sz.gov.cn/gkmlpt/content/12/12813/post_12813050.html) requires points in the current cycle and disallows banking credits. This guidance illustrates local practice.
+
+`online_negated_iff`, `onsite_negated_iff`, `service_negated_iff` and `application_negated_iff` characterize negative results. Together with the positive criteria they leave all remaining cases unresolved. With attendance confirmed and 30 minutes online, an unknown exam result keeps the assessment open. A failed exam rules out qualification, as do 29 minutes even if the exam result is unknown.

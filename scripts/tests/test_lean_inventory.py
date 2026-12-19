@@ -24,7 +24,8 @@ import verify  # noqa: E402
 class NativeTheoremInventoryTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls) -> None:
-        verify.run_cmd(verify.lean_cmd("lake build CnLawNormVerify.Inventory"), display_output=False)
+        cls.build_log = verify.run_cmd(
+            verify.lean_cmd("lake build CnLawNormVerify.Inventory"), display_output=False)
         cls.directory = tempfile.TemporaryDirectory()
         cls.root = Path(cls.directory.name)
         (cls.root / "CnLaw").mkdir()
@@ -68,7 +69,7 @@ end InventoryOuter
     @classmethod
     def compile_source(cls, path: Path) -> None:
         command = (
-            f"lake env lean -R {shlex.quote(verify.lean_file_path(cls.root))} "
+            f"lean -R {shlex.quote(verify.lean_file_path(cls.root))} "
             f"-o {shlex.quote(verify.lean_file_path(path.with_suffix('.olean')))} "
             f"{shlex.quote(verify.lean_file_path(path))}"
         )
@@ -81,19 +82,30 @@ end InventoryOuter
 
     def fixture_runner(self):
         # Put the fixture package before the real project's CnLaw package.
-        # Lake normally prepends the real package to an inherited LEAN_PATH.
+        # Both search roots are explicit. Use the pinned Lean directly.
         return verify.lean_cmd(
-            "lake env env LEAN_PATH=" + shlex.quote(verify.lean_file_path(self.root) + ":" +
+            "env LEAN_PATH=" + shlex.quote(verify.lean_file_path(self.root) + ":" +
                 verify.lean_file_path(ROOT / ".lake/build/lib/lean")) + " lean -Dlinter.deprecated.module=false --stdin"
         )
 
     def collect(self, modules=None, *, replays=None, output=None):
         search_path = str(self.root) + os.pathsep + os.environ.get("LEAN_PATH", "")
         command = self.fixture_runner()
+        run = verify.run_cmd
+
+        def fixture_query(cmd, **kwargs):
+            # setUpClass built the helper once. Replacing *both* commands
+            # with the fixture runner would start Lean with empty stdin
+            # before every real query. Always execute the query itself.
+            if cmd == verify.lean_cmd("lake build CnLawNormVerify.Inventory") and "input_text" not in kwargs:
+                return self.build_log
+            self.assertIn("input_text", kwargs)
+            return run(command, **kwargs)
+
         with (
             patch.object(verify, "ROOT", self.root),
-            patch.dict(os.environ, {"LEAN_PATH": search_path}),
-            patch.object(verify, "lean_cmd", return_value=command),
+            patch.dict(os.environ, {"LEAN_PATH": search_path, "CNLAW_NATIVE_INVENTORY": "0"}),
+            patch.object(verify, "run_cmd", side_effect=fixture_query),
             contextlib.redirect_stdout(io.StringIO() if output is None else output),
         ):
             return verify.collect_native_theorems(modules or [self.module], replays)
@@ -257,8 +269,47 @@ end
         finally:
             self.source.write_text(original, encoding="utf-8")
 
+    def test_same_identifier_does_not_authorize_an_outdated_command_range(self) -> None:
+        path = self.root / "StaleRange.lean"
+        original = "theorem stable : True := trivial\n"
+        path.write_text(original, encoding="utf-8")
+        self.compile_source(path)
+        # The file still parses and the identifier is at the same position.
+        # The old compiled range now ends inside an unclosed parenthesis.
+        path.write_text(original.replace("trivial", "(True.intro)"), encoding="utf-8")
+        output = io.StringIO()
+        with self.assertRaises(RuntimeError):
+            self.collect([path.stem], output=output)
+        self.assertIn("Could not parse declaration range for stable", output.getvalue())
+
+    def test_wrapped_theorem_and_attributed_theorem_use_their_own_ranges(self) -> None:
+        path = self.root / "Wrapped.lean"
+        path.write_text(
+            "set_option pp.universes true in\n"
+            "theorem wrapped : True := True.intro\n"
+            "/-- A declaration with a multibyte name. -/\n"
+            "@[simp] theorem «范围» : True := by trivial\n",
+            encoding="utf-8", newline="\r\n",
+        )
+        self.compile_source(path)
+        public, _, _ = self.collect([path.stem])
+        self.assertEqual(set(public), {"wrapped", "«范围»"})
+
 
 class NativeInventoryPayloadTests(unittest.TestCase):
+    def test_ci_builds_the_inventory_helper_before_loading_it(self):
+        with patch.object(verify.sys, "platform", "linux"), patch.dict(verify.os.environ, CNLAW_NATIVE_INVENTORY="1"), \
+                patch.object(verify, "run_cmd", side_effect=["/a b/Inventory.so\n", "true"]) as run:
+            self.assertIs(verify.run_native_inventory_query("run_cmd pure ()", ["Example"]), True)
+            query, check = run.call_args_list
+            self.assertIn("+CnLawNormVerify.Inventory:dynlib", query.args[0][-1])
+            self.assertIn("--load-dynlib='/a b/Inventory.so'", check.args[0][-1])
+            self.assertIn("import Example", check.kwargs["input_text"])
+        with patch.object(verify.sys, "platform", "linux"), patch.dict(verify.os.environ, CNLAW_NATIVE_INVENTORY="1"), \
+                patch.object(verify, "run_cmd", return_value="unexpected output"):
+            with self.assertRaisesRegex(RuntimeError, "shared library"):
+                verify.run_native_inventory_query("ignored", ["Example"])
+
     def test_windows_paths_are_translated_for_wsl(self) -> None:
         self.assertEqual(
             verify.lean_file_path(PureWindowsPath(r"C:\Users\Example User\repo\CnLaw\AxiomAudit.lean"), platform="nt"),

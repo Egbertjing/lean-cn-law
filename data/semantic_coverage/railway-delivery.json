@@ -1,0 +1,98 @@
+[
+  {
+    "law_id": "cn_05_009",
+    "article": "15",
+    "module": "CnLaw.Semantics.Economic.Railway.Delivery",
+    "theorem": "CnLaw.Semantics.Economic.Railway.Delivery.independent_plans"
+  },
+  {
+    "law_id": "cn_05_009",
+    "article": "16",
+    "module": "CnLaw.Semantics.Economic.Railway.Delivery",
+    "theorem": "CnLaw.Semantics.Economic.Railway.Delivery.arrival_boundary"
+  },
+  {
+    "law_id": "cn_05_009",
+    "article": "16",
+    "module": "CnLaw.Semantics.Economic.Railway.Delivery",
+    "theorem": "CnLaw.Semantics.Economic.Railway.Delivery.request_iff"
+  },
+  {
+    "law_id": "cn_05_009",
+    "article": "16",
+    "module": "CnLaw.Semantics.Economic.Railway.Delivery",
+    "theorem": "CnLaw.Semantics.Economic.Railway.Delivery.request_evidence"
+  },
+  {
+    "law_id": "cn_05_009",
+    "article": "19",
+    "module": "CnLaw.Semantics.Economic.Railway.Delivery",
+    "theorem": "CnLaw.Semantics.Economic.Railway.Delivery.inspection_split"
+  },
+  {
+    "law_id": "cn_05_009",
+    "article": "20",
+    "module": "CnLaw.Semantics.Economic.Railway.Delivery",
+    "theorem": "CnLaw.Semantics.Economic.Railway.Delivery.fallback_iff"
+  },
+  {
+    "law_id": "cn_05_009",
+    "article": "21",
+    "module": "CnLaw.Semantics.Economic.Railway.Delivery",
+    "theorem": "CnLaw.Semantics.Economic.Railway.Delivery.storage_without_arrears"
+  },
+  {
+    "law_id": "cn_05_009",
+    "article": "22",
+    "module": "CnLaw.Semantics.Economic.Railway.Delivery",
+    "theorem": "CnLaw.Semantics.Economic.Railway.Delivery.freight_iff"
+  },
+  {
+    "law_id": "cn_05_009",
+    "article": "22",
+    "module": "CnLaw.Semantics.Economic.Railway.Delivery",
+    "theorem": "CnLaw.Semantics.Economic.Railway.Delivery.conflicting_collection"
+  },
+  {
+    "law_id": "cn_05_009",
+    "article": "22",
+    "module": "CnLaw.Semantics.Economic.Railway.Delivery",
+    "theorem": "CnLaw.Semantics.Economic.Railway.Delivery.refusal_needs_receipt"
+  },
+  {
+    "law_id": "cn_05_009",
+    "article": "22",
+    "module": "CnLaw.Semantics.Economic.Railway.Delivery",
+    "theorem": "CnLaw.Semantics.Economic.Railway.Delivery.announcement_iff"
+  },
+  {
+    "law_id": "cn_05_009",
+    "article": "22",
+    "module": "CnLaw.Semantics.Economic.Railway.Delivery",
+    "theorem": "CnLaw.Semantics.Economic.Railway.Delivery.missing_period"
+  },
+  {
+    "law_id": "cn_05_009",
+    "article": "22",
+    "module": "CnLaw.Semantics.Economic.Railway.Delivery",
+    "theorem": "CnLaw.Semantics.Economic.Railway.Delivery.no_self_sale"
+  },
+  {
+    "law_id": "cn_05_009",
+    "article": "22",
+    "module": "CnLaw.Semantics.Economic.Railway.Delivery",
+    "theorem": "CnLaw.Semantics.Economic.Railway.Delivery.earlier_processing"
+  },
+  {
+    "law_id": "cn_05_009",
+    "article": "22",
+    "module": "CnLaw.Semantics.Economic.Railway.Delivery",
+    "theorem": "CnLaw.Semantics.Economic.Railway.Delivery.treasury_iff"
+  },
+  {
+    "law_id": "cn_05_009",
+    "article": "22",
+    "module": "CnLaw.Semantics.Economic.Railway.Delivery",
+    "theorem": "CnLaw.Semantics.Economic.Railway.Delivery.treasury_missing"
+  }
+]

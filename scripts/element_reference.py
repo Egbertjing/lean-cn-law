@@ -23,6 +23,12 @@ INDEX = ROOT / "reports/national_300_skeleton_index.json"
 SOURCE = ROOT / "results/element_reference/source.jsonl"
 CORE_SIZE = 1800
 FIELDS = ("who", "kind", "cond", "exc", "when", "amt")
+# Frozen element-v1 sources from sample(list(candidates(mirror))), before label().
+# Reproduce from the pinned mirror when reviewing a change to the sample.
+SAMPLE_SHA256 = {
+    "core": "6326bffcd984635da7a8a001930c48c831e413da4834a0ffc8681a4985cf25bc",
+    "supplement": "fa4dc3913bf6e7a9bf83f2560a4daf4e7695f2ab5cf61f6db545f1c68f64ee74",
+}
 
 
 def checked_bytes(path: Path, digest: str) -> bytes:
@@ -139,6 +145,23 @@ def sample(rows: list[dict]) -> list[dict]:
     return core + extra
 
 
+def check_sample(rows: list[dict]) -> None:
+    """Bind the selected paragraphs even when a different real paragraph passes every source check."""
+    groups = {split: [] for split in SAMPLE_SHA256}
+    for row in rows:
+        split = row["split"]
+        if split not in groups:
+            raise ValueError(f"unknown reference split: {split!r}")
+        groups[split].append({k: v for k, v in row.items() if k not in ("fields", "kind_origin")})
+    for split, selected in groups.items():
+        selected.sort(key=lambda r: (r["law_id"], r["article"], r["para"]))
+        data = json.dumps(selected, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+        actual = hashlib.sha256(data.encode()).hexdigest()
+        if actual != SAMPLE_SHA256[split]:
+            raise ValueError(f"sample_drift {split}: {len(selected)} paragraphs, sha256={actual}. "
+                             "Reproduce with scripts/element_reference.py --mirror <path> --check")
+
+
 # The reference contract uses explicit spans in the current paragraph. It does
 # not carry over speakers, conditions or time limits from neighbouring text.
 DIGITS = "零〇一二三四五六七八九十百千万亿两0-9"
@@ -164,7 +187,7 @@ KINDS = {
     "permission": r"(?<!不)可以|得以请求",
     "power": r"(?<!所)(?<!占)(?<!没)(?<!享)有权(?!利(?!用)|益|属|限|威)",
     "right": r"享有|享受[^，。；]*权利",
-    "exemption": r"不适用|不承担[^，。；]*责任|免予|免除|免征|免于|不负[^，。；]*责任|不予处罚",
+    "exemption": r"不适用|(?<!拒)不承担[^，。；]*责任|免予|免除|免征|免于|不负[^，。；]*责任|不予处罚",
     "definition": r"是指|本法所称[^。；]*，指|称为",
     "penalty": r"处以|处[有无]期徒刑|[并单判]处|处拘役|处警告|处[^，。；]{0,32}罚款|依法追究刑事责任|给予[^，。；]{0,12}处分",
     "effect": r"无效|不发生效力|不具有[^，。；]*效力|视为|推定|发生法律效力|不生效|具有法律效力",
@@ -603,7 +626,9 @@ def main() -> int:
     parser.add_argument("--mirror", type=Path, required=True)
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
-    rows = label(sample(list(candidates(args.mirror.resolve()))))
+    rows = sample(list(candidates(args.mirror.resolve())))
+    check_sample(rows)
+    rows = label(rows)
     for split in ("core", "supplement"):
         selected = [r for r in rows if r["split"] == split]
         print(split, len(selected), "scored", dict(Counter(k for r in selected for k in r["fields"])),

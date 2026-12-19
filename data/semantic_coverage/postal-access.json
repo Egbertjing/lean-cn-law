@@ -1,0 +1,116 @@
+[
+  {
+    "law_id": "cn_05_006",
+    "article": "9",
+    "module": "CnLaw.Semantics.Economic.PostalServices.Access",
+    "theorem": "CnLaw.Semantics.Economic.PostalServices.Access.withdrawal_iff"
+  },
+  {
+    "law_id": "cn_05_006",
+    "article": "9",
+    "module": "CnLaw.Semantics.Economic.PostalServices.Access",
+    "theorem": "CnLaw.Semantics.Economic.PostalServices.Access.notice_alone"
+  },
+  {
+    "law_id": "cn_05_006",
+    "article": "15",
+    "module": "CnLaw.Semantics.Economic.PostalServices.Access",
+    "theorem": "CnLaw.Semantics.Economic.PostalServices.Access.approval_missing_iff"
+  },
+  {
+    "law_id": "cn_05_006",
+    "article": "15",
+    "module": "CnLaw.Semantics.Economic.PostalServices.Access",
+    "theorem": "CnLaw.Semantics.Economic.PostalServices.Access.temporary_omission_iff"
+  },
+  {
+    "law_id": "cn_05_006",
+    "article": "51",
+    "module": "CnLaw.Semantics.Economic.PostalServices.Access",
+    "theorem": "CnLaw.Semantics.Economic.PostalServices.Access.independent_bars"
+  },
+  {
+    "law_id": "cn_05_006",
+    "article": "51",
+    "module": "CnLaw.Semantics.Economic.PostalServices.Access",
+    "theorem": "CnLaw.Semantics.Economic.PostalServices.Access.uncertain_transit"
+  },
+  {
+    "law_id": "cn_05_006",
+    "article": "52",
+    "module": "CnLaw.Semantics.Economic.PostalServices.Access",
+    "theorem": "CnLaw.Semantics.Economic.PostalServices.Access.capital_iff"
+  },
+  {
+    "law_id": "cn_05_006",
+    "article": "52",
+    "module": "CnLaw.Semantics.Economic.PostalServices.Access",
+    "theorem": "CnLaw.Semantics.Economic.PostalServices.Access.capital_edges"
+  },
+  {
+    "law_id": "cn_05_006",
+    "article": "52",
+    "module": "CnLaw.Semantics.Economic.PostalServices.Access",
+    "theorem": "CnLaw.Semantics.Economic.PostalServices.Access.unknown_capital"
+  },
+  {
+    "law_id": "cn_05_006",
+    "article": "52",
+    "module": "CnLaw.Semantics.Economic.PostalServices.Access",
+    "theorem": "CnLaw.Semantics.Economic.PostalServices.Access.qualifications_iff"
+  },
+  {
+    "law_id": "cn_05_006",
+    "article": "53",
+    "module": "CnLaw.Semantics.Economic.PostalServices.Access",
+    "theorem": "CnLaw.Semantics.Economic.PostalServices.Access.filing_iff"
+  },
+  {
+    "law_id": "cn_05_006",
+    "article": "53",
+    "module": "CnLaw.Semantics.Economic.PostalServices.Access",
+    "theorem": "CnLaw.Semantics.Economic.PostalServices.Access.late_iff"
+  },
+  {
+    "law_id": "cn_05_006",
+    "article": "53",
+    "module": "CnLaw.Semantics.Economic.PostalServices.Access",
+    "theorem": "CnLaw.Semantics.Economic.PostalServices.Access.decision_deadline"
+  },
+  {
+    "law_id": "cn_05_006",
+    "article": "53",
+    "module": "CnLaw.Semantics.Economic.PostalServices.Access",
+    "theorem": "CnLaw.Semantics.Economic.PostalServices.Access.grant_steps"
+  },
+  {
+    "law_id": "cn_05_006",
+    "article": "53",
+    "module": "CnLaw.Semantics.Economic.PostalServices.Access",
+    "theorem": "CnLaw.Semantics.Economic.PostalServices.Access.refusal_steps"
+  },
+  {
+    "law_id": "cn_05_006",
+    "article": "55",
+    "module": "CnLaw.Semantics.Economic.PostalServices.Access",
+    "theorem": "CnLaw.Semantics.Economic.PostalServices.Access.carriage_iff"
+  },
+  {
+    "law_id": "cn_05_006",
+    "article": "56",
+    "module": "CnLaw.Semantics.Economic.PostalServices.Access",
+    "theorem": "CnLaw.Semantics.Economic.PostalServices.Access.missing_mark_iff"
+  },
+  {
+    "law_id": "cn_05_006",
+    "article": "56",
+    "module": "CnLaw.Semantics.Economic.PostalServices.Access",
+    "theorem": "CnLaw.Semantics.Economic.PostalServices.Access.marking_no_defence"
+  },
+  {
+    "law_id": "cn_05_006",
+    "article": "56",
+    "module": "CnLaw.Semantics.Economic.PostalServices.Access",
+    "theorem": "CnLaw.Semantics.Economic.PostalServices.Access.outside_subject"
+  }
+]
